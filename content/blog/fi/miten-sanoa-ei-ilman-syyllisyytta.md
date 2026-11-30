@@ -2,11 +2,12 @@
 title: "Miten sanoa ei ilman syyllisyyttä, kun haluat miellyttää kaikkia"
 description: "Sanot kyllä ennen kuin ehdit ajatella, ja kun lopulta sanot ei, syyllisyys seuraa sinua koko illan. Miksi kieltäytyminen on miellyttäjälle niin vaikeaa, miten tunnistat kaavan itsessäsi ja mitä voit käytännössä sanoa."
 date: 2026-11-06
+updated: 2026-11-30
 author: "Personality Revealin toimitus"
 category: "Ihmissuhteet"
 tags: [miellyttäminen, rajat, ein sanominen, syyllisyys, jämäkkyys]
 seoTitle: "Miten sanoa ei ilman syyllisyyttä: opas miellyttäjälle"
-metaDescription: "Sanotko kyllä automaattisesti ja tunnet syyllisyyttä, kun kieltäydyt? Miksi ein sanominen on niin vaikeaa, kolme arkitilannetta ja toimivia lauseita."
+metaDescription: "Sanotko kyllä automaattisesti ja tunnet syyllisyyttä, kun kieltäydyt? Miksi ein sanominen on niin vaikeaa, neljä arkitilannetta ja toimivia lauseita."
 keywords: [miten sanoa ei, sanoa ei ilman syyllisyyttä, kieltäytyminen, miellyttäjä, people pleaser, rajojen asettaminen]
 translationKey: people-pleaser-saying-no
 relatedTests: [people-pleaser, overthinking]
@@ -23,7 +24,7 @@ faq:
 
 Opit sanomaan ei ilman syyllisyyttä kolmella asialla: pysähdyt hetkeksi ennen kuin vastaat, pidät kieltäytymisen lyhyenä ja annat syyllisyyden olla olemassa tottelematta sitä. Miellyttäjällä kieltäytymisen jälkeinen syyllisyys on useimmiten tavan ääni, ei merkki siitä, että teit jotain väärin. Se hiljenee sitä enemmän, mitä useammin pysyt vastauksessasi.
 
-Se kuulostaa yksinkertaiselta, mutta helppoa se ei ole. Tästä artikkelista luet, miksi niin pieni sana tuntuu niin isolta, kolme tilannetta jotka luultavasti tunnet, miten huomaat kaavan itsessäsi ja mitkä lauseet todella toimivat töissä, ystävien kesken ja perheessä.
+Käytännössä hyvä kieltäytyminen voi olla yksi lause: "Kiva kun kysyit, mutta tällä kertaa en pysty." Sen jälkeen lopetat puhumisen. Ei pitkää selitystä, ei toista anteeksipyyntöä. Vaikeinta eivät ole sanat vaan se, mitä kehossasi tapahtuu heti sen jälkeen, ja siitä suurin osa tästä artikkelista kertoo.
 
 ## Miksi miellyttäjän on niin vaikea sanoa ei?
 
@@ -41,7 +42,7 @@ Miellyttäjä tuntee kuitenkin saman syyllisyyden myös tilanteissa, joissa mit�
 
 Se, mitä silloin tunnet, muistuttaa enemmän epämukavuutta. Joku on ehkä hieman pettynyt, etkä ole tottunut olemaan sen syy. Tunne on todellinen ja ikävä, mutta se ei ole moraalinen tuomio. Hyvä koe: jos ystäväsi olisi sanonut sinulle täsmälleen saman kieltävän vastauksen, pitäisitkö häntä huonona ihmisenä? Melkein aina vastaus on ei.
 
-## Kolme hetkeä, jotka saatat tunnistaa
+## Neljä hetkeä, jotka saatat tunnistaa
 
 ### Työkaveri ja pieni palvelus
 
@@ -64,6 +65,12 @@ Voisit kirjoittaa: "Lauantaina en pääse, tarvitsen tosi kipeästi rauhallisen 
 Äitisi soittaa keskiviikkona. "Sunnuntaina on lounas, tätikin tulee, tulethan sinäkin?" Sinulla oli muita suunnitelmia, tai ei mitään, etkä yksinkertaisesti jaksa. Alat selittää, että saatat olla kiireinen, että se riippuu töistä, että katsotaan. Äitisi kuulee kyllä. Sunnuntaina istut pöydän ääressä ja olet vihainen itsellesi.
 
 Perheessä miellyttäjät piiloutuvat usein epämääräisten vastausten taakse, koska selvä ei tuntuu liian kovalta. Epämääräiset vastaukset ovat kuitenkin kaikille raskaampia. Äitisi jatkaa toivomista ja sinä tunnet itsesi edelleen ahdistetuksi nurkkaan. "En tule tänä sunnuntaina, mutta tulen mielelläni käymään ensi viikonloppuna" on selkeämpi ja lopulta myös lämpimämpi.
+
+### Viikonloppu, jonka kumppanisi oli jo suunnitellut
+
+Kumppanisi on varannut viikonloppureissun ystäviensä kanssa, ja sinutkin on kutsuttu. Pidät heistä ihan hyvin, mutta kiireisen kuukauden jälkeen odotit kahta päivää kotona. Sanot "kuulostaa kivalta", koska et halua olla hankala, ja sitten kuljet koko viikonlopun väsyneenä ja hiljaa ärtyneenä.
+
+Parisuhteessa miellyttäjän kyllä tuntuu usein tavalta suojella suhdetta. Kumppanisi ei kuitenkaan voi ottaa tarpeitasi huomioon, jos et koskaan kerro niistä. Kieltäytyminen ei tässä tarkoita, että torjuisit kumppanisi: "Jään tällä kertaa mieluummin kotiin. Lähde sinä pitämään hauskaa, ja keksitään ensi viikonloppuna jotain ihan kahdestaan." Jos kumppanisi pettyy, se on sallittua. Pettymys ei tarkoita, että suhde olisi vaarassa.
 
 ## Mistä tiedät, että olet miellyttäjä?
 
@@ -150,6 +157,8 @@ Jotkut vastustavat, varsinkin ne, jotka ovat tottuneet siihen, että suostut ain
 On myös asia, joka miellyttäjiltä jää usein huomaamatta: kyllä-vastauksesi arvo kasvaa. Kun muut tietävät, että osaat sanoa ei, he tietävät myös, että tarkoitat kyllä-vastaustasi. Se tekee sinusta luotettavamman, ei vähemmän luotettavaa.
 
 Torjutuksi tulemisen pelko kieltäytymisen jälkeen voi liittyä myös siihen, miten kiinnyt ihmisiin. Jos tunnistat itsessäsi voimakkaan hylätyksi tulemisen pelon, lue artikkelimme [kiintymystyyleistä aikuisilla](/fi/blog/kiintymystyylit-aikuisilla). Ahdistunut kiintymys ja miellyttäminen kulkevat usein käsi kädessä, ja kun ymmärrät toista, pääset eteenpäin myös toisen kanssa.
+
+Jotkut miellyttäjät eivät pelkää niinkään itse riitaa kuin hetkeä sen jälkeen: lyhyttä vastausta, hiljaisuutta, tunnetta että toinen on nyt vähän viileämpi sinua kohtaan. Jos jo neutraali "okei" kieltäytymisesi jälkeen tuntuu arvostelulta, lue artikkelimme [torjuntaherkkyydestä](/fi/blog/herkka-kritiikille-torjuntaherkkyys). Siinä kerrotaan, miksi jotkut tuntevat paheksunnan paljon voimakkaammin kuin muut ja mikä auttaa.
 
 ## Mitä miellyttäjätesti kertoo ja mitä ei
 
