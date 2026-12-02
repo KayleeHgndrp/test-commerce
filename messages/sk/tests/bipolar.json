@@ -1,9 +1,9 @@
 {
   "name": "Test bipolárnej poruchy",
   "tagline": "Preskúmajte svoje vzostupy, prepady a zmeny nálady v čase.",
-  "intro": "Tento skríningový test sa zameriava na štyri oblasti spojené s bipolárnymi vzorcami nálady: obdobia povznesenej nálady, obdobia vysokej energie a aktivity, depresívne obdobia a to, ako sa vaša nálada v čase strieda. Myslite na svoj život ako celok, nielen na posledných pár týždňov. Zaberie vám to asi päť minút. Test nie je diagnózou, no môže vám pomôcť rozhodnúť sa, či svoju náladu prebrať s odborníkom.",
-  "seoTitle": "Test bipolárnej poruchy: skríning výkyvov nálad online",
-  "seoDescription": "Zažívate obdobia nezvyčajných vzostupov a prepadov? Urobte si 5-minútový skríning nálady, energie a jej striedania a získajte osobnú správu.",
+  "intro": "Mám bipolárnu poruchu, alebo len výrazné výkyvy nálady? Tento test vám pomôže zorientovať sa. Odpoviete na 100 krátkych tvrdení o obdobiach povznesenej nálady, veľkej energie, smútku a o tom, ako sa vaša nálada počas rokov striedala. Myslite na celý svoj život, nie len na posledných pár týždňov. Vyplnenie je zdarma a nepotrebujete účet. Nejde o diagnózu, ale test vám môže pomôcť rozhodnúť sa, či svoju náladu prebrať s lekárom.",
+  "seoTitle": "Bipolárna porucha test: výkyvy nálady, alebo porucha?",
+  "seoDescription": "Striedajú sa u vás obdobia vzostupov a prepadov? Vyplňte test bipolárnej poruchy zdarma a bez registrácie: nálada, spánok a energia. Nie je to diagnóza.",
   "items": [
     "Boli obdobia, keď ma celé dni napĺňal nezvyčajne silný pocit šťastia.",
     "Boli obdobia, keď ma celé týždne zožieral hlboký smútok.",
@@ -136,5 +136,33 @@
       "high": "Vaše odpovede naznačujú, že vaša nálada a energia sa často striedajú medzi zreteľnými vzostupmi a prepadmi, ktoré sa ťažko predvídajú a ovplyvňujú váš život aj vzťahy. Takýto vzorec striedania je kľúčovým znakom porúch bipolárneho spektra. Zvážte, prosím, návštevu lekára alebo psychiatra kvôli dôkladnému vyšetreniu. Ak máte myšlienky na to, že by ste si ublížili, okamžite kontaktujte miestnu záchrannú službu alebo linku pomoci v kríze. Denník nálad môže vám aj odborníkovi pomôcť porozumieť tomuto vzorcu."
     }
   },
-  "summary": "Tento skríningový test ukazuje, nakoľko sa spoznávate v štyroch vzorcoch spojených s bipolárnymi zmenami nálady počas vášho života. Vyššie skóre znamená, že tieto vzorce boli výraznejšie. Výsledky nie sú diagnózou: výkyvy nálad majú mnoho príčin a bipolárnu poruchu môže posúdiť iba kvalifikovaný odborník. Ak máte myšlienky na to, že by ste si ublížili, okamžite kontaktujte miestnu záchrannú službu alebo linku pomoci v kríze."
+  "summary": "Tento skríningový test ukazuje, nakoľko sa spoznávate v štyroch vzorcoch spojených s bipolárnymi zmenami nálady počas vášho života. Vyššie skóre znamená, že tieto vzorce boli výraznejšie. Výsledky nie sú diagnózou: výkyvy nálad majú mnoho príčin a bipolárnu poruchu môže posúdiť iba kvalifikovaný odborník. Ak máte myšlienky na to, že by ste si ublížili, okamžite kontaktujte miestnu záchrannú službu alebo linku pomoci v kríze.",
+  "guide": {
+    "title": "Ako čítať svoj výsledok",
+    "paragraphs": [
+      "Hodnotíte 100 krátkych tvrdení o svojej nálade, energii a spánku a pritom myslíte na svoj život ako celok. Test z nich vypočíta skóre v štyroch oblastiach: povznesená nálada, energia a aktivita, depresívne obdobia a striedanie nálad. Čím vyššie skóre, tým silnejšie daný vzorec u seba poznávate. Jedno skóre samo osebe nepovie, či máte bipolárnu poruchu. Rozhoduje, ako spolu všetky štyri súvisia.",
+      "Pozerajte sa preto na kombináciu. Vysoké skóre pri povznesenej nálade a energii spolu s vysokým skóre pri depresívnych obdobiach zodpovedá vzorcu, na ktorý sa pýtajú lekári: zreteľné obdobia, keď ste boli nezvyčajne hore alebo nabudení, a obdobia, keď ste sa prepadli hlboko dole. Ak máte vysoké skóre pri depresívnych obdobiach, ale nízke pri povznesenej nálade, pripomína to skôr opakujúcu sa depresiu a presnejší obraz vám dá test depresie. Ak vám najvyššie vychádza striedanie nálad, vaša nálada pravdepodobne silno reaguje na to, čo sa okolo vás deje, napríklad na stres, nedostatok spánku alebo hádky. Aj to je skutočné a zaslúži si pozornosť, ide však o iný vzorec než pri bipolárnej poruche.",
+      "Hypomániu u seba ľahko prehliadnete, pretože je príjemná. Spomeňte si na dva alebo tri týždne, keď ste spali päť hodín denne a napriek tomu vstávali oddýchnutí, dokončili tri projekty, kupovali drahé veci a hovorili rýchlejšie než zvyčajne. Vám to možno pripadalo ako najlepšie obdobie za posledné roky. Ľudia okolo vás však niekedy videli niečo iné: že sa s vami nedalo držať krok, že ste boli rýchlo podráždení alebo riskovali veci, ktoré by ste inak neurobili. Ak si nie ste istí, opýtajte sa niekoho, kto vás vtedy dobre poznal. Jeho odpoveď často povie viac než vaše vlastné spomienky.",
+      "Najviac vám výsledok pomôže, keď ho vezmete k všeobecnému lekárovi alebo psychiatrovi spolu s poznámkami z niekoľkých týždňov. Každý večer si zapíšte, koľko hodín ste spali, akú ste mali náladu a energiu na stupnici od 1 do 10 a čo bolo nezvyčajné. Štyri až šesť týždňov často stačí, aby sa ukázal vzorec. Hovorte aj o obdobiach, keď vám bolo nezvyčajne dobre, nie len o prepadoch. Mnohí ľudia s bipolárnou poruchou II. typu sa najprv liečia len na depresiu, pretože o dobrých týždňoch nikdy nehovoria. Ak užívate antidepresíva a všimnete si, že ste nezvyčajne nepokojní, hnaní alebo euforickí, povedzte to čoskoro svojmu lekárovi.",
+      "Vedzte, čo test dokáže a čo nie. Tvrdenia vychádzajú z príznakov, ktoré opisujú diagnostické kritériá mánie, hypománie a depresie, ale nejde o overený klinický dotazník. Test nerozlíši bipolárnu poruchu I. a II. typu a nevylúči iné príčiny, napríklad problémy so štítnou žľazou, alkohol alebo drogy, ADHD či hraničnú poruchu osobnosti. Diagnózu môže stanoviť len lekár, zvyčajne psychiater. Ak máte myšlienky na to, že by ste si vzali život, alebo teraz takmer nespíte a nedokážete spomaliť, nečakajte. Ešte dnes kontaktujte lekára, linku dôvery alebo pri bezprostrednom ohrození tiesňovú linku 112."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Mám bipolárnu poruchu, alebo len výkyvy nálady?",
+      "a": "Bežné výkyvy nálady súvisia s tým, čo sa vo vašom živote deje, a zvyčajne odznejú v priebehu pár hodín alebo jedného dňa. Pri bipolárnej poruche prichádza nálada vo fázach trvajúcich dni alebo týždne, s výraznými zmenami spánku, energie a správania, ktoré si všimne aj okolie. Najvýrečnejším znakom nie je prepad, ale obdobie nezvyčajne veľkej energie alebo vybudenej nálady, keď potrebujete oveľa menej spánku."
+    },
+    {
+      "q": "Aký je rozdiel medzi bipolárnou poruchou I. a II. typu?",
+      "a": "Pri I. type prebehla aspoň jedna mánia: týždeň alebo dlhšie extrémne povznesenej alebo podráždenej nálady, často s vážnymi následkami alebo hospitalizáciou. Pri II. type ide o hypománie, ktoré sú miernejšie a trvajú aspoň štyri dni, spolu s depresívnymi fázami. Test sa pozerá na oba druhy vzostupov, ale oba typy od seba rozlíšiť nedokáže. Na to je potrebný rozhovor s psychiatrom."
+    },
+    {
+      "q": "Prečo sa test pýta na celý môj život, a nie len na posledné týždne?",
+      "a": "Pretože bipolárna porucha prichádza vo fázach, medzi ktorými môžu byť mesiace aj roky. Keď sa pozriete len na posledné dva týždne, môžete byť práve v pokojnom alebo smutnom období a vzostupy úplne miniete. Odpovedajte preto s ohľadom na najzreteľnejšie obdobia, ktoré si pamätáte, aj keď to bolo pred rokmi."
+    },
+    {
+      "q": "Čo robiť, keď mi vyjde vysoké skóre?",
+      "a": "Objednajte sa k všeobecnému lekárovi alebo psychiatrovi a vezmite so sebou svoj výsledok, ideálne spolu s poznámkami o spánku, nálade a energii z niekoľkých týždňov. Vysoké skóre neznamená, že bipolárnu poruchu máte, ale je to dobrý dôvod nechať to poriadne posúdiť. Ak máte myšlienky na to, že by ste si ublížili, obráťte sa ešte dnes na lekára alebo na linku dôvery."
+    }
+  ]
 }

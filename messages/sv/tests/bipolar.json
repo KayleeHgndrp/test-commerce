@@ -1,9 +1,9 @@
 {
   "name": "Bipolärtest",
   "tagline": "Utforska dina toppar, dalar och humörsvängningar över tid.",
-  "intro": "Det här screeningtestet tittar på fyra områden som kopplas till bipolära humörmönster: perioder av förhöjt stämningsläge, perioder av hög energi och aktivitet, depressiva perioder och hur ditt humör växlar över tid. Tänk på ditt liv som helhet, inte bara de senaste veckorna. Det tar ungefär fem minuter och är ingen diagnos, men det kan hjälpa dig att avgöra om du vill prata med en yrkesperson om ditt humör.",
-  "seoTitle": "Bipolärtest: Gratis test av humörsvängningar",
-  "seoDescription": "Har du perioder av ovanliga toppar och dalar? Gör det här 5-minuterstestet om humör, energi och svängningar och få en personlig rapport.",
+  "intro": "Är jag bipolär, eller har jag bara kraftiga humörsvängningar? Det här testet hjälper dig att reda ut det. Du svarar på 100 korta påståenden om perioder med förhöjt stämningsläge, mycket energi, nedstämdhet och hur ditt humör har svängt genom åren. Tänk på hela ditt liv, inte bara de senaste veckorna. Testet är gratis att göra och kräver inget konto. Det är ingen diagnos, men det kan hjälpa dig att avgöra om du vill prata med vårdcentralen om hur du mår.",
+  "seoTitle": "Bipolär test gratis: Är jag bipolär? Självtest om humöret",
+  "seoDescription": "Är dina toppar och dalar mer än vanliga humörsvängningar? Gör ett gratis självtest om humör, sömn och energi genom livet. Utan konto. Ingen diagnos.",
   "items": [
     "Det har funnits perioder då jag känt mig ovanligt glad i flera dagar.",
     "Jag har haft perioder då jag känt mig djupt ledsen i veckor.",
@@ -136,5 +136,33 @@
       "high": "Dina svar tyder på att ditt humör och din energi ofta växlar mellan tydliga toppar och dalar som är svåra att förutse och som påverkar ditt liv och dina relationer. Det här växlande mönstret är ett centralt kännetecken för tillstånd inom det bipolära spektrumet. Överväg att träffa en läkare eller psykiater för en ordentlig bedömning. Om du har tankar på att skada dig själv, kontakta genast det lokala larmnumret eller en stödlinje för människor i kris. En humördagbok kan hjälpa dig och en yrkesperson att förstå mönstret."
     }
   },
-  "summary": "Det här screeningtestet visar hur väl du känner igen fyra mönster som kopplas till bipolära humörförändringar under ditt liv. Högre poäng innebär att mönstren har varit mer uttalade. Resultaten är ingen diagnos: humörsvängningar har många orsaker, och bara en kvalificerad yrkesperson kan bedöma bipolär sjukdom. Om du har tankar på att skada dig själv, kontakta genast det lokala larmnumret eller en stödlinje för människor i kris."
+  "summary": "Det här screeningtestet visar hur väl du känner igen fyra mönster som kopplas till bipolära humörförändringar under ditt liv. Högre poäng innebär att mönstren har varit mer uttalade. Resultaten är ingen diagnos: humörsvängningar har många orsaker, och bara en kvalificerad yrkesperson kan bedöma bipolär sjukdom. Om du har tankar på att skada dig själv, kontakta genast det lokala larmnumret eller en stödlinje för människor i kris.",
+  "guide": {
+    "title": "Så läser du ditt resultat",
+    "paragraphs": [
+      "Du tar ställning till 100 korta påståenden om ditt humör, din energi och din sömn, och du tänker på ditt liv som helhet. Utifrån svaren räknar testet fram en poäng inom fyra områden: förhöjt stämningsläge, energi och aktivitet, depressiva perioder och humörsvängningar. Ju högre poäng, desto starkare känner du igen mönstret. En enskild poäng säger inte om du har bipolär sjukdom. Det som räknas är hur de fyra hänger ihop.",
+      "Titta därför på kombinationen. Höga poäng på förhöjt stämningsläge och energi tillsammans med höga poäng på depressiva perioder passar det mönster läkare frågar efter: tydliga perioder då du var ovanligt uppåt eller uppskruvad, och perioder då du sjönk djupt. Får du höga poäng på depressiva perioder men låga på förhöjt stämningsläge liknar det mer återkommande nedstämdhet, och depressionstestet ger då en skarpare bild. Är humörsvängningar ditt högsta område reagerar ditt humör troligen starkt på det som händer runt dig, som stress, dålig sömn eller konflikter. Det är verkligt och värt att ta på allvar, men det är ett annat mönster än bipolär sjukdom.",
+      "En hypomani är lätt att missa hos sig själv, eftersom den känns bra. Tänk på två eller tre veckor då du sov fem timmar per natt och ändå vaknade pigg, gjorde klart tre projekt, köpte dyra saker och pratade fortare än vanligt. För dig kändes det kanske som din bästa period på flera år. Människor runt dig såg ibland något annat: att du var svår att hänga med, blev lättirriterad eller tog risker du annars inte tar. Är du osäker, fråga någon som kände dig väl då. Deras svar säger ofta mer än ditt eget minne.",
+      "Du har mest nytta av resultatet om du tar med det till vårdcentralen tillsammans med några veckors anteckningar. Skriv varje kväll hur många timmar du sov, hur ditt humör och din energi var på en skala från 1 till 10 och vad som stack ut. Fyra till sex veckor räcker ofta för att se ett mönster. Berätta också om perioderna då du mådde ovanligt bra, inte bara om dipparna. Många med bipolär typ 2 behandlas först bara för depression, eftersom de aldrig nämner de bra veckorna. Tar du antidepressiva och märker att du blir ovanligt rastlös, uppskruvad eller euforisk, säg det snabbt till din läkare.",
+      "Vet vad testet kan och inte kan. Påståendena följer de tecken som beskrivs i de diagnostiska kriterierna för mani, hypomani och depression, men det är inte ett validerat kliniskt formulär. Testet kan inte skilja bipolär typ 1 från typ 2, och det utesluter inte andra orsaker som sköldkörtelproblem, alkohol eller droger, adhd eller borderline. Bara en läkare, oftast en psykiater, kan ställa diagnosen. Har du tankar på att ta ditt liv, eller sover du knappt just nu och kan inte varva ner? Vänta inte. Kontakta vården i dag, ring 1177 för råd, ring Mind Självmordslinjen eller ring 112 vid akut fara."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Är jag bipolär eller har jag bara humörsvängningar?",
+      "a": "Vanliga humörsvängningar följer det som händer i ditt liv och går oftast över inom några timmar eller en dag. Vid bipolär sjukdom kommer stämningsläget i skov på dagar eller veckor, med tydliga förändringar i sömn, energi och beteende som även andra märker. Det mest talande tecknet är inte dippen, utan en period med ovanligt mycket energi eller ett uppskruvat humör samtidigt som du behöver mycket mindre sömn."
+    },
+    {
+      "q": "Vad är skillnaden mellan bipolär typ 1 och typ 2?",
+      "a": "Vid typ 1 har det funnits minst en mani: en vecka eller längre med extremt förhöjt eller irriterat stämningsläge, ofta med stora följder eller sjukhusvård. Vid typ 2 handlar det om hypomanier, som är mildare och varar minst fyra dagar, tillsammans med depressiva skov. Testet tittar på båda sorternas toppar, men kan inte skilja de två typerna åt. Det kräver ett samtal med en psykiater."
+    },
+    {
+      "q": "Varför frågar testet om hela mitt liv och inte bara de senaste veckorna?",
+      "a": "Eftersom bipolär sjukdom kommer i skov som kan ligga månader eller år isär. Tittar du bara på de senaste två veckorna kanske du är mitt i en lugn eller nedstämd period och missar topparna helt. Svara därför med de tydligaste perioderna du minns i tankarna, även om de var för flera år sedan."
+    },
+    {
+      "q": "Vad gör jag om jag får höga poäng?",
+      "a": "Boka en tid på vårdcentralen och ta med ditt resultat, gärna tillsammans med några veckors anteckningar om sömn, humör och energi. Höga poäng betyder inte att du är bipolär, men det är ett bra skäl att låta någon titta närmare på det. Har du tankar på att skada dig själv, kontakta vården eller Mind Självmordslinjen i dag."
+    }
+  ]
 }

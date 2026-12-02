@@ -1,9 +1,9 @@
 {
   "name": "Bipolar Test",
   "tagline": "Explore your highs, lows and shifts in mood over time.",
-  "intro": "This screener looks at four areas linked to bipolar mood patterns: periods of elevated mood, periods of high energy and activity, depressive periods and how your mood cycles over time. Think about your life as a whole, not just the last few weeks. It takes about five minutes and is not a diagnosis, but it can help you decide whether to discuss your mood with a professional.",
-  "seoTitle": "Bipolar Test: Free online mood swing screener",
-  "seoDescription": "Do you experience periods of unusual highs and lows? Take this 5-minute bipolar screener on mood, energy and cycling and get a personal report.",
+  "intro": "Am I bipolar, or do I just have strong mood swings? This test helps you sort that out. You answer 100 short statements about periods of elevated mood, high energy, low mood and how your mood has shifted over the years. Think about your life as a whole, not just the last few weeks. Taking the test is free and needs no account. It is not a diagnosis, but it can help you decide whether to talk to your doctor about your mood.",
+  "seoTitle": "Bipolar Test Free: Am I Bipolar? Online Mood Screener",
+  "seoDescription": "Wondering if you are bipolar? This free screener asks about highs, lows, sleep and energy across your whole life. No account needed. Not a diagnosis.",
   "items": [
     "There have been times when I felt unusually happy for days.",
     "I have had periods of feeling deeply sad for weeks.",
@@ -136,5 +136,33 @@
       "high": "Your answers suggest that your mood and energy often cycle between distinct highs and lows that are hard to predict and that affect your life and relationships. This pattern of cycling is a key feature of bipolar spectrum conditions. Please consider seeing a doctor or psychiatrist for a proper assessment. If you are having thoughts of harming yourself, please contact your local emergency services or a crisis line right away. A mood diary can help you and a professional understand the pattern."
     }
   },
-  "summary": "This screener shows how strongly you recognise four patterns linked to bipolar mood changes over your lifetime. Higher scores mean these patterns have been more pronounced. The results are not a diagnosis: mood swings have many causes, and only a qualified professional can assess bipolar disorder. If you are having thoughts of harming yourself, please contact your local emergency services or a crisis line right away."
+  "summary": "This screener shows how strongly you recognise four patterns linked to bipolar mood changes over your lifetime. Higher scores mean these patterns have been more pronounced. The results are not a diagnosis: mood swings have many causes, and only a qualified professional can assess bipolar disorder. If you are having thoughts of harming yourself, please contact your local emergency services or a crisis line right away.",
+  "guide": {
+    "title": "How to read your result",
+    "paragraphs": [
+      "You rate 100 short statements about your mood, energy and sleep, thinking of your life as a whole. The screener turns your answers into a score for four areas: elevated mood, energy and activity, depressive periods and mood cycling. A higher score means you recognise that pattern more strongly. No single score tells you whether you have bipolar disorder. What matters is how the four relate to each other.",
+      "So look at the combination. High scores on elevated mood and energy together with a high score on depressive periods fit the pattern doctors ask about: clear periods in which you were unusually up or wired, and periods in which you sank very low. A high score on depressive periods with a low score on elevated mood looks more like recurring low mood, and the depression test will give you a sharper picture. If mood cycling is your highest score, your mood probably reacts strongly to what happens around you, such as stress, poor sleep or conflict. That is real and worth taking seriously, but it is a different pattern from bipolar disorder.",
+      "Hypomania is easy to miss in yourself, because it feels good. Think of two or three weeks in which you slept five hours a night and still woke up fresh, finished three projects, made big purchases and talked faster than usual. To you that may have felt like your best stretch in years. The people around you sometimes saw something else: that you were hard to keep up with, quickly irritated or took risks you would normally avoid. If you are not sure, ask someone who knew you well at the time. Their answer often says more than your own memory.",
+      "Your result is most useful when you take it to your doctor together with a few weeks of notes. Each evening, write down how many hours you slept, your mood and energy on a scale from 1 to 10 and anything that stood out. Four to six weeks is often enough to see a pattern. Mention the periods when you felt unusually good as well, not only the lows. Many people with bipolar II are first treated for depression alone, because they never bring up the good weeks. If you take antidepressants and notice that you become unusually restless, driven or euphoric, tell your doctor soon.",
+      "Know what this screener can and cannot do. Its statements follow the signs described in the diagnostic criteria for mania, hypomania and depression, but it is not a validated clinical questionnaire. It cannot tell bipolar I from bipolar II, and it cannot rule out other causes such as a thyroid problem, alcohol or drugs, ADHD or borderline personality disorder. Only a doctor, usually a psychiatrist, can make the diagnosis. If you are having thoughts of ending your life, or you are barely sleeping right now and cannot slow down, do not wait: contact a doctor, emergency services or a crisis line in your country today."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Am I bipolar or do I just have mood swings?",
+      "a": "Ordinary mood swings follow what happens in your life and usually pass within a few hours or a day. In bipolar disorder, mood comes in episodes that last days or weeks, with clear changes in sleep, energy and behaviour that other people notice too. The most telling sign is not the low, but a period of unusually high energy or a wired mood while you need much less sleep."
+    },
+    {
+      "q": "What is the difference between bipolar I and bipolar II?",
+      "a": "In bipolar I there has been at least one manic episode: a week or longer of extremely elevated or irritable mood, often with serious consequences or a hospital stay. In bipolar II there are hypomanic episodes, which are milder and last at least four days, alongside depressive episodes. This screener looks at both kinds of highs, but it cannot tell the two types apart. That takes a conversation with a psychiatrist."
+    },
+    {
+      "q": "Why does the test ask about my whole life and not just the last few weeks?",
+      "a": "Because bipolar disorder comes in episodes that can be months or even years apart. If you only looked at the last two weeks, you might be in a calm or low period and miss the highs completely. So answer with the clearest periods you remember in mind, even if they were years ago."
+    },
+    {
+      "q": "What should I do if I score high?",
+      "a": "Make an appointment with your doctor and bring your result, ideally together with a few weeks of notes on your sleep, mood and energy. A high score does not mean you have bipolar disorder, but it is a good reason to have it looked at properly. If you have thoughts of harming yourself, contact a doctor or a crisis line today."
+    }
+  ]
 }

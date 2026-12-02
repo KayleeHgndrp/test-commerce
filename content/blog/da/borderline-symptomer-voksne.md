@@ -75,7 +75,7 @@ Ikke alle med borderline træk smækker med døre. Nogle vender det hele indad. 
 
 Mange tegn på borderline findes også ved andre tilstande. Det er en af grundene til, at det er risikabelt at diagnosticere sig selv.
 
-- **Bipolar lidelse.** Også stærke humørsvingninger, men i episoder på dage eller uger med tydelige ændringer i søvn og energi. Ved borderline skifter følelserne ofte inden for timer og som reaktion på mennesker. Læs mere i [bipolar lidelse eller humørsvingninger](/da/blog/bipolar-lidelse-eller-humoersvingninger).
+- **Bipolar lidelse.** Også stærke humørsvingninger, men i episoder på dage eller uger med tydelige ændringer i søvn og energi. Ved borderline skifter følelserne ofte inden for timer og som reaktion på mennesker. Læs mere i [bipolar lidelse eller humørsvingninger](/da/blog/bipolar-lidelse-eller-humoersvingninger). Vil du vide, om dine egne op- og nedture passer til det mønster? [Bipolar-testen](/da/bipolar) spørger til hele dit liv, ikke kun de seneste uger.
 - **Afvisningsfølsomhed og ængstelig tilknytning.** Stærk frygt for afvisning og meget overtænkning efter et sent svar, men uden impulsiviteten, tomheden og identitetsproblemerne. De [fire tilknytningsstile](/da/blog/tilknytningsstile-voksne) viser, hvor den frygt kan komme fra.
 - **Kompleks PTSD.** Overlapper meget med borderline: svært ved at regulere følelser, et negativt selvbillede og problemer i forhold. Forskellen ligger især i, hvor stabilt selvbilledet er, og hvordan forhold opleves.
 - **ADHD.** Impulsivitet og hurtigt skiftende humør hører også til ADHD, især hos voksne. Årsagen og behandlingen er anderledes.

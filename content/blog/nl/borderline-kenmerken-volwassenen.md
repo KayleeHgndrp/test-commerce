@@ -75,7 +75,7 @@ Niet iedereen met borderline kenmerken smijt met deuren. Sommige mensen richten 
 
 Veel kenmerken van borderline komen ook bij andere problemen voor. Dat is een reden waarom jezelf een diagnose geven riskant is.
 
-- **Bipolaire stoornis.** Ook heftige stemmingen, maar in episodes van dagen of weken, met duidelijke veranderingen in slaap en energie. Bij borderline wisselen emoties vaak binnen uren en door wat mensen doen. Lees meer in [bipolair of stemmingswisselingen](/nl/blog/bipolair-of-stemmingswisselingen).
+- **Bipolaire stoornis.** Ook heftige stemmingen, maar in episodes van dagen of weken, met duidelijke veranderingen in slaap en energie. Bij borderline wisselen emoties vaak binnen uren en door wat mensen doen. Lees meer in [bipolair of stemmingswisselingen](/nl/blog/bipolair-of-stemmingswisselingen). Wil je weten of je eigen pieken en dalen bij dat patroon passen? De [bipolaire stoornis test](/nl/bipolar) vraagt naar je hele leven, niet alleen naar de afgelopen weken.
 - **Afwijzingsgevoeligheid en angstige hechting.** Sterke angst voor afwijzing en veel piekeren na een laat antwoord, maar zonder de impulsiviteit, leegte en problemen met wie je bent. De [vier hechtingsstijlen](/nl/blog/hechtingsstijlen-uitgelegd) laten zien waar die angst vandaan kan komen.
 - **Complex trauma (complexe PTSS).** Heeft veel overlap met borderline: moeite met emoties reguleren, een negatief zelfbeeld en problemen in relaties. Het verschil zit vooral in hoe stabiel het zelfbeeld is en hoe relaties worden beleefd.
 - **ADHD.** Impulsiviteit en snel wisselende stemmingen horen ook bij ADHD, zeker bij volwassenen. De oorzaak en de behandeling verschillen.

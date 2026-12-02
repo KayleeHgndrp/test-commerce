@@ -93,7 +93,7 @@ Stil dig selv de her spørgsmål:
 1. **Var det der allerede i barndommen?** Tænk på kommentarer fra skolen som "kan mere, hvis hun koncentrerer sig" eller "snakker meget i timerne". Spørg dine forældre, hvis du kan.
 2. **Viser det sig overalt?** På arbejdet, derhjemme, med venner og i din økonomi, ikke kun i ét stressende job.
 3. **Er det reelt i vejen?** Glemte frister, konflikter, gæld, konstant træthed af at kompensere.
-4. **Er der en anden forklaring?** Dårlig søvn, en periode med meget stress, angst, depression eller et stofskifteproblem kan alle give koncentrationsbesvær. En god udredning ser også på det.
+4. **Er der en anden forklaring?** Dårlig søvn, en periode med meget stress, angst, depression eller et stofskifteproblem kan alle give koncentrationsbesvær. En god udredning ser også på det. Også bipolar lidelse kan ligne ADHD, med uro, myldrende tanker og impulsive valg. Forskellen er, at ADHD er der hele tiden og helt fra barndommen, mens bipolar lidelse kommer i episoder på dage eller uger. Med [bipolar-testen](/da/bipolar) kan du se, om du genkender sådanne episoder.
 
 ADHD optræder desuden ofte sammen med andre ting. Angst, nedtrykthed, søvnproblemer og autistiske træk ses oftere hos mennesker med ADHD end hos andre. Det gør det ikke enklere, men det er en god grund til at tage en udredning alvorligt og ikke drage konklusioner for hurtigt på egen hånd.
 

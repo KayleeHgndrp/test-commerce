@@ -93,7 +93,7 @@ Stel jezelf deze vragen:
 1. **Was het er in je jeugd al?** Denk aan rapporten met opmerkingen als "kan beter als ze zich concentreert" of "praat veel in de klas". Vraag het als het kan aan je ouders, of zoek oude rapporten op.
 2. **Speelt het overal?** Op je werk, thuis, bij vrienden en in je geldzaken, niet alleen in één stressvolle baan.
 3. **Zit het je echt in de weg?** Gemiste deadlines, ruzies, schulden, chronische vermoeidheid van het compenseren.
-4. **Is er een andere verklaring?** Slecht slapen, een periode van veel stress, angst, somberheid of een schildklierprobleem kunnen allemaal concentratieproblemen geven. Bij goed onderzoek wordt daar ook naar gekeken.
+4. **Is er een andere verklaring?** Slecht slapen, een periode van veel stress, angst, somberheid of een schildklierprobleem kunnen allemaal concentratieproblemen geven. Bij goed onderzoek wordt daar ook naar gekeken. Ook een bipolaire stoornis kan op ADHD lijken, met onrust, racende gedachten en impulsieve keuzes. Het verschil is dat ADHD er altijd is, al vanaf je jeugd, terwijl bipolair in episodes van dagen of weken komt. Met de [bipolaire stoornis test](/nl/bipolar) kun je nagaan of je zulke episodes herkent.
 
 ADHD komt bovendien vaak samen voor met andere dingen. Angst, somberheid, slaapproblemen en autistische kenmerken zie je bij mensen met ADHD vaker dan gemiddeld. Dat maakt het niet eenvoudiger, maar het is wel een reden om onderzoek serieus te nemen en niet te snel zelf conclusies te trekken.
 

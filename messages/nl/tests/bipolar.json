@@ -1,9 +1,9 @@
 {
   "name": "Bipolariteitstest",
   "tagline": "Verken je pieken, dalen en stemmingswisselingen door de tijd heen.",
-  "intro": "Deze screener kijkt naar vier gebieden die samenhangen met bipolaire stemmingspatronen: periodes van verhoogde stemming, periodes van veel energie en activiteit, depressieve periodes en hoe je stemming door de tijd heen schommelt. Denk aan je leven als geheel, niet alleen aan de afgelopen weken. Het kost ongeveer vijf minuten en is geen diagnose, maar het kan je helpen bepalen of je je stemming met een professional wilt bespreken.",
-  "seoTitle": "Bipolariteitstest: Gratis screener stemmingswisselingen",
-  "seoDescription": "Heb je periodes van ongewone pieken en dalen? Doe deze bipolaire screener van 5 minuten over stemming, energie en schommelingen. Met persoonlijk rapport.",
+  "intro": "Ben ik bipolair, of heb ik gewoon flinke stemmingswisselingen? Deze test helpt je dat uit te zoeken. Je beantwoordt 100 korte stellingen over periodes van verhoogde stemming, veel energie, somberheid en hoe je stemming door de jaren heen wisselde. Denk aan je hele leven, niet alleen aan de afgelopen weken. Invullen is gratis en kan zonder account. Het is geen diagnose, maar het helpt je bepalen of je je stemming met je huisarts wilt bespreken.",
+  "seoTitle": "Bipolaire stoornis test: ben ik bipolair? Gratis invullen",
+  "seoDescription": "Zijn je pieken en dalen meer dan gewone stemmingswisselingen? Vul gratis deze test in over stemming, slaap en energie. Zonder account, geen diagnose.",
   "items": [
     "Er zijn periodes geweest waarin ik me dagenlang ongewoon blij voelde.",
     "Ik heb periodes gehad waarin ik me wekenlang diep verdrietig voelde.",
@@ -136,5 +136,33 @@
       "high": "Je antwoorden laten zien dat je stemming en energie vaak wisselen tussen duidelijke pieken en dalen die moeilijk te voorspellen zijn en je leven en relaties beïnvloeden. Dit patroon van schommelingen is een kernkenmerk van aandoeningen binnen het bipolaire spectrum. Overweeg alsjeblieft om naar een arts of psychiater te gaan voor goed onderzoek. Heb je gedachten om jezelf iets aan te doen? Neem dan meteen contact op met de lokale hulpdiensten of een crisislijn. Een stemmingsdagboek kan jou en een professional helpen het patroon te begrijpen."
     }
   },
-  "summary": "Deze screener laat zien in hoeverre je vier patronen herkent die in de loop van je leven samenhangen met bipolaire stemmingswisselingen. Hogere scores betekenen dat deze patronen sterker aanwezig waren. De uitkomsten zijn geen diagnose: stemmingswisselingen hebben veel oorzaken, en alleen een gekwalificeerde professional kan een bipolaire stoornis vaststellen. Heb je gedachten om jezelf iets aan te doen? Neem dan meteen contact op met de lokale hulpdiensten of een crisislijn."
+  "summary": "Deze screener laat zien in hoeverre je vier patronen herkent die in de loop van je leven samenhangen met bipolaire stemmingswisselingen. Hogere scores betekenen dat deze patronen sterker aanwezig waren. De uitkomsten zijn geen diagnose: stemmingswisselingen hebben veel oorzaken, en alleen een gekwalificeerde professional kan een bipolaire stoornis vaststellen. Heb je gedachten om jezelf iets aan te doen? Neem dan meteen contact op met de lokale hulpdiensten of een crisislijn.",
+  "guide": {
+    "title": "Zo lees je je uitslag",
+    "paragraphs": [
+      "Je beoordeelt 100 korte stellingen over je stemming, energie en slaap, en je denkt daarbij aan je leven als geheel. Daaruit berekent de test een score op vier gebieden: verhoogde stemming, energie en activiteit, depressieve periodes en stemmingsschommelingen. Hoe hoger de score, hoe sterker je dat patroon herkent. Eén score zegt nog niet of je een bipolaire stoornis hebt. Het gaat erom hoe de vier zich tot elkaar verhouden.",
+      "Kijk dus naar de combinatie. Hoge scores op verhoogde stemming en energie, samen met een hoge score op depressieve periodes, passen bij het patroon waar artsen naar vragen: duidelijke periodes waarin je ongewoon opgewekt of opgejaagd was, en periodes waarin je diep wegzakte. Scoor je hoog op depressieve periodes maar laag op verhoogde stemming, dan lijkt het eerder op terugkerende somberheid en geeft de depressietest een scherper beeld. Is je hoogste score die op schommelingen, dan reageert je stemming waarschijnlijk sterk op wat er om je heen gebeurt, zoals stress, slecht slapen of ruzie. Dat is echt en verdient aandacht, maar het is een ander patroon dan bipolair.",
+      "Een hypomanie zie je bij jezelf makkelijk over het hoofd, want het voelt goed. Denk aan twee of drie weken waarin je vijf uur per nacht sliep en toch fris opstond, drie projecten afrondde, grote aankopen deed en sneller praatte dan normaal. Voor jou voelde dat misschien als je beste periode in jaren. Je omgeving zag soms iets anders: dat je moeilijk bij te houden was, snel geïrriteerd raakte of risico's nam die je normaal niet neemt. Twijfel je, vraag het dan aan iemand die je in die tijd goed kende. Dat antwoord zegt vaak meer dan je eigen herinnering.",
+      "Je hebt het meeste aan je uitslag als je hem samen met een paar weken aantekeningen meeneemt naar de huisarts. Schrijf elke avond op hoeveel uur je sliep, hoe je stemming en energie waren op een schaal van 1 tot 10 en wat er opviel. Vier tot zes weken is vaak genoeg om een patroon te zien. Vertel ook over de periodes waarin je je juist ongewoon goed voelde, niet alleen over de dips. Veel mensen met bipolair type 2 worden eerst alleen voor depressie behandeld, omdat ze de goede weken nooit noemen. Gebruik je antidepressiva en merk je dat je ongewoon onrustig, gejaagd of uitgelaten wordt? Meld dat dan snel bij je arts.",
+      "Weet wat deze test wel en niet kan. De stellingen volgen de kenmerken die in de diagnostische criteria voor manie, hypomanie en depressie staan, maar het is geen gevalideerde klinische vragenlijst. De test kan bipolair type 1 en type 2 niet uit elkaar houden en sluit andere oorzaken niet uit, zoals een schildklierprobleem, alcohol of drugs, ADHD of borderline. Alleen een arts, meestal een psychiater, kan de diagnose stellen. Heb je gedachten om een einde aan je leven te maken, of slaap je nu nauwelijks en lukt het niet om af te remmen? Wacht dan niet. Bel vandaag je huisarts of de huisartsenpost, bel 113 Zelfmoordpreventie (0800 0113) of bij acuut gevaar 112."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Ben ik bipolair of heb ik gewoon stemmingswisselingen?",
+      "a": "Gewone stemmingswisselingen volgen wat er in je leven gebeurt en zijn meestal binnen een paar uur of een dag weer over. Bij een bipolaire stoornis komt de stemming in episodes van dagen of weken, met duidelijke veranderingen in slaap, energie en gedrag die ook anderen opvallen. Het meest veelzeggende teken is niet de dip, maar een periode met ongewoon veel energie of een opgejaagde stemming terwijl je veel minder slaap nodig hebt."
+    },
+    {
+      "q": "Wat is het verschil tussen bipolair type 1 en type 2?",
+      "a": "Bij type 1 is er minstens één manie geweest: een week of langer een extreem verhoogde of prikkelbare stemming, vaak met grote gevolgen of een opname. Bij type 2 gaat het om hypomanieën, die milder zijn en minstens vier dagen duren, naast depressieve episodes. Deze test kijkt naar beide soorten pieken, maar kan de twee types niet van elkaar onderscheiden. Daarvoor is een gesprek met een psychiater nodig."
+    },
+    {
+      "q": "Waarom vraagt de test naar mijn hele leven en niet naar de afgelopen weken?",
+      "a": "Omdat een bipolaire stoornis in episodes komt die maanden of zelfs jaren uit elkaar kunnen liggen. Kijk je alleen naar de laatste twee weken, dan zit je misschien net in een rustige of sombere periode en mis je de pieken helemaal. Beantwoord de stellingen dus met de duidelijkste periodes in gedachten die je je herinnert, ook als die jaren geleden waren."
+    },
+    {
+      "q": "Wat doe ik als ik hoog scoor?",
+      "a": "Maak een afspraak met je huisarts en neem je uitslag mee, liefst samen met een paar weken aantekeningen over je slaap, stemming en energie. Een hoge score betekent niet dat je bipolair bent, maar het is een goede reden om het goed te laten bekijken. Heb je gedachten om jezelf iets aan te doen? Neem dan vandaag nog contact op met je huisarts of met 113 Zelfmoordpreventie."
+    }
+  ]
 }

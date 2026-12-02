@@ -93,7 +93,7 @@ Ställ dig själv de här frågorna:
 1. **Fanns det redan i barndomen?** Tänk på kommentarer från skolan som "kan bättre om hon koncentrerar sig" eller "pratar mycket på lektionerna". Fråga gärna dina föräldrar.
 2. **Märks det överallt?** På jobbet, hemma, med vänner och i ekonomin, inte bara på ett stressigt jobb.
 3. **Ställer det verkligen till det?** Missade deadlines, konflikter, skulder, ständig trötthet av att kompensera.
-4. **Finns det en annan förklaring?** Dålig sömn, en period med mycket stress, ångest, depression eller sköldkörtelproblem kan alla ge koncentrationssvårigheter. En bra utredning tittar också på det.
+4. **Finns det en annan förklaring?** Dålig sömn, en period med mycket stress, ångest, depression eller sköldkörtelproblem kan alla ge koncentrationssvårigheter. En bra utredning tittar också på det. Även bipolär sjukdom kan likna adhd, med rastlöshet, rusande tankar och impulsiva beslut. Skillnaden är att adhd finns där hela tiden och ända från barndomen, medan bipolär sjukdom kommer i skov på dagar eller veckor. Med [bipolärtestet](/sv/bipolar) kan du se om du känner igen sådana skov.
 
 ADHD förekommer dessutom ofta tillsammans med annat. Ångest, nedstämdhet, sömnproblem och autistiska drag är vanligare hos personer med ADHD än hos andra. Det gör det inte enklare, men det är ett skäl att ta en utredning på allvar och inte dra för snabba slutsatser på egen hand.
 

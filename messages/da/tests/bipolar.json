@@ -1,9 +1,9 @@
 {
   "name": "Bipolar-test",
   "tagline": "Undersøg dine op- og nedture og dine humørskift over tid.",
-  "intro": "Denne screening ser på fire områder, der hænger sammen med bipolare humørmønstre: perioder med forhøjet stemningsleje, perioder med meget energi og aktivitet, depressive perioder og hvordan dit humør svinger over tid. Tænk på dit liv som helhed, ikke kun de seneste uger. Det tager omkring fem minutter og er ikke en diagnose, men det kan hjælpe dig med at beslutte, om du vil tale med en fagperson om dit humør.",
-  "seoTitle": "Bipolar-test: Gratis screening for humørsvingninger",
-  "seoDescription": "Oplever du perioder med usædvanlige op- og nedture? Tag denne bipolar-screening på 5 minutter om humør, energi og svingninger, og få en personlig rapport.",
+  "intro": "Er jeg bipolar, eller har jeg bare store humørsvingninger? Denne test hjælper dig med at finde ud af det. Du svarer på 100 korte udsagn om perioder med forhøjet stemningsleje, meget energi, nedtrykthed og om, hvordan dit humør har svinget gennem årene. Tænk på hele dit liv, ikke kun de seneste uger. Testen er gratis at tage og kræver ingen konto. Den er ikke en diagnose, men den kan hjælpe dig med at beslutte, om du vil tale med din læge om dit humør.",
+  "seoTitle": "Bipolar test: Er jeg bipolar? Gratis screening af humøret",
+  "seoDescription": "Er dine op- og nedture mere end almindelige humørsvingninger? Tag en gratis test om humør, søvn og energi gennem livet. Uden konto. Ikke en diagnose.",
   "items": [
     "Der har været tider, hvor jeg følte mig usædvanligt glad i flere dage.",
     "Jeg har haft perioder, hvor jeg følte mig dybt trist i flere uger.",
@@ -136,5 +136,33 @@
       "high": "Dine svar tyder på, at dit humør og din energi ofte svinger mellem tydelige op- og nedture, der er svære at forudsige og påvirker dit liv og dine relationer. Det mønster af svingninger er et centralt træk ved tilstande på det bipolare spektrum. Overvej at gå til en læge eller psykiater for en grundig vurdering. Hvis du har tanker om at skade dig selv, så kontakt straks den lokale alarmcentral eller en krisetelefon. En humørdagbog kan hjælpe dig og en fagperson med at forstå mønsteret."
     }
   },
-  "summary": "Denne screening viser, hvor meget du genkender dig selv i fire mønstre, der hænger sammen med bipolare humørskift gennem livet. Højere scorer betyder, at mønstrene har været mere udtalte. Resultaterne er ikke en diagnose: Humørsvingninger har mange årsager, og kun en kvalificeret fagperson kan vurdere bipolar lidelse. Hvis du har tanker om at skade dig selv, så kontakt straks den lokale alarmcentral eller en krisetelefon."
+  "summary": "Denne screening viser, hvor meget du genkender dig selv i fire mønstre, der hænger sammen med bipolare humørskift gennem livet. Højere scorer betyder, at mønstrene har været mere udtalte. Resultaterne er ikke en diagnose: Humørsvingninger har mange årsager, og kun en kvalificeret fagperson kan vurdere bipolar lidelse. Hvis du har tanker om at skade dig selv, så kontakt straks den lokale alarmcentral eller en krisetelefon.",
+  "guide": {
+    "title": "Sådan læser du dit resultat",
+    "paragraphs": [
+      "Du tager stilling til 100 korte udsagn om dit humør, din energi og din søvn, og du tænker på dit liv som helhed. Ud fra svarene beregner testen en score på fire områder: forhøjet stemningsleje, energi og aktivitet, depressive perioder og humørsvingninger. Jo højere scoren er, jo mere genkender du mønsteret. Én score siger ikke i sig selv, om du har bipolar lidelse. Det er samspillet mellem de fire, der tæller.",
+      "Se derfor på kombinationen. Høje scorer på forhøjet stemningsleje og energi sammen med en høj score på depressive perioder passer til det mønster, læger spørger ind til: tydelige perioder, hvor du var usædvanligt oppe eller opkørt, og perioder, hvor du sank langt ned. Scorer du højt på depressive perioder, men lavt på forhøjet stemningsleje, ligner det mere tilbagevendende nedtrykthed, og depressionstesten giver et skarpere billede. Er din højeste score på humørsvingninger, reagerer dit humør sandsynligvis stærkt på det, der sker omkring dig, som stress, dårlig søvn eller konflikter. Det er virkeligt og fortjener opmærksomhed, men det er et andet mønster end bipolar lidelse.",
+      "En hypomani er let at overse hos sig selv, fordi den føles godt. Tænk på to eller tre uger, hvor du sov fem timer om natten og alligevel vågnede frisk, gjorde tre projekter færdige, købte dyre ting og talte hurtigere end normalt. For dig føltes det måske som din bedste periode i årevis. Folk omkring dig så nogle gange noget andet: at du var svær at følge med, hurtigt blev irriteret eller tog chancer, du ellers ikke tager. Er du i tvivl, så spørg en, der kendte dig godt dengang. Deres svar siger ofte mere end din egen hukommelse.",
+      "Du får mest ud af dit resultat, hvis du tager det med til din egen læge sammen med et par ugers notater. Skriv hver aften ned, hvor mange timer du sov, hvordan dit humør og din energi var på en skala fra 1 til 10, og hvad der skilte sig ud. Fire til seks uger er ofte nok til at se et mønster. Fortæl også om de perioder, hvor du havde det usædvanligt godt, ikke kun om nedturene. Mange med bipolar type 2 bliver først kun behandlet for depression, fordi de aldrig nævner de gode uger. Tager du antidepressiv medicin og mærker, at du bliver usædvanligt urolig, opkørt eller euforisk, så sig det hurtigt til din læge.",
+      "Vid, hvad testen kan og ikke kan. Udsagnene følger de tegn, der er beskrevet i de diagnostiske kriterier for mani, hypomani og depression, men det er ikke et valideret klinisk spørgeskema. Testen kan ikke skelne mellem bipolar type 1 og type 2, og den udelukker ikke andre årsager som et stofskifteproblem, alkohol eller stoffer, ADHD eller borderline. Kun en læge, som regel en psykiater, kan stille diagnosen. Har du tanker om at tage dit eget liv, eller sover du næsten ikke lige nu og kan ikke sætte farten ned? Så vent ikke. Kontakt din læge eller lægevagten i dag, ring til Livslinien eller ring 112 ved akut fare."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Er jeg bipolar, eller har jeg bare humørsvingninger?",
+      "a": "Almindelige humørsvingninger følger det, der sker i dit liv, og går som regel over inden for nogle timer eller en dag. Ved bipolar lidelse kommer humøret i episoder på dage eller uger med tydelige ændringer i søvn, energi og adfærd, som andre også lægger mærke til. Det mest sigende tegn er ikke nedturen, men en periode med usædvanligt meget energi eller et opkørt humør, mens du har brug for meget mindre søvn."
+    },
+    {
+      "q": "Hvad er forskellen på bipolar type 1 og type 2?",
+      "a": "Ved type 1 har der været mindst én mani: en uge eller mere med ekstremt forhøjet eller irritabelt humør, ofte med store konsekvenser eller en indlæggelse. Ved type 2 er der tale om hypomanier, som er mildere og varer mindst fire dage, sammen med depressive episoder. Testen ser på begge slags opture, men kan ikke skelne de to typer fra hinanden. Det kræver en samtale med en psykiater."
+    },
+    {
+      "q": "Hvorfor spørger testen til hele mit liv og ikke kun de seneste uger?",
+      "a": "Fordi bipolar lidelse kommer i episoder, der kan ligge måneder eller år fra hinanden. Ser du kun på de seneste to uger, er du måske lige i en rolig eller nedtrykt periode og overser opturene helt. Svar derfor med de tydeligste perioder, du kan huske, i tankerne, også hvis de ligger år tilbage."
+    },
+    {
+      "q": "Hvad gør jeg, hvis jeg scorer højt?",
+      "a": "Bestil tid hos din egen læge og tag dit resultat med, gerne sammen med et par ugers notater om søvn, humør og energi. En høj score betyder ikke, at du er bipolar, men det er en god grund til at få det undersøgt ordentligt. Har du tanker om at gøre skade på dig selv, så kontakt din læge eller Livslinien i dag."
+    }
+  ]
 }

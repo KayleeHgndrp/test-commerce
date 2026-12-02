@@ -75,7 +75,7 @@ Nie každý s črtami hraničnej poruchy tresne dverami. Niektorí ľudia obraca
 
 Mnoho príznakov hraničnej poruchy sa vyskytuje aj pri iných ťažkostiach. To je jeden z dôvodov, prečo je riskantné stanoviť si diagnózu sám.
 
-- **Bipolárna porucha.** Tiež silné nálady, ale vo fázach trvajúcich dni alebo týždne, s výraznými zmenami spánku a energie. Pri hraničnej poruche sa emócie často menia v priebehu hodín a v reakcii na ľudí. Viac v článku [bipolárna porucha, alebo výkyvy nálady](/sk/blog/bipolarna-porucha-alebo-vykyvy-nalady).
+- **Bipolárna porucha.** Tiež silné nálady, ale vo fázach trvajúcich dni alebo týždne, s výraznými zmenami spánku a energie. Pri hraničnej poruche sa emócie často menia v priebehu hodín a v reakcii na ľudí. Viac v článku [bipolárna porucha, alebo výkyvy nálady](/sk/blog/bipolarna-porucha-alebo-vykyvy-nalady). Chcete vedieť, či vaše vlastné vzostupy a prepady zodpovedajú tomuto vzorcu? [Test bipolárnej poruchy](/sk/bipolar) sa pýta na celý váš život, nie len na posledné týždne.
 - **Citlivosť na odmietnutie a úzkostná väzba.** Silný strach z odmietnutia a veľa premýšľania po neskorej odpovedi, ale bez impulzívnosti, prázdnoty a problémov s identitou. [Typy citovej väzby u dospelých](/sk/blog/typy-citovej-vazby-u-dospelych) ukazujú, odkiaľ sa ten strach môže brať.
 - **Komplexná trauma (komplexná PTSP).** Veľmi sa prekrýva s hraničnou poruchou: ťažkosti s reguláciou emócií, negatívny obraz o sebe a problémy vo vzťahoch. Rozdiel je hlavne v tom, aký stabilný je sebaobraz a ako sa prežívajú vzťahy.
 - **ADHD.** Impulzívnosť a rýchlo sa meniace nálady patria aj k ADHD, najmä u dospelých. Príčina aj liečba sú však iné.
