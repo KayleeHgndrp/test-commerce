@@ -93,7 +93,7 @@ Kysy itseltäsi nämä kysymykset:
 1. **Oliko se näkyvissä jo lapsuudessa?** Mieti koulusta tulleita kommentteja, kuten "pystyisi parempaan, jos keskittyisi" tai "puhuu paljon tunnilla". Kysy vanhemmiltasi, jos voit.
 2. **Näkyykö se kaikkialla?** Töissä, kotona, ystävien kanssa ja raha-asioissa, eikä vain yhdessä stressaavassa työpaikassa.
 3. **Haittaako se oikeasti?** Myöhästyneitä määräaikoja, riitoja, velkoja, jatkuvaa väsymystä paikkaamisesta.
-4. **Voisiko syy olla jokin muu?** Huono uni, kova stressi, ahdistus, masennus tai kilpirauhasen ongelma voivat kaikki vaikeuttaa keskittymistä. Hyvässä tutkimuksessa nämäkin otetaan huomioon.
+4. **Voisiko syy olla jokin muu?** Huono uni, kova stressi, ahdistus, masennus tai kilpirauhasen ongelma voivat kaikki vaikeuttaa keskittymistä. Hyvässä tutkimuksessa nämäkin otetaan huomioon. Myös kaksisuuntainen mielialahäiriö voi muistuttaa ADHD:ta: levottomuutta, ajatusten ryntäilyä ja impulsiivisia päätöksiä. Ero on siinä, että ADHD on läsnä koko ajan ja jo lapsuudesta asti, kun taas kaksisuuntainen mielialahäiriö tulee päivien tai viikkojen jaksoissa. [Kaksisuuntaisen mielialahäiriön testi](/fi/bipolar) auttaa sinua tarkistamaan, tunnistatko tällaisia jaksoja.
 
 ADHD esiintyy lisäksi usein yhdessä muiden asioiden kanssa. Ahdistus, alakulo, univaikeudet ja autismin piirteet ovat yleisempiä ihmisillä, joilla on ADHD, kuin muilla. Se ei tee asiasta yksinkertaisempaa, mutta se on hyvä syy ottaa tutkimus vakavasti eikä tehdä johtopäätöksiä liian nopeasti itse.
 

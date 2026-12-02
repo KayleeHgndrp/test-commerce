@@ -93,7 +93,7 @@ Položte si tieto otázky:
 1. **Bolo to tu už v detstve?** Spomeňte si na poznámky v škole typu „keby sa sústredila, mohla by mať lepšie známky“ alebo „vyrušuje rozprávaním“. Ak môžete, opýtajte sa rodičov.
 2. **Prejavuje sa to všade?** V práci, doma, s priateľmi aj vo financiách, nielen v jednej stresujúcej práci.
 3. **Naozaj vám to komplikuje život?** Zmeškané termíny, konflikty, dlhy, neustála únava z vyvažovania.
-4. **Existuje iné vysvetlenie?** Zlý spánok, obdobie veľkého stresu, úzkosť, depresia alebo problémy so štítnou žľazou môžu spôsobovať ťažkosti so sústredením. Dobré vyšetrenie berie do úvahy aj toto.
+4. **Existuje iné vysvetlenie?** Zlý spánok, obdobie veľkého stresu, úzkosť, depresia alebo problémy so štítnou žľazou môžu spôsobovať ťažkosti so sústredením. Dobré vyšetrenie berie do úvahy aj toto. Aj bipolárna porucha sa môže podobať ADHD, s nepokojom, rozbehnutými myšlienkami a impulzívnymi rozhodnutiami. Rozdiel je v tom, že ADHD je prítomné stále a už od detstva, kým bipolárna porucha prichádza vo fázach trvajúcich dni alebo týždne. [Test bipolárnej poruchy](/sk/bipolar) vám pomôže zistiť, či také fázy u seba poznávate.
 
 ADHD sa navyše často vyskytuje spolu s ďalšími ťažkosťami. Úzkosť, skleslosť, problémy so spánkom a autistické črty sú u ľudí s ADHD častejšie ako u ostatných. Nič to nezjednodušuje, ale je to dobrý dôvod brať vyšetrenie vážne a nerobiť závery príliš rýchlo sami.
 

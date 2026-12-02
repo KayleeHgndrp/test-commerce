@@ -75,7 +75,7 @@ Alla med borderlinedrag smäller inte i dörrar. Vissa vänder allt inåt. De sv
 
 Många tecken på borderline finns också vid andra tillstånd. Det är ett skäl till att det är riskabelt att ställa diagnos på sig själv.
 
-- **Bipolär sjukdom.** Också starka stämningslägen, men i episoder på dagar eller veckor med tydliga förändringar i sömn och energi. Vid borderline svänger känslorna ofta inom timmar och som reaktion på människor. Läs mer i [bipolär eller humörsvängningar](/sv/blog/bipolar-eller-humorsvangningar).
+- **Bipolär sjukdom.** Också starka stämningslägen, men i episoder på dagar eller veckor med tydliga förändringar i sömn och energi. Vid borderline svänger känslorna ofta inom timmar och som reaktion på människor. Läs mer i [bipolär eller humörsvängningar](/sv/blog/bipolar-eller-humorsvangningar). Undrar du om dina egna toppar och dalar följer det mönstret? [Bipolärtestet](/sv/bipolar) frågar om hela ditt liv, inte bara de senaste veckorna.
 - **Avvisningskänslighet och ängslig anknytning.** Stark rädsla för avvisning och mycket ältande efter ett sent svar, men utan impulsiviteten, tomheten och identitetsproblemen. De [fyra anknytningsstilarna](/sv/blog/anknytningsstilar-vuxna) visar var den rädslan kan komma ifrån.
 - **Komplex PTSD.** Överlappar mycket med borderline: svårt att reglera känslor, en negativ självbild och problem i relationer. Skillnaden ligger främst i hur stabil självbilden är och hur relationer upplevs.
 - **ADHD.** Impulsivitet och snabbt skiftande humör hör också till ADHD, särskilt hos vuxna. Orsaken och behandlingen skiljer sig.

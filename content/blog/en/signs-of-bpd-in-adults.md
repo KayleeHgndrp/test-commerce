@@ -75,7 +75,7 @@ Not everyone with borderline traits slams doors. Some people turn everything inw
 
 Many signs of BPD also appear in other conditions. That is one reason why a self diagnosis is risky.
 
-- **Bipolar disorder.** Also intense moods, but in episodes of days or weeks, with clear changes in sleep and energy. In BPD, emotions often change within hours and in response to people. Read more in [bipolar or mood swings](/en/blog/bipolar-or-mood-swings).
+- **Bipolar disorder.** Also intense moods, but in episodes of days or weeks, with clear changes in sleep and energy. In BPD, emotions often change within hours and in response to people. Read more in [bipolar or mood swings](/en/blog/bipolar-or-mood-swings). Wondering whether your own highs and lows follow that pattern? The [bipolar test](/en/bipolar) asks about your whole life, not just the last few weeks.
 - **Rejection sensitivity and anxious attachment.** A strong fear of rejection and a lot of overthinking after a late reply, but without the impulsiveness, emptiness and identity problems. The [four attachment styles](/en/blog/attachment-styles-explained) explain where that fear can come from.
 - **Complex trauma (C-PTSD).** Overlaps a lot with BPD: emotional dysregulation, a negative self image and difficulties in relationships. The difference lies mostly in how stable the self image is and how relationships are experienced.
 - **ADHD.** Impulsiveness and fast changing moods are also part of ADHD, especially in adults. The cause and the treatment are different.

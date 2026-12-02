@@ -1,9 +1,9 @@
 {
   "name": "Kaksisuuntaisuustesti",
   "tagline": "Tutki mielialasi nousuja, laskuja ja vaihteluita ajan mittaan.",
-  "intro": "Tämä seulontatesti tarkastelee neljää kaksisuuntaiseen mielialavaihteluun liittyvää aluetta: kohonneen mielialan jaksoja, korkean energian ja aktiivisuuden jaksoja, masennusjaksoja sekä sitä, miten mielialasi vaihtelee ajan mittaan. Ajattele elämääsi kokonaisuutena, älä vain viime viikkoja. Testi vie noin viisi minuuttia. Se ei ole diagnoosi, mutta se voi auttaa sinua päättämään, kannattaako mielialastasi keskustella ammattilaisen kanssa.",
-  "seoTitle": "Kaksisuuntaisuustesti: ilmainen mielialaseulonta",
-  "seoDescription": "Koetko epätavallisia nousu- ja laskukausia? Tee 5 minuutin seulonta mielialasta, energiasta ja vaihtelusta ja saat henkilökohtaisen raportin.",
+  "intro": "Onko minulla kaksisuuntainen mielialahäiriö, vai vaihteleeko mielialani vain tavallista enemmän? Tämä testi auttaa sinua selvittämään sitä. Vastaat 100 lyhyeen väittämään jaksoista, jolloin mielialasi oli kohonnut, energiaa oli paljon tai olit masentunut, sekä siitä, miten mielialasi on vaihdellut vuosien mittaan. Ajattele koko elämääsi, älä vain viime viikkoja. Testin tekeminen on ilmaista eikä vaadi tiliä. Se ei ole diagnoosi, mutta se voi auttaa sinua päättämään, haluatko puhua mielialastasi lääkärin kanssa.",
+  "seoTitle": "Kaksisuuntainen mielialahäiriö testi: ilmainen seulonta",
+  "seoDescription": "Ovatko nousut ja laskut enemmän kuin tavallista mielialan vaihtelua? Tee ilmainen testi mielialasta, unesta ja energiasta. Ilman tiliä. Ei diagnoosi.",
   "items": [
     "Minulla on ollut aikoja, jolloin olen ollut epätavallisen onnellinen päiväkausia.",
     "Minulla on ollut jaksoja, jolloin olen ollut syvästi surullinen viikkoja.",
@@ -136,5 +136,33 @@
       "high": "Vastaustesi perusteella mielialasi ja energiasi vaihtelevat usein selvien nousujen ja laskujen välillä tavalla, jota on vaikea ennustaa ja joka vaikuttaa elämääsi ja ihmissuhteisiisi. Tällainen vaihtelu on kaksisuuntaisen mielialahäiriön kirjon keskeinen piirre. Harkitse hakeutumista lääkärin tai psykiatrin vastaanotolle asianmukaista arviota varten. Jos sinulla on ajatuksia itsesi vahingoittamisesta, ota heti yhteyttä paikalliseen hätänumeroon tai kriisipuhelimeen. Mielialapäiväkirja voi auttaa sinua ja ammattilaista ymmärtämään kuviota."
     }
   },
-  "summary": "Tämä seulontatesti näyttää, kuinka vahvasti tunnistat elämäsi aikana neljä kaksisuuntaisiin mielialan muutoksiin liittyvää kuviota. Korkeammat pisteet tarkoittavat, että nämä kuviot ovat olleet selvempiä. Tulokset eivät ole diagnoosi: mielialan vaihteluilla on monia syitä, ja vain pätevä ammattilainen voi arvioida kaksisuuntaisen mielialahäiriön. Jos sinulla on ajatuksia itsesi vahingoittamisesta, ota heti yhteyttä paikalliseen hätänumeroon tai kriisipuhelimeen."
+  "summary": "Tämä seulontatesti näyttää, kuinka vahvasti tunnistat elämäsi aikana neljä kaksisuuntaisiin mielialan muutoksiin liittyvää kuviota. Korkeammat pisteet tarkoittavat, että nämä kuviot ovat olleet selvempiä. Tulokset eivät ole diagnoosi: mielialan vaihteluilla on monia syitä, ja vain pätevä ammattilainen voi arvioida kaksisuuntaisen mielialahäiriön. Jos sinulla on ajatuksia itsesi vahingoittamisesta, ota heti yhteyttä paikalliseen hätänumeroon tai kriisipuhelimeen.",
+  "guide": {
+    "title": "Näin luet tuloksesi",
+    "paragraphs": [
+      "Arvioit 100 lyhyttä väittämää mielialastasi, energiastasi ja unestasi ja ajattelet samalla elämääsi kokonaisuutena. Vastausten perusteella testi laskee pistemäärän neljälle alueelle: kohonnut mieliala, energia ja aktiivisuus, masennusjaksot ja mielialan vaihtelu. Mitä korkeampi pistemäärä, sitä vahvemmin tunnistat mallin itsessäsi. Yksittäinen pistemäärä ei kerro, onko sinulla kaksisuuntainen mielialahäiriö. Ratkaisevaa on, miten nämä neljä liittyvät toisiinsa.",
+      "Katso siis kokonaisuutta. Korkeat pisteet kohonneessa mielialassa ja energiassa yhdessä korkeiden masennusjaksopisteiden kanssa sopivat malliin, josta lääkärit kysyvät: selviä jaksoja, jolloin olit tavallista ylempänä tai ylikierroksilla, ja jaksoja, jolloin vajosit syvälle. Jos saat korkeat pisteet masennusjaksoista mutta matalat kohonneesta mielialasta, kuva muistuttaa enemmän toistuvaa masennusta, ja masennustesti antaa tarkemman kuvan. Jos korkeimmat pisteesi ovat mielialan vaihtelussa, mielialasi reagoi todennäköisesti voimakkaasti siihen, mitä ympärilläsi tapahtuu, kuten stressiin, huonoon uneen tai riitoihin. Sekin on todellista ja ansaitsee huomiota, mutta se on eri malli kuin kaksisuuntainen mielialahäiriö.",
+      "Hypomaniaa on helppo olla huomaamatta itsessään, koska se tuntuu hyvältä. Muistele kahta tai kolmea viikkoa, jolloin nukuit viisi tuntia yössä ja heräsit silti virkeänä, sait kolme projektia valmiiksi, teit isoja ostoksia ja puhuit tavallista nopeammin. Sinusta se saattoi tuntua vuosien parhaalta ajalta. Ympärilläsi olevat ihmiset näkivät joskus jotain muuta: sinua oli vaikea pysyä perässä, ärsyynnyit helposti tai otit riskejä, joita et yleensä ottaisi. Jos olet epävarma, kysy joltakulta, joka tunsi sinut silloin hyvin. Hänen vastauksensa kertoo usein enemmän kuin oma muistisi.",
+      "Tuloksesta on eniten hyötyä, kun viet sen lääkärille terveyskeskukseen tai työterveyteen yhdessä muutaman viikon muistiinpanojen kanssa. Kirjaa joka ilta, montako tuntia nukuit, millainen mielialasi ja energiasi oli asteikolla yhdestä kymmeneen ja mikä erottui tavallisesta. Neljästä kuuteen viikkoa riittää usein siihen, että malli tulee näkyviin. Kerro myös jaksoista, jolloin voit tavallista paremmin, älä vain notkahduksista. Moni, jolla on tyypin 2 kaksisuuntainen mielialahäiriö, saa ensin hoitoa pelkästään masennukseen, koska hyvät viikot jäävät mainitsematta. Jos käytät masennuslääkettä ja huomaat olevasi tavallista levottomampi, kierroksilla tai euforinen, kerro siitä pian lääkärillesi.",
+      "Tiedä, mitä testi pystyy kertomaan ja mitä ei. Väittämät seuraavat merkkejä, jotka on kuvattu manian, hypomanian ja masennuksen diagnostisissa kriteereissä, mutta testi ei ole validoitu kliininen kyselylomake. Se ei erota tyypin 1 ja tyypin 2 kaksisuuntaista mielialahäiriötä toisistaan eikä sulje pois muita syitä, kuten kilpirauhasen ongelmaa, alkoholia tai huumeita, ADHD:ta tai epävakaata persoonallisuushäiriötä. Diagnoosin tekee aina lääkäri, yleensä psykiatri. Jos sinulla on ajatuksia oman henkesi viemisestä tai nukut nyt tuskin lainkaan etkä pysty hidastamaan, älä odota. Ota vielä tänään yhteyttä lääkäriin, soita Mieli ry:n kriisipuhelimeen tai hätätilanteessa 112."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Onko minulla kaksisuuntainen mielialahäiriö vai vain mielialan vaihtelua?",
+      "a": "Tavallinen mielialan vaihtelu seuraa sitä, mitä elämässäsi tapahtuu, ja menee yleensä ohi muutamassa tunnissa tai päivässä. Kaksisuuntaisessa mielialahäiriössä mieliala muuttuu jaksoissa, jotka kestävät päiviä tai viikkoja, ja uni, energia ja käytös muuttuvat niin selvästi, että muutkin huomaavat sen. Kertovin merkki ei ole notkahdus vaan jakso, jolloin energiaa on tavallista enemmän tai olo on ylikierroksilla ja tarvitset paljon vähemmän unta."
+    },
+    {
+      "q": "Mikä ero on tyypin 1 ja tyypin 2 kaksisuuntaisella mielialahäiriöllä?",
+      "a": "Tyypissä 1 on ollut ainakin yksi maniajakso: viikon tai pidempään äärimmäisen kohonnut tai ärtynyt mieliala, usein vakavin seurauksin tai sairaalahoitoon johtaen. Tyypissä 2 on hypomaniajaksoja, jotka ovat lievempiä ja kestävät vähintään neljä päivää, sekä masennusjaksoja. Testi tarkastelee molempia nousuja, mutta se ei pysty erottamaan tyyppejä toisistaan. Siihen tarvitaan keskustelu psykiatrin kanssa."
+    },
+    {
+      "q": "Miksi testi kysyy koko elämästäni eikä vain viime viikoista?",
+      "a": "Koska kaksisuuntainen mielialahäiriö etenee jaksoissa, joiden välillä voi olla kuukausia tai vuosia. Jos katsot vain kahta viime viikkoa, saatat olla juuri rauhallisessa tai masentuneessa vaiheessa, ja nousut jäävät kokonaan huomaamatta. Vastaa siis selvimmät muistamasi jaksot mielessäsi, vaikka ne olisivat vuosien takaa."
+    },
+    {
+      "q": "Mitä teen, jos saan korkeat pisteet?",
+      "a": "Varaa aika terveyskeskukseen tai työterveyteen ja ota tuloksesi mukaan, mieluiten yhdessä muutaman viikon muistiinpanojen kanssa unesta, mielialasta ja energiasta. Korkeat pisteet eivät tarkoita, että sinulla on kaksisuuntainen mielialahäiriö, mutta ne ovat hyvä syy selvittää asia kunnolla. Jos sinulla on ajatuksia itsesi vahingoittamisesta, ota yhteyttä lääkäriin tai Mieli ry:n kriisipuhelimeen vielä tänään."
+    }
+  ]
 }

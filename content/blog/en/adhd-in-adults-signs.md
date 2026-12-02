@@ -93,7 +93,7 @@ Ask yourself these questions:
 1. **Was it already there in childhood?** Think of school reports with remarks like "could do better if she concentrated" or "talks a lot in class". If you can, ask your parents or look at old reports.
 2. **Does it show up everywhere?** At work, at home, with friends and in your finances, not only in one stressful job.
 3. **Does it really get in the way?** Missed deadlines, conflicts, debts, chronic exhaustion from compensating.
-4. **Is there another explanation?** Poor sleep, a period of heavy stress, anxiety, depression or a thyroid problem can all cause concentration problems. A good assessment looks at these too.
+4. **Is there another explanation?** Poor sleep, a period of heavy stress, anxiety, depression or a thyroid problem can all cause concentration problems. A good assessment looks at these too. Bipolar disorder can also look like ADHD, with restlessness, racing thoughts and impulsive choices. The difference is that ADHD is there all the time from childhood, while bipolar disorder comes in episodes of days or weeks. The [bipolar test](/en/bipolar) helps you check whether you recognise such episodes.
 
 ADHD is also often combined with other things. Anxiety, low mood, sleep problems and autism traits occur more often in people with ADHD than in the general population. That does not make things simpler, but it is a reason to take an assessment seriously and not draw conclusions too quickly yourself.
 
