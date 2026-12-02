@@ -137,6 +137,34 @@
     }
   },
   "summary": "Din type kombinerer fire præferencer: ekstroversion eller introversion (E/I), sansning eller intuition (S/N), tænkning eller følelse (T/F) og struktur eller fleksibilitet (J/P). Hver skala viser, hvor stærkt du hælder mod den ene side; scorer omkring 50 % betyder, at du bruger begge sider ret fleksibelt. Typer beskriver præferencer, ikke evner, og ingen type er bedre end en anden.",
+  "guide": {
+    "title": "Sådan læser du din type på fire bogstaver",
+    "paragraphs": [
+      "Du vurderer 100 korte udsagn, og testen omsætter dine svar til en score på fire skalaer. For hver skala ser du, hvilken side du hælder til, og hvor stærkt, som en procent. Dine fire bogstaver kommer fra den side, der vinder på hver skala: E eller I, S eller N, T eller F, J eller P. Tilsammen giver de en af 16 typer, for eksempel INFP eller ESTJ. Modellen bygger på Carl Jungs idéer om psykologiske typer, som Isabel Briggs Myers og Katharine Cook Briggs senere arbejdede videre med. Testen bruger de samme fire skalaer med egne udsagn, så det er ikke det officielle MBTI-spørgeskema.",
+      "Se på procenterne og ikke kun på bogstaverne. En score på 85 procent introversion siger noget helt andet end 52 procent. Ved 52 procent ligger du tæt på midten, og en anden dag kan det bogstav skifte. Det er ikke en fejl i testen. Det betyder, at du bruger begge sider. De fleste, der får en anden type, når de tager en test igen, har en eller to skalaer tæt på 50.",
+      "Bogstaverne siger mest, når du læser dem i par. De to midterste bogstaver viser, hvordan du opfatter information, og hvordan du træffer beslutninger. NF-typer søger ofte mening og udvikling hos mennesker, ST-typer fakta der virker i praksis, NT-typer systemer og logik, og SF-typer konkret omsorg for folk omkring dem. Det første bogstav siger mest om, hvor du får energi fra, og det sidste om, hvor meget struktur du kan lide.",
+      "En type beskriver en præference, ikke en evne. En introvert kan sagtens holde et godt oplæg, og en T-type kan være meget omsorgsfuld. Din type viser, hvad der falder dig naturligt, og hvad der koster energi. Derfor er den nyttig til hverdagens spørgsmål: hvorfor nogle møder dræner dig, hvorfor en kollega vil beslutte hurtigere end dig, eller hvorfor du og din partner planlægger en ferie så forskelligt.",
+      "En ærlig advarsel: forskere kritiserer modellen med fire bogstaver, fordi mennesker sjældent passer pænt ind i en af to kasser, og Big Five er bedre undersøgt. Brug din type som et udgangspunkt for refleksion, ikke som en etiket og aldrig som grund til at ansætte eller afvise nogen. Vil du have et mere nuanceret billede? Tag også Big Five-testen og sammenlign de to resultater."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Er det det samme som MBTI?",
+      "a": "Nej. MBTI er et officielt spørgeskema, som koster penge. Denne test måler de samme fire præferenceskalaer med egne udsagn. Dit resultat kan sammenlignes, men det er ikke et officielt MBTI-resultat."
+    },
+    {
+      "q": "Hvorfor fik jeg en anden type end sidst?",
+      "a": "Som regel fordi en eller flere skalaer ligger tæt på 50 procent. Så får en lille ændring i dine svar et bogstav til at skifte. Se på dine procenter: skalaerne med en klar forskel er den stabile del af din type."
+    },
+    {
+      "q": "Hvilke personlighedstyper er mest almindelige?",
+      "a": "I store undersøgelser hører ISFJ, ESFJ og ISTJ til de mest almindelige typer, mens INFJ og ENTJ hører til de sjældneste. De præcise procenter varierer fra undersøgelse til undersøgelse og fra land til land, så se dem som en grov rettesnor."
+    },
+    {
+      "q": "Hvad er forskellen på de 16 typer og Big Five?",
+      "a": "De 16 typer placerer dig på den ene side af fire skalaer. Big Five måler fem træk på en glidende skala, blandt andet følelsesmæssig stabilitet, som de 16 typer ikke har med. Big Five er bedre underbygget af forskning, mens de 16 typer ofte er lettere at genkende i hverdagen."
+    }
+  ],
   "types": {
     "ISTJ": {
       "name": "Ankeret",

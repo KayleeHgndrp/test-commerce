@@ -137,6 +137,34 @@
     }
   },
   "summary": "Tyyppisi yhdistää neljä mieltymystä: ekstroversio tai introversio (E/I), aistiminen tai intuitio (S/N), ajattelu tai tunne (T/F) sekä järjestelmällisyys tai spontaanius (J/P). Jokainen asteikko näyttää, kuinka vahvasti kallistut jompaankumpaan suuntaan; 50 %:n tuntumassa olevat pisteet tarkoittavat, että käytät kumpaakin puolta melko joustavasti. Tyypit kuvaavat mieltymyksiä, eivät kykyjä, eikä mikään tyyppi ole toista parempi.",
+  "guide": {
+    "title": "Näin luet nelikirjaimisen tyyppisi",
+    "paragraphs": [
+      "Arvioit 100 lyhyttä väittämää, ja testi muuttaa vastauksesi pisteiksi neljällä asteikolla. Jokaisesta asteikosta näet, kumpaan suuntaan kallistut ja kuinka vahvasti, prosentteina. Neljä kirjaintasi tulevat siltä puolelta, joka voittaa kullakin asteikolla: E tai I, S tai N, T tai F, J tai P. Yhdessä ne muodostavat yhden 16 tyypistä, esimerkiksi INFP tai ESTJ. Malli perustuu Carl Jungin ajatuksiin psykologisista tyypeistä, joita Isabel Briggs Myers ja Katharine Cook Briggs myöhemmin kehittivät eteenpäin. Testi käyttää samoja neljää asteikkoa omilla väittämillään, joten kyse ei ole virallisesta MBTI-kyselystä.",
+      "Katso prosentteja, älä pelkkiä kirjaimia. 85 prosentin tulos introversiossa kertoo aivan eri asiaa kuin 52 prosenttia. 52 prosentissa olet lähellä keskikohtaa, ja toisena päivänä kirjain voi vaihtua. Se ei ole testin virhe. Se tarkoittaa, että käytät molempia puolia. Useimmilla, jotka saavat uusintatestissä eri tyypin, on yksi tai kaksi asteikkoa lähellä 50:tä.",
+      "Kirjaimet kertovat eniten, kun luet niitä pareittain. Kaksi keskimmäistä kirjainta näyttävät, miten otat tietoa vastaan ja miten teet päätöksiä. NF-tyypit etsivät usein merkitystä ja kasvua ihmisissä, ST-tyypit käytännössä toimivia faktoja, NT-tyypit järjestelmiä ja logiikkaa ja SF-tyypit konkreettista huolenpitoa ympärillään olevista ihmisistä. Ensimmäinen kirjain kertoo lähinnä, mistä saat energiaa, ja viimeinen, kuinka paljon pidät rakenteesta.",
+      "Tyyppi kuvaa mieltymystä, ei taitoa. Introvertti voi pitää erinomaisen esityksen, ja T-tyyppi voi olla hyvin huolehtivainen. Tyyppisi näyttää, mikä sujuu luonnostaan ja mikä vie energiaa. Siksi siitä on hyötyä arjen kysymyksissä: miksi jotkin palaverit uuvuttavat sinua, miksi kollega haluaa päättää asiat nopeammin kuin sinä tai miksi sinä ja kumppanisi suunnittelette loman niin eri tavalla.",
+      "Rehellinen huomautus: tutkijat kritisoivat nelikirjaimista mallia, koska ihmiset sopivat harvoin siististi jompaankumpaan kahdesta lokerosta, ja Big Five on paremmin tutkittu malli. Käytä tyyppiäsi pohdinnan lähtökohtana, älä leimana äläkä koskaan syynä palkata tai hylätä ketään. Haluatko tarkemman kuvan? Tee myös Big Five -testi ja vertaa kahta tulosta."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Onko tämä sama kuin MBTI?",
+      "a": "Ei. MBTI on virallinen, maksullinen kysely. Tämä testi mittaa samoja neljää mieltymysasteikkoa omilla väittämillään. Tuloksesi on siis vertailukelpoinen, mutta se ei ole virallinen MBTI-tulos."
+    },
+    {
+      "q": "Miksi sain eri tyypin kuin viime kerralla?",
+      "a": "Yleensä siksi, että yksi tai useampi asteikko on lähellä 50 prosenttia. Silloin pieni muutos vastauksissa vaihtaa kirjaimen. Katso prosenttejasi: asteikot, joilla on selvä ero, ovat tyyppisi vakaa osa."
+    },
+    {
+      "q": "Mitkä persoonallisuustyypit ovat yleisimpiä?",
+      "a": "Suurissa aineistoissa ISFJ, ESFJ ja ISTJ kuuluvat yleisimpiin tyyppeihin, kun taas INFJ ja ENTJ kuuluvat harvinaisimpiin. Tarkat prosentit vaihtelevat tutkimuksen ja maan mukaan, joten pidä niitä karkeana suuntaa antavana tietona."
+    },
+    {
+      "q": "Mikä ero on 16 tyypillä ja Big Fivella?",
+      "a": "16 tyyppiä sijoittavat sinut neljän asteikon toiselle puolelle. Big Five mittaa viittä piirrettä liukuvalla asteikolla, myös tunne-elämän tasapainoa, joka puuttuu 16 tyypistä. Big Five on tutkimuksen perusteella paremmin tuettu, mutta 16 tyyppiä on arjessa usein helpompi tunnistaa."
+    }
+  ],
   "types": {
     "ISTJ": {
       "name": "Ankkuri",

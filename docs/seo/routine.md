@@ -35,6 +35,19 @@ over ~1.600 vergelijkbare pagina's in 32 talen. Daarom (akkoord Studio 17 nov):
 - Elke maandag in `gsc-log.md` noteren hoeveel vertoningen er per dag zijn. Zit dat 2 weken boven 100 per dag,
   stel Studio dan voor één taal terug te zetten (eerst de, dan fr).
 
+## Bijsturing 2 dec 2026: tempo testpagina's omhoog
+
+Herstelanalyse 2 dec (plan: https://claude.ai/artifact/5v4DzeyJ2aTik4VRsU66Xi): de val van 12 nov valt samen met de
+Google core update van november 2026 (start 10 nov). Herstel komt meestal pas bij een volgende core update, en alleen
+als de site dan duidelijk beter is. 30 van de 33 testpagina's hebben nog maar 125 tot 175 eigen woorden. Daarom:
+
+- **Woensdag: twee testpagina's** in plaats van één, elk met `guide` en `faq` zoals hierboven beschreven.
+- **Volgorde:** zolang Studio niet besloten heeft over de gezondheidstests (adhd, anxiety, autism, bipolar, bpd,
+  depression, narcissism, ocd, trauma), eerst tests die geen gezondheidstest zijn: big-five, character-strengths,
+  strengths, enneagram, hsp, love-style, overthinking, archetype, daarna de rest. Al gedaan: disc, personality,
+  bipolar, 16-types.
+- Geen beloftes over tijdsduur ("5 minuten") in nieuwe teksten.
+
 ## Bijsturing 27 nov 2026: Google herstellen gaat voor nieuwe inhoud
 
 Sinds 12 nov krijgt de site bijna geen vertoningen meer (eind nov 0 tot 1 per dag, was ~900). Meer pagina's

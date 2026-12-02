@@ -137,6 +137,34 @@
     }
   },
   "summary": "Din typ kombinerar fyra preferenser: extraversion eller introversion (E/I), sinnesintryck eller intuition (S/N), tänkande eller kännande (T/F) och bedömande eller varseblivande (J/P). Varje skala visar hur starkt du lutar åt ena sidan; resultat nära 50 % betyder att du använder båda sidorna ganska flexibelt. Typerna beskriver preferenser, inte förmågor, och ingen typ är bättre än någon annan.",
+  "guide": {
+    "title": "Så läser du din typ med fyra bokstäver",
+    "paragraphs": [
+      "Du tar ställning till 100 korta påståenden, och testet räknar om dina svar till ett resultat på fyra skalor. För varje skala ser du åt vilket håll du lutar och hur starkt, i procent. Dina fyra bokstäver kommer från den sida som vinner på varje skala: E eller I, S eller N, T eller F, J eller P. Tillsammans blir de en av 16 typer, till exempel INFP eller ESTJ. Modellen bygger på Carl Jungs idéer om psykologiska typer, som Isabel Briggs Myers och Katharine Cook Briggs senare utvecklade vidare. Testet använder samma fyra skalor med egna påståenden, så det är inte det officiella MBTI-formuläret.",
+      "Titta på procenten och inte bara på bokstäverna. Ett resultat på 85 procent introversion säger något helt annat än 52 procent. Vid 52 procent ligger du nära mitten, och en annan dag kan den bokstaven slå om. Det är inget fel i testet. Det betyder att du använder båda sidorna. De flesta som får en annan typ när de gör om ett test har en eller två skalor nära 50.",
+      "Bokstäverna säger mest när du läser dem i par. De två mittersta bokstäverna visar hur du tar in information och hur du fattar beslut. NF-typer söker ofta mening och utveckling hos människor, ST-typer fakta som fungerar i praktiken, NT-typer system och logik, och SF-typer konkret omsorg om människorna runt dem. Den första bokstaven säger mest om var du får din energi ifrån, och den sista om hur mycket struktur du gillar.",
+      "En typ beskriver en preferens, inte en förmåga. En introvert kan hålla en mycket bra presentation och en T-typ kan vara väldigt omtänksam. Din typ visar vad som går av sig självt och vad som kostar energi. Därför är den användbar för vardagliga frågor: varför vissa möten tömmer dig, varför en kollega vill bestämma sig snabbare än du, eller varför du och din partner planerar en semester så olika.",
+      "En ärlig varning: forskare kritiserar modellen med fyra bokstäver eftersom människor sällan passar snyggt in i ett av två fack, och femfaktormodellen (Big Five) är bättre undersökt. Använd din typ som en startpunkt för eftertanke, inte som en etikett och aldrig som skäl att anställa eller välja bort någon. Vill du få en mer nyanserad bild? Gör även Big Five-testet och jämför de två resultaten."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Är det här samma sak som MBTI?",
+      "a": "Nej. MBTI är ett officiellt formulär som kostar pengar. Det här testet mäter samma fyra preferensskalor med egna påståenden. Ditt resultat går att jämföra, men det är inget officiellt MBTI-resultat."
+    },
+    {
+      "q": "Varför fick jag en annan typ än förra gången?",
+      "a": "Oftast för att en eller flera skalor ligger nära 50 procent. Då räcker en liten skillnad i dina svar för att en bokstav ska slå om. Titta på dina procent: skalorna med en tydlig övervikt är den stabila delen av din typ."
+    },
+    {
+      "q": "Vilka personlighetstyper är vanligast?",
+      "a": "I stora undersökningar hör ISFJ, ESFJ och ISTJ till de vanligaste typerna, medan INFJ och ENTJ hör till de ovanligaste. De exakta procentsatserna skiljer sig mellan studier och länder, så se dem som en grov vägledning."
+    },
+    {
+      "q": "Vad är skillnaden mellan de 16 typerna och Big Five?",
+      "a": "De 16 typerna placerar dig på ena sidan av fyra skalor. Big Five mäter fem drag på en glidande skala, bland annat känslomässig stabilitet, som de 16 typerna saknar. Big Five har bättre stöd i forskningen, medan de 16 typerna ofta är lättare att känna igen i vardagen."
+    }
+  ],
   "types": {
     "ISTJ": {
       "name": "Ankaret",
