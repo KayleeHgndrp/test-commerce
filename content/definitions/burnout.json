@@ -3,7 +3,7 @@
   "kind": "likert",
   "scale": "frequency",
   "category": "work",
-  "minutes": 5,
+  "minutes": 10,
   "icon": "🔥",
   "outcome": "dimensions",
   "dimensions": ["exhaustion", "cynicism", "inefficacy"],

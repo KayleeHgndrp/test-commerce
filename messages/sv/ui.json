@@ -43,7 +43,7 @@
       },
       {
         "title": "Gör testet",
-        "text": "Svara på 100 frågor på en enkel skala. De flesta tester tar cirka 5 minuter och dina framsteg sparas."
+        "text": "Svara på 100 frågor på en enkel skala. De flesta tester tar cirka 10 minuter och dina framsteg sparas."
       },
       {
         "title": "Läs din rapport",
@@ -56,7 +56,7 @@
     "planFreePrice": "Gratis",
     "planFreeFeatures": [
       "Alla {count} tester, gratis att göra",
-      "100 frågor, cirka 5 minuter",
+      "100 frågor, cirka 10 minuter",
       "Framstegen sparas automatiskt",
       "Direkt förhandsvisning av dina resultatområden"
     ],
@@ -364,8 +364,8 @@
         "text": "Varje test bygger på väl beforskade ramverk som femfaktormodellen (Big Five), RIASEC och anknytningsteorin. Där det finns fritt tillgängliga kliniska formulär, som PHQ-9 och PCL-5, tar vi med dem och använder deras officiella poängsättning."
       },
       {
-        "title": "100 frågor, 5 minuter",
-        "text": "Varje test består av 100 korta påståenden fördelade över alla dimensioner det mäter. Det ger en mycket mer tillförlitlig bild än ett snabbt quiz med tio frågor, och tar ändå bara runt fem minuter."
+        "title": "100 frågor, 10 minuter",
+        "text": "Varje test består av 100 korta påståenden fördelade över alla dimensioner det mäter. Det ger en mycket mer tillförlitlig bild än ett snabbt quiz med tio frågor, och tar ändå bara runt tio minuter."
       },
       {
         "title": "Skrivna för att läsas",

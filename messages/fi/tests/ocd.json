@@ -1,9 +1,9 @@
 {
   "name": "OCD-testi (pakko-oireinen häiriö)",
   "tagline": "Katso, kuinka paljon pakkoajatukset ja pakkotoiminnot vaikuttavat päiviisi.",
-  "intro": "Tämä seulontatesti tarkastelee viittä aluetta, jotka liittyvät pakko-oireiseen häiriöön (OCD): likaantumisen pelkoa, tarkistamista ja epäilyä, ei-toivottuja ajatuksia, järjestystä ja symmetriaa sekä mielensisäisiä rituaaleja tai vakuuttelun hakemista. Vastaa sen mukaan, kuinka usein kukin väite on pitänyt paikkansa viimeisen kuukauden aikana. Testi kestää noin viisi minuuttia. Se ei ole diagnoosi, mutta se voi auttaa sinua ymmärtämään toimintatapojasi ja päättämään, haluatko hakea tukea.",
+  "intro": "Tämä seulontatesti tarkastelee viittä aluetta, jotka liittyvät pakko-oireiseen häiriöön (OCD): likaantumisen pelkoa, tarkistamista ja epäilyä, ei-toivottuja ajatuksia, järjestystä ja symmetriaa sekä mielensisäisiä rituaaleja tai vakuuttelun hakemista. Vastaa sen mukaan, kuinka usein kukin väite on pitänyt paikkansa viimeisen kuukauden aikana. Testi kestää noin kymmenen minuuttia. Se ei ole diagnoosi, mutta se voi auttaa sinua ymmärtämään toimintatapojasi ja päättämään, haluatko hakea tukea.",
   "seoTitle": "OCD-testi: Ilmainen pakko-oireisen häiriön testi",
-  "seoDescription": "Vievätkö ei-toivotut ajatukset, tarkistaminen tai peseminen paljon aikaasi? Tee 5 minuutin OCD-testi ja saat henkilökohtaisen raportin viidestä alueesta.",
+  "seoDescription": "Vievätkö ei-toivotut ajatukset, tarkistaminen tai peseminen paljon aikaasi? Tee 10 minuutin OCD-testi ja saat henkilökohtaisen raportin viidestä alueesta.",
   "items": [
     "Pesen käteni pidempään kuin tuntuu tarpeelliselta.",
     "Huomaan heti, jos jokin huoneessa on pois paikaltaan.",

@@ -2,17 +2,19 @@ import type { MetadataRoute } from "next";
 import { allPosts, getTranslations, hasPosts, postPath } from "@/lib/blog";
 import { indexedLocales, isIndexedLocale, type Locale } from "@/lib/i18n/locales";
 import { allDefinitions } from "@/lib/i18n/messages";
-import { hreflang } from "@/lib/seo";
+import { hreflang, noindexTestPaths } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 // Only pages Google may index are listed: the languages in indexedLocales, without the
-// legal and contact pages (see noindexPaths in lib/seo.ts).
+// legal and contact pages and the mental health screeners (see lib/seo.ts).
 
 type Page = [path: string, priority: number, changeFrequency: "weekly" | "monthly" | "yearly"];
 
 const pages: Page[] = [
   ["", 1, "weekly"],
-  ...allDefinitions.map((def) => [`/${def.slug}`, 0.8, "monthly"] satisfies Page),
+  ...allDefinitions
+    .filter((def) => !noindexTestPaths.includes(`/${def.slug}`))
+    .map((def) => [`/${def.slug}`, 0.8, "monthly"] satisfies Page),
   ["/about", 0.5, "monthly"],
   ["/partners", 0.4, "monthly"],
 ];

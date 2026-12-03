@@ -119,7 +119,7 @@ Doctors sometimes use the Mood Disorder Questionnaire (MDQ), a short screening l
 
 ## What our test does and does not tell you
 
-Our [bipolar test](/en/bipolar) asks about four areas: periods of elevated mood, energy and activity, depressive periods, and how your mood shifts over time. You think about your life as a whole, not just the last few weeks. It takes about five minutes.
+Our [bipolar test](/en/bipolar) asks about four areas: periods of elevated mood, energy and activity, depressive periods, and how your mood shifts over time. You think about your life as a whole, not just the last few weeks. It takes about ten minutes.
 
 **What it does:** it shows on which of those areas your answers stand out, in clear language. That can help you understand your own pattern better and decide whether it is worth discussing with a professional. Many people also find it easier to talk to a doctor once they have put their experiences into words.
 

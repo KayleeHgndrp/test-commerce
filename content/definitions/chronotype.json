@@ -3,7 +3,7 @@
   "kind": "likert",
   "scale": "agree",
   "category": "wellbeing",
-  "minutes": 5,
+  "minutes": 10,
   "icon": "🌙",
   "outcome": "dimensions",
   "dimensions": ["morning_alertness", "evening_alertness", "sleep_timing", "flexibility"],

@@ -1,9 +1,9 @@
 {
   "name": "Test d'ansietat",
   "tagline": "Comprova quanta preocupació, por i tensió has sentit últimament.",
-  "intro": "Durant les dues últimes setmanes, amb quina freqüència t'han molestat els problemes següents? Aquest cribratge inclou el GAD-7, un qüestionari d'ansietat molt utilitzat, i preguntes addicionals sobre preocupació, por, tensió física, inquietud i evitació. Dura uns cinc minuts. No és un diagnòstic, però et pot ajudar a entendre com estàs i si et convé buscar suport.",
+  "intro": "Durant les dues últimes setmanes, amb quina freqüència t'han molestat els problemes següents? Aquest cribratge inclou el GAD-7, un qüestionari d'ansietat molt utilitzat, i preguntes addicionals sobre preocupació, por, tensió física, inquietud i evitació. Dura uns deu minuts. No és un diagnòstic, però et pot ajudar a entendre com estàs i si et convé buscar suport.",
   "seoTitle": "Test d'ansietat: cribratge gratuït basat en el GAD-7",
-  "seoDescription": "Et preocupes molt o et sents tens? Fes aquest test d'ansietat de 5 minuts amb el GAD-7 i rep un informe sobre preocupació, por, tensió i evitació.",
+  "seoDescription": "Et preocupes molt o et sents tens? Fes aquest test d'ansietat de 10 minuts amb el GAD-7 i rep un informe sobre preocupació, por, tensió i evitació.",
   "items": [
     "Sentir-se nerviós, ansiós o amb els nervis a flor de pell",
     "No poder deixar de preocupar-se o no poder controlar la preocupació",

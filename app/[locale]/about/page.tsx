@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { hasLocale, locales } from "@/lib/i18n/locales";
-import { fmt, getUi } from "@/lib/i18n/messages";
+import { fmt, getTrust, getUi, hasMessages } from "@/lib/i18n/messages";
 import { pageSeo } from "@/lib/seo";
 import { formatPrice, site } from "@/lib/site";
 
@@ -16,7 +16,14 @@ export default async function About({ params }: PageProps<"/[locale]/about">) {
   const { locale } = await params;
   if (!hasLocale(locale)) notFound();
   const { about } = await getUi(locale);
-  const vars = { site: site.name, price: formatPrice(locale), languages: locales.length };
+  const trust = hasMessages(locale, "trust") ? await getTrust(locale) : null;
+  const vars = {
+    site: site.name,
+    price: formatPrice(locale),
+    languages: locales.length,
+    company: site.company.name || site.name,
+    email: site.contactEmail,
+  };
   const card = "rounded-2xl border border-border bg-surface p-6";
 
   return (
@@ -55,6 +62,35 @@ export default async function About({ params }: PageProps<"/[locale]/about">) {
           ))}
         </div>
       </section>
+
+
+      {trust && (
+        <section className="mx-auto max-w-3xl pt-20">
+          <h2 className="text-2xl font-extrabold sm:text-3xl">{fmt(trust.whoTitle, vars)}</h2>
+          {trust.who.map((p) => (
+            <p key={p} className="mt-4 leading-relaxed text-muted">{fmt(p, vars)}</p>
+          ))}
+          <Link href={`/${locale}/legal-notice`} className="mt-4 inline-block font-semibold text-accent hover:underline">
+            {trust.legalLink} →
+          </Link>
+
+          <h2 className="mt-16 text-2xl font-extrabold sm:text-3xl">{trust.methodTitle}</h2>
+          {trust.method.map((p) => (
+            <p key={p} className="mt-4 leading-relaxed text-muted">{fmt(p, vars)}</p>
+          ))}
+
+          <h2 className="mt-16 text-2xl font-extrabold sm:text-3xl">{trust.sourcesTitle}</h2>
+          <p className="mt-4 leading-relaxed text-muted">{trust.sourcesIntro}</p>
+          <dl className="mt-6 space-y-4 text-sm">
+            {trust.sources.map((s) => (
+              <div key={s.topic}>
+                <dt className="font-semibold">{s.topic}</dt>
+                <dd className="mt-1 leading-relaxed text-muted">{s.ref}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      )}
 
       <section className="pt-20 text-center">
         <p className="text-xl font-bold">{about.ctaTitle}</p>

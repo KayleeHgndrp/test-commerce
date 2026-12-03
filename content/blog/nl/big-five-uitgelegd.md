@@ -57,4 +57,4 @@ Dit kenmerk zegt hoe georganiseerd en doelgericht je bent. Het is een van de ste
 
 ## Hoe meet je je Big Five-profiel?
 
-Met een vragenlijst van korte uitspraken waarop je aangeeft in hoeverre ze bij je passen. In onze [Big Five-test](/nl/big-five) krijg je in ongeveer vijf minuten je score op tien aspecten.
+Met een vragenlijst van korte uitspraken waarop je aangeeft in hoeverre ze bij je passen. In onze [Big Five-test](/nl/big-five) krijg je in ongeveer tien minuten je score op tien aspecten.

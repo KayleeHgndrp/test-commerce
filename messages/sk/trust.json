@@ -1,0 +1,70 @@
+{
+  "whoTitle": "Kto stojí za {site}",
+  "who": [
+    "{site} prevádzkuje {company}, malá nezávislá firma. Testy tvoríme, všetky výklady píšeme sami. Za webom nestoja žiadni investori, inzerenti ani obchodníci s údajmi.",
+    "Úplné údaje o firme vrátane adresy a registračného čísla nájdete v právnych informáciách. Máte otázku alebo pripomienku k testu? Napíšte na {email}."
+  ],
+  "legalLink": "Údaje o firme",
+  "methodTitle": "Ako tvoríme test",
+  "method": [
+    "Každý test vychádza z publikovaného psychologického modelu, napríklad z Veľkej päťky, teórie citovej väzby alebo Hollandových profesijných záujmov. Pre každú dimenziu modelu píšeme vlastné krátke tvrdenia. Naše testy preto nie sú oficiálnymi verziami platených dotazníkov, ako je MBTI alebo komerčné testy DISC.",
+    "Ak existuje voľne dostupný verejný dotazník, použijeme ho tak, ako bol publikovaný. Test depresie obsahuje PHQ-9, test úzkosti GAD-7 a test traumy PCL-5, vždy s oficiálnym vyhodnotením.",
+    "Váš výsledok ukazuje, kde sa na každej škále nachádzate, od nízkej po vysokú hodnotu. Slúži na sebareflexiu. Skríningové testy na témy ako ADHD, depresia alebo trauma môžu ukázať, či má zmysel porozprávať sa s odborníkom, ale nikdy nenahrádzajú diagnózu."
+  ],
+  "sourcesTitle": "Modely a zdroje",
+  "sourcesIntro": "Toto sú hlavné modely a publikácie, z ktorých naše testy vychádzajú.",
+  "sources": [
+    {
+      "topic": "Veľká päťka",
+      "ref": "Costa, P. T. & McCrae, R. R. (1992). NEO PI-R Professional Manual. Psychological Assessment Resources."
+    },
+    {
+      "topic": "Aspekty Veľkej päťky",
+      "ref": "DeYoung, C. G., Quilty, L. C. & Peterson, J. B. (2007). Between facets and domains: 10 aspects of the Big Five. Journal of Personality and Social Psychology, 93(5), 880."
+    },
+    {
+      "topic": "16 typov osobnosti",
+      "ref": "Jung, C. G. (1921). Psychologische Typen. Rascher."
+    },
+    {
+      "topic": "DISC",
+      "ref": "Marston, W. M. (1928). Emotions of Normal People. Kegan Paul."
+    },
+    {
+      "topic": "Štýl citovej väzby",
+      "ref": "Brennan, K. A., Clark, C. L. & Shaver, P. R. (1998). Self-report measurement of adult attachment. In Attachment Theory and Close Relationships. Guilford."
+    },
+    {
+      "topic": "Silné stránky charakteru",
+      "ref": "Peterson, C. & Seligman, M. E. P. (2004). Character Strengths and Virtues. Oxford University Press."
+    },
+    {
+      "topic": "Profesijné záujmy (RIASEC)",
+      "ref": "Holland, J. L. (1997). Making Vocational Choices (3rd ed.). Psychological Assessment Resources."
+    },
+    {
+      "topic": "Vyhorenie",
+      "ref": "Maslach, C. & Jackson, S. E. (1981). The measurement of experienced burnout. Journal of Occupational Behaviour, 2(2), 99."
+    },
+    {
+      "topic": "Vysoká citlivosť",
+      "ref": "Aron, E. N. & Aron, A. (1997). Sensory-processing sensitivity and its relation to introversion and emotionality. Journal of Personality and Social Psychology, 73(2), 345."
+    },
+    {
+      "topic": "Chronotyp",
+      "ref": "Horne, J. A. & Östberg, O. (1976). A self-assessment questionnaire to determine morningness-eveningness. International Journal of Chronobiology, 4(2), 97."
+    },
+    {
+      "topic": "Depresia (PHQ-9)",
+      "ref": "Kroenke, K., Spitzer, R. L. & Williams, J. B. (2001). The PHQ-9. Journal of General Internal Medicine, 16(9), 606."
+    },
+    {
+      "topic": "Úzkosť (GAD-7)",
+      "ref": "Spitzer, R. L., Kroenke, K., Williams, J. B. & Löwe, B. (2006). A brief measure for assessing generalized anxiety disorder: the GAD-7. Archives of Internal Medicine, 166(10), 1092."
+    },
+    {
+      "topic": "Trauma (PCL-5)",
+      "ref": "Weathers, F. W. et al. (2013). The PTSD Checklist for DSM-5 (PCL-5). National Center for PTSD."
+    }
+  ]
+}

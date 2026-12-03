@@ -87,7 +87,7 @@ Nemusíš se poznat ve všem. Pokud ti pět bodů nebo víc zní hodně povědom
 9. Často jsi vyčerpaný z toho, jak se staráš o všechny.
 10. Své ne si v hlavě přehráváš celé hodiny a přemýšlíš, jestli nevyznělo špatně.
 
-Poslední bod se překrývá s přílišným přemýšlením. Pokud se k rozhovorům vracíš ještě dlouho poté, co skončily, náš článek o tom, [jak poznat, že příliš přemýšlíš](/cs/blog/prilis-premyslim-priznaky-jak-prestat), vysvětluje, proč se to děje a jak s tím večer přestat. Chceš raději změřit, jak silné jsou u tebe ty čtyři stránky? Bezplatný [test vyhovování druhým](/cs/people-pleaser) trvá asi pět minut.
+Poslední bod se překrývá s přílišným přemýšlením. Pokud se k rozhovorům vracíš ještě dlouho poté, co skončily, náš článek o tom, [jak poznat, že příliš přemýšlíš](/cs/blog/prilis-premyslim-priznaky-jak-prestat), vysvětluje, proč se to děje a jak s tím večer přestat. Chceš raději změřit, jak silné jsou u tebe ty čtyři stránky? Bezplatný [test vyhovování druhým](/cs/people-pleaser) trvá asi deset minut.
 
 ## Jak se naučit říkat ne: sedm kroků do praxe
 

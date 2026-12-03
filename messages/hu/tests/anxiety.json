@@ -1,9 +1,9 @@
 {
   "name": "Szorongásteszt",
   "tagline": "Nézd meg, mennyi aggodalmat, félelmet és feszültséget éreztél mostanában.",
-  "intro": "Az elmúlt két hétben milyen gyakran zavartak a következő problémák? Ez a szűrőteszt tartalmazza a GAD-7-et, egy széles körben használt szorongáskérdőívet, valamint további kérdéseket az aggodalomról, félelemről, testi feszültségről, nyugtalanságról és elkerülésről. Körülbelül öt percig tart. Nem diagnózis, de segíthet megérteni, hogy vagy, és érdemes-e támogatást keresned.",
+  "intro": "Az elmúlt két hétben milyen gyakran zavartak a következő problémák? Ez a szűrőteszt tartalmazza a GAD-7-et, egy széles körben használt szorongáskérdőívet, valamint további kérdéseket az aggodalomról, félelemről, testi feszültségről, nyugtalanságról és elkerülésről. Körülbelül tíz percig tart. Nem diagnózis, de segíthet megérteni, hogy vagy, és érdemes-e támogatást keresned.",
   "seoTitle": "Szorongásteszt: ingyenes szűrés a GAD-7 alapján",
-  "seoDescription": "Sokat aggódsz vagy feszült vagy? Töltsd ki ezt az 5 perces szorongástesztet a GAD-7-tel, és kapj értékelést aggodalomról, félelemről, feszültségről és elkerülésről.",
+  "seoDescription": "Sokat aggódsz vagy feszült vagy? Töltsd ki ezt a 10 perces szorongástesztet a GAD-7-tel, és kapj értékelést aggodalomról, félelemről, feszültségről és elkerülésről.",
   "items": [
     "Idegesség, szorongás vagy feszültség érzése",
     "Képtelenség abbahagyni vagy kontrollálni az aggódást",

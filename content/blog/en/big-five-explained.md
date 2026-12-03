@@ -24,4 +24,4 @@ The **Big Five model**, also called the OCEAN model, is the most widely research
 
 ## How do you measure your Big Five profile?
 
-With a questionnaire of short statements. Our [Big Five test](/en/big-five) gives you a score on ten aspects in about five minutes.
+With a questionnaire of short statements. Our [Big Five test](/en/big-five) gives you a score on ten aspects in about ten minutes.

@@ -43,7 +43,7 @@
       },
       {
         "title": "Tee test",
-        "text": "Vasta 100 küsimusele lihtsal skaalal. Enamik teste võtab umbes 5 minutit ja sinu edenemine salvestatakse."
+        "text": "Vasta 100 küsimusele lihtsal skaalal. Enamik teste võtab umbes 10 minutit ja sinu edenemine salvestatakse."
       },
       {
         "title": "Loe oma raportit",
@@ -56,7 +56,7 @@
     "planFreePrice": "Tasuta",
     "planFreeFeatures": [
       "Kõik testid ({count}) tasuta",
-      "100 küsimust, umbes 5 minutit",
+      "100 küsimust, umbes 10 minutit",
       "Edenemine salvestatakse automaatselt",
       "Kohene eelvaade sinu tulemusvaldkondadest"
     ],
@@ -364,8 +364,8 @@
         "text": "Iga test põhineb põhjalikult uuritud mudelitel, nagu viiefaktorimudel (Big Five), RIASEC ja kiindumusteooria. Kui on olemas vabalt kasutatavad kliinilised küsimustikud, nagu PHQ-9 ja PCL-5, lisame need ja kasutame nende ametlikku hindamist."
       },
       {
-        "title": "100 küsimust, 5 minutit",
-        "text": "Iga test koosneb 100 lühikesest väitest, mis katavad kõik mõõdetavad dimensioonid. See annab palju usaldusväärsema pildi kui kiire kümne küsimusega viktoriin ja võtab ikkagi vaid umbes viis minutit."
+        "title": "100 küsimust, 10 minutit",
+        "text": "Iga test koosneb 100 lühikesest väitest, mis katavad kõik mõõdetavad dimensioonid. See annab palju usaldusväärsema pildi kui kiire kümne küsimusega viktoriin ja võtab ikkagi vaid umbes kümme minutit."
       },
       {
         "title": "Kirjutatud lugemiseks",

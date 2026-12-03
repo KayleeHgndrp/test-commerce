@@ -122,7 +122,7 @@ Ser du de samme mønstre i venskaber eller på arbejdet? Så er det værd at kig
 
 At genkende sig selv i en artikel er en start, men ikke hele billedet. Tilknytning måles på to skalaer: hvor meget du bekymrer dig om at blive forladt, og hvor godt du har det med nærhed. Hvor du lander på begge, bestemmer din stil.
 
-Vores gratis [tilknytningsstil-test](/da/attachment) måler begge dele på cirka fem minutter og viser, hvor du står. Er du nysgerrig på, hvordan du elsker, er [kærlighedsstil-testen](/da/love-style) et godt næste skridt.
+Vores gratis [tilknytningsstil-test](/da/attachment) måler begge dele på cirka ti minutter og viser, hvor du står. Er du nysgerrig på, hvordan du elsker, er [kærlighedsstil-testen](/da/love-style) et godt næste skridt.
 
 ## Hvad dit resultat siger, og hvad det ikke siger
 

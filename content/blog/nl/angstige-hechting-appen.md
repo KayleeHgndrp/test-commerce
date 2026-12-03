@@ -122,7 +122,7 @@ Merk je dezelfde patronen ook in vriendschappen of op je werk? Dan is het de moe
 
 Jezelf herkennen in een artikel is een begin, maar niet het hele plaatje. Hechting wordt gemeten op twee schalen: hoeveel je je zorgen maakt om verlaten te worden, en hoe prettig je nabijheid vindt. Waar je op allebei uitkomt, bepaalt je stijl.
 
-Onze gratis [hechtingsstijl test](/nl/attachment) meet beide in ongeveer vijf minuten en laat zien waar jij staat. Ben je benieuwd hoe je verder liefhebt, dan is de [liefdesstijl test](/nl/love-style) een mooie volgende stap.
+Onze gratis [hechtingsstijl test](/nl/attachment) meet beide in ongeveer tien minuten en laat zien waar jij staat. Ben je benieuwd hoe je verder liefhebt, dan is de [liefdesstijl test](/nl/love-style) een mooie volgende stap.
 
 ## Wat je uitslag wel en niet zegt
 

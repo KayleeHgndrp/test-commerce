@@ -1,9 +1,9 @@
 {
   "name": "Autismikirjon testi",
   "tagline": "Selvitä, onko sinulla autismikirjolle tyypillisiä piirteitä.",
-  "intro": "Tämä seulontatesti tarkastelee neljää aikuisten autistisiin piirteisiin liittyvää aluetta: sosiaalista vuorovaikutusta, viestintää, aistiherkkyyttä sekä rutiineja tai syventyviä kiinnostuksen kohteita. Vastaa sen mukaan, millainen yleensä olet, älä sen mukaan, millainen haluaisit olla. Testi vie noin viisi minuuttia. Se ei ole diagnoosi, mutta se voi auttaa sinua päättämään, kannattaako ammattilaisen arviota harkita.",
+  "intro": "Tämä seulontatesti tarkastelee neljää aikuisten autistisiin piirteisiin liittyvää aluetta: sosiaalista vuorovaikutusta, viestintää, aistiherkkyyttä sekä rutiineja tai syventyviä kiinnostuksen kohteita. Vastaa sen mukaan, millainen yleensä olet, älä sen mukaan, millainen haluaisit olla. Testi vie noin kymmenen minuuttia. Se ei ole diagnoosi, mutta se voi auttaa sinua päättämään, kannattaako ammattilaisen arviota harkita.",
   "seoTitle": "Autismikirjon testi: ilmainen seulonta aikuisille",
-  "seoDescription": "Tunnistatko itsessäsi autistisia piirteitä? Tee 5 minuutin seulonta sosiaalisista, viestinnän, aistien ja rutiinien piirteistä ja saat raportin.",
+  "seoDescription": "Tunnistatko itsessäsi autistisia piirteitä? Tee 10 minuutin seulonta sosiaalisista, viestinnän, aistien ja rutiinien piirteistä ja saat raportin.",
   "items": [
     "Tietyt äänet häiritsevät minua paljon enemmän kuin muita.",
     "Minulla on taipumus ottaa ihmisten sanomiset kirjaimellisesti.",

@@ -3,7 +3,7 @@
   "kind": "likert",
   "scale": "agree",
   "category": "personality",
-  "minutes": 5,
+  "minutes": 10,
   "icon": "🎯",
   "outcome": "dimensions",
   "dimensions": ["high_standards", "self_criticism", "fear_of_failure", "need_for_control"],

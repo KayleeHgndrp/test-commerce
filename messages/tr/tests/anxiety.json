@@ -1,9 +1,9 @@
 {
   "name": "Kaygı Testi",
   "tagline": "Son zamanlarda ne kadar endişe, korku ve gerginlik yaşadığını gör.",
-  "intro": "Son iki hafta içinde aşağıdaki sorunlardan ne sıklıkla rahatsız oldun? Bu tarama testi, yaygın olarak kullanılan bir kaygı ölçeği olan GAD-7'yi ve endişe, korku, bedensel gerginlik, huzursuzluk ve kaçınma hakkında ek soruları içerir. Yaklaşık beş dakika sürer. Bir tanı değildir, ama nasıl olduğunu ve destek aramanın iyi olup olmayacağını anlamana yardımcı olabilir.",
+  "intro": "Son iki hafta içinde aşağıdaki sorunlardan ne sıklıkla rahatsız oldun? Bu tarama testi, yaygın olarak kullanılan bir kaygı ölçeği olan GAD-7'yi ve endişe, korku, bedensel gerginlik, huzursuzluk ve kaçınma hakkında ek soruları içerir. Yaklaşık on dakika sürer. Bir tanı değildir, ama nasıl olduğunu ve destek aramanın iyi olup olmayacağını anlamana yardımcı olabilir.",
   "seoTitle": "Kaygı Testi: GAD-7 tabanlı ücretsiz tarama",
-  "seoDescription": "Çok mu endişeleniyorsun ya da gergin mi hissediyorsun? GAD-7 ile 5 dakikalık bu kaygı testini yap; endişe, korku, gerginlik ve kaçınma hakkında rapor al.",
+  "seoDescription": "Çok mu endişeleniyorsun ya da gergin mi hissediyorsun? GAD-7 ile 10 dakikalık bu kaygı testini yap; endişe, korku, gerginlik ve kaçınma hakkında rapor al.",
   "items": [
     "Sinirli, kaygılı veya gergin hissetme",
     "Endişelenmeyi durduramama veya kontrol edememe",

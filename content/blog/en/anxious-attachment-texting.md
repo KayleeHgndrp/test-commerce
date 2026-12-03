@@ -122,7 +122,7 @@ If you notice the same patterns in friendships or at work, it is worth looking a
 
 Recognising yourself in an article is a start, but it is not the full picture. Attachment is measured on two scales: how much you worry about being left, and how comfortable you are with closeness. Where you score on both decides your style.
 
-Our free [attachment style test](/en/attachment) measures both in about five minutes and shows you where you land. If you are curious how you love in other ways, the [love style test](/en/love-style) is a nice next step.
+Our free [attachment style test](/en/attachment) measures both in about ten minutes and shows you where you land. If you are curious how you love in other ways, the [love style test](/en/love-style) is a nice next step.
 
 ## What your result does and does not mean
 

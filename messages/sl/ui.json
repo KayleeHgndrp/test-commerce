@@ -43,7 +43,7 @@
       },
       {
         "title": "Rešite test",
-        "text": "Odgovorite na 100 vprašanj na preprosti lestvici. Večina testov traja približno 5 minut, vaš napredek pa se shranjuje."
+        "text": "Odgovorite na 100 vprašanj na preprosti lestvici. Večina testov traja približno 10 minut, vaš napredek pa se shranjuje."
       },
       {
         "title": "Preberite poročilo",
@@ -56,7 +56,7 @@
     "planFreePrice": "Brezplačno",
     "planFreeFeatures": [
       "Vsi testi ({count}) brezplačno",
-      "100 vprašanj, približno 5 minut",
+      "100 vprašanj, približno 10 minut",
       "Samodejno shranjevanje napredka",
       "Takojšen predogled področij vašega rezultata"
     ],
@@ -364,8 +364,8 @@
         "text": "Vsak test temelji na dobro raziskanih modelih, kot so model velikih pet, RIASEC in teorija navezanosti. Kjer obstajajo javno dostopni klinični vprašalniki, kot sta PHQ-9 in PCL-5, jih vključimo in uporabimo njihovo uradno točkovanje."
       },
       {
-        "title": "100 vprašanj, 5 minut",
-        "text": "Vsak test vsebuje 100 kratkih trditev, razporejenih po vseh dimenzijah, ki jih meri. Tako dobite veliko zanesljivejšo sliko kot pri hitrem kvizu z desetimi vprašanji, reševanje pa traja le približno pet minut."
+        "title": "100 vprašanj, 10 minut",
+        "text": "Vsak test vsebuje 100 kratkih trditev, razporejenih po vseh dimenzijah, ki jih meri. Tako dobite veliko zanesljivejšo sliko kot pri hitrem kvizu z desetimi vprašanji, reševanje pa traja le približno deset minut."
       },
       {
         "title": "Napisano, da se bere",

@@ -1,9 +1,9 @@
 {
   "name": "Teste de POC (perturbação obsessivo-compulsiva)",
   "tagline": "Descobre quanto as obsessões e compulsões afetam os teus dias.",
-  "intro": "Este teste de rastreio analisa cinco áreas ligadas à perturbação obsessivo-compulsiva (POC ou OCD): o medo de contaminação, a verificação e a dúvida, os pensamentos indesejados, a ordem e a simetria, e os rituais mentais ou a procura de tranquilização. Responde de acordo com a frequência com que cada afirmação se aplicou a ti no último mês. Demora cerca de cinco minutos. Não é um diagnóstico, mas pode ajudar-te a compreender os teus padrões e a decidir se queres procurar apoio.",
+  "intro": "Este teste de rastreio analisa cinco áreas ligadas à perturbação obsessivo-compulsiva (POC ou OCD): o medo de contaminação, a verificação e a dúvida, os pensamentos indesejados, a ordem e a simetria, e os rituais mentais ou a procura de tranquilização. Responde de acordo com a frequência com que cada afirmação se aplicou a ti no último mês. Demora cerca de dez minutos. Não é um diagnóstico, mas pode ajudar-te a compreender os teus padrões e a decidir se queres procurar apoio.",
   "seoTitle": "Teste de POC: rastreio gratuito obsessivo-compulsivo",
-  "seoDescription": "Pensamentos indesejados, verificações ou lavagens roubam-te muito tempo? Faz este teste de POC de 5 minutos e recebe um relatório pessoal sobre cinco áreas.",
+  "seoDescription": "Pensamentos indesejados, verificações ou lavagens roubam-te muito tempo? Faz este teste de POC de 10 minutos e recebe um relatório pessoal sobre cinco áreas.",
   "items": [
     "Lavo as mãos durante mais tempo do que parece necessário.",
     "Reparo logo quando algo numa divisão está fora do lugar.",

@@ -43,7 +43,7 @@
       },
       {
         "title": "Passez le test",
-        "text": "Répondez à 100 questions sur une échelle simple. La plupart des tests prennent environ 5 minutes et votre progression est enregistrée."
+        "text": "Répondez à 100 questions sur une échelle simple. La plupart des tests prennent environ 10 minutes et votre progression est enregistrée."
       },
       {
         "title": "Lisez votre rapport",
@@ -56,7 +56,7 @@
     "planFreePrice": "Gratuit",
     "planFreeFeatures": [
       "Les {count} tests, entièrement gratuits",
-      "100 questions, environ 5 minutes",
+      "100 questions, environ 10 minutes",
       "Progression enregistrée automatiquement",
       "Aperçu immédiat de vos domaines de résultats"
     ],
@@ -364,8 +364,8 @@
         "text": "Chaque test repose sur des cadres solidement étudiés comme le Big Five, le RIASEC et la théorie de l'attachement. Lorsqu'il existe des questionnaires cliniques libres de droits, comme le PHQ-9 et le PCL-5, nous les intégrons avec leur cotation officielle."
       },
       {
-        "title": "100 questions, 5 minutes",
-        "text": "Chaque test comprend 100 affirmations courtes réparties sur toutes les dimensions mesurées. Cela donne une image bien plus fiable qu'un quiz rapide de dix questions, tout en ne prenant qu'environ cinq minutes."
+        "title": "100 questions, 10 minutes",
+        "text": "Chaque test comprend 100 affirmations courtes réparties sur toutes les dimensions mesurées. Cela donne une image bien plus fiable qu'un quiz rapide de dix questions, tout en ne prenant qu'environ dix minutes."
       },
       {
         "title": "Écrits pour être lus",

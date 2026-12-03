@@ -43,7 +43,7 @@
       },
       {
         "title": "Izpildi testu",
-        "text": "Atbildi uz 100 jautājumiem vienkāršā skalā. Lielākā daļa testu aizņem apmēram 5 minūtes, un tavs progress tiek saglabāts."
+        "text": "Atbildi uz 100 jautājumiem vienkāršā skalā. Lielākā daļa testu aizņem apmēram 10 minūtes, un tavs progress tiek saglabāts."
       },
       {
         "title": "Izlasi savu pārskatu",
@@ -56,7 +56,7 @@
     "planFreePrice": "Bez maksas",
     "planFreeFeatures": [
       "Visi testi ({count}) bez maksas",
-      "100 jautājumu, apmēram 5 minūtes",
+      "100 jautājumu, apmēram 10 minūtes",
       "Progress tiek saglabāts automātiski",
       "Tūlītējs rezultātu jomu priekšskatījums"
     ],
@@ -364,8 +364,8 @@
         "text": "Katrs tests balstīts labi izpētītos modeļos, piemēram, Lielajā piecniekā (Big Five), RIASEC un piesaistes teorijā. Ja pastāv brīvi pieejamas klīniskās aptaujas, piemēram, PHQ-9 un PCL-5, mēs tās iekļaujam un izmantojam to oficiālo vērtēšanu."
       },
       {
-        "title": "100 jautājumu, 5 minūtes",
-        "text": "Katrā testā ir 100 īsu apgalvojumu, kas aptver visas tā mērītās dimensijas. Tas dod daudz ticamāku ainu nekā ātra desmit jautājumu viktorīna, un tomēr aizņem tikai apmēram piecas minūtes."
+        "title": "100 jautājumu, 10 minūtes",
+        "text": "Katrā testā ir 100 īsu apgalvojumu, kas aptver visas tā mērītās dimensijas. Tas dod daudz ticamāku ainu nekā ātra desmit jautājumu viktorīna, un tomēr aizņem tikai apmēram desmit minūtes."
       },
       {
         "title": "Rakstīti, lai tos lasītu",

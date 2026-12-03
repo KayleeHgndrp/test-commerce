@@ -87,7 +87,7 @@ Je hoeft ze niet allemaal te herkennen. Voelen er vijf of meer heel bekend, dan 
 9. Je bent vaak moe van het zorgen voor iedereen.
 10. Je speelt een nee nog uren af en vraagt je af of het verkeerd overkwam.
 
-Die laatste overlapt met piekeren. Spoel je gesprekken nog lang na afloop terug, dan legt ons artikel [Ben je een piekeraar?](/nl/blog/ben-ik-een-piekeraar-signalen) uit waarom dat gebeurt en hoe je er 's avonds mee stopt. Wil je liever meten hoe sterk de vier kanten van pleasen bij jou zijn? De gratis [pleaser test](/nl/people-pleaser) duurt ongeveer vijf minuten.
+Die laatste overlapt met piekeren. Spoel je gesprekken nog lang na afloop terug, dan legt ons artikel [Ben je een piekeraar?](/nl/blog/ben-ik-een-piekeraar-signalen) uit waarom dat gebeurt en hoe je er 's avonds mee stopt. Wil je liever meten hoe sterk de vier kanten van pleasen bij jou zijn? De gratis [pleaser test](/nl/people-pleaser) duurt ongeveer tien minuten.
 
 ## Nee zeggen in de praktijk: zeven stappen
 

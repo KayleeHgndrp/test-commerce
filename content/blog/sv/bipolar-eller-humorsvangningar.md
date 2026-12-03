@@ -121,7 +121,7 @@ Läkare använder ibland Mood Disorder Questionnaire (MDQ), ett kort screeningfo
 
 ## Vad vårt test säger och inte säger
 
-Vårt [bipolärtest](/sv/bipolar) frågar om fyra områden: perioder med förhöjt stämningsläge, energi och aktivitet, depressiva perioder och hur ditt humör skiftar över tid. Du tänker på ditt liv som helhet, inte bara de senaste veckorna. Det tar ungefär fem minuter.
+Vårt [bipolärtest](/sv/bipolar) frågar om fyra områden: perioder med förhöjt stämningsläge, energi och aktivitet, depressiva perioder och hur ditt humör skiftar över tid. Du tänker på ditt liv som helhet, inte bara de senaste veckorna. Det tar ungefär tio minuter.
 
 **Vad det kan:** det visar på ett tydligt språk inom vilka områden dina svar sticker ut. Det kan hjälpa dig att förstå ditt eget mönster bättre och avgöra om det är värt att ta upp med någon som arbetar med det. Många tycker också att det blir lättare att prata med en läkare när de väl har satt ord på sina upplevelser.
 

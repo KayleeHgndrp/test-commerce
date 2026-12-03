@@ -3,7 +3,7 @@
   "kind": "likert",
   "scale": "intensity",
   "category": "screeners",
-  "minutes": 5,
+  "minutes": 10,
   "icon": "🕊️",
   "outcome": "dimensions",
   "dimensions": ["intrusions", "avoidance", "negative_mood", "hyperarousal"],

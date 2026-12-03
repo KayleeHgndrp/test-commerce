@@ -3,7 +3,7 @@
   "kind": "likert",
   "scale": "agree",
   "category": "screeners",
-  "minutes": 5,
+  "minutes": 10,
   "icon": "🌗",
   "outcome": "dimensions",
   "dimensions": ["elevated_mood", "energy_activity", "depressive", "cycling"],

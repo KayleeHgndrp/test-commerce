@@ -3,7 +3,7 @@
   "kind": "likert",
   "scale": "agree",
   "category": "work",
-  "minutes": 5,
+  "minutes": 10,
   "icon": "🥸",
   "outcome": "dimensions",
   "dimensions": ["self_doubt", "fear_of_exposure", "discounting", "overworking"],

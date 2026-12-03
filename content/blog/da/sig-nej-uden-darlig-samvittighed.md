@@ -87,7 +87,7 @@ Du behøver ikke kunne genkende dem alle. Føles fem eller flere meget bekendte,
 9. Du er tit udmattet af at tage dig af alle andre.
 10. Du gennemspiller et nej i timevis og spekulerer på, om det blev taget dårligt imod.
 
-Det sidste punkt overlapper med at overtænke. Hvis du gennemgår samtaler længe efter, at de er slut, forklarer vores artikel om [tegn på, at du overtænker](/da/blog/tegn-pa-at-du-overtaenker), hvorfor det sker, og hvordan du stopper om aftenen. Vil du hellere måle, hvor stærke de fire sider er hos dig? Den gratis [pleaser-test](/da/people-pleaser) tager omkring fem minutter.
+Det sidste punkt overlapper med at overtænke. Hvis du gennemgår samtaler længe efter, at de er slut, forklarer vores artikel om [tegn på, at du overtænker](/da/blog/tegn-pa-at-du-overtaenker), hvorfor det sker, og hvordan du stopper om aftenen. Vil du hellere måle, hvor stærke de fire sider er hos dig? Den gratis [pleaser-test](/da/people-pleaser) tager omkring ti minutter.
 
 ## Lær at sige nej: syv trin, der virker i praksis
 

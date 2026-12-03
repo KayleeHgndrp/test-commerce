@@ -143,4 +143,4 @@ Hvad testen ikke gør: den stiller ingen diagnose, siger intet om ADHD eller and
 
 Det er menneskeligt at være følsom over for afvisning. Men hvis frygten holder dig fra at søge job, få venner eller sige, hvad du mener, kan det hjælpe at tale med en psykolog. Metoder som kognitiv adfærdsterapi virker godt for mange med dette mønster.
 
-Næste gang en lille bemærkning rammer hårdt, så giv dig selv en time, før du drager en konklusion. Og vil du vide, hvilken side af afvisningsfølsomhed der er stærkest hos dig, tager den [gratis test](/da/rejection-sensitivity) cirka fem minutter.
+Næste gang en lille bemærkning rammer hårdt, så giv dig selv en time, før du drager en konklusion. Og vil du vide, hvilken side af afvisningsfølsomhed der er stærkest hos dig, tager den [gratis test](/da/rejection-sensitivity) cirka ti minutter.

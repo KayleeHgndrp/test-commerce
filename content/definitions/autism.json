@@ -3,7 +3,7 @@
   "kind": "likert",
   "scale": "agree",
   "category": "screeners",
-  "minutes": 5,
+  "minutes": 10,
   "icon": "🧩",
   "outcome": "dimensions",
   "dimensions": ["social", "communication", "sensory", "patterns"],

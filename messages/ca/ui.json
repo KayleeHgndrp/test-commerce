@@ -43,7 +43,7 @@
       },
       {
         "title": "Fes el test",
-        "text": "Respon 100 preguntes en una escala senzilla. La majoria de tests duren uns 5 minuts i el teu progrés es desa."
+        "text": "Respon 100 preguntes en una escala senzilla. La majoria de tests duren uns 10 minuts i el teu progrés es desa."
       },
       {
         "title": "Llegeix el teu informe",
@@ -56,7 +56,7 @@
     "planFreePrice": "Gratuït",
     "planFreeFeatures": [
       "Tots els {count} tests, gratuïts",
-      "100 preguntes, uns 5 minuts",
+      "100 preguntes, uns 10 minuts",
       "Progrés desat automàticament",
       "Previsualització immediata de les àrees del teu resultat"
     ],
@@ -364,8 +364,8 @@
         "text": "Cada test es basa en marcs ben investigats com els Cinc Grans (Big Five), RIASEC i la teoria de l'aferrament. Quan existeixen qüestionaris clínics de domini públic, com el PHQ-9 i el PCL-5, els incloem i n'utilitzem la puntuació oficial."
       },
       {
-        "title": "100 preguntes, 5 minuts",
-        "text": "Cada test fa servir 100 afirmacions breus repartides entre totes les dimensions que mesura. Això dona una imatge molt més fiable que un qüestionari ràpid de deu preguntes, i tot i així només dura uns cinc minuts."
+        "title": "100 preguntes, 10 minuts",
+        "text": "Cada test fa servir 100 afirmacions breus repartides entre totes les dimensions que mesura. Això dona una imatge molt més fiable que un qüestionari ràpid de deu preguntes, i tot i així només dura uns deu minuts."
       },
       {
         "title": "Escrit per ser llegit",

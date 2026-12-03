@@ -3,7 +3,7 @@
   "kind": "likert",
   "scale": "agree",
   "category": "relationships",
-  "minutes": 5,
+  "minutes": 10,
   "icon": "💛",
   "outcome": "dimensions",
   "dimensions": ["perceiving", "understanding", "regulating", "social"],

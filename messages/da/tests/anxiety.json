@@ -1,9 +1,9 @@
 {
   "name": "Angsttest",
   "tagline": "Se, hvor meget bekymring, frygt og spænding du har mærket for nylig.",
-  "intro": "Hvor ofte har du inden for de sidste to uger været generet af følgende problemer? Denne screening indeholder GAD-7, et udbredt spørgeskema om angst, plus ekstra spørgsmål om bekymring, frygt, kropslig spænding, uro og undgåelse. Den tager cirka fem minutter. Den er ikke en diagnose, men den kan hjælpe dig med at forstå, hvordan du har det, og om du bør søge støtte.",
+  "intro": "Hvor ofte har du inden for de sidste to uger været generet af følgende problemer? Denne screening indeholder GAD-7, et udbredt spørgeskema om angst, plus ekstra spørgsmål om bekymring, frygt, kropslig spænding, uro og undgåelse. Den tager cirka ti minutter. Den er ikke en diagnose, men den kan hjælpe dig med at forstå, hvordan du har det, og om du bør søge støtte.",
   "seoTitle": "Angsttest: gratis screening baseret på GAD-7",
-  "seoDescription": "Bekymrer du dig meget eller føler dig anspændt? Tag denne angsttest på 5 minutter med GAD-7 og få en rapport om bekymring, frygt, spænding og undgåelse.",
+  "seoDescription": "Bekymrer du dig meget eller føler dig anspændt? Tag denne angsttest på 10 minutter med GAD-7 og få en rapport om bekymring, frygt, spænding og undgåelse.",
   "items": [
     "Følt dig nervøs, angst eller anspændt",
     "Ikke været i stand til at stoppe eller kontrollere bekymringer",

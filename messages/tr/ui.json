@@ -43,7 +43,7 @@
       },
       {
         "title": "Testi çözün",
-        "text": "Basit bir ölçekte 100 soruyu yanıtlayın. Testlerin çoğu yaklaşık 5 dakika sürer ve ilerlemeniz kaydedilir."
+        "text": "Basit bir ölçekte 100 soruyu yanıtlayın. Testlerin çoğu yaklaşık 10 dakika sürer ve ilerlemeniz kaydedilir."
       },
       {
         "title": "Raporunuzu okuyun",
@@ -56,7 +56,7 @@
     "planFreePrice": "Ücretsiz",
     "planFreeFeatures": [
       "{count} testin tamamı ücretsiz",
-      "100 soru, yaklaşık 5 dakika",
+      "100 soru, yaklaşık 10 dakika",
       "İlerleme otomatik olarak kaydedilir",
       "Sonuç alanlarınızın anında önizlemesi"
     ],
@@ -364,8 +364,8 @@
         "text": "Her test, Beş Faktör (Big Five), RIASEC ve bağlanma kuramı gibi iyi araştırılmış çerçevelere dayanır. PHQ-9 ve PCL-5 gibi kamuya açık klinik ölçekler mevcut olduğunda bunları da dahil eder ve resmi puanlamalarını kullanırız."
       },
       {
-        "title": "100 soru, 5 dakika",
-        "text": "Her test, ölçtüğü tüm boyutlara dağılmış 100 kısa ifadeden oluşur. Bu, on soruluk hızlı bir quizden çok daha güvenilir bir tablo sunar ve yine de yalnızca yaklaşık beş dakika sürer."
+        "title": "100 soru, 10 dakika",
+        "text": "Her test, ölçtüğü tüm boyutlara dağılmış 100 kısa ifadeden oluşur. Bu, on soruluk hızlı bir quizden çok daha güvenilir bir tablo sunar ve yine de yalnızca yaklaşık on dakika sürer."
       },
       {
         "title": "Okunmak için yazıldı",

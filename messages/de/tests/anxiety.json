@@ -1,9 +1,9 @@
 {
   "name": "Angsttest",
   "tagline": "Prüfe, wie viel Sorgen, Angst und Anspannung du zuletzt erlebt hast.",
-  "intro": "Wie oft fühltest du dich in den letzten zwei Wochen durch die folgenden Beschwerden beeinträchtigt? Dieser Screening-Test enthält den GAD-7, einen weit verbreiteten Fragebogen zu Angst, und zusätzliche Fragen zu Sorgen, Furcht, körperlicher Anspannung, Unruhe und Vermeidung. Er dauert etwa fünf Minuten. Er ist keine Diagnose, kann dir aber helfen zu verstehen, wie es dir geht und ob du dir Unterstützung suchen solltest.",
+  "intro": "Wie oft fühltest du dich in den letzten zwei Wochen durch die folgenden Beschwerden beeinträchtigt? Dieser Screening-Test enthält den GAD-7, einen weit verbreiteten Fragebogen zu Angst, und zusätzliche Fragen zu Sorgen, Furcht, körperlicher Anspannung, Unruhe und Vermeidung. Er dauert etwa zehn Minuten. Er ist keine Diagnose, kann dir aber helfen zu verstehen, wie es dir geht und ob du dir Unterstützung suchen solltest.",
   "seoTitle": "Angsttest: kostenloser Test auf Basis des GAD-7",
-  "seoDescription": "Machst du dir viele Sorgen oder bist oft angespannt? Mach diesen 5-Minuten-Angsttest mit dem GAD-7 und erhalte einen Bericht zu Sorgen, Angst, Anspannung und Vermeidung.",
+  "seoDescription": "Machst du dir viele Sorgen oder bist oft angespannt? Mach diesen 10-Minuten-Angsttest mit dem GAD-7 und erhalte einen Bericht zu Sorgen, Angst, Anspannung und Vermeidung.",
   "items": [
     "Nervosität, Ängstlichkeit oder Anspannung",
     "Nicht in der Lage sein, Sorgen zu stoppen oder zu kontrollieren",

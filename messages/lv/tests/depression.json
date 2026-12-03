@@ -1,9 +1,9 @@
 {
   "name": "Depresijas tests",
   "tagline": "Pārbaudi savu garastāvokli, enerģiju un domāšanu pēdējo divu nedēļu laikā.",
-  "intro": "Cik bieži pēdējo divu nedēļu laikā tevi ir traucējušas šīs problēmas? Šis skrīninga tests ietver PHQ-9, plaši izmantotu depresijas anketu, kā arī papildu jautājumus par garastāvokli, enerģiju, miegu, domāšanu un priekšstatu par sevi. Tas aizņem apmēram piecas minūtes un nav diagnoze, taču var palīdzēt saprast, kā tev klājas un vai ir vērts meklēt atbalstu.",
+  "intro": "Cik bieži pēdējo divu nedēļu laikā tevi ir traucējušas šīs problēmas? Šis skrīninga tests ietver PHQ-9, plaši izmantotu depresijas anketu, kā arī papildu jautājumus par garastāvokli, enerģiju, miegu, domāšanu un priekšstatu par sevi. Tas aizņem apmēram desmit minūtes un nav diagnoze, taču var palīdzēt saprast, kā tev klājas un vai ir vērts meklēt atbalstu.",
   "seoTitle": "Depresijas tests: bezmaksas skrīnings ar PHQ-9",
-  "seoDescription": "Kāds tev bijis garastāvoklis pēdējā laikā? Izpildi 5 minūšu depresijas skrīningu ar PHQ-9 un saņem pārskatu par garastāvokli, enerģiju, miegu un domāšanu.",
+  "seoDescription": "Kāds tev bijis garastāvoklis pēdējā laikā? Izpildi 10 minūšu depresijas skrīningu ar PHQ-9 un saņem pārskatu par garastāvokli, enerģiju, miegu un domāšanu.",
   "items": [
     "Maza interese vai prieks kaut ko darīt",
     "Nomāktība, depresija vai bezcerības sajūta",

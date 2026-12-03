@@ -43,7 +43,7 @@
       },
       {
         "title": "Tee testi",
-        "text": "Vastaa 100 kysymykseen yksinkertaisella asteikolla. Useimmat testit vievät noin 5 minuuttia, ja edistymisesi tallentuu."
+        "text": "Vastaa 100 kysymykseen yksinkertaisella asteikolla. Useimmat testit vievät noin 10 minuuttia, ja edistymisesi tallentuu."
       },
       {
         "title": "Lue raporttisi",
@@ -56,7 +56,7 @@
     "planFreePrice": "Ilmainen",
     "planFreeFeatures": [
       "Kaikki testit ({count}) ilmaiseksi",
-      "100 kysymystä, noin 5 minuuttia",
+      "100 kysymystä, noin 10 minuuttia",
       "Edistyminen tallentuu automaattisesti",
       "Välitön esikatselu tulosalueistasi"
     ],
@@ -364,8 +364,8 @@
         "text": "Jokainen testi perustuu hyvin tutkittuihin malleihin, kuten Big Five -malliin, RIASEC-malliin ja kiintymyssuhdeteoriaan. Jos käytettävissä on vapaasti käytettäviä kliinisiä kyselyitä, kuten PHQ-9 ja PCL-5, otamme ne mukaan ja käytämme niiden virallista pisteytystä."
       },
       {
-        "title": "100 kysymystä, 5 minuuttia",
-        "text": "Jokaisessa testissä on 100 lyhyttä väittämää, jotka kattavat kaikki sen mittaamat ulottuvuudet. Se antaa paljon luotettavamman kuvan kuin nopea kymmenen kysymyksen visa, ja vie silti vain noin viisi minuuttia."
+        "title": "100 kysymystä, 10 minuuttia",
+        "text": "Jokaisessa testissä on 100 lyhyttä väittämää, jotka kattavat kaikki sen mittaamat ulottuvuudet. Se antaa paljon luotettavamman kuvan kuin nopea kymmenen kysymyksen visa, ja vie silti vain noin kymmenen minuuttia."
       },
       {
         "title": "Kirjoitettu luettavaksi",

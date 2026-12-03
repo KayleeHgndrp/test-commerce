@@ -3,7 +3,7 @@
   "kind": "likert",
   "scale": "agree",
   "category": "work",
-  "minutes": 5,
+  "minutes": 10,
   "icon": "🗳️",
   "outcome": "political",
   "dimensions": ["economic", "social"],

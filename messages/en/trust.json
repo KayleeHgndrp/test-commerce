@@ -1,0 +1,70 @@
+{
+  "whoTitle": "Who is behind {site}",
+  "who": [
+    "{site} is run by {company}, a small independent business. We build the tests, write every explanation ourselves. There are no investors, no advertisers and no data brokers behind the site.",
+    "You can find our full company details, including the address and registration number, in the legal notice. Questions or feedback about a test? Write to {email}."
+  ],
+  "legalLink": "Company details",
+  "methodTitle": "How we build a test",
+  "method": [
+    "Every test starts from a published psychological model, such as the Big Five, attachment theory or Holland's career interests. For each dimension of that model we write our own short statements. That means our tests are not the official versions of paid questionnaires such as the MBTI or commercial DISC assessments.",
+    "Where a free, public questionnaire exists, we use it as it was published. The depression test includes the PHQ-9, the anxiety test the GAD-7 and the trauma test the PCL-5, each with its official scoring.",
+    "Your result shows where you stand on each scale, from low to high. It is meant for self-reflection. The screeners for topics such as ADHD, depression or trauma can tell you whether it makes sense to talk to a professional, but they never replace a diagnosis."
+  ],
+  "sourcesTitle": "Models and sources",
+  "sourcesIntro": "These are the main models and publications our tests are based on.",
+  "sources": [
+    {
+      "topic": "Big Five",
+      "ref": "Costa, P. T. & McCrae, R. R. (1992). NEO PI-R Professional Manual. Psychological Assessment Resources."
+    },
+    {
+      "topic": "Big Five aspects",
+      "ref": "DeYoung, C. G., Quilty, L. C. & Peterson, J. B. (2007). Between facets and domains: 10 aspects of the Big Five. Journal of Personality and Social Psychology, 93(5), 880."
+    },
+    {
+      "topic": "16 personality types",
+      "ref": "Jung, C. G. (1921). Psychologische Typen. Rascher."
+    },
+    {
+      "topic": "DISC",
+      "ref": "Marston, W. M. (1928). Emotions of Normal People. Kegan Paul."
+    },
+    {
+      "topic": "Attachment style",
+      "ref": "Brennan, K. A., Clark, C. L. & Shaver, P. R. (1998). Self-report measurement of adult attachment. In Attachment Theory and Close Relationships. Guilford."
+    },
+    {
+      "topic": "Character strengths",
+      "ref": "Peterson, C. & Seligman, M. E. P. (2004). Character Strengths and Virtues. Oxford University Press."
+    },
+    {
+      "topic": "Career interests (RIASEC)",
+      "ref": "Holland, J. L. (1997). Making Vocational Choices (3rd ed.). Psychological Assessment Resources."
+    },
+    {
+      "topic": "Burnout",
+      "ref": "Maslach, C. & Jackson, S. E. (1981). The measurement of experienced burnout. Journal of Occupational Behaviour, 2(2), 99."
+    },
+    {
+      "topic": "Highly sensitive person",
+      "ref": "Aron, E. N. & Aron, A. (1997). Sensory-processing sensitivity and its relation to introversion and emotionality. Journal of Personality and Social Psychology, 73(2), 345."
+    },
+    {
+      "topic": "Chronotype",
+      "ref": "Horne, J. A. & Östberg, O. (1976). A self-assessment questionnaire to determine morningness-eveningness. International Journal of Chronobiology, 4(2), 97."
+    },
+    {
+      "topic": "Depression (PHQ-9)",
+      "ref": "Kroenke, K., Spitzer, R. L. & Williams, J. B. (2001). The PHQ-9. Journal of General Internal Medicine, 16(9), 606."
+    },
+    {
+      "topic": "Anxiety (GAD-7)",
+      "ref": "Spitzer, R. L., Kroenke, K., Williams, J. B. & Löwe, B. (2006). A brief measure for assessing generalized anxiety disorder: the GAD-7. Archives of Internal Medicine, 166(10), 1092."
+    },
+    {
+      "topic": "Trauma (PCL-5)",
+      "ref": "Weathers, F. W. et al. (2013). The PTSD Checklist for DSM-5 (PCL-5). National Center for PTSD."
+    }
+  ]
+}

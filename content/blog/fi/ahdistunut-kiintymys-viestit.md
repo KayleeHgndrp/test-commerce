@@ -122,7 +122,7 @@ Huomaatko samat kuviot ystävyyssuhteissa tai töissä? Silloin asiaa kannattaa 
 
 Itsensä tunnistaminen artikkelista on hyvä alku, mutta ei koko kuva. Kiintymystä mitataan kahdella asteikolla: kuinka paljon pelkäät tulevasi hylätyksi ja kuinka mukavalta läheisyys tuntuu. Sijaintisi kummallakin asteikolla ratkaisee tyylisi.
 
-Maksuton [kiintymystyylitestimme](/fi/attachment) mittaa molemmat noin viidessä minuutissa ja näyttää, missä olet. Jos haluat tietää, miten rakastat, [rakkaustyylitesti](/fi/love-style) on hyvä seuraava askel.
+Maksuton [kiintymystyylitestimme](/fi/attachment) mittaa molemmat noin kymmenessä minuutissa ja näyttää, missä olet. Jos haluat tietää, miten rakastat, [rakkaustyylitesti](/fi/love-style) on hyvä seuraava askel.
 
 ## Mitä tuloksesi kertoo ja mitä ei
 
