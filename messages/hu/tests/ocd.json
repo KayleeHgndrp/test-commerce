@@ -1,9 +1,9 @@
 {
   "name": "OCD teszt (kényszerbetegség)",
   "tagline": "Nézd meg, mennyire befolyásolják a napjaidat a kényszergondolatok és kényszercselekvések.",
-  "intro": "Ez a szűrőteszt öt területet vizsgál, amelyek a kényszerbetegséghez (OCD) kapcsolódnak: a szennyeződéstől való félelmet, az ellenőrzést és a kételyt, a nem kívánt gondolatokat, a rendet és a szimmetriát, valamint a fejben végzett rituálékat vagy a megnyugtatás keresését. Válaszolj aszerint, hogy az elmúlt hónapban milyen gyakran volt igaz rád az adott állítás. Körülbelül öt percig tart. Nem diagnózis, de segíthet megérteni a mintáidat, és eldönteni, kérsz-e segítséget.",
+  "intro": "Ez a szűrőteszt öt területet vizsgál, amelyek a kényszerbetegséghez (OCD) kapcsolódnak: a szennyeződéstől való félelmet, az ellenőrzést és a kételyt, a nem kívánt gondolatokat, a rendet és a szimmetriát, valamint a fejben végzett rituálékat vagy a megnyugtatás keresését. Válaszolj aszerint, hogy az elmúlt hónapban milyen gyakran volt igaz rád az adott állítás. Körülbelül tíz percig tart. Nem diagnózis, de segíthet megérteni a mintáidat, és eldönteni, kérsz-e segítséget.",
   "seoTitle": "OCD teszt: ingyenes kényszerbetegség szűrőteszt",
-  "seoDescription": "Sok időt visznek el a nem kívánt gondolatok, az ellenőrzés vagy a mosakodás? Töltsd ki ezt az 5 perces OCD tesztet, és kapj személyes jelentést öt területről.",
+  "seoDescription": "Sok időt visznek el a nem kívánt gondolatok, az ellenőrzés vagy a mosakodás? Töltsd ki ezt a 10 perces OCD tesztet, és kapj személyes jelentést öt területről.",
   "items": [
     "Tovább mosok kezet, mint amennyire szükségesnek tűnik.",
     "Azonnal észreveszem, ha valami nincs a helyén egy szobában.",

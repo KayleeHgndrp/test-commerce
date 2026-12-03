@@ -121,7 +121,7 @@ Lekári niekedy používajú dotazník Mood Disorder Questionnaire (MDQ), krátk
 
 ## Čo náš test hovorí a čo nie
 
-Náš [test bipolárnej poruchy](/sk/bipolar) sa pýta na štyri oblasti: obdobia povznesenej nálady, energiu a aktivitu, depresívne obdobia a to, ako sa vaša nálada mení v čase. Premýšľate pritom o svojom živote ako celku, nie len o posledných týždňoch. Zaberie asi päť minút.
+Náš [test bipolárnej poruchy](/sk/bipolar) sa pýta na štyri oblasti: obdobia povznesenej nálady, energiu a aktivitu, depresívne obdobia a to, ako sa vaša nálada mení v čase. Premýšľate pritom o svojom živote ako celku, nie len o posledných týždňoch. Zaberie asi desať minút.
 
 **Čo dokáže:** zrozumiteľne ukáže, v ktorých oblastiach vaše odpovede vyčnievajú. To vám pomôže lepšie pochopiť vlastný vzorec a rozhodnúť sa, či má zmysel prebrať to s odborníkom. Mnohým ľuďom sa tiež s lekárom hovorí ľahšie, keď už svoje skúsenosti raz dali do slov.
 

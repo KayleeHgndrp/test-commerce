@@ -43,7 +43,7 @@
       },
       {
         "title": "Test machen",
-        "text": "Beantworte 100 Fragen auf einer einfachen Skala. Die meisten Tests dauern etwa 5 Minuten, und dein Fortschritt wird gespeichert."
+        "text": "Beantworte 100 Fragen auf einer einfachen Skala. Die meisten Tests dauern etwa 10 Minuten, und dein Fortschritt wird gespeichert."
       },
       {
         "title": "Bericht lesen",
@@ -56,7 +56,7 @@
     "planFreePrice": "Kostenlos",
     "planFreeFeatures": [
       "Alle {count} Tests kostenlos",
-      "100 Fragen, etwa 5 Minuten",
+      "100 Fragen, etwa 10 Minuten",
       "Fortschritt wird automatisch gespeichert",
       "Sofortige Vorschau deiner Ergebnisbereiche"
     ],
@@ -364,8 +364,8 @@
         "text": "Jeder Test beruht auf gut erforschten Modellen wie den Big Five, RIASEC und der Bindungstheorie. Wo es frei verfügbare klinische Fragebögen gibt, etwa PHQ-9 und PCL-5, binden wir sie ein und werten sie nach ihren offiziellen Vorgaben aus."
       },
       {
-        "title": "100 Fragen, 5 Minuten",
-        "text": "Jeder Test besteht aus 100 kurzen Aussagen, verteilt auf alle Dimensionen, die er misst. Das ergibt ein weit zuverlässigeres Bild als ein schnelles Quiz mit zehn Fragen, und dauert trotzdem nur etwa fünf Minuten."
+        "title": "100 Fragen, 10 Minuten",
+        "text": "Jeder Test besteht aus 100 kurzen Aussagen, verteilt auf alle Dimensionen, die er misst. Das ergibt ein weit zuverlässigeres Bild als ein schnelles Quiz mit zehn Fragen, und dauert trotzdem nur etwa zehn Minuten."
       },
       {
         "title": "Zum Lesen geschrieben",

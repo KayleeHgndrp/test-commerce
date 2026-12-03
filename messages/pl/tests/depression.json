@@ -1,9 +1,9 @@
 {
   "name": "Test depresji",
   "tagline": "Sprawdź swój nastrój, energię i myślenie w ciągu ostatnich dwóch tygodni.",
-  "intro": "Jak często w ciągu ostatnich dwóch tygodni dokuczały ci następujące problemy? Ten test przesiewowy zawiera PHQ-9, powszechnie stosowany kwestionariusz do badania depresji, oraz dodatkowe pytania o nastrój, energię, sen, myślenie i obraz siebie. Zajmuje około pięciu minut i nie jest diagnozą, ale może pomóc ci zrozumieć, jak się masz, i zdecydować, czy szukać wsparcia.",
+  "intro": "Jak często w ciągu ostatnich dwóch tygodni dokuczały ci następujące problemy? Ten test przesiewowy zawiera PHQ-9, powszechnie stosowany kwestionariusz do badania depresji, oraz dodatkowe pytania o nastrój, energię, sen, myślenie i obraz siebie. Zajmuje około dziesięciu minut i nie jest diagnozą, ale może pomóc ci zrozumieć, jak się masz, i zdecydować, czy szukać wsparcia.",
   "seoTitle": "Test depresji: bezpłatny test przesiewowy oparty na PHQ-9",
-  "seoDescription": "Jak ostatnio się czujesz? Zrób 5-minutowy test przesiewowy depresji z PHQ-9 i otrzymaj osobisty raport o nastroju, energii, śnie i myśleniu.",
+  "seoDescription": "Jak ostatnio się czujesz? Zrób 10-minutowy test przesiewowy depresji z PHQ-9 i otrzymaj osobisty raport o nastroju, energii, śnie i myśleniu.",
   "items": [
     "Niewielkie zainteresowanie lub odczuwanie przyjemności z wykonywania czynności",
     "Uczucie smutku, przygnębienia lub beznadziejności",

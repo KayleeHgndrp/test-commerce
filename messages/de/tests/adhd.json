@@ -1,9 +1,9 @@
 {
   "name": "ADHS-Test",
   "tagline": "Prüfe, wie stark du typische ADHS-Merkmale bei dir erkennst.",
-  "intro": "Dieser Selbsttest betrachtet vier Bereiche, die bei Erwachsenen mit ADHS in Verbindung stehen: Unaufmerksamkeit, Hyperaktivität, Impulsivität und exekutive Funktionen wie Planung und Zeitmanagement. Antworte danach, wie oft jede Aussage in den letzten sechs Monaten auf dich zutraf. Das dauert etwa fünf Minuten und ersetzt keine Diagnose, kann dir aber helfen, deine Muster zu verstehen und zu entscheiden, ob du eine Abklärung suchen möchtest.",
+  "intro": "Dieser Selbsttest betrachtet vier Bereiche, die bei Erwachsenen mit ADHS in Verbindung stehen: Unaufmerksamkeit, Hyperaktivität, Impulsivität und exekutive Funktionen wie Planung und Zeitmanagement. Antworte danach, wie oft jede Aussage in den letzten sechs Monaten auf dich zutraf. Das dauert etwa zehn Minuten und ersetzt keine Diagnose, kann dir aber helfen, deine Muster zu verstehen und zu entscheiden, ob du eine Abklärung suchen möchtest.",
   "seoTitle": "ADHS-Test: kostenloser Selbsttest für Erwachsene",
-  "seoDescription": "Fällt dir Konzentration, Ruhe oder Planung schwer? Mach den 5-minütigen ADHS-Selbsttest für Erwachsene und erhalte einen Bericht zu vier Kernbereichen.",
+  "seoDescription": "Fällt dir Konzentration, Ruhe oder Planung schwer? Mach den 10-minütigen ADHS-Selbsttest für Erwachsene und erhalte einen Bericht zu vier Kernbereichen.",
   "items": [
     "Ich schiebe Aufgaben bis zur letzten Minute auf.",
     "Ich unterbreche andere, während sie sprechen.",

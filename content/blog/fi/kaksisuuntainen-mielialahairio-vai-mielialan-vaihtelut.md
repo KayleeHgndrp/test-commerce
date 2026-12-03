@@ -121,7 +121,7 @@ Lääkärit käyttävät joskus MDQ-kyselyä (Mood Disorder Questionnaire), lyhy
 
 ## Mitä testimme kertoo ja mitä ei
 
-[Kaksisuuntaisen mielialahäiriön testimme](/fi/bipolar) kysyy neljästä alueesta: kohonneen mielialan jaksoista, energiasta ja aktiivisuudesta, masennusjaksoista ja siitä, miten mielialasi vaihtelee ajan myötä. Mietit elämääsi kokonaisuutena etkä vain viime viikkoja. Testi vie noin viisi minuuttia.
+[Kaksisuuntaisen mielialahäiriön testimme](/fi/bipolar) kysyy neljästä alueesta: kohonneen mielialan jaksoista, energiasta ja aktiivisuudesta, masennusjaksoista ja siitä, miten mielialasi vaihtelee ajan myötä. Mietit elämääsi kokonaisuutena etkä vain viime viikkoja. Testi vie noin kymmenen minuuttia.
 
 **Mitä se tekee:** se näyttää selkeällä kielellä, millä alueilla vastauksesi erottuvat. Se voi auttaa sinua ymmärtämään omaa kuviotasi paremmin ja päättämään, kannattaako asiasta puhua ammattilaisen kanssa. Monen on myös helpompi puhua lääkärille, kun on kerran pukenut kokemuksensa sanoiksi.
 

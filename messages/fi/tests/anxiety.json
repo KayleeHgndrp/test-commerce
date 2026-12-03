@@ -1,9 +1,9 @@
 {
   "name": "Ahdistustesti",
   "tagline": "Katso, kuinka paljon huolta, pelkoa ja jännitystä olet viime aikoina tuntenut.",
-  "intro": "Kuinka usein seuraavat ongelmat ovat vaivanneet sinua viimeisen kahden viikon aikana? Tämä seulonta sisältää GAD-7:n, laajasti käytetyn ahdistuskyselyn, sekä lisäkysymyksiä huolestuneisuudesta, pelosta, kehon jännityksestä, levottomuudesta ja välttelystä. Se vie noin viisi minuuttia. Se ei ole diagnoosi, mutta se voi auttaa sinua ymmärtämään, miten voit ja kannattaako sinun hakea tukea.",
+  "intro": "Kuinka usein seuraavat ongelmat ovat vaivanneet sinua viimeisen kahden viikon aikana? Tämä seulonta sisältää GAD-7:n, laajasti käytetyn ahdistuskyselyn, sekä lisäkysymyksiä huolestuneisuudesta, pelosta, kehon jännityksestä, levottomuudesta ja välttelystä. Se vie noin kymmenen minuuttia. Se ei ole diagnoosi, mutta se voi auttaa sinua ymmärtämään, miten voit ja kannattaako sinun hakea tukea.",
   "seoTitle": "Ahdistustesti: ilmainen GAD-7-pohjainen seulonta",
-  "seoDescription": "Huolehditko paljon tai tunnetko olosi jännittyneeksi? Tee tämä 5 minuutin ahdistustesti GAD-7:llä ja saat raportin huolesta, pelosta, jännityksestä ja välttelystä.",
+  "seoDescription": "Huolehditko paljon tai tunnetko olosi jännittyneeksi? Tee tämä 10 minuutin ahdistustesti GAD-7:llä ja saat raportin huolesta, pelosta, jännityksestä ja välttelystä.",
   "items": [
     "Hermostuneisuus, ahdistuneisuus tai kireys",
     "Kyvyttömyys lopettaa tai hallita huolehtimista",

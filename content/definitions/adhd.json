@@ -3,7 +3,7 @@
   "kind": "likert",
   "scale": "frequency",
   "category": "screeners",
-  "minutes": 5,
+  "minutes": 10,
   "icon": "⚡",
   "outcome": "dimensions",
   "dimensions": ["inattention", "hyperactivity", "impulsivity", "executive"],

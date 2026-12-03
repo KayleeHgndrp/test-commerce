@@ -2,10 +2,12 @@ import { definitions, messageLoaders } from "@/lib/generated/registry";
 import type { TestDefinition, TestText } from "@/lib/tests/types";
 import { defaultLocale, type Locale } from "./locales";
 import type enEmail from "@/messages/en/email.json";
+import type enTrust from "@/messages/en/trust.json";
 import type enUi from "@/messages/en/ui.json";
 
 export type UiMessages = typeof enUi;
 export type EmailMessages = typeof enEmail;
+export type TrustMessages = typeof enTrust;
 
 type Json = Record<string, unknown>;
 
@@ -32,6 +34,12 @@ async function load<T>(locale: Locale, file: string): Promise<T> {
 }
 
 export const getUi = (locale: Locale) => load<UiMessages>(locale, "ui");
+
+// Whether a locale has its own translation of a message file (the trust texts exist only
+// for the languages Google indexes; other locales skip those sections instead of showing English).
+export const hasMessages = (locale: Locale, file: string) => `${locale}/${file}` in messageLoaders;
+
+export const getTrust = (locale: Locale) => load<TrustMessages>(locale, "trust");
 
 export const getEmailMessages = (locale: Locale) => load<EmailMessages>(locale, "email");
 

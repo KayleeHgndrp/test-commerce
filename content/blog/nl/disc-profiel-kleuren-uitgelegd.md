@@ -99,7 +99,7 @@ De meeste mensen herkennen zich in twee kleuren. Dat is normaal. Veelvoorkomende
 
 Let ook op het verschil tussen werk en thuis. Genoeg mensen zijn op kantoor blauw en met vrienden geel. Doe je een test, denk dan tijdens het invullen aan één situatie.
 
-Wil je je scores op alle vier de stijlen zien? Onze gratis [DISC-persoonlijkheidstest](/nl/disc) duurt ongeveer vijf minuten en laat zien hoe sterk je elke stijl gebruikt. Zo zie je je mix in plaats van één etiket.
+Wil je je scores op alle vier de stijlen zien? Onze gratis [DISC-persoonlijkheidstest](/nl/disc) duurt ongeveer tien minuten en laat zien hoe sterk je elke stijl gebruikt. Zo zie je je mix in plaats van één etiket.
 
 ## Zo werk je samen met elke kleur
 
@@ -128,7 +128,7 @@ DISC is een handige taal om over verschillen te praten. Het geeft teams woorden 
 
 **Je vult het zelf in.** Je beantwoordt vragen over jezelf, dus de uitslag laat zien hoe jij jezelf ziet op die dag en in die situatie. Vraag een collega hoe die jou ziet en het beeld kan anders uitvallen.
 
-**Er is minder wetenschappelijk bewijs voor dan voor de Big Five.** Het meeste persoonlijkheidsonderzoek gebruikt de Big Five, een model met vijf brede trekken. DISC is vooral een praktisch hulpmiddel uit de wereld van trainingen en coaching. Veel commerciële versies zijn nooit onafhankelijk getoetst. Wil je een breder en beter onderbouwd beeld van je persoonlijkheid, dan is de [Big Five](/nl/blog/big-five-uitgelegd) de sterkere keuze. Je kunt ook onze [Big Five-test](/nl/big-five) doen. Wil je liever eerst een kortere versie? Onze gratis [persoonlijkheidstest](/nl/personality) geeft je in ongeveer vijf minuten een Big Five-profiel op de vijf hoofdkenmerken.
+**Er is minder wetenschappelijk bewijs voor dan voor de Big Five.** Het meeste persoonlijkheidsonderzoek gebruikt de Big Five, een model met vijf brede trekken. DISC is vooral een praktisch hulpmiddel uit de wereld van trainingen en coaching. Veel commerciële versies zijn nooit onafhankelijk getoetst. Wil je een breder en beter onderbouwd beeld van je persoonlijkheid, dan is de [Big Five](/nl/blog/big-five-uitgelegd) de sterkere keuze. Je kunt ook onze [Big Five-test](/nl/big-five) doen. Wil je liever eerst een kortere versie? Onze gratis [persoonlijkheidstest](/nl/personality) geeft je in ongeveer tien minuten een Big Five-profiel op de vijf hoofdkenmerken.
 
 **Het is geen hokje.** "Ik ben nu eenmaal rood" is geen excuus om over mensen heen te walsen, en "zij is blauw, zij doet altijd moeilijk" is geen eerlijke beschrijving van een collega. De kleuren beschrijven een voorkeur, geen vaste identiteit.
 

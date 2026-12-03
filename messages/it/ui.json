@@ -43,7 +43,7 @@
       },
       {
         "title": "Fai il test",
-        "text": "Rispondi a 100 domande su una scala semplice. La maggior parte dei test richiede circa 5 minuti e i tuoi progressi vengono salvati."
+        "text": "Rispondi a 100 domande su una scala semplice. La maggior parte dei test richiede circa 10 minuti e i tuoi progressi vengono salvati."
       },
       {
         "title": "Leggi il tuo report",
@@ -56,7 +56,7 @@
     "planFreePrice": "Gratis",
     "planFreeFeatures": [
       "Tutti i {count} test, gratuiti",
-      "100 domande, circa 5 minuti",
+      "100 domande, circa 10 minuti",
       "Progressi salvati automaticamente",
       "Anteprima immediata delle tue aree di risultato"
     ],
@@ -364,8 +364,8 @@
         "text": "Ogni test si basa su modelli ampiamente studiati come i Big Five, il RIASEC e la teoria dell'attaccamento. Dove esistono questionari clinici di pubblico dominio, come PHQ-9 e PCL-5, li includiamo con il loro punteggio ufficiale."
       },
       {
-        "title": "100 domande, 5 minuti",
-        "text": "Ogni test è composto da 100 brevi affermazioni distribuite su tutte le dimensioni che misura. Ne risulta un quadro molto più affidabile di un quiz veloce da dieci domande, in soli cinque minuti circa."
+        "title": "100 domande, 10 minuti",
+        "text": "Ogni test è composto da 100 brevi affermazioni distribuite su tutte le dimensioni che misura. Ne risulta un quadro molto più affidabile di un quiz veloce da dieci domande, in soli dieci minuti circa."
       },
       {
         "title": "Scritti per essere letti",

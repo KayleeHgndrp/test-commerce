@@ -3,7 +3,7 @@
   "kind": "likert",
   "scale": "frequency",
   "category": "relationships",
-  "minutes": 5,
+  "minutes": 10,
   "icon": "🙇",
   "outcome": "dimensions",
   "dimensions": ["approval", "boundaries", "self_neglect", "conflict_avoidance"],

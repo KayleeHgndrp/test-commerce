@@ -48,6 +48,15 @@ als de site dan duidelijk beter is. 30 van de 33 testpagina's hebben nog maar 12
   bipolar, 16-types.
 - Geen beloftes over tijdsduur ("5 minuten") in nieuwe teksten.
 
+**Besluit Studio 3 dec (advies uit het herstelplan):**
+- De 9 gezondheidstests (categorie `screeners`) staan op noindex en buiten de sitemap (`noindexTestPaths` in
+  `lib/seo.ts`). Ze werken gewoon voor bezoekers. Woensdag dus geen gezondheidstests meer verbeteren; terugzetten
+  pas als een test bronnen en een vakinhoudelijke controle heeft, en alleen met akkoord van Studio.
+- Testduur is overal 10 minuten (`minutes` in `content/definitions`, teksten in alle talen). Schrijf in nieuwe
+  teksten "ongeveer tien minuten", nooit vijf.
+- Over-ons heeft in de 7 focustalen een blok "wie zit erachter", "zo maken we een test" en "modellen en bronnen"
+  (`messages/{taal}/trust.json`). Komt er een nieuwe focustaal bij, vertaal dan ook dit bestand.
+
 ## Bijsturing 27 nov 2026: Google herstellen gaat voor nieuwe inhoud
 
 Sinds 12 nov krijgt de site bijna geen vertoningen meer (eind nov 0 tot 1 per dag, was ~900). Meer pagina's

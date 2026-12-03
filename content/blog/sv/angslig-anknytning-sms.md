@@ -122,7 +122,7 @@ Ser du samma mönster i vänskaper eller på jobbet? Då är det värt att titta
 
 Att känna igen sig i en artikel är en början, men inte hela bilden. Anknytning mäts på två skalor: hur mycket du oroar dig för att bli lämnad och hur bekväm du är med närhet. Var du hamnar på båda avgör din stil.
 
-Vårt kostnadsfria [test av anknytningsstil](/sv/attachment) mäter båda på ungefär fem minuter och visar var du står. Är du nyfiken på hur du älskar kan [kärleksstilstestet](/sv/love-style) vara ett bra nästa steg.
+Vårt kostnadsfria [test av anknytningsstil](/sv/attachment) mäter båda på ungefär tio minuter och visar var du står. Är du nyfiken på hur du älskar kan [kärleksstilstestet](/sv/love-style) vara ett bra nästa steg.
 
 ## Vad ditt resultat säger och inte säger
 

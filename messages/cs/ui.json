@@ -43,7 +43,7 @@
       },
       {
         "title": "Vyplňte test",
-        "text": "Odpovězte na 100 otázek na jednoduché škále. Většina testů zabere zhruba 5 minut a váš postup se ukládá."
+        "text": "Odpovězte na 100 otázek na jednoduché škále. Většina testů zabere zhruba 10 minut a váš postup se ukládá."
       },
       {
         "title": "Přečtěte si zprávu",
@@ -56,7 +56,7 @@
     "planFreePrice": "Zdarma",
     "planFreeFeatures": [
       "Všechny testy ({count}) zdarma",
-      "100 otázek, zhruba 5 minut",
+      "100 otázek, zhruba 10 minut",
       "Automatické ukládání postupu",
       "Okamžitý náhled oblastí výsledku"
     ],
@@ -364,8 +364,8 @@
         "text": "Každý test vychází z dobře prozkoumaných modelů, jako je Velká pětka, RIASEC a teorie citové vazby. Kde existují volně dostupné klinické dotazníky, například PHQ-9 a PCL-5, zařazujeme je a používáme jejich oficiální vyhodnocení."
       },
       {
-        "title": "100 otázek, 5 minut",
-        "text": "Každý test obsahuje 100 krátkých tvrzení rozložených do všech dimenzí, které měří. Výsledný obraz je mnohem spolehlivější než u rychlého kvízu o deseti otázkách, a přesto to zabere jen asi pět minut."
+        "title": "100 otázek, 10 minut",
+        "text": "Každý test obsahuje 100 krátkých tvrzení rozložených do všech dimenzí, které měří. Výsledný obraz je mnohem spolehlivější než u rychlého kvízu o deseti otázkách, a přesto to zabere jen asi deset minut."
       },
       {
         "title": "Psané tak, aby se četly",

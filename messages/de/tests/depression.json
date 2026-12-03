@@ -1,9 +1,9 @@
 {
   "name": "Depressionstest",
   "tagline": "Prüfe deine Stimmung, Energie und dein Denken in den letzten zwei Wochen.",
-  "intro": "Wie oft hast du dich im Verlauf der letzten zwei Wochen durch die folgenden Beschwerden beeinträchtigt gefühlt? Dieser Selbsttest enthält den PHQ-9, einen weit verbreiteten Fragebogen zu Depression, sowie zusätzliche Fragen zu Stimmung, Energie, Schlaf, Denken und Selbstbild. Das dauert etwa fünf Minuten und ersetzt keine Diagnose, kann dir aber helfen zu verstehen, wie es dir geht und ob du dir Unterstützung suchen solltest.",
+  "intro": "Wie oft hast du dich im Verlauf der letzten zwei Wochen durch die folgenden Beschwerden beeinträchtigt gefühlt? Dieser Selbsttest enthält den PHQ-9, einen weit verbreiteten Fragebogen zu Depression, sowie zusätzliche Fragen zu Stimmung, Energie, Schlaf, Denken und Selbstbild. Das dauert etwa zehn Minuten und ersetzt keine Diagnose, kann dir aber helfen zu verstehen, wie es dir geht und ob du dir Unterstützung suchen solltest.",
   "seoTitle": "Depressionstest: kostenloser Selbsttest mit PHQ-9",
-  "seoDescription": "Wie war deine Stimmung in letzter Zeit? Mach den 5-minütigen Depressions-Selbsttest mit PHQ-9 und erhalte einen Bericht zu Stimmung, Energie und Schlaf.",
+  "seoDescription": "Wie war deine Stimmung in letzter Zeit? Mach den 10-minütigen Depressions-Selbsttest mit PHQ-9 und erhalte einen Bericht zu Stimmung, Energie und Schlaf.",
   "items": [
     "Wenig Interesse oder Freude an deinen Tätigkeiten",
     "Niedergeschlagenheit, Schwermut oder Hoffnungslosigkeit",

@@ -3,7 +3,7 @@
   "kind": "likert",
   "scale": "phq",
   "category": "screeners",
-  "minutes": 5,
+  "minutes": 10,
   "icon": "🌧️",
   "outcome": "dimensions",
   "dimensions": ["mood", "energy", "sleep", "cognition", "self_image"],

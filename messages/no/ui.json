@@ -43,7 +43,7 @@
       },
       {
         "title": "Ta testen",
-        "text": "Svar på 100 spørsmål på en enkel skala. De fleste testene tar rundt 5 minutter, og fremgangen din lagres."
+        "text": "Svar på 100 spørsmål på en enkel skala. De fleste testene tar rundt 10 minutter, og fremgangen din lagres."
       },
       {
         "title": "Les rapporten din",
@@ -56,7 +56,7 @@
     "planFreePrice": "Gratis",
     "planFreeFeatures": [
       "Alle {count} testene, gratis å ta",
-      "100 spørsmål, rundt 5 minutter",
+      "100 spørsmål, rundt 10 minutter",
       "Fremgangen lagres automatisk",
       "Umiddelbar forhåndsvisning av resultatområdene dine"
     ],
@@ -364,8 +364,8 @@
         "text": "Hver test bygger på godt utforskede rammeverk som femfaktormodellen (Big Five), RIASEC og tilknytningsteori. Der det finnes fritt tilgjengelige kliniske spørreskjemaer, som PHQ-9 og PCL-5, tar vi dem med og bruker den offisielle skåringen."
       },
       {
-        "title": "100 spørsmål, 5 minutter",
-        "text": "Hver test består av 100 korte påstander fordelt på alle dimensjonene den måler. Det gir et langt mer pålitelig bilde enn en rask quiz med ti spørsmål, og tar likevel bare rundt fem minutter."
+        "title": "100 spørsmål, 10 minutter",
+        "text": "Hver test består av 100 korte påstander fordelt på alle dimensjonene den måler. Det gir et langt mer pålitelig bilde enn en rask quiz med ti spørsmål, og tar likevel bare rundt ti minutter."
       },
       {
         "title": "Skrevet for å bli lest",

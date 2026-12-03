@@ -122,7 +122,7 @@ Vidíš stejné vzorce i v přátelstvích nebo v práci? Pak stojí za to podí
 
 Poznat se v článku je začátek, ale ne celý obrázek. Citová vazba se měří na dvou škálách: jak moc se bojíš, že tě někdo opustí, a jak dobře se cítíš v blízkosti. Kde jsi na obou, určuje tvůj styl.
 
-Náš bezplatný [test citové vazby](/cs/attachment) změří obojí asi za pět minut a ukáže ti, kde stojíš. Pokud tě zajímá, jak miluješ, dalším krokem může být [test stylu lásky](/cs/love-style).
+Náš bezplatný [test citové vazby](/cs/attachment) změří obojí asi za deset minut a ukáže ti, kde stojíš. Pokud tě zajímá, jak miluješ, dalším krokem může být [test stylu lásky](/cs/love-style).
 
 ## Co tvůj výsledek říká a co ne
 

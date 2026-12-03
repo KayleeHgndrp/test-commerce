@@ -87,7 +87,7 @@ Sinun ei tarvitse tunnistaa itseäsi kaikista. Jos viisi tai useampi kuulostaa h
 9. Olet usein uupunut siitä, että huolehdit kaikista muista.
 10. Kelaat kieltäytymistäsi päässäsi tuntikausia ja mietit, otettiinko se pahasti.
 
-Viimeinen kohta menee päällekkäin ylianalysoinnin kanssa. Jos käyt keskusteluja läpi vielä pitkään niiden jälkeen, artikkelimme [merkeistä, että ylianalysoit](/fi/blog/merkit-etta-ylianalysoit) kertoo, miksi niin käy ja miten lopetat sen iltaisin. Haluatko mieluummin mitata, kuinka vahvoja nämä neljä puolta ovat sinulla? Maksuton [miellyttäjätesti](/fi/people-pleaser) vie noin viisi minuuttia.
+Viimeinen kohta menee päällekkäin ylianalysoinnin kanssa. Jos käyt keskusteluja läpi vielä pitkään niiden jälkeen, artikkelimme [merkeistä, että ylianalysoit](/fi/blog/merkit-etta-ylianalysoit) kertoo, miksi niin käy ja miten lopetat sen iltaisin. Haluatko mieluummin mitata, kuinka vahvoja nämä neljä puolta ovat sinulla? Maksuton [miellyttäjätesti](/fi/people-pleaser) vie noin kymmenen minuuttia.
 
 ## Opettele sanomaan ei: seitsemän askelta käytäntöön
 

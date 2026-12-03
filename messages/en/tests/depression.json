@@ -1,9 +1,9 @@
 {
   "name": "Depression Test",
   "tagline": "Check your mood, energy and thinking over the last two weeks.",
-  "intro": "Over the last two weeks, how often have you been bothered by the following problems? This screener includes the PHQ-9, a widely used depression questionnaire, plus extra questions about mood, energy, sleep, thinking and self-image. It takes about five minutes and is not a diagnosis, but it can help you understand how you are doing and whether to seek support.",
+  "intro": "Over the last two weeks, how often have you been bothered by the following problems? This screener includes the PHQ-9, a widely used depression questionnaire, plus extra questions about mood, energy, sleep, thinking and self-image. It takes about ten minutes and is not a diagnosis, but it can help you understand how you are doing and whether to seek support.",
   "seoTitle": "Depression Test: Free PHQ-9 based screener",
-  "seoDescription": "How has your mood been lately? Take this 5-minute depression screener with the PHQ-9 and get a personal report on mood, energy, sleep and thinking.",
+  "seoDescription": "How has your mood been lately? Take this 10-minute depression screener with the PHQ-9 and get a personal report on mood, energy, sleep and thinking.",
   "items": [
     "Little interest or pleasure in doing things",
     "Feeling down, depressed, or hopeless",

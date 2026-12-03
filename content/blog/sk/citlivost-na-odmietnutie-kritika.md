@@ -143,4 +143,4 @@ To pomáha, pretože „som citlivý“ je hmlisté. Kto sa hlavne vyhýba, potr
 
 Byť citlivý na odmietnutie je ľudské. Ak ti však strach bráni hlásiť sa na miesta, nadväzovať priateľstvá alebo hovoriť, čo si myslíš, môže pomôcť rozhovor so psychológom. Prístupy ako kognitívno behaviorálna terapia u mnohých ľudí s týmto vzorcom fungujú dobre.
 
-Keď ťa nabudúce drobná poznámka silno zasiahne, daj si hodinu, kým vyvodíš záver. A ak chceš vedieť, ktorá stránka citlivosti na odmietnutie je u teba najsilnejšia, [bezplatný test](/sk/rejection-sensitivity) zaberie asi päť minút.
+Keď ťa nabudúce drobná poznámka silno zasiahne, daj si hodinu, kým vyvodíš záver. A ak chceš vedieť, ktorá stránka citlivosti na odmietnutie je u teba najsilnejšia, [bezplatný test](/sk/rejection-sensitivity) zaberie asi desať minút.

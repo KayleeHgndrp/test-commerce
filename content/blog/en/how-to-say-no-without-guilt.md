@@ -87,7 +87,7 @@ You do not need to recognise all of these. If five or more feel very familiar, p
 9. You are often tired from taking care of everyone else.
 10. You replay a no for hours, wondering if it came across badly.
 
-That last one overlaps with overthinking. If you keep going over conversations long after they are done, our article about [signs that you are an overthinker](/en/blog/signs-you-are-an-overthinker) explains why that happens and how to stop at night. Would you rather measure how strongly the four sides of people pleasing show up in you? The free [people pleaser test](/en/people-pleaser) takes about five minutes.
+That last one overlaps with overthinking. If you keep going over conversations long after they are done, our article about [signs that you are an overthinker](/en/blog/signs-you-are-an-overthinker) explains why that happens and how to stop at night. Would you rather measure how strongly the four sides of people pleasing show up in you? The free [people pleaser test](/en/people-pleaser) takes about ten minutes.
 
 ## How to say no: seven steps that work in practice
 

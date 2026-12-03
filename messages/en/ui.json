@@ -43,7 +43,7 @@
       },
       {
         "title": "Take the test",
-        "text": "Answer 100 questions on a simple scale. Most tests take about 5 minutes and your progress is saved."
+        "text": "Answer 100 questions on a simple scale. Most tests take about 10 minutes and your progress is saved."
       },
       {
         "title": "Read your report",
@@ -56,7 +56,7 @@
     "planFreePrice": "Free",
     "planFreeFeatures": [
       "All {count} tests, free to take",
-      "100 questions, about 5 minutes",
+      "100 questions, about 10 minutes",
       "Progress saved automatically",
       "Instant preview of your result areas"
     ],
@@ -364,8 +364,8 @@
         "text": "Every test is based on well-researched frameworks such as the Big Five, RIASEC and attachment theory. Where public-domain clinical questionnaires exist, such as the PHQ-9 and PCL-5, we include them and use their official scoring."
       },
       {
-        "title": "100 questions, 5 minutes",
-        "text": "Each test uses 100 short statements spread over every dimension it measures. That gives a far more reliable picture than a quick ten-question quiz, while still taking only about five minutes."
+        "title": "100 questions, 10 minutes",
+        "text": "Each test uses 100 short statements spread over every dimension it measures. That gives a far more reliable picture than a quick ten-question quiz, while still taking only about ten minutes."
       },
       {
         "title": "Written to be read",

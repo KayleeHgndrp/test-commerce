@@ -3,7 +3,7 @@
   "kind": "likert",
   "scale": "agree",
   "category": "relationships",
-  "minutes": 5,
+  "minutes": 10,
   "icon": "💌",
   "outcome": "top",
   "dimensions": ["words", "time", "gifts", "service", "touch"],

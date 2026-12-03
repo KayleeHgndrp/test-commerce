@@ -1,9 +1,9 @@
 {
   "name": "Test d'anxiété",
   "tagline": "Mesurez les inquiétudes, la peur et la tension ressenties ces derniers temps.",
-  "intro": "Au cours des deux dernières semaines, à quelle fréquence avez-vous été gêné(e) par les problèmes suivants ? Ce test de dépistage comprend le GAD-7, un questionnaire sur l'anxiété très utilisé, ainsi que des questions supplémentaires sur les inquiétudes, la peur, la tension physique, l'agitation et l'évitement. Il prend environ cinq minutes. Ce n'est pas un diagnostic, mais il peut vous aider à comprendre comment vous allez et s'il est utile de demander de l'aide.",
+  "intro": "Au cours des deux dernières semaines, à quelle fréquence avez-vous été gêné(e) par les problèmes suivants ? Ce test de dépistage comprend le GAD-7, un questionnaire sur l'anxiété très utilisé, ainsi que des questions supplémentaires sur les inquiétudes, la peur, la tension physique, l'agitation et l'évitement. Il prend environ dix minutes. Ce n'est pas un diagnostic, mais il peut vous aider à comprendre comment vous allez et s'il est utile de demander de l'aide.",
   "seoTitle": "Test d'anxiété : dépistage gratuit basé sur le GAD-7",
-  "seoDescription": "Vous vous inquiétez beaucoup ou vous sentez tendu(e) ? Faites ce test d'anxiété de 5 minutes avec le GAD-7 et recevez un rapport sur les inquiétudes, la peur et la tension.",
+  "seoDescription": "Vous vous inquiétez beaucoup ou vous sentez tendu(e) ? Faites ce test d'anxiété de 10 minutes avec le GAD-7 et recevez un rapport sur les inquiétudes, la peur et la tension.",
   "items": [
     "Un sentiment de nervosité, d'anxiété ou de tension",
     "Une incapacité à arrêter de s'inquiéter ou à contrôler ses inquiétudes",

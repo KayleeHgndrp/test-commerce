@@ -43,7 +43,7 @@
       },
       {
         "title": "Déan an tástáil",
-        "text": "Freagair 100 ceist ar scála simplí. Tógann formhór na dtástálacha timpeall 5 nóiméad agus sábháiltear do dhul chun cinn."
+        "text": "Freagair 100 ceist ar scála simplí. Tógann formhór na dtástálacha timpeall 10 nóiméad agus sábháiltear do dhul chun cinn."
       },
       {
         "title": "Léigh do thuarascáil",
@@ -56,7 +56,7 @@
     "planFreePrice": "Saor in aisce",
     "planFreeFeatures": [
       "Na {count} tástáil ar fad, saor in aisce",
-      "100 ceist, timpeall 5 nóiméad",
+      "100 ceist, timpeall 10 nóiméad",
       "Sábháiltear do dhul chun cinn go huathoibríoch",
       "Réamhamharc láithreach ar réimsí do thoraidh"
     ],
@@ -364,8 +364,8 @@
         "text": "Tá gach tástáil bunaithe ar chreataí a bhfuil taighde maith déanta orthu, ar nós an Big Five, RIASEC agus teoiric an cheangail. Nuair atá ceistneoirí cliniciúla san fhearann poiblí ar fáil, ar nós PHQ-9 agus PCL-5, cuirimid san áireamh iad agus úsáidimid a scóráil oifigiúil."
       },
       {
-        "title": "100 ceist, 5 nóiméad",
-        "text": "Úsáideann gach tástáil 100 ráiteas gearr scaipthe ar gach toise a thomhaiseann sí. Tugann sé sin pictiúr i bhfad níos iontaofa ná tráth na gceist tapa le deich gceist, agus ní thógann sé ach timpeall cúig nóiméad fós."
+        "title": "100 ceist, 10 nóiméad",
+        "text": "Úsáideann gach tástáil 100 ráiteas gearr scaipthe ar gach toise a thomhaiseann sí. Tugann sé sin pictiúr i bhfad níos iontaofa ná tráth na gceist tapa le deich gceist, agus ní thógann sé ach timpeall deich nóiméad fós."
       },
       {
         "title": "Scríofa le léamh",

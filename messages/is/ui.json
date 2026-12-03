@@ -43,7 +43,7 @@
       },
       {
         "title": "Taktu prófið",
-        "text": "Svaraðu 100 spurningum á einföldum kvarða. Flest próf taka um 5 mínútur og framvindan þín er vistuð."
+        "text": "Svaraðu 100 spurningum á einföldum kvarða. Flest próf taka um 10 mínútur og framvindan þín er vistuð."
       },
       {
         "title": "Lestu skýrsluna",
@@ -56,7 +56,7 @@
     "planFreePrice": "Ókeypis",
     "planFreeFeatures": [
       "Öll {count} prófin, ókeypis",
-      "100 spurningar, um 5 mínútur",
+      "100 spurningar, um 10 mínútur",
       "Framvinda vistuð sjálfkrafa",
       "Tafarlaus forsýn á niðurstöðusviðin þín"
     ],
@@ -364,8 +364,8 @@
         "text": "Hvert próf byggir á vel rannsökuðum kenningum eins og fimm þátta líkaninu (Big Five), RIASEC og tengslakenningunni. Þar sem til eru klínískir spurningalistar sem öllum er frjálst að nota, eins og PHQ-9 og PCL-5, tökum við þá með og notum opinbera stigagjöf þeirra."
       },
       {
-        "title": "100 spurningar, 5 mínútur",
-        "text": "Hvert próf samanstendur af 100 stuttum fullyrðingum sem dreifast á alla þætti sem það mælir. Það gefur mun áreiðanlegri mynd en snögg tíu spurninga könnun en tekur samt aðeins um fimm mínútur."
+        "title": "100 spurningar, 10 mínútur",
+        "text": "Hvert próf samanstendur af 100 stuttum fullyrðingum sem dreifast á alla þætti sem það mælir. Það gefur mun áreiðanlegri mynd en snögg tíu spurninga könnun en tekur samt aðeins um tíu mínútur."
       },
       {
         "title": "Skrifað til að vera lesið",

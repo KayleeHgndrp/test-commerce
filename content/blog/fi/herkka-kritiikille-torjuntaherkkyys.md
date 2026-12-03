@@ -143,4 +143,4 @@ Mitä testi ei tee: se ei anna diagnoosia, ei kerro mitään ADHD:sta tai muista
 
 Torjunnalle herkkä oleminen on inhimillistä. Mutta jos pelko estää sinua hakemasta töitä, ystävystymästä tai sanomasta mitä ajattelet, psykologin kanssa puhuminen voi auttaa. Esimerkiksi kognitiivinen käyttäytymisterapia toimii monella, jolla on tällainen kaava.
 
-Kun pieni kommentti seuraavan kerran osuu kovaa, anna itsellesi tunti ennen kuin teet johtopäätöksiä. Ja jos haluat tietää, mikä torjuntaherkkyyden puoli on sinulla vahvin, [maksuton testi](/fi/rejection-sensitivity) vie noin viisi minuuttia.
+Kun pieni kommentti seuraavan kerran osuu kovaa, anna itsellesi tunti ennen kuin teet johtopäätöksiä. Ja jos haluat tietää, mikä torjuntaherkkyyden puoli on sinulla vahvin, [maksuton testi](/fi/rejection-sensitivity) vie noin kymmenen minuuttia.

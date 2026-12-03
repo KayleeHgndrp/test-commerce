@@ -43,7 +43,7 @@
       },
       {
         "title": "Töltsd ki a tesztet",
-        "text": "Válaszolj 100 kérdésre egy egyszerű skálán. A legtöbb teszt kb. 5 percet vesz igénybe, és a haladásod mentésre kerül."
+        "text": "Válaszolj 100 kérdésre egy egyszerű skálán. A legtöbb teszt kb. 10 percet vesz igénybe, és a haladásod mentésre kerül."
       },
       {
         "title": "Olvasd el az értékelést",
@@ -56,7 +56,7 @@
     "planFreePrice": "Ingyenes",
     "planFreeFeatures": [
       "Mind a(z) {count} teszt ingyenesen",
-      "100 kérdés, kb. 5 perc",
+      "100 kérdés, kb. 10 perc",
       "Automatikus mentés",
       "Azonnali előnézet az eredményterületekről"
     ],
@@ -364,8 +364,8 @@
         "text": "Minden teszt alaposan kutatott modelleken alapul, például a Big Five-on, a RIASEC-en és a kötődéselméleten. Ahol léteznek szabadon felhasználható klinikai kérdőívek, mint a PHQ-9 és a PCL-5, azokat is beépítjük, hivatalos pontozásukkal."
       },
       {
-        "title": "100 kérdés, 5 perc",
-        "text": "Minden teszt 100 rövid állításból áll, amelyek az összes mért dimenziót lefedik. Ez sokkal megbízhatóbb képet ad egy gyors, tízkérdéses kvíznél, mégis csak körülbelül öt percet vesz igénybe."
+        "title": "100 kérdés, 10 perc",
+        "text": "Minden teszt 100 rövid állításból áll, amelyek az összes mért dimenziót lefedik. Ez sokkal megbízhatóbb képet ad egy gyors, tízkérdéses kvíznél, mégis csak körülbelül tíz percet vesz igénybe."
       },
       {
         "title": "Olvasásra írva",

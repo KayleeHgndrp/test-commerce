@@ -3,7 +3,7 @@
   "kind": "likert",
   "scale": "frequency",
   "category": "wellbeing",
-  "minutes": 5,
+  "minutes": 10,
   "icon": "📱",
   "outcome": "dimensions",
   "dimensions": ["compulsive_use", "withdrawal", "life_impact", "escapism"],

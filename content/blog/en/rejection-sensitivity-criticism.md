@@ -143,4 +143,4 @@ What the test does not do: it does not give a diagnosis, it does not say anythin
 
 Rejection sensitivity is human. But if the fear of rejection keeps you from applying for jobs, making friends or saying what you think, it can help to talk to a psychologist. Approaches such as cognitive behavioural therapy work well for many people with this pattern.
 
-The next time a small comment hits hard, give yourself an hour before you draw a conclusion. And if you want to know which side of rejection sensitivity is strongest for you, the [free test](/en/rejection-sensitivity) takes about five minutes.
+The next time a small comment hits hard, give yourself an hour before you draw a conclusion. And if you want to know which side of rejection sensitivity is strongest for you, the [free test](/en/rejection-sensitivity) takes about ten minutes.

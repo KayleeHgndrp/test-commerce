@@ -43,7 +43,7 @@
       },
       {
         "title": "Plotëso testin",
-        "text": "Përgjigju 100 pyetjeve në një shkallë të thjeshtë. Shumica e testeve zgjasin rreth 5 minuta dhe përparimi yt ruhet."
+        "text": "Përgjigju 100 pyetjeve në një shkallë të thjeshtë. Shumica e testeve zgjasin rreth 10 minuta dhe përparimi yt ruhet."
       },
       {
         "title": "Lexo raportin",
@@ -56,7 +56,7 @@
     "planFreePrice": "Falas",
     "planFreeFeatures": [
       "Të gjitha {count} testet, falas",
-      "100 pyetje, rreth 5 minuta",
+      "100 pyetje, rreth 10 minuta",
       "Përparimi ruhet automatikisht",
       "Pamje e menjëhershme e fushave të rezultatit tënd"
     ],
@@ -364,8 +364,8 @@
         "text": "Çdo test bazohet në korniza të studiuara mirë si Big Five (Pesë Faktorët e Mëdhenj), RIASEC dhe teoria e lidhjes emocionale. Aty ku ekzistojnë pyetësorë klinikë në domen publik, si PHQ-9 dhe PCL-5, i përfshijmë ato dhe përdorim vlerësimin e tyre zyrtar."
       },
       {
-        "title": "100 pyetje, 5 minuta",
-        "text": "Çdo test përdor 100 pohime të shkurtra të shpërndara në çdo dimension që mat. Kjo jep një pamje shumë më të besueshme se një kuiz i shpejtë me dhjetë pyetje, ndërsa zgjat vetëm rreth pesë minuta."
+        "title": "100 pyetje, 10 minuta",
+        "text": "Çdo test përdor 100 pohime të shkurtra të shpërndara në çdo dimension që mat. Kjo jep një pamje shumë më të besueshme se një kuiz i shpejtë me dhjetë pyetje, ndërsa zgjat vetëm rreth dhjetë minuta."
       },
       {
         "title": "Shkruar për t'u lexuar",

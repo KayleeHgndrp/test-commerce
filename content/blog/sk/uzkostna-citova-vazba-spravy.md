@@ -122,7 +122,7 @@ Vidíš rovnaké vzorce aj v priateľstvách alebo v práci? Potom sa oplatí po
 
 Spoznať sa v článku je začiatok, ale nie celý obraz. Citová väzba sa meria na dvoch škálach: ako veľmi sa bojíš, že ťa niekto opustí, a ako dobre sa cítiš v blízkosti. Kde si na oboch, určuje tvoj štýl.
 
-Náš bezplatný [test štýlu citovej väzby](/sk/attachment) zmeria oboje asi za päť minút a ukáže ti, kde stojíš. Ak ťa zaujíma, ako miluješ, ďalším krokom môže byť [test štýlu lásky](/sk/love-style).
+Náš bezplatný [test štýlu citovej väzby](/sk/attachment) zmeria oboje asi za desať minút a ukáže ti, kde stojíš. Ak ťa zaujíma, ako miluješ, ďalším krokom môže byť [test štýlu lásky](/sk/love-style).
 
 ## Čo tvoj výsledok hovorí a čo nie
 

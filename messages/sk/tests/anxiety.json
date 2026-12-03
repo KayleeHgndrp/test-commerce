@@ -1,9 +1,9 @@
 {
   "name": "Test úzkosti",
   "tagline": "Zistite, koľko obáv, strachu a napätia ste v poslednom čase prežívali.",
-  "intro": "Ako často vás počas posledných dvoch týždňov trápili nasledujúce problémy? Tento skríningový test obsahuje GAD-7, široko používaný dotazník úzkosti, a ďalšie otázky o obavách, strachu, telesnom napätí, nepokoji a vyhýbaní sa. Trvá asi päť minút. Nie je to diagnóza, ale môže vám pomôcť pochopiť, ako sa máte a či je vhodné vyhľadať podporu.",
+  "intro": "Ako často vás počas posledných dvoch týždňov trápili nasledujúce problémy? Tento skríningový test obsahuje GAD-7, široko používaný dotazník úzkosti, a ďalšie otázky o obavách, strachu, telesnom napätí, nepokoji a vyhýbaní sa. Trvá asi desať minút. Nie je to diagnóza, ale môže vám pomôcť pochopiť, ako sa máte a či je vhodné vyhľadať podporu.",
   "seoTitle": "Test úzkosti: bezplatný skríning založený na GAD-7",
-  "seoDescription": "Veľa sa trápite obavami alebo ste napätí? Urobte si tento 5-minútový test úzkosti s GAD-7 a získajte správu o obavách, strachu, napätí a vyhýbaní sa.",
+  "seoDescription": "Veľa sa trápite obavami alebo ste napätí? Urobte si tento 10-minútový test úzkosti s GAD-7 a získajte správu o obavách, strachu, napätí a vyhýbaní sa.",
   "items": [
     "Pocit nervozity, úzkosti alebo napätia",
     "Neschopnosť prestať sa obávať alebo ovládať svoje obavy",

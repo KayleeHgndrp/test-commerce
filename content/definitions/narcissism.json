@@ -3,7 +3,7 @@
   "kind": "likert",
   "scale": "agree",
   "category": "screeners",
-  "minutes": 5,
+  "minutes": 10,
   "icon": "🪞",
   "outcome": "dimensions",
   "dimensions": ["grandiosity", "entitlement", "admiration", "empathy_deficit", "vulnerability"],

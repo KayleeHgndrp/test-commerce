@@ -1,9 +1,9 @@
 {
   "name": "OCD Test",
   "tagline": "Check how much obsessive thoughts and compulsions affect your days.",
-  "intro": "This screener looks at five areas linked to obsessive compulsive disorder (OCD): fear of contamination, checking and doubt, unwanted thoughts, order and symmetry, and mental rituals or reassurance seeking. Answer based on how often each statement has applied to you over the past month. It takes about five minutes. It is not a diagnosis, but it can help you understand your patterns and decide whether to seek support.",
+  "intro": "This screener looks at five areas linked to obsessive compulsive disorder (OCD): fear of contamination, checking and doubt, unwanted thoughts, order and symmetry, and mental rituals or reassurance seeking. Answer based on how often each statement has applied to you over the past month. It takes about ten minutes. It is not a diagnosis, but it can help you understand your patterns and decide whether to seek support.",
   "seoTitle": "OCD Test: Free obsessive compulsive screener",
-  "seoDescription": "Do unwanted thoughts, checking or washing take up your time? Take this 5-minute OCD screener and get a personal report on five areas.",
+  "seoDescription": "Do unwanted thoughts, checking or washing take up your time? Take this 10-minute OCD screener and get a personal report on five areas.",
   "items": [
     "I wash my hands longer than seems necessary.",
     "I notice right away when something in a room is out of place.",

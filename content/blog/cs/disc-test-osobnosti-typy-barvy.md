@@ -99,7 +99,7 @@ Většina lidí se pozná ve dvou barvách. To je úplně normální. Časté ko
 
 Všímej si také rozdílu mezi prací a domovem. Spousta lidí je v kanceláři modrá a s přáteli žlutá. Když děláš test, mysli při odpovídání na jednu konkrétní situaci.
 
-Chceš vidět svoje výsledky ve všech čtyřech stylech? Náš bezplatný [osobnostní test DISC](/cs/disc) trvá asi pět minut a ukáže, jak silně používáš každý styl. Uvidíš tak svou směs, ne jednu nálepku.
+Chceš vidět svoje výsledky ve všech čtyřech stylech? Náš bezplatný [osobnostní test DISC](/cs/disc) trvá asi deset minut a ukáže, jak silně používáš každý styl. Uvidíš tak svou směs, ne jednu nálepku.
 
 ## Jak spolupracovat s každou barvou
 
@@ -128,7 +128,7 @@ DISC je praktický jazyk pro rozhovor o rozdílech. Dává týmům slova pro vě
 
 **Stojí na sebehodnocení.** Odpovídáš na otázky o sobě, takže výsledek ukazuje, jak sám sebe vidíš v ten den a v té situaci. Když se zeptáš kolegy, jak tě vnímá on, obraz může vypadat jinak.
 
-**Má slabší vědeckou oporu než Big Five.** Většina výzkumu osobnosti pracuje s modelem Big Five, který má pět širokých rysů. DISC je hlavně praktický nástroj ze světa školení a koučinku a mnoho komerčních verzí nikdy nebylo nezávisle ověřeno. Pokud chceš širší a lépe podložený obraz své osobnosti, je náš [test Big Five](/cs/big-five) silnější volba. Chceš začít jednodušeji? Náš bezplatný [osobnostní test](/cs/personality) ti zhruba za pět minut ukáže profil v pěti hlavních rysech Velké pětky.
+**Má slabší vědeckou oporu než Big Five.** Většina výzkumu osobnosti pracuje s modelem Big Five, který má pět širokých rysů. DISC je hlavně praktický nástroj ze světa školení a koučinku a mnoho komerčních verzí nikdy nebylo nezávisle ověřeno. Pokud chceš širší a lépe podložený obraz své osobnosti, je náš [test Big Five](/cs/big-five) silnější volba. Chceš začít jednodušeji? Náš bezplatný [osobnostní test](/cs/personality) ti zhruba za deset minut ukáže profil v pěti hlavních rysech Velké pětky.
 
 **Není to škatulka.** „Já jsem prostě červený“ není omluva pro to, abys převálcoval ostatní, a „ona je modrá, s ní je vždycky potíž“ není férový popis kolegyně. Barvy popisují preferenci, ne pevnou identitu.
 

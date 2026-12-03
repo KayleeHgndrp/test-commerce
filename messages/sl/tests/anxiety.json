@@ -1,9 +1,9 @@
 {
   "name": "Test anksioznosti",
   "tagline": "Preverite, koliko skrbi, strahu in napetosti ste v zadnjem času občutili.",
-  "intro": "Kako pogosto so vas v zadnjih dveh tednih motile naslednje težave? Ta presejalni test vključuje GAD-7, široko uporabljen vprašalnik o anksioznosti, ter dodatna vprašanja o skrbeh, strahu, telesni napetosti, nemiru in izogibanju. Traja približno pet minut. Ni diagnoza, lahko pa vam pomaga razumeti, kako ste, in ali je smiselno poiskati podporo.",
+  "intro": "Kako pogosto so vas v zadnjih dveh tednih motile naslednje težave? Ta presejalni test vključuje GAD-7, široko uporabljen vprašalnik o anksioznosti, ter dodatna vprašanja o skrbeh, strahu, telesni napetosti, nemiru in izogibanju. Traja približno deset minut. Ni diagnoza, lahko pa vam pomaga razumeti, kako ste, in ali je smiselno poiskati podporo.",
   "seoTitle": "Test anksioznosti: brezplačno presejanje na osnovi GAD-7",
-  "seoDescription": "Se veliko obremenjujete ali ste napeti? Opravite ta 5-minutni test anksioznosti z GAD-7 in prejmite poročilo o skrbeh, strahu, napetosti in izogibanju.",
+  "seoDescription": "Se veliko obremenjujete ali ste napeti? Opravite ta 10-minutni test anksioznosti z GAD-7 in prejmite poročilo o skrbeh, strahu, napetosti in izogibanju.",
   "items": [
     "Občutek živčnosti, tesnobe ali napetosti",
     "Nezmožnost prenehati skrbeti ali nadzorovati skrbi",

@@ -143,4 +143,4 @@ Co test nedělá: nestanovuje diagnózu, neříká nic o ADHD ani jiných poruch
 
 Být citlivý na odmítnutí je lidské. Pokud ti ale strach brání hlásit se na místa, navazovat přátelství nebo říkat, co si myslíš, může pomoct rozhovor s psychologem. Přístupy jako kognitivně behaviorální terapie u mnoha lidí s tímto vzorcem fungují dobře.
 
-Až tě příště drobná poznámka silně zasáhne, dej si hodinu, než vyvodíš závěr. A pokud chceš vědět, která stránka citlivosti na odmítnutí je u tebe nejsilnější, [bezplatný test](/cs/rejection-sensitivity) zabere asi pět minut.
+Až tě příště drobná poznámka silně zasáhne, dej si hodinu, než vyvodíš závěr. A pokud chceš vědět, která stránka citlivosti na odmítnutí je u tebe nejsilnější, [bezplatný test](/cs/rejection-sensitivity) zabere asi deset minut.

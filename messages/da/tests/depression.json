@@ -1,9 +1,9 @@
 {
   "name": "Depressionstest",
   "tagline": "Tjek dit humør, din energi og din tænkning de seneste to uger.",
-  "intro": "Inden for de sidste 2 uger, hvor ofte har du været generet af følgende problemer? Denne screening indeholder PHQ-9, et udbredt spørgeskema om depression, samt ekstra spørgsmål om humør, energi, søvn, tænkning og selvbillede. Det tager omkring fem minutter og er ikke en diagnose, men det kan hjælpe dig med at forstå, hvordan du har det, og om du bør søge støtte.",
+  "intro": "Inden for de sidste 2 uger, hvor ofte har du været generet af følgende problemer? Denne screening indeholder PHQ-9, et udbredt spørgeskema om depression, samt ekstra spørgsmål om humør, energi, søvn, tænkning og selvbillede. Det tager omkring ti minutter og er ikke en diagnose, men det kan hjælpe dig med at forstå, hvordan du har det, og om du bør søge støtte.",
   "seoTitle": "Depressionstest: Gratis screening baseret på PHQ-9",
-  "seoDescription": "Hvordan har dit humør været på det seneste? Tag denne depressionsscreening med PHQ-9 på 5 minutter, og få en rapport om humør, energi, søvn og tænkning.",
+  "seoDescription": "Hvordan har dit humør været på det seneste? Tag denne depressionsscreening med PHQ-9 på 10 minutter, og få en rapport om humør, energi, søvn og tænkning.",
   "items": [
     "Lille interesse for eller glæde ved at foretage dig ting",
     "Følt dig nedtrykt, deprimeret eller håbløs",

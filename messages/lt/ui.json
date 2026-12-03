@@ -43,7 +43,7 @@
       },
       {
         "title": "Atlikite testą",
-        "text": "Atsakykite į 100 klausimų paprasta skale. Dauguma testų trunka apie 5 minutes, o jūsų pažanga išsaugoma."
+        "text": "Atsakykite į 100 klausimų paprasta skale. Dauguma testų trunka apie 10 minučių, o jūsų pažanga išsaugoma."
       },
       {
         "title": "Skaitykite ataskaitą",
@@ -56,7 +56,7 @@
     "planFreePrice": "Nemokamai",
     "planFreeFeatures": [
       "Visi {count} testai nemokami",
-      "100 klausimų, apie 5 minutes",
+      "100 klausimų, apie 10 minučių",
       "Pažanga išsaugoma automatiškai",
       "Iškart matomos jūsų rezultatų sritys"
     ],
@@ -364,8 +364,8 @@
         "text": "Kiekvienas testas paremtas gerai ištirtais modeliais, tokiais kaip „Didysis penketas“, RIASEC ir prieraišumo teorija. Jei egzistuoja viešai prieinami klinikiniai klausimynai, pavyzdžiui, PHQ-9 ir PCL-5, juos įtraukiame ir vertiname pagal oficialią metodiką."
       },
       {
-        "title": "100 klausimų, 5 minutės",
-        "text": "Kiekvieną testą sudaro 100 trumpų teiginių, apimančių visas jo matuojamas dimensijas. Taip gaunamas kur kas patikimesnis vaizdas nei iš greitos dešimties klausimų viktorinos, o užtrunkate vis tiek tik apie penkias minutes."
+        "title": "100 klausimų, 10 minučių",
+        "text": "Kiekvieną testą sudaro 100 trumpų teiginių, apimančių visas jo matuojamas dimensijas. Taip gaunamas kur kas patikimesnis vaizdas nei iš greitos dešimties klausimų viktorinos, o užtrunkate vis tiek tik apie dešimt minučių."
       },
       {
         "title": "Parašyta tam, kad būtų skaitoma",

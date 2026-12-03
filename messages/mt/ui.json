@@ -43,7 +43,7 @@
       },
       {
         "title": "Agħmel it-test",
-        "text": "Wieġeb 100 mistoqsija fuq skala sempliċi. Il-biċċa l-kbira tat-testijiet jieħdu madwar 5 minuti u l-progress tiegħek jiġi ssejvjat."
+        "text": "Wieġeb 100 mistoqsija fuq skala sempliċi. Il-biċċa l-kbira tat-testijiet jieħdu madwar 10 minuti u l-progress tiegħek jiġi ssejvjat."
       },
       {
         "title": "Aqra r-rapport tiegħek",
@@ -56,7 +56,7 @@
     "planFreePrice": "B'xejn",
     "planFreeFeatures": [
       "It-testijiet kollha ({count}), b'xejn",
-      "100 mistoqsija, madwar 5 minuti",
+      "100 mistoqsija, madwar 10 minuti",
       "Il-progress jiġi ssejvjat awtomatikament",
       "Ħarsa immedjata lejn l-oqsma tar-riżultat tiegħek"
     ],
@@ -364,8 +364,8 @@
         "text": "Kull test huwa bbażat fuq oqfsa riċerkati sew bħall-Big Five, ir-RIASEC u t-teorija tal-attachment. Fejn jeżistu kwestjonarji kliniċi fid-dominju pubbliku, bħall-PHQ-9 u l-PCL-5, ninkluduhom u nużaw il-punteġġ uffiċjali tagħhom."
       },
       {
-        "title": "100 mistoqsija, 5 minuti",
-        "text": "Kull test juża 100 stqarrija qasira mqassma fuq kull dimensjoni li jkejjel. Dan jagħti stampa ferm aktar affidabbli minn kwiż malajr ta' għaxar mistoqsijiet, u xorta jieħu biss madwar ħames minuti."
+        "title": "100 mistoqsija, 10 minuti",
+        "text": "Kull test juża 100 stqarrija qasira mqassma fuq kull dimensjoni li jkejjel. Dan jagħti stampa ferm aktar affidabbli minn kwiż malajr ta' għaxar mistoqsijiet, u xorta jieħu biss madwar għaxar minuti."
       },
       {
         "title": "Miktub biex jinqara",

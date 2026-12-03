@@ -43,7 +43,7 @@
       },
       {
         "title": "Completează testul",
-        "text": "Răspunde la 100 de întrebări pe o scală simplă. Majoritatea testelor durează cam 5 minute, iar progresul tău este salvat."
+        "text": "Răspunde la 100 de întrebări pe o scală simplă. Majoritatea testelor durează cam 10 minute, iar progresul tău este salvat."
       },
       {
         "title": "Citește-ți raportul",
@@ -56,7 +56,7 @@
     "planFreePrice": "Gratuit",
     "planFreeFeatures": [
       "Toate cele {count} teste, gratuit",
-      "100 de întrebări, cam 5 minute",
+      "100 de întrebări, cam 10 minute",
       "Progres salvat automat",
       "Previzualizare instantanee a domeniilor rezultatului"
     ],
@@ -364,8 +364,8 @@
         "text": "Fiecare test se bazează pe modele bine cercetate, precum Big Five, RIASEC și teoria atașamentului. Acolo unde există chestionare clinice din domeniul public, precum PHQ-9 și PCL-5, le includem și folosim punctajul lor oficial."
       },
       {
-        "title": "100 de întrebări, 5 minute",
-        "text": "Fiecare test are 100 de afirmații scurte, distribuite pe toate dimensiunile pe care le măsoară. Asta oferă o imagine mult mai fiabilă decât un chestionar rapid de zece întrebări și durează totuși doar vreo cinci minute."
+        "title": "100 de întrebări, 10 minute",
+        "text": "Fiecare test are 100 de afirmații scurte, distribuite pe toate dimensiunile pe care le măsoară. Asta oferă o imagine mult mai fiabilă decât un chestionar rapid de zece întrebări și durează totuși doar vreo zece minute."
       },
       {
         "title": "Scrise ca să fie citite",

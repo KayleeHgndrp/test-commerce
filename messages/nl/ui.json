@@ -43,7 +43,7 @@
       },
       {
         "title": "Doe de test",
-        "text": "Beantwoord 100 vragen op een eenvoudige schaal. De meeste tests duren zo'n 5 minuten en je voortgang wordt bewaard."
+        "text": "Beantwoord 100 vragen op een eenvoudige schaal. De meeste tests duren zo'n 10 minuten en je voortgang wordt bewaard."
       },
       {
         "title": "Lees je rapport",
@@ -56,7 +56,7 @@
     "planFreePrice": "Gratis",
     "planFreeFeatures": [
       "Alle {count} tests gratis in te vullen",
-      "100 vragen, zo'n 5 minuten",
+      "100 vragen, zo'n 10 minuten",
       "Voortgang wordt automatisch bewaard",
       "Direct een voorproefje van je resultaatgebieden"
     ],
@@ -364,8 +364,8 @@
         "text": "Elke test is gebaseerd op goed onderzochte modellen zoals de Big Five, RIASEC en de hechtingstheorie. Waar vrij beschikbare klinische vragenlijsten bestaan, zoals de PHQ-9 en PCL-5, nemen we die op en gebruiken we hun officiële scoring."
       },
       {
-        "title": "100 vragen, 5 minuten",
-        "text": "Elke test bestaat uit 100 korte stellingen, verdeeld over alle dimensies die hij meet. Dat geeft een veel betrouwbaarder beeld dan een snelle quiz van tien vragen, en het kost je nog steeds maar zo'n vijf minuten."
+        "title": "100 vragen, 10 minuten",
+        "text": "Elke test bestaat uit 100 korte stellingen, verdeeld over alle dimensies die hij meet. Dat geeft een veel betrouwbaarder beeld dan een snelle quiz van tien vragen, en het kost je nog steeds maar zo'n tien minuten."
       },
       {
         "title": "Geschreven om gelezen te worden",

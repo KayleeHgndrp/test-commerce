@@ -1,9 +1,9 @@
 {
   "name": "Pénzügyi szemlélet teszt",
   "tagline": "Fedezd fel a pénzügyi személyiségedet és a hozzá illő szokásokat.",
-  "intro": "Ez a teszt feltárja a pénzügyi szemléletedet: azokat a hozzáállásokat és szokásokat, amelyek meghatározzák, hogyan keresel, költesz, takarékoskodsz és gondolkodsz a pénzről. Öt pénzügyi személyiséget hasonlít össze (a Takarékost, a Költekezőt, az Elkerülőt, a Státuszkeresőt és a Biztonságkeresőt), és megmutatja, melyik illik hozzád a legjobban. Őszintén válaszolj az alapján, hogyan viselkedsz általában. Körülbelül öt percet vesz igénybe, és a stílusodhoz illő, konkrét pénzügyi szokásokat ad.",
+  "intro": "Ez a teszt feltárja a pénzügyi szemléletedet: azokat a hozzáállásokat és szokásokat, amelyek meghatározzák, hogyan keresel, költesz, takarékoskodsz és gondolkodsz a pénzről. Öt pénzügyi személyiséget hasonlít össze (a Takarékost, a Költekezőt, az Elkerülőt, a Státuszkeresőt és a Biztonságkeresőt), és megmutatja, melyik illik hozzád a legjobban. Őszintén válaszolj az alapján, hogyan viselkedsz általában. Körülbelül tíz percet vesz igénybe, és a stílusodhoz illő, konkrét pénzügyi szokásokat ad.",
   "seoTitle": "Pénzügyi szemlélet teszt: Ismerd meg pénzügyi személyiséged",
-  "seoDescription": "Takarékos, költekező vagy elkerülő vagy? Töltsd ki ezt az ingyenes, 5 perces tesztet, ismerd meg pénzügyi személyiségedet, és kapj gyakorlati szokásokat.",
+  "seoDescription": "Takarékos, költekező vagy elkerülő vagy? Töltsd ki ezt az ingyenes, 10 perces tesztet, ismerd meg pénzügyi személyiségedet, és kapj gyakorlati szokásokat.",
   "items": [
     "Élvezem nézni, ahogy gyarapodnak a megtakarításaim.",
     "Egy új dolog megvásárlása feldobja a hangulatomat.",

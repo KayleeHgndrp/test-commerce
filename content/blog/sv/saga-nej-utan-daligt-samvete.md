@@ -87,7 +87,7 @@ Du behöver inte känna igen dig i alla. Känns fem eller fler väldigt bekanta 
 9. Du är ofta slutkörd av att ta hand om alla andra.
 10. Du spelar upp ett nej i huvudet i timmar och undrar om det togs illa upp.
 
-Den sista punkten överlappar med att övertänka. Om du går igenom samtal långt efter att de är slut förklarar vår artikel om [tecken på att du övertänker](/sv/blog/tecken-pa-att-du-overtanker) varför det händer och hur du slutar på kvällen. Vill du hellre mäta hur starka de fyra sidorna är hos dig? Det kostnadsfria [testet för att vara till lags](/sv/people-pleaser) tar ungefär fem minuter.
+Den sista punkten överlappar med att övertänka. Om du går igenom samtal långt efter att de är slut förklarar vår artikel om [tecken på att du övertänker](/sv/blog/tecken-pa-att-du-overtanker) varför det händer och hur du slutar på kvällen. Vill du hellre mäta hur starka de fyra sidorna är hos dig? Det kostnadsfria [testet för att vara till lags](/sv/people-pleaser) tar ungefär tio minuter.
 
 ## Lär dig säga nej: sju steg som fungerar i praktiken
 

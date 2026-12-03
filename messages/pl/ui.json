@@ -43,7 +43,7 @@
       },
       {
         "title": "Rozwiąż test",
-        "text": "Odpowiedz na 100 pytań na prostej skali. Większość testów zajmuje około 5 minut, a Twoje postępy są zapisywane."
+        "text": "Odpowiedz na 100 pytań na prostej skali. Większość testów zajmuje około 10 minut, a Twoje postępy są zapisywane."
       },
       {
         "title": "Przeczytaj raport",
@@ -56,7 +56,7 @@
     "planFreePrice": "Bezpłatnie",
     "planFreeFeatures": [
       "Wszystkie testy ({count}) za darmo",
-      "100 pytań, około 5 minut",
+      "100 pytań, około 10 minut",
       "Automatyczny zapis postępów",
       "Natychmiastowy podgląd obszarów wyniku"
     ],
@@ -364,8 +364,8 @@
         "text": "Każdy test opiera się na dobrze zbadanych modelach, takich jak Wielka Piątka, RIASEC i teoria przywiązania. Tam, gdzie istnieją ogólnodostępne kwestionariusze kliniczne, takie jak PHQ-9 i PCL-5, włączamy je i stosujemy ich oficjalny sposób punktacji."
       },
       {
-        "title": "100 pytań, 5 minut",
-        "text": "Każdy test składa się ze 100 krótkich stwierdzeń obejmujących wszystkie mierzone wymiary. Daje to znacznie bardziej wiarygodny obraz niż szybki quiz z dziesięcioma pytaniami, a zajmuje tylko około pięciu minut."
+        "title": "100 pytań, 10 minut",
+        "text": "Każdy test składa się ze 100 krótkich stwierdzeń obejmujących wszystkie mierzone wymiary. Daje to znacznie bardziej wiarygodny obraz niż szybki quiz z dziesięcioma pytaniami, a zajmuje tylko około dziesięciu minut."
       },
       {
         "title": "Pisane tak, by je czytać",

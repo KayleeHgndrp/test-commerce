@@ -119,7 +119,7 @@ Artsen gebruiken soms de Mood Disorder Questionnaire (MDQ), een korte screenings
 
 ## Wat onze test wel en niet zegt
 
-Onze [bipolariteitstest](/nl/bipolar) vraagt naar vier gebieden: periodes van verhoogde stemming, energie en activiteit, depressieve periodes en hoe je stemming over de tijd verschuift. Je kijkt naar je leven als geheel, niet alleen naar de laatste weken. Het kost ongeveer vijf minuten.
+Onze [bipolariteitstest](/nl/bipolar) vraagt naar vier gebieden: periodes van verhoogde stemming, energie en activiteit, depressieve periodes en hoe je stemming over de tijd verschuift. Je kijkt naar je leven als geheel, niet alleen naar de laatste weken. Het kost ongeveer tien minuten.
 
 **Wat hij wel doet:** hij laat in gewone taal zien op welke van die gebieden je antwoorden opvallen. Dat helpt je om je eigen patroon beter te begrijpen en te beslissen of het de moeite waard is om het met een professional te bespreken. Veel mensen vinden het ook makkelijker om met een arts te praten als ze hun ervaringen eenmaal onder woorden hebben gebracht.
 

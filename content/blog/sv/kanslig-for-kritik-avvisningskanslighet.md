@@ -143,4 +143,4 @@ Det testet inte gör: det ställer ingen diagnos, säger ingenting om adhd eller
 
 Att vara känslig för avvisning är mänskligt. Men om rädslan hindrar dig från att söka jobb, skaffa vänner eller säga vad du tycker kan det hjälpa att prata med en psykolog. Metoder som kognitiv beteendeterapi fungerar bra för många med det här mönstret.
 
-Nästa gång en liten kommentar tar hårt, ge dig själv en timme innan du drar en slutsats. Och vill du veta vilken sida av avvisningskänslighet som är starkast hos dig tar [gratistestet](/sv/rejection-sensitivity) ungefär fem minuter.
+Nästa gång en liten kommentar tar hårt, ge dig själv en timme innan du drar en slutsats. Och vill du veta vilken sida av avvisningskänslighet som är starkast hos dig tar [gratistestet](/sv/rejection-sensitivity) ungefär tio minuter.

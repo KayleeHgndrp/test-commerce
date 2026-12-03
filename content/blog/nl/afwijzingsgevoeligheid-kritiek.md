@@ -143,4 +143,4 @@ Wat de test niet doet: hij geeft geen diagnose, zegt niets over ADHD of een ande
 
 Gevoelig zijn voor afwijzing is menselijk. Maar houdt de angst je tegen om te solliciteren, vriendschappen aan te gaan of te zeggen wat je denkt, dan kan het helpen om met een psycholoog te praten. Een aanpak zoals cognitieve gedragstherapie werkt voor veel mensen met dit patroon goed.
 
-Komt een kleine opmerking de volgende keer hard binnen, geef jezelf dan een uur voordat je een conclusie trekt. En wil je weten welke kant van afwijzingsgevoeligheid bij jou het sterkst is, dan duurt de [gratis test](/nl/rejection-sensitivity) ongeveer vijf minuten.
+Komt een kleine opmerking de volgende keer hard binnen, geef jezelf dan een uur voordat je een conclusie trekt. En wil je weten welke kant van afwijzingsgevoeligheid bij jou het sterkst is, dan duurt de [gratis test](/nl/rejection-sensitivity) ongeveer tien minuten.

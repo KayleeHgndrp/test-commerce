@@ -24,7 +24,7 @@ export async function buildLlmsTxt(full: boolean) {
     fmt(ui.about.mission, vars),
     `## Key facts`,
     list([
-      `${tests.length} online psychological tests, each with 100 statements and taking about 5 minutes.`,
+      `${tests.length} online psychological tests, each with 100 statements and taking about 10 minutes.`,
       `Taking a test and seeing a preview of the result areas is free; no account is needed.`,
       `The full personal report costs ${vars.price} once per test (no subscription) and is emailed within minutes.`,
       `Other options, all one-time payments: a pack of ${site.packSize} reports for ${formatPrice(locale, site.packPriceCents)}, an all-access pass that unlocks the report of every test for ${formatPrice(locale, site.allPriceCents)}, and a couple report that compares two people for ${formatPrice(locale, site.couplePriceCents)}.`,

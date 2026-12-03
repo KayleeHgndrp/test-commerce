@@ -3,7 +3,7 @@
   "kind": "likert",
   "scale": "agree",
   "category": "personality",
-  "minutes": 5,
+  "minutes": 10,
   "icon": "💎",
   "outcome": "top",
   "dimensions": ["wisdom", "courage", "humanity", "justice", "temperance", "transcendence"],

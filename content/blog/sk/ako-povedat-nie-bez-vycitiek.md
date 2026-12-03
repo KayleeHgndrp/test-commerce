@@ -87,7 +87,7 @@ Nemusíš sa spoznať vo všetkom. Ak ti päť bodov alebo viac znie veľmi pove
 9. Často si vyčerpaný z toho, ako sa staráš o všetkých.
 10. Svoje nie si v hlave prehrávaš celé hodiny a premýšľaš, či nevyznelo zle.
 
-Posledný bod sa prekrýva s prílišným premýšľaním. Ak sa k rozhovorom vraciaš ešte dlho po tom, čo sa skončili, náš článok o tom, [ako spoznať, že príliš premýšľaš](/sk/blog/prilis-premyslam-znaky-ako-prestat), vysvetľuje, prečo sa to deje a ako s tým večer prestať. Chceš radšej zmerať, aké silné sú u teba tie štyri stránky? Bezplatný [test snahy vyhovieť všetkým](/sk/people-pleaser) trvá asi päť minút.
+Posledný bod sa prekrýva s prílišným premýšľaním. Ak sa k rozhovorom vraciaš ešte dlho po tom, čo sa skončili, náš článok o tom, [ako spoznať, že príliš premýšľaš](/sk/blog/prilis-premyslam-znaky-ako-prestat), vysvetľuje, prečo sa to deje a ako s tým večer prestať. Chceš radšej zmerať, aké silné sú u teba tie štyri stránky? Bezplatný [test snahy vyhovieť všetkým](/sk/people-pleaser) trvá asi desať minút.
 
 ## Ako sa naučiť povedať nie: sedem krokov do praxe
 

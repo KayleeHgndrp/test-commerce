@@ -121,7 +121,7 @@ Læger bruger nogle gange Mood Disorder Questionnaire (MDQ), et kort screeningss
 
 ## Hvad vores test siger, og hvad den ikke siger
 
-Vores [bipolar-test](/da/bipolar) spørger til fire områder: perioder med forhøjet stemning, energi og aktivitet, depressive perioder og hvordan dit humør skifter over tid. Du tænker på dit liv som helhed, ikke kun de seneste uger. Det tager cirka fem minutter.
+Vores [bipolar-test](/da/bipolar) spørger til fire områder: perioder med forhøjet stemning, energi og aktivitet, depressive perioder og hvordan dit humør skifter over tid. Du tænker på dit liv som helhed, ikke kun de seneste uger. Det tager cirka ti minutter.
 
 **Hvad den kan:** Den viser i et klart sprog, på hvilke områder dine svar skiller sig ud. Det kan hjælpe dig med at forstå dit eget mønster bedre og beslutte, om det er værd at tale med en fagperson om. Mange synes også, det er lettere at tale med en læge, når de først har sat ord på deres oplevelser.
 
