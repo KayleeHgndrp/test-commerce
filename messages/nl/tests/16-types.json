@@ -137,6 +137,34 @@
     }
   },
   "summary": "Je type combineert vier voorkeuren: Extraversie of Introversie (E/I), Gewaarwording of Intuïtie (S/N), Denken of Voelen (T/F) en Oordelen of Waarnemen (J/P). Elke schaal laat zien hoe sterk je naar één kant neigt; scores rond de 50 % betekenen dat je beide kanten vrij flexibel gebruikt. Typen beschrijven voorkeuren, geen vaardigheden, en geen enkel type is beter dan een ander.",
+  "guide": {
+    "title": "Zo lees je je type van vier letters",
+    "paragraphs": [
+      "Je beoordeelt 100 korte uitspraken en de test zet je antwoorden om in een score op vier schalen. Per schaal zie je naar welke kant je neigt en hoe sterk, als percentage. Je vier letters komen van de kant die per schaal wint: E of I, S of N, T of F, J of P. Samen vormen ze een van de 16 types, zoals INFP of ESTJ. Het model gaat terug op de ideeën van Carl Jung over psychologische types, die Isabel Briggs Myers en Katharine Cook Briggs later verder uitwerkten. Deze test gebruikt dezelfde vier schalen met eigen uitspraken. Het is dus niet de officiële MBTI-vragenlijst.",
+      "Kijk naar de percentages en niet alleen naar de letters. Een score van 85 procent op Introversie zegt iets heel anders dan 52 procent. Bij 52 procent zit je dicht bij het midden en kan die letter op een andere dag omslaan. Dat is geen fout in de test. Het betekent dat je beide kanten gebruikt. De meeste mensen die bij een tweede keer een ander type krijgen, hebben een of twee schalen rond de 50.",
+      "De letters zeggen het meest als je ze in paren leest. De middelste twee letters laten zien hoe je informatie opneemt en hoe je beslist. NF-types zoeken vaak betekenis en groei in mensen, ST-types feiten die in de praktijk werken, NT-types systemen en logica, en SF-types concrete zorg voor de mensen om hen heen. De eerste letter zegt vooral waar je energie vandaan komt, de laatste hoeveel structuur je fijn vindt.",
+      "Een type beschrijft een voorkeur, geen vaardigheid. Een introvert kan prima presenteren en een T-type kan heel zorgzaam zijn. Je type laat zien wat vanzelf gaat en wat je energie kost. Daardoor is het handig bij gewone vragen: waarom sommige vergaderingen je uitputten, waarom een collega sneller wil beslissen dan jij, of waarom jij en je partner een vakantie zo anders plannen.",
+      "Een eerlijke kanttekening: onderzoekers hebben kritiek op het model met vier letters, omdat mensen zelden netjes in een van twee hokjes passen. De Big Five is beter onderzocht. Gebruik je type als begin van zelfreflectie, niet als etiket en nooit als reden om iemand wel of niet aan te nemen. Wil je een fijner beeld? Doe dan ook de Big Five-test en vergelijk de twee uitslagen."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is dit hetzelfde als de MBTI?",
+      "a": "Nee. De MBTI is een officiële, betaalde vragenlijst. Deze test meet dezelfde vier voorkeursschalen met eigen uitspraken. Je uitslag is dus vergelijkbaar, maar het is geen officiële MBTI-uitslag."
+    },
+    {
+      "q": "Waarom krijg ik een ander type dan de vorige keer?",
+      "a": "Meestal omdat een of meer schalen dicht bij 50 procent liggen. Dan laat een kleine verandering in je antwoorden een letter omslaan. Kijk naar je percentages: de schalen met een duidelijke voorsprong zijn het stabiele deel van je type."
+    },
+    {
+      "q": "Welke persoonlijkheidstypes komen het meest voor?",
+      "a": "In grote steekproeven horen ISFJ, ESFJ en ISTJ bij de meest voorkomende types, en INFJ en ENTJ bij de zeldzaamste. De precieze percentages verschillen per onderzoek en per land, dus zie ze als een ruwe richtlijn."
+    },
+    {
+      "q": "Wat is het verschil tussen de 16 types en de Big Five?",
+      "a": "De 16 types zetten je aan een kant van vier schalen. De Big Five meet vijf eigenschappen op een glijdende schaal, waaronder emotionele stabiliteit, die bij de 16 types ontbreekt. De Big Five is wetenschappelijk beter onderbouwd, de 16 types zijn in het dagelijks leven vaak makkelijker te herkennen."
+    }
+  ],
   "types": {
     "ISTJ": {
       "name": "Het Anker",

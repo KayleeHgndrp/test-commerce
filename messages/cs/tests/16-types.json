@@ -137,6 +137,34 @@
     }
   },
   "summary": "Váš typ kombinuje čtyři preference: extraverzi, nebo introverzi (E/I), smysly, nebo intuici (S/N), myšlení, nebo cítění (T/F) a usuzování, nebo vnímání (J/P). Každá škála ukazuje, jak silně se kloníte k jedné straně; skóre blízko 50 % znamená, že obě strany používáte poměrně flexibilně. Typy popisují preference, ne schopnosti, a žádný typ není lepší než jiný.",
+  "guide": {
+    "title": "Jak číst svůj čtyřpísmenný typ",
+    "paragraphs": [
+      "Ohodnotíte 100 krátkých tvrzení a test vaše odpovědi převede na skóre na čtyřech škálách. U každé škály uvidíte, ke které straně se přikláníte a jak silně, v procentech. Vaša čtyři písmena pocházejí ze strany, která na dané škále převáží: E nebo I, S nebo N, T nebo F, J nebo P. Dohromady tvoří jeden z 16 typů, například INFP nebo ESTJ. Model vychází z myšlenek Carla Junga o psychologických typech, které později rozpracovaly Isabel Briggs Myers a Katharine Cook Briggs. Tento test používá stejné čtyři škály s vlastními tvrzeními, takže nejde o oficiální dotazník MBTI.",
+      "Dívejte se na procenta, ne jen na písmena. Skóre 85 procent u introverze říká něco úplně jiného než 52 procent. Při 52 procentech jste blízko středu a jiný den se to písmeno může překlopit. Nejde o chybu testu. Znamená to, že používáte obě strany. Většina lidí, kterým při opakování testu vyjde jiný typ, má jednu nebo dvě škály blízko 50.",
+      "Písmena řeknou nejvíc, když je čtete ve dvojicích. Prostřední dvě písmena ukazují, jak vnímáte informace a jak se rozhodujete. Typy NF často hledají smysl a růst v lidech, typy ST fakta, která fungují v praxi, typy NT systémy a logiku a typy SF konkrétní péči o lidi kolem sebe. První písmeno říká hlavně to, odkud čerpáte energii, a poslední, kolik struktury vám vyhovuje.",
+      "Typ popisuje preferenci, ne schopnost. Introvert může skvěle prezentovat a typ T může být velmi starostlivý. Váš typ ukazuje, co vám jde přirozeně a co vás stojí energii. Proto se hodí na běžné otázky: proč vás některé porady vyčerpají, proč chce kolega rozhodovat rychleji než vy nebo proč vy a váš partner plánujete dovolenou tak odlišně.",
+      "Poctivé upozornění: výzkumníci model se čtyřmi písmeny kritizují, protože lidé jen zřídka zapadnou úhledně do jedné ze dvou škatulek, a model Big Five je lépe prověřený. Berte svůj typ jako výchozí bod k zamyšlení, ne jako nálepku a nikdy jako důvod někoho přijmout nebo odmítnout. Chcete jemnější obraz? Udělejte si také test Big Five a oba výsledky porovnejte."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Je to totéž co MBTI?",
+      "a": "Ne. MBTI je oficiální placený dotazník. Tento test měří stejné čtyři škály preferencí s vlastními tvrzeními. Váš výsledek je tedy srovnatelný, ale nejde o oficiální výsledek MBTI."
+    },
+    {
+      "q": "Proč mi vyšel jiný typ než minule?",
+      "a": "Většinou proto, že jedna nebo více škál leží blízko 50 procent. Pak stačí malá změna v odpovědích a písmeno se překlopí. Podívejte se na svá procenta: škály s jasnou převahou jsou stabilní částí vašeho typu."
+    },
+    {
+      "q": "Které typy osobnosti jsou nejčastější?",
+      "a": "Ve velkých vzorcích patří ISFJ, ESFJ a ISTJ k nejčastějším typům, zatímco INFJ a ENTJ k nejvzácnějším. Přesná procenta se liší podle studie i země, proto je berte jako hrubé vodítko."
+    },
+    {
+      "q": "Jaký je rozdíl mezi 16 typy a modelem Big Five?",
+      "a": "16 typů vás zařadí na jednu stranu čtyř škál. Big Five měří pět rysů na plynulé škále, včetně emoční stability, kterou 16 typů nezahrnuje. Big Five je výzkumem lépe podložený, 16 typů se ale v běžném životě často snáz pozná."
+    }
+  ],
   "types": {
     "ISTJ": {
       "name": "Kotva",

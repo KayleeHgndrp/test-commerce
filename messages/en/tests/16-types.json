@@ -137,6 +137,34 @@
     }
   },
   "summary": "Your type combines four preferences: Extraversion or Introversion (E/I), Sensing or Intuition (S/N), Thinking or Feeling (T/F) and Judging or Perceiving (J/P). Each scale shows how strongly you lean to one side; scores near 50 % mean you use both sides fairly flexibly. Types describe preferences, not abilities, and no type is better than another.",
+  "guide": {
+    "title": "How to read your four-letter type",
+    "paragraphs": [
+      "You rate 100 short statements, and the test turns your answers into a score on four scales. For each scale you see which side you lean to and how strongly, as a percentage. Your four letters come from the side that wins on each scale: E or I, S or N, T or F, J or P. Together they make one of 16 types, such as INFP or ESTJ. The model goes back to Carl Jung's ideas about psychological types, which Isabel Briggs Myers and Katharine Cook Briggs later worked out further. This test uses the same four scales with its own statements, so it is not the official MBTI questionnaire.",
+      "Look at the percentages, not only at the letters. A score of 85 percent on Introversion says something very different from 52 percent. At 52 percent you sit close to the middle, and on another day that letter could flip. That is not a fault in the test. It means you use both sides. Most people who get a different type when they retake a test have one or two scales close to 50.",
+      "The letters say most when you read them in pairs. The middle two letters show how you take in information and how you decide. NF types tend to look for meaning and growth in people, ST types for facts that work in practice, NT types for systems and logic, and SF types for concrete care for the people around them. The first letter mainly says where your energy comes from, and the last one how much structure you like.",
+      "A type describes a preference, not a skill. An introvert can give a great presentation and a T type can be very caring. Your type shows what comes naturally and what costs you energy. That makes it useful for everyday questions: why some meetings drain you, why a colleague wants decisions faster than you do, or why you and your partner plan a holiday so differently.",
+      "A fair warning: researchers criticise the four-letter model because people rarely fall neatly into one of two boxes, and the Big Five is the better tested model. Use your type as a starting point for reflection, not as a label and never as a reason to hire or reject someone. Want a finer picture? Take the Big Five test as well and compare the two results."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is this the same as the MBTI?",
+      "a": "No. The MBTI is an official, paid questionnaire. This test measures the same four preference scales with its own statements, so your result is comparable but it is not an official MBTI result."
+    },
+    {
+      "q": "Why did I get a different type than last time?",
+      "a": "Usually because one or more scales are close to 50 percent. Then a small change in how you answer flips a letter. Look at your percentages: the scales with a clear lead are the stable part of your type."
+    },
+    {
+      "q": "Which personality types are the most common?",
+      "a": "In large samples, ISFJ, ESFJ and ISTJ are among the most common types, while INFJ and ENTJ are among the rarest. The exact percentages differ per study and per country, so see them as a rough guide."
+    },
+    {
+      "q": "What is the difference between the 16 types and the Big Five?",
+      "a": "The 16 types place you on one side of four scales. The Big Five measures five traits on a sliding scale, including emotional stability, which the 16 types leave out. The Big Five is better supported by research, while the 16 types are often easier to recognise in daily life."
+    }
+  ],
   "types": {
     "ISTJ": {
       "name": "The Anchor",
