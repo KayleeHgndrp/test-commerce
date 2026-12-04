@@ -1,6 +1,817 @@
 [
  {
   "locale": "cs",
+  "slug": "skrivan-nebo-sova-chronotyp",
+  "title": "Skřivan, nebo sova? Co o tvém dni prozrazuje tvůj chronotyp",
+  "description": "Někdo je v sedm ráno svěží, jiný se pořádně probudí až po večeři. Co je chronotyp, jak poznáš, jestli jsi skřivan, nebo sova, proč je pondělí pro sovy tak těžké a jak si naplánovat den podle vlastního rytmu.",
+  "date": "2026-12-04T00:00:00.000Z",
+  "author": "Redakce Personality Reveal",
+  "category": "Pohoda",
+  "tags": [
+   "chronotyp",
+   "skřivan",
+   "sova",
+   "spánek",
+   "energie",
+   "cirkadiánní rytmus",
+   "sociální jet lag"
+  ],
+  "seoTitle": "Skřivan, nebo sova? Jak poznat svůj chronotyp",
+  "metaDescription": "Jsi skřivan, nebo sova? Jak poznat svůj chronotyp, proč pondělí působí jako jet lag a jak si rozvrhnout práci, sport a spánek podle svého rytmu.",
+  "keywords": [
+   "skřivan nebo sova",
+   "jsem skřivan nebo sova",
+   "chronotyp",
+   "test chronotypu",
+   "ranní ptáče",
+   "noční sova",
+   "cirkadiánní rytmus",
+   "sociální jet lag"
+  ],
+  "noindex": false,
+  "translationKey": "chronotype-morning-evening",
+  "related": [],
+  "relatedTests": [
+   "chronotype",
+   "overthinking",
+   "personality"
+  ],
+  "faq": [
+   {
+    "q": "Jsou sovy prostě líné?",
+    "a": "Ne. Sově jdou vnitřní hodiny později, než je průměr. Tělo začíná večer tvořit spánkový hormon později a ráno se později probouzí. Sovy, které musí každý den brzy vstávat, často spí málo, a zvenku to vypadá jako lenost. S pracovní dobou, která jim sedí, pracují stejně tvrdě jako skřivani."
+   },
+   {
+    "q": "Může se ze sovy stát skřivan?",
+    "a": "Částečně. Chronotyp je zčásti dědičný a mění se s věkem, takže typ jen tak nevyměníš. Svůj rytmus ale můžeš o kus posunout dřív: hodně denního světla brzy po probuzení, méně ostrého světla a obrazovek pozdě večer a stálý čas vstávání i o víkendu. Mnoho sov tak získá hodinu. Pravým skřivanem se ale stane málokdo."
+   },
+   {
+    "q": "Co je sociální jet lag?",
+    "a": "Sociální jet lag je rozdíl mezi tím, kdy chce tvoje tělo spát, a tím, kdy ti spát dovolí práce nebo škola. Když o víkendu spíš od jedné do deseti a ve všední dny od půl dvanácté do tři čtvrtě na sedm, posouváš si hodiny každé pondělí a sobotu o několik hodin. Je to podobné, jako bys dvakrát týdně přelétal časová pásma. Nejvíc ho mívají sovy."
+   },
+   {
+    "q": "Co když nejsem ani skřivan, ani sova?",
+    "a": "Pak jsi v dobré společnosti. Většina lidí je někde mezi, s vrcholem na konci dopoledne a útlumem po obědě. Pro tebe je důležitější, jak jsi pružný. Někteří lidé mezi oběma typy se snadno přizpůsobí ranní směně nebo pozdnímu večírku, jiní potřebují každý den stejnou dobu spánku, aby se cítili dobře."
+   }
+  ],
+  "draft": false,
+  "readMinutes": 8,
+  "headings": [
+   {
+    "id": "co-je-vlastne-chronotyp",
+    "text": "Co je vlastně chronotyp?",
+    "depth": 2
+   },
+   {
+    "id": "jsem-skrivan-nebo-sova",
+    "text": "Jsem skřivan, nebo sova?",
+    "depth": 2
+   },
+   {
+    "id": "tri-situace-ve-kterych-se-chronotyp-ukaze",
+    "text": "Tři situace, ve kterých se chronotyp ukáže",
+    "depth": 2
+   },
+   {
+    "id": "sova-s-praci-od-osmi-do-ctyr",
+    "text": "Sova s prací od osmi do čtyř",
+    "depth": 3
+   },
+   {
+    "id": "par-ktery-neni-nikdy-unaveny-ve-stejnou-dobu",
+    "text": "Pár, který není nikdy unavený ve stejnou dobu",
+    "depth": 3
+   },
+   {
+    "id": "pubertak-ktery-nemuze-usnout",
+    "text": "Puberťák, který nemůže usnout",
+    "depth": 3
+   },
+   {
+    "id": "socialni-jet-lag-proc-je-pondeli-tak-tezke",
+    "text": "Sociální jet lag: proč je pondělí tak těžké",
+    "depth": 2
+   },
+   {
+    "id": "da-se-chronotyp-zmenit",
+    "text": "Dá se chronotyp změnit?",
+    "depth": 2
+   },
+   {
+    "id": "jak-si-usporadat-den-podle-sveho-rytmu",
+    "text": "Jak si uspořádat den podle svého rytmu",
+    "depth": 2
+   },
+   {
+    "id": "kdy-jde-o-vic-nez-o-rytmus",
+    "text": "Kdy jde o víc než o rytmus",
+    "depth": 2
+   },
+   {
+    "id": "co-test-chronotypu-rekne-a-co-ne",
+    "text": "Co test chronotypu řekne a co ne",
+    "depth": 2
+   }
+  ],
+  "html": "<p>Jestli jsi skřivan, nebo sova, určuje tvůj chronotyp: doba dne, kdy tvoje tělo nejraději bdí, je bystré a kdy je ospalé. Skřivani se unaví brzy večer a krátce po probuzení mají jasnou hlavu. Sovy ožívají večer a ráno se dlouho rozjíždějí. Většina lidí je někde mezi. Nejlepší vodítko je, co děláš ve volné dny bez budíku, ne v pracovní dny.</p>\n<p>Zní to jednoduše, ale spousta lidí neví, jaký typ je. Náročná práce, děti nebo roky brzkého budíku přirozený rytmus dobře schovají. Níže se dočteš, co je chronotyp, jak poznáš ten svůj, tři situace z běžného života, kdy na něm opravdu záleží, a jak si podle něj uspořádat den.</p>\n<h2 id=\"co-je-vlastne-chronotyp\">Co je vlastně chronotyp?</h2>\n<p>Každý má vnitřní hodiny: malou skupinu buněk v mozku, která běží v rytmu zhruba 24 hodin. Tyto hodiny určují, kdy ti stoupá tělesná teplota, kdy tvoříš spánkový hormon melatonin a kdy máš hlad, jsi bystrý nebo unavený. Nejdou přesně 24 hodin, takže každý den potřebují malé postrčení, aby nezačaly jít jinak. Nejsilnějším postrčením je světlo, hlavně denní světlo ráno.</p>\n<p>Chronotyp je to, jak tyto hodiny stojí vůči hodinám na zdi. U skřivana běží celý rytmus brzy: ospalý v deset večer, úplně čilý v šest ráno. U sovy běží později: úplně čilá v jedenáct večer, rozespalá v sedm ráno. Ani jedno není lepší. Je to stejný systém, jen jinak načasovaný.</p>\n<p>Vědci to měří už desítky let. Nejznámější dotazník sestavili Horne a Östberg v sedmdesátých letech. Později se německý chronobiolog Till Roenneberg se svým týmem ptal opravdu velkého počtu lidí, kdy spí v pracovní dny a kdy ve volné dny. Jeden z jejich hlavních závěrů: chronotyp je škála, ne dvě škatulky. Extrémní skřivani a extrémní sovy existují, ale většina lidí spadá do širokého středu.</p>\n<h2 id=\"jsem-skrivan-nebo-sova\">Jsem skřivan, nebo sova?</h2>\n<p>Nejrychleji to zjistíš podle volných dnů. Když nezvoní budík, nemáš brzkou schůzku a nebudí tě malé dítě, kdy usneš a kdy se sám probudíš? Roennebergův tým používá střed mezi těmito dvěma časy. Když spíš od půlnoci do osmi, střed tvého spánku je ve čtyři. Čím později tento střed, tím pozdější chronotyp.</p>\n<p>Znaky, že se blížíš ke skřivanovi:</p>\n<ul>\n<li>Budíš se pár minut před budíkem, i po krátké noci.</li>\n<li>Nejlepší práci odvedeš před obědem a pozdě odpoledne cítíš jasný útlum.</li>\n<li>Na večírku se kolem desáté začneš dívat na hodiny.</li>\n<li>Ve volné dny vstáváš zhruba ve stejnou dobu jako v pracovní.</li>\n</ul>\n<p>Znaky, že se blížíš k sově:</p>\n<ul>\n<li>První hodina po probuzení je jako chůze mlhou a ještě nemáš hlad.</li>\n<li>Kolem deváté nebo desáté večer dostaneš druhý dech, právě když bys měl zpomalit.</li>\n<li>Často si říkáš „dnes půjdu spát brzo&quot; a v půl jedné ještě nespíš.</li>\n<li>Ve volné dny spíš o dvě nebo tři hodiny déle než v pracovní dny.</li>\n</ul>\n<p>Poznáváš se v obojím? To je běžné. Pak je užitečnější otázka, jak jsi pružný. Někdo si snadno zvykne na noční směnu nebo dlouhý let, jiný je několik dní mimo po jediném pozdním večeru. Tato pružnost je jednou z věcí, na které se dívá <a href=\"/cs/chronotype\">test chronotypu</a>, vedle ranní bdělosti, večerní bdělosti a doby spánku.</p>\n<h2 id=\"tri-situace-ve-kterych-se-chronotyp-ukaze\">Tři situace, ve kterých se chronotyp ukáže</h2>\n<h3 id=\"sova-s-praci-od-osmi-do-ctyr\">Sova s prací od osmi do čtyř</h3>\n<p>Petra je 34 a pracuje v kanceláři, kde všichni začínají v půl deváté. Budík jí zvoní ve tři čtvrtě na sedm. Vstane, mlčky pije kávu a doopravdy vzhůru je až kolem desáté. V půl jedenácté večer najednou dostane energii, uklidí kuchyň, odpoví na zprávy a usne v půl jedné. O víkendu spí do půl jedenácté a cítí se skvěle.</p>\n<p>Petra si myslí, že jí chybí sebekázeň. Její tělo ale dělá přesně to, co tělo sovy. Problém je v rozdílu mezi jejími vnitřními hodinami a rozvrhem, kvůli kterému od pondělí do pátku spí málo. Pro Petru je řešení v malých věcech: víc denního světla ráno, méně světla z obrazovek pozdě večer a zeptat se, jestli by nejnáročnější práci mohla dělat po desáté.</p>\n<h3 id=\"par-ktery-neni-nikdy-unaveny-ve-stejnou-dobu\">Pár, který není nikdy unavený ve stejnou dobu</h3>\n<p>Tomáš je vzhůru v šest, chce si povídat u snídaně a v posteli je ve čtvrt na jedenáct. Lucie nevypraví slovo před osmou a o týdnu si chce konečně popovídat v jedenáct večer. Léta si oba mysleli, že se ten druhý nesnaží. On si myslel, že ho ráno ignoruje. Ona si myslela, že chodí spát, aby se jí vyhnul.</p>\n<p>Když pochopili, že jde o rytmus a ne o neochotu, hádky skončily. Důležité rozhovory přesunuli na brzký večer po večeři, kdy jsou oba docela čilí. Tomáš už nezačíná velká témata v sedm ráno a Lucie neotevírá plány, když on už napůl spí.</p>\n<h3 id=\"pubertak-ktery-nemuze-usnout\">Puberťák, který nemůže usnout</h3>\n<p>Šestnáctiletý Jakub leží každý večer vzhůru do půl jedné a v sedm ráno ho nejde vzbudit. Rodiče tomu říkají lenost a vinu dávají mobilu. Mobil nepomáhá, ale děje se toho víc. V pubertě se vnitřní hodiny skoro u každého posunou později. Z Roennebergových dat vyplývá, že nejpozději jsou lidé nastavení kolem konce dospívání. Pak se hodiny po zbytek života pomalu posouvají dřív.</p>\n<p>Neznamená to, že je všechno dovolené. Puberťákovi prospěje tmavý, klidný pokoj a mobil mimo ložnici. Ale pomáhá vědět, že „prostě choď spát dřív&quot; je v šestnácti těžší než ve čtyřiceti.</p>\n<h2 id=\"socialni-jet-lag-proc-je-pondeli-tak-tezke\">Sociální jet lag: proč je pondělí tak těžké</h2>\n<p>Když chce tvoje tělo spát v jinou dobu, než ti dovolí rozvrh, vzniká to, čemu Roenneberg říká sociální jet lag. Petra z příkladu spí ve všední dny od půl jedné do tři čtvrtě na sedm a o víkendu od jedné do půl jedenácté. Každou sobotu jí hodiny skočí o několik hodin později a každé pondělí se musí vrátit. Je to podobné, jako bys dvakrát týdně přelétal několik časových pásem.</p>\n<p>Nejvíc to obvykle odnesou sovy, protože škola a práce často začínají brzy. Výsledkem je spánkový dluh, který během týdne roste, dlouhé víkendové spaní a pondělí, které připomíná kocovinu. Výzkumy spojují sociální jet lag s únavou, horší náladou a vyšší spotřebou kávy, alkoholu a cigaret, i když je těžké říct, co je přesně příčinou čeho.</p>\n<p>Víkendové vyspání není nepřítel. Doháníš spánek, který potřebuješ. Ale čím větší rozdíl mezi všedním dnem a víkendem, tím těžší pondělí. Jestli jsi sova, pomůže víc spát ve všední dny o trochu déle než o víkendu o hodně déle.</p>\n<h2 id=\"da-se-chronotyp-zmenit\">Dá se chronotyp změnit?</h2>\n<p>Jen částečně. Chronotyp je zčásti dědičný a vědci našli několik genů, které ovlivňují délku vnitřních hodin. Roli hraje i věk, jak ukazuje příklad s Jakubem. Vůlí z vyhraněné sovy přirozeného skřivana neuděláš.</p>\n<p>Co udělat můžeš, je rytmus posunout, protože hodiny reagují na světlo. Ranní světlo je posouvá dřív, ostré světlo pozdě večer později. Dobře to ukázala známá studie Kennetha Wrighta a kolegů z Colorada. Lidé, kteří týden stanovali jen s denním světlem a ohněm, bez lamp a obrazovek, chodili spát dřív. Nejvíc se posunuly hodiny pozdních typů, takže se rozdíl mezi sovami a skřivany zmenšil.</p>\n<p>V praxi to znamená:</p>\n<ul>\n<li>Do hodiny po probuzení jdi ven, i když je zataženo. Světlo venku je mnohem silnější než světlo uvnitř.</li>\n<li>Poslední hodinu před spaním měj ztlumenou: lampičky místo stropního světla, mobil se sníženým jasem nebo z dosahu.</li>\n<li>Ve volné dny vstávej nanejvýš zhruba o hodinu později než v pracovní. Doba usínání se pak přizpůsobí sama.</li>\n<li>Buď trpělivý. Posun o půl hodiny až hodinu trvá několik týdnů.</li>\n</ul>\n<h2 id=\"jak-si-usporadat-den-podle-sveho-rytmu\">Jak si uspořádat den podle svého rytmu</h2>\n<p>I když svůj typ změnit nemůžeš, často si můžeš vybrat, kdy co děláš. To obvykle přinese víc než boj s vlastním rytmem.</p>\n<p><strong>Pokud se blížíš ke skřivanovi:</strong> první hodiny dne věnuj soustředěné práci, těžkým rozhodnutím a psaní. Porady, e-maily a rutinní úkoly dej na odpoledne. Sportuj brzy, pokud tě to baví, protože tehdy máš nejvíc energie. Počítej s večerním útlumem, takže důležité rozhovory a úkoly nenechávej na desátou večer.</p>\n<p><strong>Pokud se blížíš k sově:</strong> začni den lehkými úkoly, jako jsou e-maily, plánování a úklid. Soustředěnou práci si naplánuj od konce dopoledne nebo na odpoledne. Sport pozdě odpoledne nebo brzy večer ti často sedne víc než v sedm ráno. Chraň svůj spánek pevnou hranicí pro práci a obrazovky, aby tě druhý dech nedržel vzhůru do dvou do rána.</p>\n<p><strong>Pokud jsi mezi:</strong> tvůj vrchol je obvykle na konci dopoledne. Čas zhruba mezi desátou a jednou využij na nejnáročnější práci a smiř se s útlumem po obědě. Krátká procházka venku pomůže víc než třetí káva.</p>\n<p>Každému typu pomáhá stejný základ: pravidelné jídlo, denní světlo přes den, kofein nejlépe zhruba do dvou odpoledne a ložnice, která je chladná a tmavá.</p>\n<h2 id=\"kdy-jde-o-vic-nez-o-rytmus\">Kdy jde o víc než o rytmus</h2>\n<p>Ne každý pozdní večer je otázkou chronotypu. Když ležíš vzhůru, protože se ti myšlenky točí v kruhu, jde většinou o přemítání a ne o vnitřní hodiny. V našem článku <a href=\"/cs/blog/prilis-premyslim-priznaky-jak-prestat\">Příliš přemýšlíš?</a> se dočteš, proč se to večer zhoršuje a co pomáhá.</p>\n<p>Velmi pozdní rytmus může souviset i s ADHD. Mnoho dospělých s ADHD zná to, že se jim těžko jde spát, večer dostanou příval energie a s rány bojují. Pokud to znáš spolu s potížemi se soustředěním a plánováním, čti dál v článku <a href=\"/cs/blog/adhd-u-dospelych-priznaky\">ADHD u dospělých: příznaky</a>.</p>\n<p>Obrať se na praktického lékaře, pokud nedokážeš usnout před druhou nebo třetí ráno, ani když se snažíš, pokud se každý den budíš příliš brzy a už neusneš, nebo pokud jsi týdny vyčerpaný, přestože v posteli trávíš dost hodin. Syndrom zpožděné fáze spánku i jiné potíže se spánkem se dají léčit a lékař může zjistit, jestli za tím není něco jiného.</p>\n<h2 id=\"co-test-chronotypu-rekne-a-co-ne\">Co test chronotypu řekne a co ne</h2>\n<p><a href=\"/cs/chronotype\">Test chronotypu</a> se ptá, jak čilý se cítíš v různých částech dne, kdy nejraději spíš a vstáváš a jak snadno se přizpůsobíš, když se ti změní rozvrh. Zabere zhruba deset minut. Odpovídej podle toho, co je ti přirozené, hlavně ve volné dny, ne podle toho, co od tebe chce současná práce.</p>\n<p>Dostaneš skóre ve čtyřech oblastech: ranní bdělost, večerní bdělost, doba spánku a pružnost. Zdarma hned uvidíš, která ze čtyř oblastí je u tebe nejsilnější. Celá zpráva ukáže všechna čtyři skóre s konkrétními radami, kdy se nejlépe soustředit, sportovat a spát.</p>\n<p>Test ti dá vhled do tvého vlastního vzorce. Není to spánkové vyšetření a nemůže stanovit diagnózu poruchy spánku. Tvůj výsledek se může v průběhu let i posunout, jednoduše proto, že se hodiny mění s věkem. Když za pár let vyjde jinak, neznamená to, že se test mýlil.</p>\n<p>Znalost chronotypu z tebe neudělá jiného člověka. Usnadní ti ale přestat si vyčítat pomalé ráno nebo bdělý večer a dát hodiny, kdy jsi nejsilnější, tomu, na čem ti nejvíc záleží.</p>\n"
+ },
+ {
+  "locale": "da",
+  "slug": "a-menneske-eller-b-menneske-dognrytme",
+  "title": "A-menneske eller B-menneske? Hvad din døgnrytme siger om din dag",
+  "description": "Nogle er skarpe klokken syv om morgenen, andre vågner først rigtigt efter aftensmaden. Hvad en kronotype er, hvordan du finder ud af, om du er A- eller B-menneske, hvorfor mandag er så tung for B-mennesker, og hvordan du planlægger dagen efter din egen døgnrytme.",
+  "date": "2026-12-04T00:00:00.000Z",
+  "author": "Redaktionen hos Personality Reveal",
+  "category": "Trivsel",
+  "tags": [
+   "døgnrytme",
+   "a-menneske",
+   "b-menneske",
+   "kronotype",
+   "søvn",
+   "energi",
+   "social jetlag"
+  ],
+  "seoTitle": "A- eller B-menneske? Sådan kender du din døgnrytme",
+  "metaDescription": "Er du A-menneske eller B-menneske? Sådan kender du din døgnrytme og kronotype, hvorfor mandag føles som jetlag, og hvordan du lægger arbejde og søvn.",
+  "keywords": [
+   "a eller b menneske",
+   "a- eller b-menneske test",
+   "døgnrytme test",
+   "døgnrytme",
+   "kronotype",
+   "b-menneske",
+   "a-menneske",
+   "social jetlag"
+  ],
+  "noindex": false,
+  "translationKey": "chronotype-morning-evening",
+  "related": [],
+  "relatedTests": [
+   "chronotype",
+   "overthinking",
+   "personality"
+  ],
+  "faq": [
+   {
+    "q": "Er B-mennesker bare dovne?",
+    "a": "Nej. Som B-menneske går dit indre ur senere end gennemsnittet. Kroppen udskiller søvnhormon senere om aftenen og vågner senere om morgenen. B-mennesker, der skal tidligt op hver dag, sover ofte for lidt, og udefra ligner det dovenskab. Med arbejdstider, der passer til dem, arbejder de lige så hårdt som A-mennesker."
+   },
+   {
+    "q": "Kan man gå fra B-menneske til A-menneske?",
+    "a": "Delvist. Din døgnrytme er til dels arvelig og ændrer sig med alderen, så du kan ikke bare skifte type. Du kan dog rykke din rytme lidt tidligere: meget dagslys kort efter du står op, mindre skarpt lys og færre skærme sent om aftenen og et fast tidspunkt at stå op på, også i weekenden. Mange B-mennesker vinder en time på den måde. Ægte A-mennesker bliver de sjældent."
+   },
+   {
+    "q": "Hvad er social jetlag?",
+    "a": "Social jetlag er forskellen mellem, hvornår din krop vil sove, og hvornår arbejde eller skole lader dig sove. Sover du fra 1 til 10 i weekenden og fra halv tolv til kvart i syv på hverdage, flytter du dit ur flere timer hver mandag og lørdag. Det minder om at flyve over tidszoner to gange om ugen. B-mennesker har typisk mest af det."
+   },
+   {
+    "q": "Hvad hvis jeg hverken er A- eller B-menneske?",
+    "a": "Så er du i godt selskab. De fleste ligger et sted midt imellem med en top sidst på formiddagen og et dyk efter frokost. For dig betyder det mest, hvor fleksibel du er. Nogle mellemtyper vænner sig let til en tidlig vagt eller en sen fest, andre har brug for samme sengetid hver dag for at have det godt."
+   }
+  ],
+  "draft": false,
+  "readMinutes": 10,
+  "headings": [
+   {
+    "id": "hvad-er-en-kronotype-egentlig",
+    "text": "Hvad er en kronotype egentlig?",
+    "depth": 2
+   },
+   {
+    "id": "er-jeg-a-menneske-eller-b-menneske",
+    "text": "Er jeg A-menneske eller B-menneske?",
+    "depth": 2
+   },
+   {
+    "id": "tre-situationer-hvor-din-døgnrytme-viser-sig",
+    "text": "Tre situationer hvor din døgnrytme viser sig",
+    "depth": 2
+   },
+   {
+    "id": "b-mennesket-med-et-job-fra-otte-til-fire",
+    "text": "B-mennesket med et job fra otte til fire",
+    "depth": 3
+   },
+   {
+    "id": "parret-der-aldrig-er-trætte-pa-samme-tid",
+    "text": "Parret der aldrig er trætte på samme tid",
+    "depth": 3
+   },
+   {
+    "id": "teenageren-der-ikke-kan-falde-i-søvn",
+    "text": "Teenageren der ikke kan falde i søvn",
+    "depth": 3
+   },
+   {
+    "id": "social-jetlag-derfor-føles-mandag-sa-tung",
+    "text": "Social jetlag: derfor føles mandag så tung",
+    "depth": 2
+   },
+   {
+    "id": "kan-man-ændre-sin-døgnrytme",
+    "text": "Kan man ændre sin døgnrytme?",
+    "depth": 2
+   },
+   {
+    "id": "sadan-lægger-du-dagen-efter-din-døgnrytme",
+    "text": "Sådan lægger du dagen efter din døgnrytme",
+    "depth": 2
+   },
+   {
+    "id": "nar-det-er-mere-end-en-døgnrytme",
+    "text": "Når det er mere end en døgnrytme",
+    "depth": 2
+   },
+   {
+    "id": "hvad-kronotypetesten-kan-og-ikke-kan-fortælle-dig",
+    "text": "Hvad kronotypetesten kan og ikke kan fortælle dig",
+    "depth": 2
+   }
+  ],
+  "html": "<p>Om du er A-menneske eller B-menneske afhænger af din kronotype: det tidspunkt på døgnet, hvor din krop helst vil være vågen, skarp og søvnig. A-mennesker bliver tidligt trætte og er klare kort efter, de står op. B-mennesker kommer til live om aftenen og har brug for lang tid til at komme i gang om morgenen. De fleste ligger et sted midt imellem. Det bedste fingerpeg er, hvad du gør på fridage uden vækkeur, ikke på arbejdsdage.</p>\n<p>Det lyder enkelt, men mange ved ikke, hvilken type de er. Et travlt job, børn eller mange års tidligt vækkeur skjuler din naturlige døgnrytme godt. Her kan du læse, hvad en kronotype er, hvordan du kender din egen, tre situationer fra hverdagen hvor det gør en reel forskel, og hvordan du lægger din dag efter den.</p>\n<h2 id=\"hvad-er-en-kronotype-egentlig\">Hvad er en kronotype egentlig?</h2>\n<p>Alle har et indre ur: en lille gruppe celler i hjernen, der kører i en rytme på cirka 24 timer. Uret bestemmer, hvornår din kropstemperatur stiger, hvornår du danner søvnhormonet melatonin, og hvornår du er sulten, skarp eller træt. Det går ikke præcis 24 timer, så det har brug for et lille skub hver dag for at holde tiden. Det stærkeste skub er lys, især dagslys om morgenen.</p>\n<p>Din kronotype er, hvordan det ur står i forhold til uret på væggen. Hos et A-menneske kører hele rytmen tidligt: søvnig klokken ti om aftenen, lysvågen klokken seks. Hos et B-menneske kører den senere: lysvågen klokken elleve om aftenen, tåget klokken syv om morgenen. Ingen af dem er bedre. Det er det samme system, bare med en anden timing.</p>\n<p>Forskere har målt det i årtier. Det mest kendte spørgeskema er Horne og Östbergs fra 1970&#39;erne. Senere spurgte den tyske kronobiolog Till Roenneberg og hans team rigtig mange mennesker, hvornår de sover på arbejdsdage og på fridage. En af deres vigtigste konklusioner: kronotype er en skala, ikke to kasser. Ekstreme A- og B-mennesker findes, men de fleste ligger i den brede midte.</p>\n<h2 id=\"er-jeg-a-menneske-eller-b-menneske\">Er jeg A-menneske eller B-menneske?</h2>\n<p>Den hurtigste måde at finde ud af det på er at se på dine fridage. Når der ikke er noget vækkeur, intet tidligt møde og intet lille barn, der vækker dig, hvornår falder du så i søvn, og hvornår vågner du af dig selv? Roennebergs team bruger midtpunktet mellem de to. Sover du fra midnat til klokken otte, ligger dit søvnmidtpunkt klokken fire. Jo senere midtpunktet, jo senere er din kronotype.</p>\n<p>Tegn på, at du hælder mod A-menneske:</p>\n<ul>\n<li>Du vågner et par minutter før vækkeuret, også efter en kort nat.</li>\n<li>Du laver dit bedste arbejde før frokost og mærker et tydeligt dyk sidst på eftermiddagen.</li>\n<li>Til en fest begynder du at kigge på uret omkring klokken ti.</li>\n<li>På fridage står du op på nogenlunde samme tid som på arbejdsdage.</li>\n</ul>\n<p>Tegn på, at du hælder mod B-menneske:</p>\n<ul>\n<li>Den første time efter du står op føles som at gå gennem tåge, og du er ikke sulten endnu.</li>\n<li>Omkring klokken ni eller ti om aftenen får du ny energi, lige når du burde gå ned i gear.</li>\n<li>Du tænker tit &quot;i aften går jeg tidligt i seng&quot; og ligger stadig vågen klokken halv et.</li>\n<li>På fridage sover du to eller tre timer længere end på arbejdsdage.</li>\n</ul>\n<p>Kan du genkende lidt af begge dele? Det er helt almindeligt. Så er det mere nyttige spørgsmål, hvor fleksibel du er. Nogle vænner sig let til en nattevagt eller en lang flyrejse, andre er ude af trit i flere dage efter én sen aften. Den fleksibilitet er en af de ting, <a href=\"/da/chronotype\">kronotypetesten</a> ser på, sammen med din energi om morgenen, din energi om aftenen og dine sovetider.</p>\n<h2 id=\"tre-situationer-hvor-din-døgnrytme-viser-sig\">Tre situationer hvor din døgnrytme viser sig</h2>\n<h3 id=\"b-mennesket-med-et-job-fra-otte-til-fire\">B-mennesket med et job fra otte til fire</h3>\n<p>Mette er 34 og arbejder på et kontor, hvor alle møder klokken halv ni. Hendes vækkeur ringer kvart i syv. Hun står op, drikker kaffe i stilhed og er først rigtig vågen omkring klokken ti. Klokken halv elleve om aftenen får hun pludselig energi, rydder op i køkkenet, svarer på beskeder og falder i søvn klokken halv et. I weekenden sover hun til halv elleve og har det fint.</p>\n<p>Mette tror, hun mangler selvdisciplin. Men hendes krop gør præcis det, et B-menneskes krop gør. Problemet er forskellen mellem hendes indre ur og hendes skema, som gør, at hun sover for lidt fra mandag til fredag. For Mette ligger løsningen i små ting: mere dagslys om morgenen, mindre skærmlys sent om aftenen og at spørge, om hun kan lave sine tungeste opgaver efter klokken ti.</p>\n<h3 id=\"parret-der-aldrig-er-trætte-pa-samme-tid\">Parret der aldrig er trætte på samme tid</h3>\n<p>Jonas står op klokken seks, vil gerne snakke ved morgenbordet og ligger i seng kvart over ti. Sofie kan ikke få et ord frem før klokken otte og vil endelig tale om ugen klokken elleve om aftenen. I årevis syntes de begge, at den anden ikke gjorde sig umage. Han troede, hun ignorerede ham om morgenen. Hun troede, han gik i seng for at undgå hende.</p>\n<p>Da de så, at det handlede om døgnrytme og ikke om uvilje, stoppede skænderierne. De flyttede de vigtige samtaler til den tidlige aften efter aftensmaden, hvor de begge er nogenlunde vågne. Jonas starter ikke længere store emner klokken syv om morgenen, og Sofie tager ikke planer op, når han er halvt i søvn.</p>\n<h3 id=\"teenageren-der-ikke-kan-falde-i-søvn\">Teenageren der ikke kan falde i søvn</h3>\n<p>Sekstenårige Emil ligger vågen til halv et hver aften og er umulig at få op klokken syv. Hans forældre kalder det dovenskab og giver mobilen skylden. Mobilen hjælper ikke, men der sker mere. I puberteten rykker det indre ur senere for næsten alle. Roennebergs data viser, at vi er senest omkring slutningen af teenageårene. Bagefter rykker uret langsomt tidligere resten af livet.</p>\n<p>Det betyder ikke, at alt er tilladt. En teenager har godt af et mørkt, roligt værelse og en mobil uden for soveværelset. Men det hjælper at vide, at &quot;bare gå tidligere i seng&quot; er sværere som 16-årig end som 40-årig.</p>\n<h2 id=\"social-jetlag-derfor-føles-mandag-sa-tung\">Social jetlag: derfor føles mandag så tung</h2>\n<p>Når din krop vil sove på et andet tidspunkt, end dit skema tillader, får du det, Roenneberg kalder social jetlag. Mette fra eksemplet sover fra halv et til kvart i syv på hverdage og fra klokken et til halv elleve i weekenden. Hver lørdag springer hendes ur flere timer senere, og hver mandag skal det tilbage igen. Det minder om at flyve over flere tidszoner to gange om ugen.</p>\n<p>B-mennesker har typisk mest af det, fordi skole og arbejde ofte starter tidligt. Resultatet er et søvnunderskud, der vokser i løbet af ugen, lange morgener i weekenden og en mandag, der føles som tømmermænd. Forskning forbinder social jetlag med træthed, nedtrykthed og mere kaffe, alkohol og rygning, selv om det er svært at sige præcis, hvad der er årsag til hvad.</p>\n<p>At sove længe i weekenden er ikke fjenden. Du indhenter søvn, du har brug for. Men jo større forskel mellem hverdag og weekend, jo tungere bliver mandagen. Er du B-menneske, hjælper det mere at sove lidt længere på hverdage end at sove meget længere i weekenden.</p>\n<h2 id=\"kan-man-ændre-sin-døgnrytme\">Kan man ændre sin døgnrytme?</h2>\n<p>Kun delvist. Din kronotype er til dels arvelig, og forskere har fundet flere gener, der påvirker længden af dit indre ur. Alderen spiller også ind, som eksemplet med Emil viser. Med viljestyrke gør du ikke et udpræget B-menneske til et naturligt A-menneske.</p>\n<p>Det, du kan, er at flytte din rytme, for uret reagerer på lys. Lys om morgenen rykker det tidligere, skarpt lys sent om aftenen rykker det senere. Et kendt studie af Kenneth Wright og kolleger i Colorado viste det tydeligt. Folk, der tog på camping i en uge med kun dagslys og lejrbål, uden lamper og skærme, faldt tidligere i søvn. Hos de sene typer flyttede uret sig mest, så forskellen mellem B- og A-mennesker blev mindre.</p>\n<p>I praksis betyder det:</p>\n<ul>\n<li>Gå udenfor inden for en time efter, du står op, også på en grå dag. Lys udenfor er meget stærkere end lys indenfor.</li>\n<li>Hold den sidste time før sengetid dæmpet: lamper i stedet for loftslyset, mobilen på lav lysstyrke eller uden for rækkevidde.</li>\n<li>Hold tidspunktet, du står op, på fridage inden for cirka en time af hverdagene. Sengetiden følger så af sig selv.</li>\n<li>Vær tålmodig. En forskydning på en halv til en hel time tager et par uger.</li>\n</ul>\n<h2 id=\"sadan-lægger-du-dagen-efter-din-døgnrytme\">Sådan lægger du dagen efter din døgnrytme</h2>\n<p>Selv hvis du ikke kan ændre din type, kan du ofte vælge, hvornår du gør hvad. Det giver som regel mere end at kæmpe imod din rytme.</p>\n<p><strong>Hælder du mod A-menneske:</strong> brug de første timer på fordybelse, svære beslutninger og skrivearbejde. Læg møder, mails og rutineopgaver om eftermiddagen. Træn tidligt, hvis du kan lide det, for der er din energi høj. Regn med et dyk om aftenen, så gem ikke vigtige samtaler eller opgaver til klokken ti.</p>\n<p><strong>Hælder du mod B-menneske:</strong> start dagen med lette opgaver som mails, planlægning og oprydning. Læg fordybelse fra sidst på formiddagen eller om eftermiddagen. Træning sidst på eftermiddagen eller tidligt på aftenen føles ofte bedre end klokken syv om morgenen. Beskyt din søvn med et fast stop for arbejde og skærme, så en ny energibølge ikke holder dig vågen til klokken to.</p>\n<p><strong>Ligger du midt imellem:</strong> din top ligger som regel sidst på formiddagen. Brug tiden mellem cirka ti og et til dine tungeste opgaver, og accepter dykket efter frokost. En kort gåtur udenfor hjælper mere end en tredje kop kaffe.</p>\n<p>For alle typer hjælper det samme grundlag: faste måltider, dagslys i løbet af dagen, koffein helst før cirka klokken to om eftermiddagen og et soveværelse, der er køligt og mørkt.</p>\n<h2 id=\"nar-det-er-mere-end-en-døgnrytme\">Når det er mere end en døgnrytme</h2>\n<p>Ikke alle sene aftener handler om kronotype. Ligger du vågen, fordi tankerne kører i ring, handler det som regel om tankemylder og ikke om dit indre ur. I vores artikel om <a href=\"/da/blog/tegn-pa-at-du-overtaenker\">tegn på at du overtænker</a> kan du læse, hvorfor det bliver værre om aftenen, og hvad der hjælper.</p>\n<p>En meget sen døgnrytme kan også hænge sammen med ADHD. Mange voksne med ADHD genkender, at de har svært ved at komme i seng, får et skud energi om aftenen og kæmper med morgenerne. Kan du genkende det sammen med besvær med fokus og planlægning, så læs videre i <a href=\"/da/blog/adhd-hos-voksne-symptomer\">ADHD hos voksne: symptomerne</a>.</p>\n<p>Tal med din læge, hvis du ikke kan falde i søvn før klokken to eller tre om natten, selv når du prøver, hvis du hver dag vågner alt for tidligt og ikke kan sove igen, eller hvis du i ugevis er udmattet, selv om du får timer nok i sengen. Forsinket søvnfasesyndrom og andre søvnproblemer kan behandles, og lægen kan undersøge, om der er noget andet på spil.</p>\n<h2 id=\"hvad-kronotypetesten-kan-og-ikke-kan-fortælle-dig\">Hvad kronotypetesten kan og ikke kan fortælle dig</h2>\n<p><a href=\"/da/chronotype\">Kronotypetesten</a> spørger, hvor vågen du føler dig på forskellige tidspunkter af døgnet, hvornår du helst sover og står op, og hvor let du tilpasser dig, når dit skema ændrer sig. Den tager cirka ti minutter. Svar ud fra, hvad der føles naturligt, især på fridage, og ikke ud fra, hvad dit nuværende job kræver af dig.</p>\n<p>Du får scorer på fire områder: energi om morgenen, energi om aftenen, sovetider og fleksibilitet. Gratis ser du med det samme, hvilket af de fire der er stærkest hos dig. Den fulde rapport viser alle fire scorer med konkrete råd om de bedste timer til fordybelse, træning og søvn.</p>\n<p>Testen giver indsigt i dit eget mønster. Den er ikke en søvnundersøgelse, og den kan ikke stille en diagnose. Dit resultat kan også flytte sig med årene, ganske enkelt fordi dit ur følger med alderen. Får du et andet resultat om et par år, betyder det ikke, at testen tog fejl.</p>\n<p>At kende din døgnrytme gør dig ikke til et andet menneske. Men det bliver lettere at holde op med at bebrejde dig selv en langsom morgen eller en vågen aften, og at give de timer, hvor du er stærkest, til det, der betyder mest.</p>\n"
+ },
+ {
+  "locale": "en",
+  "slug": "morning-person-or-night-owl-chronotype",
+  "title": "Morning person or night owl? What your chronotype says about your day",
+  "description": "Some people are sharp at 7 a.m., others only wake up properly after dinner. What a chronotype is, how to tell which one you have, why Mondays feel so heavy for night owls and how to plan your day around your own rhythm.",
+  "date": "2026-12-04T00:00:00.000Z",
+  "author": "Personality Reveal editorial team",
+  "category": "Wellbeing",
+  "tags": [
+   "chronotype",
+   "morning person",
+   "night owl",
+   "sleep",
+   "energy",
+   "social jetlag"
+  ],
+  "seoTitle": "Morning person or night owl? What your chronotype says",
+  "metaDescription": "Early bird or night owl? How to recognise your chronotype, why Mondays feel like jet lag for night owls and how to plan focus, exercise and sleep.",
+  "keywords": [
+   "morning person or night owl",
+   "am I a night owl or early bird",
+   "chronotype",
+   "chronotype test",
+   "night owl",
+   "early bird",
+   "social jetlag",
+   "can you change your chronotype"
+  ],
+  "noindex": false,
+  "translationKey": "chronotype-morning-evening",
+  "related": [],
+  "relatedTests": [
+   "chronotype",
+   "overthinking",
+   "personality"
+  ],
+  "faq": [
+   {
+    "q": "Are night owls just lazy?",
+    "a": "No. A late chronotype means your inner clock runs later than average, so your body releases sleep hormones later in the evening and wakes up later in the morning. Night owls who are forced up early are often short on sleep, and that looks like laziness from the outside. On a schedule that fits them they work just as hard as early birds."
+   },
+   {
+    "q": "Can a night owl become a morning person?",
+    "a": "Partly. Your chronotype is partly inherited and changes with age, so you cannot simply switch type. What you can do is shift your rhythm a bit earlier: bright daylight soon after waking, less bright light and screens in the late evening and a wake-up time that stays roughly the same on free days. Many owls gain an hour this way. They rarely become larks."
+   },
+   {
+    "q": "What is social jetlag?",
+    "a": "Social jetlag is the gap between when your body wants to sleep and when your work or school makes you sleep. If you sleep from 1 a.m. to 10 a.m. at the weekend and from 11:30 p.m. to 6:45 a.m. on weekdays, you shift your clock by hours every Monday and Saturday, a bit like flying across time zones twice a week. Owls usually have the most of it."
+   },
+   {
+    "q": "What if I am neither a morning person nor a night owl?",
+    "a": "Then you are in good company. Most people sit somewhere in between, with a peak in the late morning and a dip after lunch. For you it matters less which type you are and more how flexible you are: some in-between types adapt easily to an early shift or a late night, others need the same bedtime every day to feel well."
+   }
+  ],
+  "draft": false,
+  "readMinutes": 10,
+  "headings": [
+   {
+    "id": "what-is-a-chronotype-exactly",
+    "text": "What is a chronotype, exactly?",
+    "depth": 2
+   },
+   {
+    "id": "am-i-a-morning-person-or-a-night-owl",
+    "text": "Am I a morning person or a night owl?",
+    "depth": 2
+   },
+   {
+    "id": "three-situations-where-your-chronotype-shows-up",
+    "text": "Three situations where your chronotype shows up",
+    "depth": 2
+   },
+   {
+    "id": "the-night-owl-in-a-9-to-5-job",
+    "text": "The night owl in a 9 to 5 job",
+    "depth": 3
+   },
+   {
+    "id": "the-couple-who-never-feel-tired-at-the-same-time",
+    "text": "The couple who never feel tired at the same time",
+    "depth": 3
+   },
+   {
+    "id": "the-teenager-who-cannot-fall-asleep",
+    "text": "The teenager who cannot fall asleep",
+    "depth": 3
+   },
+   {
+    "id": "social-jetlag-why-mondays-feel-so-heavy",
+    "text": "Social jetlag: why Mondays feel so heavy",
+    "depth": 2
+   },
+   {
+    "id": "can-you-change-your-chronotype",
+    "text": "Can you change your chronotype?",
+    "depth": 2
+   },
+   {
+    "id": "how-to-plan-your-day-around-your-rhythm",
+    "text": "How to plan your day around your rhythm",
+    "depth": 2
+   },
+   {
+    "id": "when-it-is-more-than-a-rhythm",
+    "text": "When it is more than a rhythm",
+    "depth": 2
+   },
+   {
+    "id": "what-the-chronotype-test-does-and-does-not-tell-you",
+    "text": "What the chronotype test does and does not tell you",
+    "depth": 2
+   }
+  ],
+  "html": "<p>Your chronotype is the time of day your body naturally prefers to be awake, alert and asleep. Morning people (early birds) get sleepy early and are sharp soon after waking. Night owls come alive in the evening and need a long time to get going in the morning. Most people sit somewhere in between. The clearest clue is what you do on free days without an alarm clock, not on workdays.</p>\n<p>That sounds simple, yet many people have no idea which type they are. A busy job, children or years of early alarms hide your natural rhythm well. Below you can read what a chronotype is, how to recognise yours, three everyday situations where it makes a real difference and how to plan your day around it.</p>\n<h2 id=\"what-is-a-chronotype-exactly\">What is a chronotype, exactly?</h2>\n<p>Everyone has an inner clock: a small group of cells in the brain that runs on a cycle of roughly 24 hours. That clock decides when your body temperature rises, when you release the sleep hormone melatonin and when you feel hungry, alert or tired. It is not exactly 24 hours, so it needs a daily nudge to stay on time. The strongest nudge is light, especially daylight in the morning.</p>\n<p>Your chronotype is how that clock sits compared with the clock on the wall. For an early bird the whole cycle runs early: sleepy at 10 p.m., wide awake at 6 a.m. For a night owl it runs later: wide awake at 11 p.m., foggy at 7 a.m. Neither is better. They are simply different timings of the same system.</p>\n<p>Researchers have measured this for decades. The best known questionnaire is the morningness eveningness questionnaire by Horne and Östberg from the 1970s. More recently the German chronobiologist Till Roenneberg and his team asked very large numbers of people when they sleep on workdays and on free days. One of their main findings: chronotype is a scale, not two boxes. Extreme larks and extreme owls exist, but most people fall in the broad middle.</p>\n<h2 id=\"am-i-a-morning-person-or-a-night-owl\">Am I a morning person or a night owl?</h2>\n<p>The quickest way to find out is to look at your free days. When you have no alarm, no early meeting and no small child waking you, when do you fall asleep and when do you wake up by yourself? Roenneberg&#39;s team uses the midpoint between the two. If you sleep from midnight to 8 a.m., your midpoint is 4 a.m. The later that midpoint, the later your chronotype.</p>\n<p>A few signs that you lean towards the morning:</p>\n<ul>\n<li>You wake up a few minutes before your alarm, even after a short night.</li>\n<li>You do your best work before lunch and feel a clear dip in the late afternoon.</li>\n<li>At a party you start looking at the clock around 10 p.m.</li>\n<li>On free days you are up at roughly the same time as on workdays.</li>\n</ul>\n<p>A few signs that you lean towards the evening:</p>\n<ul>\n<li>The first hour after waking feels like walking through fog, and you are not hungry yet.</li>\n<li>You get a second wind around 9 or 10 p.m., just when you should be winding down.</li>\n<li>You often think &quot;I&#39;ll go to bed early tonight&quot; and then are still awake at 12:30.</li>\n<li>On free days you sleep two or three hours longer than on workdays.</li>\n</ul>\n<p>Do you recognise a bit of both? That is common. In that case the more useful question is how flexible you are. Some people adapt easily to a night shift or a long flight, others feel off for days after one late evening. That flexibility is one of the things the <a href=\"/en/chronotype\">chronotype test</a> looks at, next to morning alertness, evening alertness and sleep timing.</p>\n<h2 id=\"three-situations-where-your-chronotype-shows-up\">Three situations where your chronotype shows up</h2>\n<h3 id=\"the-night-owl-in-a-9-to-5-job\">The night owl in a 9 to 5 job</h3>\n<p>Emma is 34 and works in an office where everyone starts at 8:30. Her alarm goes at 6:45. She gets up, drinks coffee in silence and does not feel truly awake until about 10. At 10:30 p.m. she suddenly has energy, tidies the kitchen, answers messages and falls asleep at 12:30. At the weekend she sleeps until 10:30 and feels great.</p>\n<p>Emma thinks she has poor discipline. In fact her body is doing exactly what an owl&#39;s body does. Her problem is the mismatch between her clock and her schedule, which leaves her short of sleep from Monday to Friday. For Emma the solutions are practical: more daylight in the morning, less screen light late in the evening, and asking whether she can do her most demanding work after 10 a.m.</p>\n<h3 id=\"the-couple-who-never-feel-tired-at-the-same-time\">The couple who never feel tired at the same time</h3>\n<p>Tom is up at 6, wants to talk at breakfast and is in bed by 10:15. Kate cannot get a word out before 8 and finally wants to talk about the week at 11 p.m. For years they each felt the other was not making an effort. He thought she was ignoring him in the morning, she thought he went to bed to avoid her.</p>\n<p>Once they realised it was rhythm and not unwillingness, the arguments stopped. They moved their important conversations to the early evening, after dinner, when both of them are reasonably awake. Tom no longer starts big topics at 7 a.m., and Kate stops bringing up plans when he is half asleep.</p>\n<h3 id=\"the-teenager-who-cannot-fall-asleep\">The teenager who cannot fall asleep</h3>\n<p>Sixteen year old Daniel lies awake until 12:30 every night and is impossible to wake at 7. His parents call it laziness and blame his phone. The phone does not help, but there is more going on. During puberty the inner clock shifts later for almost everyone. Roenneberg&#39;s data show that people are at their latest around the end of their teens, after which the clock slowly moves earlier again for the rest of their life.</p>\n<p>This does not mean anything goes. A teenager benefits from a dark, calm room and a phone outside the bedroom. But it helps to know that &quot;just go to sleep earlier&quot; is harder at sixteen than at forty.</p>\n<h2 id=\"social-jetlag-why-mondays-feel-so-heavy\">Social jetlag: why Mondays feel so heavy</h2>\n<p>When your body wants to sleep at a different time than your schedule allows, you get what Roenneberg calls social jetlag. Emma from the example sleeps from 12:30 to 6:45 on weekdays and from 1 a.m. to 10:30 at the weekend. Every Saturday her clock jumps several hours later, and every Monday it has to jump back. It is a bit like flying across several time zones twice a week.</p>\n<p>Night owls usually suffer the most, because school and work tend to start early. The result is a growing sleep debt during the week, a long lie-in at the weekend and a Monday that feels like a hangover. Studies link chronic social jetlag to tiredness, low mood and more coffee, alcohol and nicotine use, although it is hard to say exactly what causes what.</p>\n<p>Sleeping in at the weekend is not the enemy. It pays back sleep you need. But the bigger the gap between weekday and weekend, the harder Monday becomes. If you are an owl, it helps more to sleep a little longer on weekdays than to sleep much longer at the weekend.</p>\n<h2 id=\"can-you-change-your-chronotype\">Can you change your chronotype?</h2>\n<p>Only partly. Your chronotype is partly inherited, and researchers have found several genes that influence the length of the inner clock. Age matters too, as the teenager example shows. You cannot turn a strong night owl into a natural early bird through willpower.</p>\n<p>What you can do is shift your rhythm, because your clock responds to light. Light in the morning moves it earlier, bright light in the late evening moves it later. A well known study by Kenneth Wright and colleagues in Colorado showed this clearly. People who went camping for a week with only daylight and firelight, and no lamps or screens, went to sleep earlier. The clocks of the latest types moved the most, so the difference between owls and larks became smaller.</p>\n<p>In practice this means:</p>\n<ul>\n<li>Go outside within an hour of waking, even on a grey day. Outdoor light is much brighter than indoor light.</li>\n<li>Keep the last hour before bed dim: lamps instead of ceiling lights, and the phone on a low brightness or out of reach.</li>\n<li>Keep your wake-up time within about an hour on free days. Your bedtime will follow by itself.</li>\n<li>Be patient. A shift of half an hour to an hour takes a few weeks.</li>\n</ul>\n<h2 id=\"how-to-plan-your-day-around-your-rhythm\">How to plan your day around your rhythm</h2>\n<p>Even if you cannot change your type, you can often choose when you do what. That usually brings more than fighting your rhythm.</p>\n<p><strong>If you lean towards the morning:</strong> keep the first hours for focus work, hard decisions and writing. Put meetings, email and routine tasks in the afternoon. Exercise early if you enjoy it, because that is when your energy is high. Expect a dip in the evening, so do not save important conversations or tasks for 10 p.m.</p>\n<p><strong>If you lean towards the evening:</strong> start the day with easy tasks such as email, planning and tidying up. Plan focus work from late morning or the afternoon. Exercise in the late afternoon or early evening often feels better than at 7 a.m. Protect your sleep by setting a fixed cut-off for work and screens, so that a second wind does not keep you up until 2 a.m.</p>\n<p><strong>If you are in between:</strong> your peak is usually in the late morning. Use the time between about 10 a.m. and 1 p.m. for your most demanding work and accept the dip after lunch. A short walk outside helps more than a third coffee.</p>\n<p>Some things help every type: regular meals, daylight during the day, caffeine before roughly 2 p.m. and a bedroom that is cool and dark.</p>\n<h2 id=\"when-it-is-more-than-a-rhythm\">When it is more than a rhythm</h2>\n<p>Not every late night is a chronotype. If you lie awake because your thoughts keep spinning, the cause is usually worry rather than your inner clock. Our article on <a href=\"/en/blog/signs-you-are-an-overthinker\">signs you are an overthinker</a> explains why that gets worse at night and what helps.</p>\n<p>A very late rhythm can also go together with ADHD. Many adults with ADHD recognise that they find it hard to go to sleep, get a burst of energy in the evening and struggle with mornings. If that sounds familiar along with problems with focus and planning, read more in <a href=\"/en/blog/adhd-in-adults-signs\">ADHD in adults: the signs</a>.</p>\n<p>Talk to your doctor if you cannot fall asleep before 2 or 3 a.m. even when you try, if you wake up far too early every day and cannot get back to sleep, or if you are exhausted for weeks despite enough hours in bed. Delayed sleep phase disorder and other sleep problems can be treated, and a doctor can check for other causes.</p>\n<h2 id=\"what-the-chronotype-test-does-and-does-not-tell-you\">What the chronotype test does and does not tell you</h2>\n<p>The <a href=\"/en/chronotype\">chronotype test</a> asks how alert you feel at different times of day, when you prefer to sleep and wake, and how easily you adapt when your schedule changes. It takes about ten minutes. Answer based on what feels natural, especially on free days, not on what your current job forces you to do.</p>\n<p>You get scores on four dimensions: morning alertness, evening alertness, sleep timing and flexibility. For free you see straight away which of the four is strongest for you. The full report shows all four scores with concrete advice on the best hours for focus, exercise and sleep.</p>\n<p>The test gives you insight into your own pattern. It is not a sleep study and it cannot diagnose a sleep disorder. Your result can also shift over the years, simply because your clock moves with age. Taking it again in a few years is not a sign that the test was wrong.</p>\n<p>Knowing your chronotype does not make you a different person. It does make it easier to stop blaming yourself for a slow morning or an awake evening, and to give the hours where you are strongest to the things that matter most.</p>\n"
+ },
+ {
+  "locale": "fi",
+  "slug": "aamuihminen-vai-iltaihminen-kronotyyppi",
+  "title": "Aamuihminen vai iltaihminen? Mitä kronotyyppisi kertoo päivästäsi",
+  "description": "Toinen on terävä jo seitsemältä aamulla, toinen herää kunnolla vasta illallisen jälkeen. Mikä kronotyyppi on, mistä tunnistat oletko aamuihminen vai iltavirkku, miksi maanantai on iltaihmiselle niin raskas ja miten suunnittelet päiväsi oman rytmisi mukaan.",
+  "date": "2026-12-04T00:00:00.000Z",
+  "author": "Personality Revealin toimitus",
+  "category": "Hyvinvointi",
+  "tags": [
+   "kronotyyppi",
+   "aamuihminen",
+   "iltaihminen",
+   "iltavirkku",
+   "uni",
+   "vireys",
+   "vuorokausirytmi"
+  ],
+  "seoTitle": "Aamuihminen vai iltaihminen? Näin tunnistat kronotyyppisi",
+  "metaDescription": "Oletko aamuihminen vai iltavirkku? Näin tunnistat kronotyyppisi, miksi maanantai tuntuu jetlagilta ja miten sovitat työt, liikunnan ja unen rytmiisi.",
+  "keywords": [
+   "aamuihminen vai iltaihminen",
+   "olenko aamuihminen vai iltaihminen",
+   "kronotyyppi",
+   "kronotyyppitesti",
+   "iltavirkku",
+   "yökyöpeli",
+   "vuorokausirytmi",
+   "sosiaalinen jetlag"
+  ],
+  "noindex": false,
+  "translationKey": "chronotype-morning-evening",
+  "related": [],
+  "relatedTests": [
+   "chronotype",
+   "overthinking",
+   "personality"
+  ],
+  "faq": [
+   {
+    "q": "Ovatko iltaihmiset vain laiskoja?",
+    "a": "Eivät. Iltaihmisellä sisäinen kello käy keskimääräistä myöhemmin. Elimistö alkaa erittää unihormonia illalla myöhemmin ja herää aamulla myöhemmin. Iltaihmiset, joiden on noustava joka päivä aikaisin, nukkuvat usein liian vähän, ja ulospäin se näyttää laiskuudelta. Kun työajat sopivat heille, he tekevät töitä yhtä ahkerasti kuin aamuihmiset."
+   },
+   {
+    "q": "Voiko iltaihmisestä tulla aamuihminen?",
+    "a": "Osittain. Kronotyyppi on osin perinnöllinen ja muuttuu iän myötä, joten tyyppiä ei voi noin vain vaihtaa. Rytmiä voi kuitenkin siirtää vähän aikaisemmaksi: paljon päivänvaloa pian heräämisen jälkeen, vähemmän kirkasta valoa ja ruutuja myöhään illalla ja sama heräämisaika myös viikonloppuna. Moni iltaihminen voittaa näin tunnin. Aidoksi aamuihmiseksi harva muuttuu."
+   },
+   {
+    "q": "Mitä sosiaalinen jetlag tarkoittaa?",
+    "a": "Sosiaalinen jetlag on ero sen välillä, milloin kehosi haluaa nukkua ja milloin työ tai koulu antaa sinun nukkua. Jos nukut viikonloppuna yhdestä kymmeneen ja arkisin kello 23.30:stä 6.45:een, siirrät kelloasi useita tunteja joka maanantai ja lauantai. Se muistuttaa aikavyöhykkeiden ylittämistä kahdesti viikossa. Eniten sitä on yleensä iltaihmisillä."
+   },
+   {
+    "q": "Entä jos en ole aamuihminen enkä iltaihminen?",
+    "a": "Silloin olet hyvässä seurassa. Useimmat ovat jossain välissä, ja heidän vireytensä huippu on myöhään aamupäivällä ja notkahdus lounaan jälkeen. Sinulle tärkeintä on se, kuinka joustava olet. Osa välimuodoista sopeutuu helposti aamuvuoroon tai myöhäisiin juhliin, osa tarvitsee joka päivä saman nukkumaanmenoajan voidakseen hyvin."
+   }
+  ],
+  "draft": false,
+  "readMinutes": 7,
+  "headings": [
+   {
+    "id": "mika-kronotyyppi-oikeastaan-on",
+    "text": "Mikä kronotyyppi oikeastaan on?",
+    "depth": 2
+   },
+   {
+    "id": "olenko-aamuihminen-vai-iltaihminen",
+    "text": "Olenko aamuihminen vai iltaihminen?",
+    "depth": 2
+   },
+   {
+    "id": "kolme-tilannetta-joissa-kronotyyppi-nakyy",
+    "text": "Kolme tilannetta, joissa kronotyyppi näkyy",
+    "depth": 2
+   },
+   {
+    "id": "iltaihminen-kahdeksasta-neljaan-tyossa",
+    "text": "Iltaihminen kahdeksasta neljään -työssä",
+    "depth": 3
+   },
+   {
+    "id": "pari-joka-ei-ole-koskaan-vasynyt-samaan-aikaan",
+    "text": "Pari, joka ei ole koskaan väsynyt samaan aikaan",
+    "depth": 3
+   },
+   {
+    "id": "teini-joka-ei-saa-unta",
+    "text": "Teini, joka ei saa unta",
+    "depth": 3
+   },
+   {
+    "id": "sosiaalinen-jetlag-siksi-maanantai-tuntuu-niin-raskaalta",
+    "text": "Sosiaalinen jetlag: siksi maanantai tuntuu niin raskaalta",
+    "depth": 2
+   },
+   {
+    "id": "voiko-kronotyyppia-muuttaa",
+    "text": "Voiko kronotyyppiä muuttaa?",
+    "depth": 2
+   },
+   {
+    "id": "nain-jarjestat-paivasi-oman-rytmisi-mukaan",
+    "text": "Näin järjestät päiväsi oman rytmisi mukaan",
+    "depth": 2
+   },
+   {
+    "id": "kun-kyse-on-muustakin-kuin-rytmista",
+    "text": "Kun kyse on muustakin kuin rytmistä",
+    "depth": 2
+   },
+   {
+    "id": "mita-kronotyyppitesti-kertoo-ja-mita-ei",
+    "text": "Mitä kronotyyppitesti kertoo ja mitä ei",
+    "depth": 2
+   }
+  ],
+  "html": "<p>Oletko aamuihminen vai iltaihminen, riippuu kronotyypistäsi: siitä, mihin aikaan vuorokaudesta kehosi haluaa mieluiten olla hereillä, virkeä ja unelias. Aamuihmiset väsyvät illalla aikaisin ja ovat pian heräämisen jälkeen selkeäpäisiä. Iltaihmiset eli iltavirkut heräävät eloon illalla ja käynnistyvät aamulla hitaasti. Useimmat ovat jossain välissä. Paras vihje on se, mitä teet vapaapäivinä ilman herätyskelloa, ei työpäivinä.</p>\n<p>Kuulostaa yksinkertaiselta, mutta moni ei tiedä, kumpi tyyppi on. Kiireinen työ, lapset tai vuosien aikaiset herätykset peittävät luontaisen rytmin hyvin. Alta luet, mikä kronotyyppi on, miten tunnistat omasi, kolme arkista tilannetta, joissa sillä on todella väliä, ja miten järjestät päiväsi sen mukaan.</p>\n<h2 id=\"mika-kronotyyppi-oikeastaan-on\">Mikä kronotyyppi oikeastaan on?</h2>\n<p>Jokaisella on sisäinen kello: pieni joukko aivosoluja, joka käy noin 24 tunnin rytmissä. Kello päättää, milloin ruumiinlämpösi nousee, milloin elimistösi tuottaa unihormoni melatoniinia ja milloin olet nälkäinen, terävä tai väsynyt. Se ei käy täsmälleen 24 tuntia, joten se tarvitsee joka päivä pienen tönäisyn pysyäkseen ajassa. Vahvin tönäisy on valo, erityisesti aamun päivänvalo.</p>\n<p>Kronotyyppi kertoo, miten tuo kello on asettunut seinäkelloon nähden. Aamuihmisellä koko rytmi kulkee aikaisin: uninen kymmeneltä illalla, täysin hereillä kuudelta aamulla. Iltaihmisellä se kulkee myöhemmin: täysin hereillä yhdeltätoista illalla, sumuinen seitsemältä aamulla. Kumpikaan ei ole parempi. Kyse on samasta järjestelmästä eri ajoituksella.</p>\n<p>Tutkijat ovat mitanneet tätä vuosikymmeniä. Tunnetuin kyselylomake on Hornen ja Östbergin 1970-luvulta. Myöhemmin saksalainen kronobiologi Till Roenneberg ryhmineen kysyi hyvin suurelta joukolta ihmisiä, milloin he nukkuvat työpäivinä ja vapaapäivinä. Yksi heidän tärkeimmistä havainnoistaan: kronotyyppi on asteikko, ei kaksi lokeroa. Äärimmäisiä aamu- ja iltaihmisiä on olemassa, mutta useimmat sijoittuvat leveään keskikohtaan.</p>\n<h2 id=\"olenko-aamuihminen-vai-iltaihminen\">Olenko aamuihminen vai iltaihminen?</h2>\n<p>Nopein tapa selvittää asia on katsoa vapaapäiviäsi. Kun herätyskello ei soi, sinulla ei ole aikaista tapaamista eikä pieni lapsi herätä sinua, milloin nukahdat ja milloin heräät itsestäsi? Roennebergin ryhmä käyttää näiden kahden ajan puoliväliä. Jos nukut keskiyöstä kahdeksaan, unesi keskikohta on kello neljä. Mitä myöhemmin keskikohta on, sitä myöhäisempi kronotyyppisi on.</p>\n<p>Merkkejä siitä, että kallistut aamuihmiseksi:</p>\n<ul>\n<li>Heräät muutamaa minuuttia ennen herätyskelloa, lyhyenkin yön jälkeen.</li>\n<li>Teet parhaat työsi ennen lounasta ja tunnet selvän notkahduksen myöhään iltapäivällä.</li>\n<li>Juhlissa alat vilkuilla kelloa kymmenen maissa.</li>\n<li>Vapaapäivinä nouset suunnilleen samaan aikaan kuin työpäivinä.</li>\n</ul>\n<p>Merkkejä siitä, että kallistut iltaihmiseksi:</p>\n<ul>\n<li>Ensimmäinen tunti heräämisen jälkeen tuntuu sumussa kävelyltä, eikä vielä ole nälkä.</li>\n<li>Yhdeksän tai kymmenen maissa illalla saat uutta puhtia juuri silloin, kun pitäisi rauhoittua.</li>\n<li>Ajattelet usein &quot;tänään menen aikaisin nukkumaan&quot; ja olet puoli yhdeltä yhä hereillä.</li>\n<li>Vapaapäivinä nukut kaksi tai kolme tuntia pidempään kuin työpäivinä.</li>\n</ul>\n<p>Tunnistatko vähän molempia? Se on tavallista. Silloin hyödyllisempi kysymys on, kuinka joustava olet. Joku tottuu helposti yövuoroon tai pitkään lentoon, toinen on sekaisin päiväkausia yhdenkin myöhäisen illan jälkeen. Tämä joustavuus on yksi asioista, joita <a href=\"/fi/chronotype\">kronotyyppitesti</a> tarkastelee aamun vireyden, illan vireyden ja uniaikojen lisäksi.</p>\n<h2 id=\"kolme-tilannetta-joissa-kronotyyppi-nakyy\">Kolme tilannetta, joissa kronotyyppi näkyy</h2>\n<h3 id=\"iltaihminen-kahdeksasta-neljaan-tyossa\">Iltaihminen kahdeksasta neljään -työssä</h3>\n<p>Laura on 34-vuotias ja työskentelee toimistossa, jossa kaikki aloittavat puoli yhdeksältä. Hänen herätyskellonsa soi varttia vaille seitsemän. Hän nousee, juo kahvia hiljaa ja on kunnolla hereillä vasta kymmenen maissa. Puoli yhdeltätoista illalla hän saa yhtäkkiä energiaa, siivoaa keittiön, vastaa viesteihin ja nukahtaa puoli yhdeltä. Viikonloppuna hän nukkuu puoli yhteentoista ja voi mainiosti.</p>\n<p>Laura luulee, että häneltä puuttuu itsekuria. Hänen kehonsa tekee kuitenkin juuri sitä, mitä iltaihmisen keho tekee. Ongelma on ero hänen sisäisen kellonsa ja työaikojensa välillä, minkä takia hän nukkuu maanantaista perjantaihin liian vähän. Lauralle ratkaisu löytyy pienistä asioista: enemmän päivänvaloa aamulla, vähemmän ruutuvaloa myöhään illalla ja kysymys siitä, voisiko hän tehdä vaativimmat työnsä kymmenen jälkeen.</p>\n<h3 id=\"pari-joka-ei-ole-koskaan-vasynyt-samaan-aikaan\">Pari, joka ei ole koskaan väsynyt samaan aikaan</h3>\n<p>Mikko on hereillä kuudelta, haluaa jutella aamupalalla ja on sängyssä varttia yli kymmenen. Anni ei saa sanaa suustaan ennen kahdeksaa ja haluaa vihdoin puhua viikon asioista yhdeltätoista illalla. Vuosia kumpikin ajatteli, ettei toinen yritä. Mikko luuli, että Anni sivuuttaa hänet aamuisin. Anni luuli, että Mikko menee nukkumaan välttääkseen häntä.</p>\n<p>Kun he huomasivat, että kyse oli rytmistä eikä haluttomuudesta, riidat loppuivat. He siirsivät tärkeät keskustelut alkuiltaan päivällisen jälkeen, jolloin kumpikin on kohtalaisen virkeä. Mikko ei enää ota isoja aiheita puheeksi seitsemältä aamulla, eikä Anni ala suunnitella asioita, kun Mikko on jo puoliunessa.</p>\n<h3 id=\"teini-joka-ei-saa-unta\">Teini, joka ei saa unta</h3>\n<p>Kuusitoistavuotias Eetu valvoo joka ilta puoli yhteen ja on mahdoton herättää seitsemältä. Vanhemmat kutsuvat sitä laiskuudeksi ja syyttävät puhelinta. Puhelin ei auta, mutta taustalla on muutakin. Murrosiässä sisäinen kello siirtyy myöhemmäksi lähes kaikilla. Roennebergin aineisto osoittaa, että ihmiset ovat myöhäisimmillään teini-iän lopulla. Sen jälkeen kello siirtyy loppuelämän ajan hitaasti aikaisemmaksi.</p>\n<p>Se ei tarkoita, että kaikki käy. Teini hyötyy pimeästä, rauhallisesta huoneesta ja puhelimesta makuuhuoneen ulkopuolella. Mutta on hyvä tietää, että &quot;mene vain aikaisemmin nukkumaan&quot; on kuusitoistavuotiaalle vaikeampaa kuin nelikymppiselle.</p>\n<h2 id=\"sosiaalinen-jetlag-siksi-maanantai-tuntuu-niin-raskaalta\">Sosiaalinen jetlag: siksi maanantai tuntuu niin raskaalta</h2>\n<p>Kun kehosi haluaa nukkua eri aikaan kuin aikataulusi sallii, syntyy sitä, mitä Roenneberg kutsuu sosiaaliseksi jetlagiksi. Esimerkin Laura nukkuu arkisin puoli yhdestä varttia vaille seitsemään ja viikonloppuisin yhdestä puoli yhteentoista. Joka lauantai hänen kellonsa hyppää useita tunteja myöhemmäksi, ja joka maanantai sen on palattava takaisin. Se muistuttaa useiden aikavyöhykkeiden ylittämistä kahdesti viikossa.</p>\n<p>Iltaihmiset kärsivät siitä yleensä eniten, koska koulu ja työ alkavat usein aikaisin. Seurauksena on viikon mittaan kasvava univaje, pitkät viikonloppuaamut ja maanantai, joka tuntuu krapulalta. Tutkimuksissa sosiaalinen jetlag on yhdistetty väsymykseen, alakuloon sekä runsaampaan kahvin, alkoholin ja tupakan käyttöön, vaikka on vaikea sanoa tarkalleen, mikä johtuu mistäkin.</p>\n<p>Viikonlopun pitkät yöunet eivät ole vihollinen. Kurot kiinni unta, jota tarvitset. Mutta mitä suurempi ero arjen ja viikonlopun välillä, sitä raskaampi maanantai. Jos olet iltaihminen, auttaa enemmän nukkua arkena vähän pidempään kuin viikonloppuna paljon pidempään.</p>\n<h2 id=\"voiko-kronotyyppia-muuttaa\">Voiko kronotyyppiä muuttaa?</h2>\n<p>Vain osittain. Kronotyyppi on osin perinnöllinen, ja tutkijat ovat löytäneet useita geenejä, jotka vaikuttavat sisäisen kellon pituuteen. Myös ikä vaikuttaa, kuten Eetun esimerkki näyttää. Tahdonvoimalla selvästä iltaihmisestä ei tule luontaista aamuihmistä.</p>\n<p>Rytmiä voi kuitenkin siirtää, koska kello reagoi valoon. Aamun valo siirtää sitä aikaisemmaksi, kirkas valo myöhään illalla myöhemmäksi. Kenneth Wrightin ja kollegoiden tunnettu tutkimus Coloradossa osoitti tämän selvästi. Ihmiset, jotka telttailivat viikon pelkän päivänvalon ja nuotion varassa ilman lamppuja ja ruutuja, menivät nukkumaan aikaisemmin. Myöhäisten tyyppien kello siirtyi eniten, joten ero ilta- ja aamuihmisten välillä pieneni.</p>\n<p>Käytännössä se tarkoittaa:</p>\n<ul>\n<li>Mene ulos tunnin sisällä heräämisestä, harmaanakin päivänä. Ulkona valo on paljon kirkkaampaa kuin sisällä.</li>\n<li>Pidä viimeinen tunti ennen nukkumaanmenoa hämäränä: lamput kattovalon sijaan, puhelin pienellä kirkkaudella tai pois käden ulottuvilta.</li>\n<li>Pidä vapaapäivien heräämisaika noin tunnin sisällä arkipäivistä. Nukkumaanmenoaika seuraa sitten itsestään.</li>\n<li>Ole kärsivällinen. Puolen tunnin tai tunnin siirto vie muutaman viikon.</li>\n</ul>\n<h2 id=\"nain-jarjestat-paivasi-oman-rytmisi-mukaan\">Näin järjestät päiväsi oman rytmisi mukaan</h2>\n<p>Vaikka et voi muuttaa tyyppiäsi, voit usein valita, milloin teet mitäkin. Se tuottaa yleensä enemmän kuin oman rytmin vastustaminen.</p>\n<p><strong>Jos kallistut aamuihmiseksi:</strong> käytä päivän ensimmäiset tunnit keskittymistä vaativaan työhön, vaikeisiin päätöksiin ja kirjoittamiseen. Siirrä palaverit, sähköpostit ja rutiinityöt iltapäivään. Liiku aikaisin, jos pidät siitä, koska silloin energiasi on korkealla. Varaudu illan notkahdukseen, joten älä jätä tärkeitä keskusteluja tai tehtäviä kymmeneen illalla.</p>\n<p><strong>Jos kallistut iltaihmiseksi:</strong> aloita päivä kevyillä tehtävillä, kuten sähköposteilla, suunnittelulla ja järjestelyllä. Ajoita keskittymistä vaativa työ myöhäiseen aamupäivään tai iltapäivään. Liikunta myöhään iltapäivällä tai alkuillasta tuntuu usein paremmalta kuin seitsemältä aamulla. Suojele untasi kiinteällä rajalla työlle ja ruuduille, ettei uusi puhti pidä sinua hereillä kahteen yöllä.</p>\n<p><strong>Jos olet jossain välissä:</strong> huippusi on yleensä myöhään aamupäivällä. Käytä aika noin kymmenestä yhteen vaativimpaan työhön ja hyväksy lounaan jälkeinen notkahdus. Lyhyt kävely ulkona auttaa enemmän kuin kolmas kahvikuppi.</p>\n<p>Kaikille tyypeille sopii sama perusta: säännölliset ateriat, päivänvaloa päivän aikana, kofeiini mieluiten ennen kahta iltapäivällä ja makuuhuone, joka on viileä ja pimeä.</p>\n<h2 id=\"kun-kyse-on-muustakin-kuin-rytmista\">Kun kyse on muustakin kuin rytmistä</h2>\n<p>Jokainen myöhäinen ilta ei johdu kronotyypistä. Jos makaat hereillä, koska ajatukset pyörivät kehää, syy on yleensä vatvomisessa eikä sisäisessä kellossa. Artikkelistamme <a href=\"/fi/blog/merkit-etta-ylianalysoit\">merkit siitä, että ylianalysoit</a> luet, miksi se pahenee illalla ja mikä auttaa.</p>\n<p>Hyvin myöhäinen rytmi voi liittyä myös ADHD:hen. Moni aikuinen, jolla on ADHD, tunnistaa, että nukkumaan meneminen on vaikeaa, illalla tulee energiapiikki ja aamut ovat taistelua. Jos tunnistat tämän yhdessä keskittymisen ja suunnittelun vaikeuksien kanssa, lue lisää artikkelista <a href=\"/fi/blog/adhd-aikuisilla-oireet\">ADHD aikuisilla: oireet</a>.</p>\n<p>Käänny lääkärin puoleen, jos et saa unta ennen kahta tai kolmea yöllä, vaikka yrität, jos heräät joka päivä aivan liian aikaisin etkä saa enää unta, tai jos olet viikkoja uupunut, vaikka vietät sängyssä tarpeeksi tunteja. Viivästynyt unijakso ja muut unihäiriöt ovat hoidettavissa, ja lääkäri voi selvittää, onko taustalla jotain muuta.</p>\n<h2 id=\"mita-kronotyyppitesti-kertoo-ja-mita-ei\">Mitä kronotyyppitesti kertoo ja mitä ei</h2>\n<p><a href=\"/fi/chronotype\">Kronotyyppitesti</a> kysyy, kuinka virkeäksi tunnet itsesi eri aikoina päivästä, milloin mieluiten nukut ja heräät ja kuinka helposti sopeudut, kun aikataulusi muuttuu. Siihen menee noin kymmenen minuuttia. Vastaa sen mukaan, mikä tuntuu luontevalta etenkin vapaapäivinä, ei sen mukaan, mitä nykyinen työsi sinulta vaatii.</p>\n<p>Saat pisteet neljällä alueella: aamun vireys, illan vireys, uniajat ja joustavuus. Ilmaiseksi näet heti, mikä neljästä on sinulla vahvin. Koko raportti näyttää kaikki neljä tulosta ja konkreettiset neuvot parhaista tunneista keskittymiselle, liikunnalle ja unelle.</p>\n<p>Testi antaa tietoa omasta rytmistäsi. Se ei ole unitutkimus, eikä se voi diagnosoida unihäiriötä. Tuloksesi voi myös muuttua vuosien mittaan yksinkertaisesti siksi, että kello liikkuu iän mukana. Jos saat muutaman vuoden päästä eri tuloksen, se ei tarkoita, että testi olisi ollut väärässä.</p>\n<p>Kronotyypin tunteminen ei tee sinusta toista ihmistä. Se kuitenkin helpottaa lakkaamaan syyttämästä itseäsi hitaasta aamusta tai virkeästä illasta ja antamaan vahvimmat tuntisi sille, mikä on tärkeintä.</p>\n"
+ },
+ {
+  "locale": "nl",
+  "slug": "ochtendmens-of-avondmens-chronotype",
+  "title": "Ochtendmens of avondmens? Wat je chronotype zegt over je dag",
+  "description": "De een is om zeven uur 's ochtends scherp, de ander wordt pas na het avondeten echt wakker. Wat een chronotype is, hoe je herkent welk type jij bent, waarom maandag voor avondmensen zo zwaar voelt en hoe je je dag op je eigen ritme plant.",
+  "date": "2026-12-04T00:00:00.000Z",
+  "author": "Redactie Personality Reveal",
+  "category": "Welzijn",
+  "tags": [
+   "chronotype",
+   "ochtendmens",
+   "avondmens",
+   "slaap",
+   "energie",
+   "sociale jetlag"
+  ],
+  "seoTitle": "Ochtendmens of avondmens? Zo herken je je chronotype",
+  "metaDescription": "Ben jij een ochtendmens of avondmens? Zo herken je je chronotype, waarom maandag voelt als een jetlag en hoe je werk, sport en slaap op je ritme plant.",
+  "keywords": [
+   "ochtendmens of avondmens",
+   "ben ik een ochtendmens of avondmens",
+   "chronotype",
+   "chronotype test",
+   "avondmens",
+   "ochtendmens",
+   "sociale jetlag",
+   "bioritme test"
+  ],
+  "noindex": false,
+  "translationKey": "chronotype-morning-evening",
+  "related": [],
+  "relatedTests": [
+   "chronotype",
+   "overthinking",
+   "personality"
+  ],
+  "faq": [
+   {
+    "q": "Zijn avondmensen gewoon lui?",
+    "a": "Nee. Bij een laat chronotype loopt je interne klok later dan gemiddeld. Je lichaam maakt 's avonds later slaaphormoon aan en wordt 's ochtends later wakker. Avondmensen die elke dag vroeg op moeten, slapen vaak te kort, en dat ziet er van buiten uit als luiheid. Met werktijden die bij ze passen, werken ze net zo hard als ochtendmensen."
+   },
+   {
+    "q": "Kun je van een avondmens een ochtendmens worden?",
+    "a": "Gedeeltelijk. Je chronotype is voor een deel erfelijk en verandert met je leeftijd, dus je kunt niet zomaar van type wisselen. Je kunt je ritme wel wat vervroegen: veel daglicht kort na het opstaan, weinig fel licht en schermen laat op de avond en een vaste opstaantijd, ook in het weekend. Veel avondmensen winnen zo een uur. Een echte vroege vogel worden ze zelden."
+   },
+   {
+    "q": "Wat is sociale jetlag?",
+    "a": "Sociale jetlag is het verschil tussen wanneer je lichaam wil slapen en wanneer je werk of school je laat slapen. Slaap je in het weekend van 1 tot 10 uur en doordeweeks van half 12 tot kwart voor 7, dan verzet je elke maandag en zaterdag je klok met een paar uur. Dat lijkt op twee keer per week door tijdzones vliegen. Avondmensen hebben er meestal het meeste last van."
+   },
+   {
+    "q": "Wat als ik geen ochtendmens en geen avondmens ben?",
+    "a": "Dan ben je in goed gezelschap. De meeste mensen zitten ergens tussenin, met een piek laat in de ochtend en een dip na de lunch. Voor jou is vooral belangrijk hoe flexibel je bent. Sommige tussentypes passen zich makkelijk aan een vroege dienst of een laat feest aan, anderen hebben elke dag dezelfde bedtijd nodig om zich goed te voelen."
+   }
+  ],
+  "draft": false,
+  "readMinutes": 10,
+  "headings": [
+   {
+    "id": "wat-is-een-chronotype-precies",
+    "text": "Wat is een chronotype precies?",
+    "depth": 2
+   },
+   {
+    "id": "ben-ik-een-ochtendmens-of-een-avondmens",
+    "text": "Ben ik een ochtendmens of een avondmens?",
+    "depth": 2
+   },
+   {
+    "id": "drie-situaties-waarin-je-chronotype-zich-laat-zien",
+    "text": "Drie situaties waarin je chronotype zich laat zien",
+    "depth": 2
+   },
+   {
+    "id": "de-avondmens-met-een-baan-van-negen-tot-vijf",
+    "text": "De avondmens met een baan van negen tot vijf",
+    "depth": 3
+   },
+   {
+    "id": "het-stel-dat-nooit-tegelijk-moe-is",
+    "text": "Het stel dat nooit tegelijk moe is",
+    "depth": 3
+   },
+   {
+    "id": "de-puber-die-niet-in-slaap-komt",
+    "text": "De puber die niet in slaap komt",
+    "depth": 3
+   },
+   {
+    "id": "sociale-jetlag-waarom-maandag-zo-zwaar-voelt",
+    "text": "Sociale jetlag: waarom maandag zo zwaar voelt",
+    "depth": 2
+   },
+   {
+    "id": "kun-je-je-chronotype-veranderen",
+    "text": "Kun je je chronotype veranderen?",
+    "depth": 2
+   },
+   {
+    "id": "zo-stem-je-je-dag-af-op-je-ritme",
+    "text": "Zo stem je je dag af op je ritme",
+    "depth": 2
+   },
+   {
+    "id": "wanneer-het-meer-is-dan-een-ritme",
+    "text": "Wanneer het meer is dan een ritme",
+    "depth": 2
+   },
+   {
+    "id": "wat-de-chronotypetest-wel-en-niet-zegt",
+    "text": "Wat de chronotypetest wel en niet zegt",
+    "depth": 2
+   }
+  ],
+  "html": "<p>Je chronotype is het moment van de dag waarop je lichaam het liefst wakker, scherp en slaperig is. Ochtendmensen worden vroeg moe en zijn kort na het opstaan helder. Avondmensen komen &#39;s avonds tot leven en hebben &#39;s ochtends lang nodig om op gang te komen. De meeste mensen zitten ertussenin. De beste aanwijzing is wat je doet op vrije dagen zonder wekker, niet op werkdagen.</p>\n<p>Dat klinkt eenvoudig, maar veel mensen weten niet welk type ze zijn. Een drukke baan, kinderen of jaren met een vroege wekker verbergen je natuurlijke ritme goed. Hieronder lees je wat een chronotype is, hoe je het jouwe herkent, drie situaties uit het dagelijks leven waarin het echt uitmaakt en hoe je je dag erop afstemt.</p>\n<h2 id=\"wat-is-een-chronotype-precies\">Wat is een chronotype precies?</h2>\n<p>Iedereen heeft een interne klok: een klein groepje cellen in de hersenen dat in een ritme van ongeveer 24 uur loopt. Die klok bepaalt wanneer je lichaamstemperatuur stijgt, wanneer je het slaaphormoon melatonine aanmaakt en wanneer je honger hebt, scherp bent of moe wordt. Hij loopt niet precies 24 uur, dus hij heeft elke dag een duwtje nodig om gelijk te blijven lopen. Het sterkste duwtje is licht, vooral daglicht in de ochtend.</p>\n<p>Je chronotype is hoe die klok staat ten opzichte van de klok aan de muur. Bij een ochtendmens loopt het hele ritme vroeg: slaperig om tien uur &#39;s avonds, klaarwakker om zes uur. Bij een avondmens loopt het later: klaarwakker om elf uur &#39;s avonds, wazig om zeven uur &#39;s ochtends. Geen van beide is beter. Het is hetzelfde systeem, alleen anders getimed.</p>\n<p>Onderzoekers meten dit al tientallen jaren. De bekendste vragenlijst is die van Horne en Östberg uit de jaren zeventig. Later vroegen de Duitse chronobioloog Till Roenneberg en zijn team heel veel mensen wanneer ze slapen op werkdagen en op vrije dagen. Een van hun belangrijkste conclusies: een chronotype is een schaal, geen twee hokjes. Extreme ochtendmensen en extreme avondmensen bestaan, maar de meeste mensen vallen in het brede midden.</p>\n<h2 id=\"ben-ik-een-ochtendmens-of-een-avondmens\">Ben ik een ochtendmens of een avondmens?</h2>\n<p>De snelste manier om erachter te komen: kijk naar je vrije dagen. Als er geen wekker gaat, je geen vroege afspraak hebt en geen kleuter je wakker maakt, wanneer val je dan in slaap en wanneer word je vanzelf wakker? Het team van Roenneberg gebruikt het midden tussen die twee. Slaap je van middernacht tot acht uur, dan ligt je slaapmidden om vier uur. Hoe later dat midden, hoe later je chronotype.</p>\n<p>Signalen dat je richting ochtendmens neigt:</p>\n<ul>\n<li>Je wordt een paar minuten voor je wekker wakker, ook na een korte nacht.</li>\n<li>Je doet je beste werk voor de lunch en voelt laat in de middag een duidelijke dip.</li>\n<li>Op een feestje kijk je rond tien uur al op je telefoon hoe laat het is.</li>\n<li>Op vrije dagen sta je ongeveer op dezelfde tijd op als op werkdagen.</li>\n</ul>\n<p>Signalen dat je richting avondmens neigt:</p>\n<ul>\n<li>Het eerste uur na het opstaan voelt als lopen door mist, en je hebt nog geen trek.</li>\n<li>Rond negen of tien uur &#39;s avonds krijg je een tweede adem, net als je eigenlijk zou moeten afbouwen.</li>\n<li>Je denkt vaak &quot;vanavond ga ik vroeg naar bed&quot; en ligt om half een nog wakker.</li>\n<li>Op vrije dagen slaap je twee of drie uur langer uit dan op werkdagen.</li>\n</ul>\n<p>Herken je van allebei wat? Dat komt vaak voor. Dan is de nuttigere vraag hoe flexibel je bent. Sommige mensen passen zich makkelijk aan een nachtdienst of een lange vlucht aan, anderen voelen zich dagen van slag na één late avond. Die flexibiliteit is een van de dingen waar de <a href=\"/nl/chronotype\">chronotypetest</a> naar kijkt, naast je alertheid in de ochtend, je alertheid in de avond en je slaaptijden.</p>\n<h2 id=\"drie-situaties-waarin-je-chronotype-zich-laat-zien\">Drie situaties waarin je chronotype zich laat zien</h2>\n<h3 id=\"de-avondmens-met-een-baan-van-negen-tot-vijf\">De avondmens met een baan van negen tot vijf</h3>\n<p>Sanne is 34 en werkt op een kantoor waar iedereen om half negen begint. Haar wekker gaat om kwart voor zeven. Ze staat op, drinkt zwijgend koffie en is pas rond tien uur echt wakker. Om half elf &#39;s avonds krijgt ze ineens energie, ruimt de keuken op, beantwoordt appjes en valt om half een in slaap. In het weekend slaapt ze tot half elf en voelt ze zich prima.</p>\n<p>Sanne denkt dat ze geen discipline heeft. Maar haar lichaam doet precies wat het lichaam van een avondmens doet. Haar probleem is het verschil tussen haar klok en haar rooster, waardoor ze van maandag tot vrijdag te weinig slaapt. Voor Sanne zitten de oplossingen in kleine dingen: meer daglicht in de ochtend, minder schermlicht laat op de avond, en vragen of ze haar zwaarste werk na tien uur kan doen.</p>\n<h3 id=\"het-stel-dat-nooit-tegelijk-moe-is\">Het stel dat nooit tegelijk moe is</h3>\n<p>Mark staat om zes uur naast zijn bed, wil bij het ontbijt praten en ligt om kwart over tien in bed. Lisa krijgt voor acht uur geen woord over haar lippen en wil om elf uur &#39;s avonds eindelijk de week doornemen. Jarenlang vonden ze allebei dat de ander geen moeite deed. Hij dacht dat zij hem &#39;s ochtends negeerde, zij dacht dat hij naar bed ging om haar te ontlopen.</p>\n<p>Toen ze zagen dat het om ritme ging en niet om onwil, hielden de ruzies op. Ze verplaatsten belangrijke gesprekken naar de vroege avond, na het eten, als ze allebei redelijk wakker zijn. Mark begint niet meer om zeven uur &#39;s ochtends over grote onderwerpen, en Lisa begint niet meer over plannen als hij al half slaapt.</p>\n<h3 id=\"de-puber-die-niet-in-slaap-komt\">De puber die niet in slaap komt</h3>\n<p>Daan van zestien ligt elke avond tot half een wakker en is om zeven uur niet wakker te krijgen. Zijn ouders noemen het luiheid en geven zijn telefoon de schuld. Die telefoon helpt niet mee, maar er speelt meer. In de puberteit schuift de interne klok bij bijna iedereen later op. Uit de gegevens van Roenneberg blijkt dat mensen rond het einde van hun tienerjaren het laatst zijn. Daarna schuift de klok de rest van het leven langzaam weer vroeger.</p>\n<p>Dat betekent niet dat alles moet kunnen. Een puber heeft baat bij een donkere, rustige kamer en een telefoon buiten de slaapkamer. Maar het helpt om te weten dat &quot;ga gewoon eerder slapen&quot; op je zestiende moeilijker is dan op je veertigste.</p>\n<h2 id=\"sociale-jetlag-waarom-maandag-zo-zwaar-voelt\">Sociale jetlag: waarom maandag zo zwaar voelt</h2>\n<p>Als je lichaam op een ander moment wil slapen dan je rooster toelaat, krijg je wat Roenneberg sociale jetlag noemt. Sanne uit het voorbeeld slaapt doordeweeks van half een tot kwart voor zeven en in het weekend van één uur tot half elf. Elke zaterdag springt haar klok een paar uur later, en elke maandag moet hij weer terug. Dat lijkt op twee keer per week een paar tijdzones overvliegen.</p>\n<p>Avondmensen hebben er meestal het meeste last van, omdat school en werk vaak vroeg beginnen. Het gevolg: een slaaptekort dat doordeweeks oploopt, lang uitslapen in het weekend en een maandag die voelt als een kater. Onderzoek koppelt sociale jetlag aan vermoeidheid, een sombere stemming en meer koffie, alcohol en roken, al is lastig te zeggen wat precies de oorzaak is van wat.</p>\n<p>Uitslapen in het weekend is niet de vijand. Je haalt slaap in die je nodig hebt. Maar hoe groter het verschil tussen doordeweeks en weekend, hoe zwaarder de maandag. Ben je een avondmens, dan helpt het meer om doordeweeks iets langer te slapen dan om in het weekend veel langer uit te slapen.</p>\n<h2 id=\"kun-je-je-chronotype-veranderen\">Kun je je chronotype veranderen?</h2>\n<p>Voor een deel. Je chronotype is gedeeltelijk erfelijk, en onderzoekers hebben verschillende genen gevonden die invloed hebben op de lengte van je interne klok. Ook je leeftijd telt mee, zoals het voorbeeld van Daan laat zien. Van een uitgesproken avondmens maak je met wilskracht geen natuurlijke ochtendmens.</p>\n<p>Wat je wel kunt doen, is je ritme verschuiven, want je klok reageert op licht. Licht in de ochtend zet hem vroeger, fel licht laat op de avond zet hem later. Een bekend onderzoek van Kenneth Wright en collega&#39;s in Colorado liet dat goed zien. Mensen die een week gingen kamperen met alleen daglicht en kampvuur, zonder lampen en schermen, gingen eerder slapen. Bij de latere types verschoof de klok het meest, waardoor het verschil tussen avondmensen en ochtendmensen kleiner werd.</p>\n<p>In de praktijk betekent dat:</p>\n<ul>\n<li>Ga binnen een uur na het opstaan naar buiten, ook op een grijze dag. Licht buiten is veel feller dan licht binnen.</li>\n<li>Houd het laatste uur voor het slapen gedempt: lampjes in plaats van het plafondlicht, je telefoon op lage helderheid of buiten bereik.</li>\n<li>Houd je opstaantijd op vrije dagen binnen ongeveer een uur van je werkdagen. Je bedtijd volgt dan vanzelf.</li>\n<li>Heb geduld. Een verschuiving van een half uur tot een uur kost een paar weken.</li>\n</ul>\n<h2 id=\"zo-stem-je-je-dag-af-op-je-ritme\">Zo stem je je dag af op je ritme</h2>\n<p>Ook als je je type niet kunt veranderen, kun je vaak wel kiezen wanneer je wat doet. Dat levert meestal meer op dan vechten tegen je ritme.</p>\n<p><strong>Neig je naar de ochtend:</strong> gebruik de eerste uren voor geconcentreerd werk, moeilijke beslissingen en schrijven. Zet overleg, mail en routineklusjes in de middag. Sport vroeg als je dat leuk vindt, want dan is je energie hoog. Reken op een dip in de avond, dus bewaar belangrijke gesprekken of taken niet tot tien uur.</p>\n<p><strong>Neig je naar de avond:</strong> begin de dag met makkelijke taken zoals mail, plannen en opruimen. Plan geconcentreerd werk vanaf het eind van de ochtend of in de middag. Sporten laat in de middag of vroeg in de avond voelt vaak beter dan om zeven uur &#39;s ochtends. Bescherm je slaap met een vast eindpunt voor werk en schermen, zodat een tweede adem je niet tot twee uur &#39;s nachts wakker houdt.</p>\n<p><strong>Zit je ertussenin:</strong> je piek ligt meestal laat in de ochtend. Gebruik de tijd tussen ongeveer tien en een uur voor je zwaarste werk en accepteer de dip na de lunch. Een korte wandeling buiten helpt dan meer dan een derde kop koffie.</p>\n<p>Voor elk type helpen dezelfde basisdingen: regelmatig eten, daglicht overdag, cafeïne liefst voor ongeveer twee uur &#39;s middags en een slaapkamer die koel en donker is.</p>\n<h2 id=\"wanneer-het-meer-is-dan-een-ritme\">Wanneer het meer is dan een ritme</h2>\n<p>Niet elke late avond is een kwestie van chronotype. Lig je wakker omdat je gedachten blijven malen, dan zit het meestal in het piekeren en niet in je interne klok. In ons artikel <a href=\"/nl/blog/ben-ik-een-piekeraar-signalen\">ben je een piekeraar?</a> lees je waarom dat &#39;s avonds erger wordt en wat helpt.</p>\n<p>Een heel laat ritme kan ook samengaan met ADHD. Veel volwassenen met ADHD herkennen dat ze moeilijk naar bed gaan, &#39;s avonds een golf energie krijgen en worstelen met ochtenden. Herken je dat, samen met moeite met focus en plannen, lees dan verder in <a href=\"/nl/blog/adhd-bij-volwassenen-kenmerken\">ADHD bij volwassenen: de kenmerken</a>.</p>\n<p>Ga naar de huisarts als je ook met moeite niet voor twee of drie uur &#39;s nachts in slaap valt, als je elke dag veel te vroeg wakker wordt en niet meer in slaap komt, of als je wekenlang uitgeput bent terwijl je genoeg uren in bed ligt. Een uitgesteld slaapritme (het uitgestelde slaapfasesyndroom) en andere slaapproblemen zijn te behandelen, en de huisarts kan kijken of er iets anders speelt.</p>\n<h2 id=\"wat-de-chronotypetest-wel-en-niet-zegt\">Wat de chronotypetest wel en niet zegt</h2>\n<p>De <a href=\"/nl/chronotype\">chronotypetest</a> vraagt hoe alert je je op verschillende momenten van de dag voelt, wanneer je het liefst slaapt en opstaat en hoe makkelijk je je aanpast als je rooster verandert. Invullen duurt ongeveer tien minuten. Antwoord vanuit wat natuurlijk voelt, vooral op vrije dagen, en niet vanuit wat je huidige baan van je vraagt.</p>\n<p>Je krijgt scores op vier onderdelen: alertheid in de ochtend, alertheid in de avond, slaaptijden en flexibiliteit. Gratis zie je direct welk van de vier bij jou het sterkst is. Het volledige rapport toont alle vier de scores met concreet advies over de beste uren voor geconcentreerd werk, sport en slaap.</p>\n<p>De test geeft inzicht in je eigen patroon. Het is geen slaaponderzoek en hij kan geen slaapstoornis vaststellen. Je uitslag kan over de jaren ook verschuiven, simpelweg omdat je klok meebeweegt met je leeftijd. Als je over een paar jaar een andere uitslag krijgt, zegt dat niet dat de test fout zat.</p>\n<p>Je chronotype kennen maakt je geen ander mens. Het maakt het wel makkelijker om jezelf een trage ochtend of een wakkere avond niet langer kwalijk te nemen, en om de uren waarin je het sterkst bent te gebruiken voor wat er echt toe doet.</p>\n"
+ },
+ {
+  "locale": "sk",
+  "slug": "skovranok-alebo-sova-chronotyp",
+  "title": "Škovránok, alebo sova? Čo o tvojom dni prezrádza tvoj chronotyp",
+  "description": "Niekto je o siedmej ráno svieži, iný sa poriadne prebudí až po večeri. Čo je chronotyp, ako zistíš, či si škovránok, alebo sova, prečo je pondelok pre sovy taký ťažký a ako si naplánovať deň podľa vlastného rytmu.",
+  "date": "2026-12-04T00:00:00.000Z",
+  "author": "Redakcia Personality Reveal",
+  "category": "Pohoda",
+  "tags": [
+   "chronotyp",
+   "škovránok",
+   "sova",
+   "spánok",
+   "energia",
+   "cirkadiánny rytmus",
+   "sociálny jet lag"
+  ],
+  "seoTitle": "Škovránok, alebo sova? Ako zistiť svoj chronotyp",
+  "metaDescription": "Si škovránok, alebo sova? Ako spoznáš svoj chronotyp, prečo pondelok pôsobí ako jet lag a ako si rozvrhnúť prácu, šport a spánok podľa svojho rytmu.",
+  "keywords": [
+   "škovránok alebo sova",
+   "som škovránok alebo sova",
+   "chronotyp",
+   "test chronotypu",
+   "ranné vtáča",
+   "nočná sova",
+   "cirkadiánny rytmus",
+   "sociálny jet lag"
+  ],
+  "noindex": false,
+  "translationKey": "chronotype-morning-evening",
+  "related": [],
+  "relatedTests": [
+   "chronotype",
+   "overthinking",
+   "personality"
+  ],
+  "faq": [
+   {
+    "q": "Sú sovy jednoducho lenivé?",
+    "a": "Nie. Sove idú vnútorné hodiny neskôr, ako je priemer. Telo začína večer tvoriť spánkový hormón neskôr a ráno sa neskôr prebúdza. Sovy, ktoré musia každý deň skoro vstávať, často spia málo, a zvonka to vyzerá ako lenivosť. S pracovným časom, ktorý im sedí, pracujú rovnako tvrdo ako škovránky."
+   },
+   {
+    "q": "Môže sa zo sovy stať škovránok?",
+    "a": "Čiastočne. Chronotyp je sčasti dedičný a mení sa s vekom, takže typ len tak nevymeníš. Svoj rytmus však môžeš trochu posunúť skôr: veľa denného svetla krátko po prebudení, menej ostrého svetla a obrazoviek neskoro večer a stály čas vstávania aj cez víkend. Mnohé sovy tak získajú hodinu. Skutočným škovránkom sa však stane máloktorá."
+   },
+   {
+    "q": "Čo je sociálny jet lag?",
+    "a": "Sociálny jet lag je rozdiel medzi tým, kedy chce tvoje telo spať, a tým, kedy ti spať dovolí práca alebo škola. Keď cez víkend spíš od jednej do desiatej a cez týždeň od pol dvanástej do trištvrte na sedem, posúvaš si hodiny každý pondelok a sobotu o niekoľko hodín. Je to podobné, ako keby si dvakrát týždenne prelietal časové pásma. Najviac ho mávajú sovy."
+   },
+   {
+    "q": "Čo ak nie som ani škovránok, ani sova?",
+    "a": "Potom si v dobrej spoločnosti. Väčšina ľudí je niekde medzi, s vrcholom na konci dopoludnia a útlmom po obede. Pre teba je dôležitejšie, aký si pružný. Niektorí ľudia medzi oboma typmi sa ľahko prispôsobia rannej zmene alebo neskorej oslave, iní potrebujú každý deň rovnaký čas spánku, aby sa cítili dobre."
+   }
+  ],
+  "draft": false,
+  "readMinutes": 9,
+  "headings": [
+   {
+    "id": "co-je-vlastne-chronotyp",
+    "text": "Čo je vlastne chronotyp?",
+    "depth": 2
+   },
+   {
+    "id": "som-skovranok-alebo-sova",
+    "text": "Som škovránok, alebo sova?",
+    "depth": 2
+   },
+   {
+    "id": "tri-situacie-v-ktorych-sa-chronotyp-ukaze",
+    "text": "Tri situácie, v ktorých sa chronotyp ukáže",
+    "depth": 2
+   },
+   {
+    "id": "sova-s-pracou-od-osmej-do-stvrtej",
+    "text": "Sova s prácou od ôsmej do štvrtej",
+    "depth": 3
+   },
+   {
+    "id": "par-ktory-nie-je-nikdy-unaveny-v-rovnakom-case",
+    "text": "Pár, ktorý nie je nikdy unavený v rovnakom čase",
+    "depth": 3
+   },
+   {
+    "id": "tinedzer-ktory-nemoze-zaspat",
+    "text": "Tínedžer, ktorý nemôže zaspať",
+    "depth": 3
+   },
+   {
+    "id": "socialny-jet-lag-preco-je-pondelok-taky-tazky",
+    "text": "Sociálny jet lag: prečo je pondelok taký ťažký",
+    "depth": 2
+   },
+   {
+    "id": "da-sa-chronotyp-zmenit",
+    "text": "Dá sa chronotyp zmeniť?",
+    "depth": 2
+   },
+   {
+    "id": "ako-si-usporiadat-den-podla-svojho-rytmu",
+    "text": "Ako si usporiadať deň podľa svojho rytmu",
+    "depth": 2
+   },
+   {
+    "id": "kedy-ide-o-viac-nez-o-rytmus",
+    "text": "Kedy ide o viac než o rytmus",
+    "depth": 2
+   },
+   {
+    "id": "co-test-chronotypu-povie-a-co-nie",
+    "text": "Čo test chronotypu povie a čo nie",
+    "depth": 2
+   }
+  ],
+  "html": "<p>Či si škovránok, alebo sova, určuje tvoj chronotyp: čas dňa, keď tvoje telo najradšej bdie, je bystré a keď je ospalé. Škovránky sú unavené skoro večer a krátko po prebudení majú jasnú hlavu. Sovy ožívajú večer a ráno sa dlho rozbiehajú. Väčšina ľudí je niekde medzi. Najlepším vodidlom je, čo robíš vo voľné dni bez budíka, nie v pracovné dni.</p>\n<p>Znie to jednoducho, no veľa ľudí nevie, aký typ je. Náročná práca, deti alebo roky skorého budíka prirodzený rytmus dobre skryjú. Nižšie sa dočítaš, čo je chronotyp, ako spoznáš ten svoj, tri situácie z bežného života, keď na ňom naozaj záleží, a ako si podľa neho usporiadať deň.</p>\n<h2 id=\"co-je-vlastne-chronotyp\">Čo je vlastne chronotyp?</h2>\n<p>Každý má vnútorné hodiny: malú skupinu buniek v mozgu, ktorá beží v rytme približne 24 hodín. Tieto hodiny určujú, kedy ti stúpa telesná teplota, kedy tvoríš spánkový hormón melatonín a kedy máš hlad, si bystrý alebo unavený. Nejdú presne 24 hodín, takže každý deň potrebujú malé postrčenie, aby išli správne. Najsilnejším postrčením je svetlo, najmä denné svetlo ráno.</p>\n<p>Chronotyp je to, ako tieto hodiny stoja voči hodinám na stene. U škovránka beží celý rytmus skoro: ospalý o desiatej večer, úplne čulý o šiestej ráno. U sovy beží neskôr: úplne čulá o jedenástej večer, rozospatá o siedmej ráno. Ani jedno nie je lepšie. Je to ten istý systém, len inak načasovaný.</p>\n<p>Vedci to merajú už desaťročia. Najznámejší dotazník zostavili Horne a Östberg v sedemdesiatych rokoch. Neskôr sa nemecký chronobiológ Till Roenneberg so svojím tímom pýtal naozaj veľkého počtu ľudí, kedy spia v pracovné dni a kedy vo voľné dni. Jeden z ich hlavných záverov: chronotyp je škála, nie dve škatuľky. Extrémne škovránky a extrémne sovy existujú, ale väčšina ľudí patrí do širokého stredu.</p>\n<h2 id=\"som-skovranok-alebo-sova\">Som škovránok, alebo sova?</h2>\n<p>Najrýchlejšie to zistíš podľa voľných dní. Keď nezvoní budík, nemáš skoré stretnutie a nebudí ťa malé dieťa, kedy zaspíš a kedy sa sám zobudíš? Roennebergov tím používa stred medzi týmito dvoma časmi. Keď spíš od polnoci do ôsmej, stred tvojho spánku je o štvrtej. Čím neskôr je tento stred, tým neskorší je tvoj chronotyp.</p>\n<p>Znaky, že máš bližšie ku škovránkovi:</p>\n<ul>\n<li>Budíš sa pár minút pred budíkom, aj po krátkej noci.</li>\n<li>Najlepšiu prácu urobíš pred obedom a neskoro popoludní cítiš jasný útlm.</li>\n<li>Na oslave sa okolo desiatej začneš pozerať na hodinky.</li>\n<li>Vo voľné dni vstávaš zhruba v rovnakom čase ako v pracovné dni.</li>\n</ul>\n<p>Znaky, že máš bližšie k sove:</p>\n<ul>\n<li>Prvá hodina po prebudení je ako chôdza hmlou a ešte nemáš hlad.</li>\n<li>Okolo deviatej alebo desiatej večer dostaneš druhý dych, práve keď by si mal spomaliť.</li>\n<li>Často si povieš „dnes pôjdem spať skoro&quot; a o pol jednej ešte nespíš.</li>\n<li>Vo voľné dni spíš o dve alebo tri hodiny dlhšie ako v pracovné dni.</li>\n</ul>\n<p>Spoznávaš sa v oboch? To je bežné. Potom je užitočnejšia otázka, aký si pružný. Niekto si ľahko zvykne na nočnú zmenu alebo dlhý let, iný je niekoľko dní mimo po jedinom neskorom večeri. Táto pružnosť je jednou z vecí, na ktoré sa pozerá <a href=\"/sk/chronotype\">test chronotypu</a>, popri rannej bdelosti, večernej bdelosti a čase spánku.</p>\n<h2 id=\"tri-situacie-v-ktorych-sa-chronotyp-ukaze\">Tri situácie, v ktorých sa chronotyp ukáže</h2>\n<h3 id=\"sova-s-pracou-od-osmej-do-stvrtej\">Sova s prácou od ôsmej do štvrtej</h3>\n<p>Zuzana má 34 rokov a pracuje v kancelárii, kde všetci začínajú o pol deviatej. Budík jej zvoní o trištvrte na sedem. Vstane, mlčky pije kávu a naozaj hore je až okolo desiatej. O pol jedenástej večer zrazu dostane energiu, upratuje kuchyňu, odpisuje na správy a zaspí o pol jednej. Cez víkend spí do pol jedenástej a cíti sa výborne.</p>\n<p>Zuzana si myslí, že jej chýba sebadisciplína. Jej telo však robí presne to, čo telo sovy. Problém je v rozdiele medzi jej vnútornými hodinami a rozvrhom, pre ktorý od pondelka do piatku spí málo. Pre Zuzanu je riešenie v malých veciach: viac denného svetla ráno, menej svetla z obrazoviek neskoro večer a spýtať sa, či by najnáročnejšiu prácu mohla robiť po desiatej.</p>\n<h3 id=\"par-ktory-nie-je-nikdy-unaveny-v-rovnakom-case\">Pár, ktorý nie je nikdy unavený v rovnakom čase</h3>\n<p>Martin je hore o šiestej, chce sa rozprávať pri raňajkách a v posteli je o štvrť na jedenásť. Katka pred ôsmou nevysloví ani slovo a o týždni sa chce konečne porozprávať o jedenástej večer. Roky si obaja mysleli, že ten druhý sa nesnaží. On si myslel, že ho ráno ignoruje. Ona si myslela, že chodí spať, aby sa jej vyhol.</p>\n<p>Keď pochopili, že ide o rytmus, a nie o neochotu, hádky prestali. Dôležité rozhovory presunuli na skorý večer po večeri, keď sú obaja celkom čulí. Martin už nezačína veľké témy o siedmej ráno a Katka nevyťahuje plány, keď on už napoly spí.</p>\n<h3 id=\"tinedzer-ktory-nemoze-zaspat\">Tínedžer, ktorý nemôže zaspať</h3>\n<p>Šestnásťročný Samuel leží každý večer hore do pol jednej a o siedmej ráno sa nedá zobudiť. Rodičia to volajú lenivosť a vinu dávajú mobilu. Mobil nepomáha, ale deje sa toho viac. V puberte sa vnútorné hodiny takmer u každého posunú neskôr. Z Roennebergových údajov vyplýva, že najneskôr sú ľudia nastavení okolo konca dospievania. Potom sa hodiny po zvyšok života pomaly posúvajú skôr.</p>\n<p>Neznamená to, že je všetko dovolené. Tínedžerovi prospeje tmavá, pokojná izba a mobil mimo spálne. Ale pomáha vedieť, že „jednoducho choď spať skôr&quot; je v šestnástich ťažšie ako v štyridsiatke.</p>\n<h2 id=\"socialny-jet-lag-preco-je-pondelok-taky-tazky\">Sociálny jet lag: prečo je pondelok taký ťažký</h2>\n<p>Keď chce tvoje telo spať v inom čase, ako ti dovolí rozvrh, vzniká to, čo Roenneberg volá sociálny jet lag. Zuzana z príkladu spí cez týždeň od pol jednej do trištvrte na sedem a cez víkend od jednej do pol jedenástej. Každú sobotu jej hodiny skočia o niekoľko hodín neskôr a každý pondelok sa musia vrátiť. Je to podobné, ako keby si dvakrát týždenne prelietal niekoľko časových pásiem.</p>\n<p>Najviac to zvyčajne odnesú sovy, pretože škola a práca často začínajú skoro. Výsledkom je spánkový dlh, ktorý počas týždňa rastie, dlhé víkendové vyspávanie a pondelok, ktorý pripomína opicu. Výskumy spájajú sociálny jet lag s únavou, horšou náladou a vyššou spotrebou kávy, alkoholu a cigariet, aj keď je ťažké povedať, čo presne je príčinou čoho.</p>\n<p>Víkendové vyspávanie nie je nepriateľ. Doháňaš spánok, ktorý potrebuješ. Ale čím väčší rozdiel medzi pracovným týždňom a víkendom, tým ťažší pondelok. Ak si sova, pomôže viac spať cez týždeň o trochu dlhšie ako cez víkend o veľa dlhšie.</p>\n<h2 id=\"da-sa-chronotyp-zmenit\">Dá sa chronotyp zmeniť?</h2>\n<p>Len čiastočne. Chronotyp je sčasti dedičný a vedci našli niekoľko génov, ktoré ovplyvňujú dĺžku vnútorných hodín. Úlohu hrá aj vek, ako ukazuje príklad so Samuelom. Vôľou z vyhranenej sovy prirodzeného škovránka neurobíš.</p>\n<p>Čo urobiť môžeš, je rytmus posunúť, pretože hodiny reagujú na svetlo. Ranné svetlo ich posúva skôr, ostré svetlo neskoro večer neskôr. Dobre to ukázala známa štúdia Kennetha Wrighta a kolegov z Colorada. Ľudia, ktorí týždeň stanovali len s denným svetlom a ohňom, bez lámp a obrazoviek, chodili spať skôr. Najviac sa posunuli hodiny neskorých typov, takže sa rozdiel medzi sovami a škovránkami zmenšil.</p>\n<p>V praxi to znamená:</p>\n<ul>\n<li>Do hodiny po prebudení choď von, aj keď je zamračené. Svetlo vonku je oveľa silnejšie ako svetlo vnútri.</li>\n<li>Poslednú hodinu pred spaním maj stlmenú: lampy namiesto stropného svetla, mobil so zníženým jasom alebo mimo dosahu.</li>\n<li>Vo voľné dni vstávaj najviac zhruba o hodinu neskôr ako v pracovné dni. Čas zaspávania sa potom prispôsobí sám.</li>\n<li>Buď trpezlivý. Posun o pol hodiny až hodinu trvá niekoľko týždňov.</li>\n</ul>\n<h2 id=\"ako-si-usporiadat-den-podla-svojho-rytmu\">Ako si usporiadať deň podľa svojho rytmu</h2>\n<p>Aj keď svoj typ zmeniť nemôžeš, často si môžeš vybrať, kedy čo robíš. To zvyčajne prinesie viac ako boj s vlastným rytmom.</p>\n<p><strong>Ak máš bližšie ku škovránkovi:</strong> prvé hodiny dňa venuj sústredenej práci, ťažkým rozhodnutiam a písaniu. Porady, e-maily a rutinné úlohy daj na popoludnie. Športuj skoro, ak ťa to baví, lebo vtedy máš najviac energie. Počítaj s večerným útlmom, takže dôležité rozhovory a úlohy nenechávaj na desiatu večer.</p>\n<p><strong>Ak máš bližšie k sove:</strong> začni deň ľahkými úlohami, ako sú e-maily, plánovanie a upratovanie. Sústredenú prácu si naplánuj od konca dopoludnia alebo na popoludnie. Šport neskoro popoludní alebo skoro večer ti často sadne viac ako o siedmej ráno. Chráň svoj spánok pevnou hranicou pre prácu a obrazovky, aby ťa druhý dych nedržal hore do druhej v noci.</p>\n<p><strong>Ak si niekde medzi:</strong> tvoj vrchol je zvyčajne na konci dopoludnia. Čas zhruba medzi desiatou a jednou využi na najnáročnejšiu prácu a zmier sa s útlmom po obede. Krátka prechádzka vonku pomôže viac ako tretia káva.</p>\n<p>Každému typu pomáha rovnaký základ: pravidelné jedlo, denné svetlo cez deň, kofeín najlepšie zhruba do druhej popoludní a spálňa, ktorá je chladná a tmavá.</p>\n<h2 id=\"kedy-ide-o-viac-nez-o-rytmus\">Kedy ide o viac než o rytmus</h2>\n<p>Nie každý neskorý večer je otázkou chronotypu. Keď ležíš hore, lebo sa ti myšlienky točia dookola, ide väčšinou o premýšľanie a nie o vnútorné hodiny. V našom článku <a href=\"/sk/blog/prilis-premyslam-znaky-ako-prestat\">Príliš premýšľaš?</a> sa dočítaš, prečo sa to večer zhoršuje a čo pomáha.</p>\n<p>Veľmi neskorý rytmus môže súvisieť aj s ADHD. Mnohí dospelí s ADHD poznajú, že sa im ťažko ide spať, večer dostanú príval energie a s ránami bojujú. Ak to poznáš spolu s problémami so sústredením a plánovaním, čítaj ďalej v článku <a href=\"/sk/blog/adhd-u-dospelych-priznaky\">ADHD u dospelých: príznaky</a>.</p>\n<p>Obráť sa na všeobecného lekára, ak nedokážeš zaspať pred druhou alebo treťou ráno, ani keď sa snažíš, ak sa každý deň budíš príliš skoro a už nezaspíš, alebo ak si týždne vyčerpaný, hoci v posteli trávíš dosť hodín. Syndróm oneskorenej fázy spánku aj iné problémy so spánkom sa dajú liečiť a lekár môže zistiť, či za tým nie je niečo iné.</p>\n<h2 id=\"co-test-chronotypu-povie-a-co-nie\">Čo test chronotypu povie a čo nie</h2>\n<p><a href=\"/sk/chronotype\">Test chronotypu</a> sa pýta, ako čulý sa cítiš v rôznych častiach dňa, kedy najradšej spíš a vstávaš a ako ľahko sa prispôsobíš, keď sa ti zmení rozvrh. Trvá približne desať minút. Odpovedaj podľa toho, čo je ti prirodzené, najmä vo voľné dni, nie podľa toho, čo od teba chce súčasná práca.</p>\n<p>Dostaneš skóre v štyroch oblastiach: ranná bdelosť, večerná bdelosť, čas spánku a pružnosť. Zadarmo hneď uvidíš, ktorá zo štyroch oblastí je u teba najsilnejšia. Celá správa ukáže všetky štyri skóre s konkrétnymi radami, kedy sa najlepšie sústrediť, športovať a spať.</p>\n<p>Test ti dá pohľad na tvoj vlastný vzorec. Nie je to spánkové vyšetrenie a nemôže stanoviť diagnózu poruchy spánku. Tvoj výsledok sa môže v priebehu rokov aj posunúť, jednoducho preto, že sa hodiny menia s vekom. Keď ti o pár rokov vyjde inak, neznamená to, že sa test mýlil.</p>\n<p>Poznať svoj chronotyp z teba neurobí iného človeka. Uľahčí ti však prestať si vyčítať pomalé ráno alebo bdelý večer a dať hodiny, keď si najsilnejší, tomu, na čom ti najviac záleží.</p>\n"
+ },
+ {
+  "locale": "sv",
+  "slug": "a-manniska-eller-b-manniska-dygnsrytm",
+  "title": "A-människa eller B-människa? Vad din dygnsrytm säger om din dag",
+  "description": "Vissa är skarpa klockan sju på morgonen, andra vaknar inte på riktigt förrän efter middagen. Vad en kronotyp är, hur du vet om du är A- eller B-människa, varför måndagar är så tunga för B-människor och hur du planerar dagen efter din egen rytm.",
+  "date": "2026-12-04T00:00:00.000Z",
+  "author": "Redaktionen på Personality Reveal",
+  "category": "Välmående",
+  "tags": [
+   "dygnsrytm",
+   "a-människa",
+   "b-människa",
+   "kronotyp",
+   "sömn",
+   "energi",
+   "social jetlag"
+  ],
+  "seoTitle": "A- eller B-människa? Så känner du igen din dygnsrytm",
+  "metaDescription": "Är du A-människa eller B-människa? Så känner du igen din kronotyp, varför måndagen känns som jetlag och hur du lägger fokus, träning och sömn.",
+  "keywords": [
+   "a eller b människa",
+   "a- eller b-människa test",
+   "dygnsrytm test",
+   "kronotyp",
+   "b-människa",
+   "a-människa",
+   "kvällsmänniska",
+   "morgonmänniska",
+   "social jetlag"
+  ],
+  "noindex": false,
+  "translationKey": "chronotype-morning-evening",
+  "related": [],
+  "relatedTests": [
+   "chronotype",
+   "overthinking",
+   "personality"
+  ],
+  "faq": [
+   {
+    "q": "Är B-människor bara lata?",
+    "a": "Nej. Som B-människa går din inre klocka senare än genomsnittet. Kroppen börjar utsöndra sömnhormon senare på kvällen och vaknar senare på morgonen. B-människor som måste upp tidigt varje dag sover ofta för lite, och utifrån ser det ut som lathet. Med arbetstider som passar dem jobbar de lika hårt som A-människor."
+   },
+   {
+    "q": "Kan man bli A-människa om man är B-människa?",
+    "a": "Delvis. Din kronotyp är delvis ärftlig och förändras med åldern, så du kan inte bara byta typ. Däremot kan du flytta din rytm lite tidigare: mycket dagsljus strax efter att du vaknat, mindre starkt ljus och färre skärmar sent på kvällen och en fast tid att gå upp, även på helgen. Många B-människor vinner en timme på det sättet. Riktiga A-människor blir de sällan."
+   },
+   {
+    "q": "Vad är social jetlag?",
+    "a": "Social jetlag är skillnaden mellan när din kropp vill sova och när jobb eller skola låter dig sova. Sover du från ett till tio på helgen och från halv tolv till kvart i sju på vardagar, flyttar du din klocka flera timmar varje måndag och lördag. Det liknar att flyga över tidszoner två gånger i veckan. B-människor har oftast mest av det."
+   },
+   {
+    "q": "Vad händer om jag varken är A- eller B-människa?",
+    "a": "Då är du i gott sällskap. De flesta ligger någonstans mittemellan, med en topp sent på förmiddagen och en dipp efter lunch. För dig spelar det störst roll hur flexibel du är. En del mellantyper ställer lätt om till ett tidigt pass eller en sen fest, andra behöver samma läggdags varje dag för att må bra."
+   }
+  ],
+  "draft": false,
+  "readMinutes": 9,
+  "headings": [
+   {
+    "id": "vad-ar-en-kronotyp-egentligen",
+    "text": "Vad är en kronotyp egentligen?",
+    "depth": 2
+   },
+   {
+    "id": "ar-jag-a-manniska-eller-b-manniska",
+    "text": "Är jag A-människa eller B-människa?",
+    "depth": 2
+   },
+   {
+    "id": "tre-situationer-dar-din-dygnsrytm-syns",
+    "text": "Tre situationer där din dygnsrytm syns",
+    "depth": 2
+   },
+   {
+    "id": "b-manniskan-med-ett-jobb-fran-atta-till-fem",
+    "text": "B-människan med ett jobb från åtta till fem",
+    "depth": 3
+   },
+   {
+    "id": "paret-som-aldrig-ar-trotta-samtidigt",
+    "text": "Paret som aldrig är trötta samtidigt",
+    "depth": 3
+   },
+   {
+    "id": "tonaringen-som-inte-kan-somna",
+    "text": "Tonåringen som inte kan somna",
+    "depth": 3
+   },
+   {
+    "id": "social-jetlag-darfor-kanns-mandagen-sa-tung",
+    "text": "Social jetlag: därför känns måndagen så tung",
+    "depth": 2
+   },
+   {
+    "id": "kan-man-andra-sin-dygnsrytm",
+    "text": "Kan man ändra sin dygnsrytm?",
+    "depth": 2
+   },
+   {
+    "id": "sa-lagger-du-upp-dagen-efter-din-rytm",
+    "text": "Så lägger du upp dagen efter din rytm",
+    "depth": 2
+   },
+   {
+    "id": "nar-det-ar-mer-an-en-dygnsrytm",
+    "text": "När det är mer än en dygnsrytm",
+    "depth": 2
+   },
+   {
+    "id": "vad-kronotyptestet-kan-och-inte-kan-saga",
+    "text": "Vad kronotyptestet kan och inte kan säga",
+    "depth": 2
+   }
+  ],
+  "html": "<p>Om du är A-människa eller B-människa beror på din kronotyp: den tid på dygnet då din kropp helst vill vara vaken, skärpt och sömnig. A-människor blir trötta tidigt och är klara i huvudet strax efter att de vaknat. B-människor vaknar till liv på kvällen och behöver lång tid för att komma igång på morgonen. De flesta ligger någonstans mittemellan. Den bästa ledtråden är vad du gör på lediga dagar utan väckarklocka, inte på arbetsdagar.</p>\n<p>Det låter enkelt, men många vet inte vilken typ de är. Ett hektiskt jobb, barn eller år av tidiga väckarklockor döljer din naturliga dygnsrytm väl. Här kan du läsa vad en kronotyp är, hur du känner igen din egen, tre vardagssituationer där den gör verklig skillnad och hur du lägger upp dagen efter den.</p>\n<h2 id=\"vad-ar-en-kronotyp-egentligen\">Vad är en kronotyp egentligen?</h2>\n<p>Alla har en inre klocka: en liten grupp celler i hjärnan som går i en rytm på ungefär 24 timmar. Klockan styr när kroppstemperaturen stiger, när du bildar sömnhormonet melatonin och när du är hungrig, skärpt eller trött. Den går inte exakt 24 timmar, så den behöver en liten knuff varje dag för att hålla tiden. Den starkaste knuffen är ljus, särskilt dagsljus på morgonen.</p>\n<p>Din kronotyp är hur den klockan står i förhållande till klockan på väggen. Hos en A-människa går hela rytmen tidigt: sömnig klockan tio på kvällen, klarvaken klockan sex. Hos en B-människa går den senare: klarvaken klockan elva på kvällen, dimmig klockan sju på morgonen. Ingen av dem är bättre. Det är samma system, bara med en annan tidsinställning.</p>\n<p>Forskare har mätt det här i årtionden. Den mest kända enkäten är Horne och Östbergs från 1970-talet. Senare frågade den tyske kronobiologen Till Roenneberg och hans team väldigt många människor när de sover på arbetsdagar och på lediga dagar. En av deras viktigaste slutsatser: kronotyp är en skala, inte två fack. Extrema A- och B-människor finns, men de flesta hamnar i den breda mitten.</p>\n<h2 id=\"ar-jag-a-manniska-eller-b-manniska\">Är jag A-människa eller B-människa?</h2>\n<p>Det snabbaste sättet att ta reda på det är att titta på dina lediga dagar. När ingen väckarklocka ringer, du inte har något tidigt möte och inget litet barn väcker dig, när somnar du då och när vaknar du av dig själv? Roennebergs team använder mittpunkten mellan de två. Sover du från midnatt till åtta ligger din sömnmittpunkt klockan fyra. Ju senare mittpunkt, desto senare kronotyp.</p>\n<p>Tecken på att du lutar åt A-människa:</p>\n<ul>\n<li>Du vaknar några minuter före väckarklockan, även efter en kort natt.</li>\n<li>Du gör ditt bästa arbete före lunch och känner en tydlig dipp sent på eftermiddagen.</li>\n<li>På en fest börjar du titta på klockan runt tio.</li>\n<li>På lediga dagar går du upp ungefär samma tid som på arbetsdagar.</li>\n</ul>\n<p>Tecken på att du lutar åt B-människa:</p>\n<ul>\n<li>Den första timmen efter att du gått upp känns som att gå genom dimma, och du är inte hungrig än.</li>\n<li>Runt nio eller tio på kvällen får du ny energi, precis när du borde varva ner.</li>\n<li>Du tänker ofta &quot;i kväll lägger jag mig tidigt&quot; och ligger fortfarande vaken halv ett.</li>\n<li>På lediga dagar sover du två eller tre timmar längre än på arbetsdagar.</li>\n</ul>\n<p>Känner du igen lite av båda? Det är vanligt. Då är den mer användbara frågan hur flexibel du är. Vissa ställer lätt om till ett nattpass eller en lång flygresa, andra är ur balans i flera dagar efter en enda sen kväll. Den flexibiliteten är en av de saker som <a href=\"/sv/chronotype\">kronotyptestet</a> tittar på, tillsammans med din pigghet på morgonen, din pigghet på kvällen och dina sovtider.</p>\n<h2 id=\"tre-situationer-dar-din-dygnsrytm-syns\">Tre situationer där din dygnsrytm syns</h2>\n<h3 id=\"b-manniskan-med-ett-jobb-fran-atta-till-fem\">B-människan med ett jobb från åtta till fem</h3>\n<p>Elin är 34 och jobbar på ett kontor där alla börjar halv nio. Hennes väckarklocka ringer kvart i sju. Hon går upp, dricker kaffe under tystnad och är inte riktigt vaken förrän runt tio. Halv elva på kvällen får hon plötsligt energi, plockar undan i köket, svarar på meddelanden och somnar halv ett. På helgen sover hon till halv elva och mår toppen.</p>\n<p>Elin tror att hon saknar självdisciplin. Men hennes kropp gör precis det som en B-människas kropp gör. Problemet är glappet mellan hennes inre klocka och hennes schema, som gör att hon sover för lite måndag till fredag. För Elin finns lösningen i små saker: mer dagsljus på morgonen, mindre skärmljus sent på kvällen och att fråga om hon kan göra sina tyngsta uppgifter efter tio.</p>\n<h3 id=\"paret-som-aldrig-ar-trotta-samtidigt\">Paret som aldrig är trötta samtidigt</h3>\n<p>Johan är uppe klockan sex, vill prata vid frukosten och ligger i sängen kvart över tio. Sara får inte fram ett ord före åtta och vill äntligen prata igenom veckan klockan elva på kvällen. I åratal tyckte båda att den andra inte ansträngde sig. Han trodde att hon ignorerade honom på morgonen. Hon trodde att han gick och lade sig för att slippa henne.</p>\n<p>När de förstod att det handlade om dygnsrytm och inte om ovilja upphörde grälen. De flyttade viktiga samtal till tidig kväll efter middagen, när båda är någorlunda pigga. Johan tar inte längre upp stora frågor klockan sju på morgonen, och Sara börjar inte prata planer när han redan är halvsovande.</p>\n<h3 id=\"tonaringen-som-inte-kan-somna\">Tonåringen som inte kan somna</h3>\n<p>Sextonårige Oskar ligger vaken till halv ett varje kväll och är omöjlig att få upp klockan sju. Föräldrarna kallar det lathet och skyller på mobilen. Mobilen hjälper inte, men det händer mer. Under puberteten skjuts den inre klockan senare för nästan alla. Roennebergs data visar att vi är som senast i slutet av tonåren. Därefter flyttas klockan sakta tidigare resten av livet.</p>\n<p>Det betyder inte att allt är tillåtet. En tonåring mår bra av ett mörkt, lugnt rum och en mobil utanför sovrummet. Men det hjälper att veta att &quot;lägg dig bara tidigare&quot; är svårare som sextonåring än som fyrtioåring.</p>\n<h2 id=\"social-jetlag-darfor-kanns-mandagen-sa-tung\">Social jetlag: därför känns måndagen så tung</h2>\n<p>När din kropp vill sova vid en annan tid än ditt schema tillåter får du det som Roenneberg kallar social jetlag. Elin i exemplet sover från halv ett till kvart i sju på vardagar och från ett till halv elva på helgen. Varje lördag hoppar hennes klocka flera timmar senare, och varje måndag måste den tillbaka. Det liknar att flyga över flera tidszoner två gånger i veckan.</p>\n<p>B-människor drabbas oftast mest, eftersom skola och jobb ofta börjar tidigt. Resultatet blir en sömnskuld som växer under veckan, långa sovmorgnar på helgen och en måndag som känns som bakfylla. Forskning kopplar social jetlag till trötthet, nedstämdhet och mer kaffe, alkohol och rökning, även om det är svårt att säga exakt vad som orsakar vad.</p>\n<p>Att sova länge på helgen är inte fienden. Du tar igen sömn som du behöver. Men ju större skillnad mellan vardag och helg, desto tyngre blir måndagen. Är du B-människa hjälper det mer att sova lite längre på vardagarna än att sova mycket längre på helgen.</p>\n<h2 id=\"kan-man-andra-sin-dygnsrytm\">Kan man ändra sin dygnsrytm?</h2>\n<p>Bara delvis. Din kronotyp är delvis ärftlig, och forskare har hittat flera gener som påverkar hur lång din inre klocka är. Åldern spelar också in, som exemplet med Oskar visar. Med viljestyrka gör du inte en utpräglad B-människa till en naturlig A-människa.</p>\n<p>Det du kan göra är att flytta din rytm, eftersom klockan reagerar på ljus. Ljus på morgonen flyttar den tidigare, starkt ljus sent på kvällen flyttar den senare. En känd studie av Kenneth Wright och kollegor i Colorado visade det tydligt. Personer som campade en vecka med bara dagsljus och lägereld, utan lampor och skärmar, somnade tidigare. Hos de sena typerna flyttade klockan sig mest, så skillnaden mellan B- och A-människor blev mindre.</p>\n<p>I praktiken betyder det:</p>\n<ul>\n<li>Gå ut inom en timme efter att du vaknat, även en grå dag. Ljuset ute är mycket starkare än ljuset inne.</li>\n<li>Håll den sista timmen före läggdags dämpad: lampor i stället för taklampan, mobilen på låg ljusstyrka eller utom räckhåll.</li>\n<li>Håll tiden du går upp på lediga dagar inom ungefär en timme från vardagarna. Läggtiden följer då av sig själv.</li>\n<li>Ha tålamod. En förskjutning på en halvtimme till en timme tar några veckor.</li>\n</ul>\n<h2 id=\"sa-lagger-du-upp-dagen-efter-din-rytm\">Så lägger du upp dagen efter din rytm</h2>\n<p>Även om du inte kan ändra din typ kan du ofta välja när du gör vad. Det ger oftast mer än att kämpa emot din rytm.</p>\n<p><strong>Lutar du åt A-människa:</strong> använd de första timmarna till fokusarbete, svåra beslut och skrivande. Lägg möten, mejl och rutinsysslor på eftermiddagen. Träna tidigt om du gillar det, för då är energin hög. Räkna med en dipp på kvällen, så spara inte viktiga samtal eller uppgifter till klockan tio.</p>\n<p><strong>Lutar du åt B-människa:</strong> börja dagen med lätta uppgifter som mejl, planering och att städa undan. Lägg fokusarbete från slutet av förmiddagen eller på eftermiddagen. Träning sent på eftermiddagen eller tidigt på kvällen känns ofta bättre än klockan sju på morgonen. Skydda din sömn med ett fast stopp för jobb och skärmar, så att en ny energiknuff inte håller dig vaken till två.</p>\n<p><strong>Ligger du mittemellan:</strong> din topp ligger oftast sent på förmiddagen. Använd tiden mellan ungefär tio och ett till ditt tyngsta arbete och acceptera dippen efter lunch. En kort promenad ute hjälper mer än en tredje kopp kaffe.</p>\n<p>För alla typer hjälper samma grund: regelbundna måltider, dagsljus under dagen, koffein helst före ungefär två på eftermiddagen och ett sovrum som är svalt och mörkt.</p>\n<h2 id=\"nar-det-ar-mer-an-en-dygnsrytm\">När det är mer än en dygnsrytm</h2>\n<p>Alla sena kvällar handlar inte om kronotyp. Ligger du vaken för att tankarna snurrar handlar det oftast om ältande och inte om din inre klocka. I vår artikel om <a href=\"/sv/blog/tecken-pa-att-du-overtanker\">tecken på att du övertänker</a> kan du läsa varför det blir värre på kvällen och vad som hjälper.</p>\n<p>En mycket sen dygnsrytm kan också hänga ihop med ADHD. Många vuxna med ADHD känner igen att de har svårt att gå och lägga sig, får en energiknuff på kvällen och kämpar med morgnarna. Känner du igen det tillsammans med svårigheter med fokus och planering, läs vidare i <a href=\"/sv/blog/adhd-vuxna-symtom-kvinnor\">ADHD hos vuxna: symtomen</a>.</p>\n<p>Prata med en läkare eller vårdcentralen om du inte kan somna före två eller tre på natten även när du försöker, om du varje dag vaknar alldeles för tidigt och inte kan somna om, eller om du är utmattad i veckor trots tillräckligt många timmar i sängen. Försenad sömnfas och andra sömnproblem går att behandla, och läkaren kan undersöka om något annat ligger bakom.</p>\n<h2 id=\"vad-kronotyptestet-kan-och-inte-kan-saga\">Vad kronotyptestet kan och inte kan säga</h2>\n<p><a href=\"/sv/chronotype\">Kronotyptestet</a> frågar hur pigg du känner dig vid olika tider på dygnet, när du helst sover och går upp och hur lätt du anpassar dig när ditt schema ändras. Det tar ungefär tio minuter. Svara utifrån vad som känns naturligt, särskilt på lediga dagar, och inte utifrån vad ditt nuvarande jobb kräver.</p>\n<p>Du får poäng på fyra områden: pigghet på morgonen, pigghet på kvällen, sovtider och flexibilitet. Gratis ser du direkt vilket av de fyra som är starkast hos dig. Den fullständiga rapporten visar alla fyra poäng med konkreta råd om de bästa timmarna för fokus, träning och sömn.</p>\n<p>Testet ger insikt i ditt eget mönster. Det är ingen sömnutredning och kan inte ställa någon diagnos. Ditt resultat kan också förändras med åren, helt enkelt för att din klocka följer med åldern. Får du ett annat resultat om några år betyder det inte att testet hade fel.</p>\n<p>Att känna till din dygnsrytm gör dig inte till en annan människa. Men det blir lättare att sluta klandra dig själv för en seg morgon eller en vaken kväll, och att ge de timmar då du är som starkast åt det som betyder mest.</p>\n"
+ },
+ {
+  "locale": "cs",
   "slug": "big-five-nebo-mbti-rozdil",
   "title": "Big Five, nebo MBTI: který test osobnosti je spolehlivější?",
   "description": "Big Five i MBTI (známých 16 typů osobnosti) popisují tvou osobnost, ale každý úplně jinak. Co který test měří, proč ti při dalším pokusu může vyjít jiný typ a který test se hodí k tomu, co chceš zjistit.",
