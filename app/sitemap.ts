@@ -8,14 +8,20 @@ import { site } from "@/lib/site";
 // Only pages Google may index are listed: the languages in indexedLocales, without the
 // legal and contact pages and the mental health screeners (see lib/seo.ts).
 
-type Page = [path: string, priority: number, changeFrequency: "weekly" | "monthly" | "yearly"];
+type Page = [path: string, priority: number, changeFrequency: "weekly" | "monthly" | "yearly", updated?: string];
+
+// Date the visible content of the test pages and the about page last really changed (in every
+// indexed language). Only move it when the text on those pages changes, so Google can trust the
+// lastmod value. A test that gets its own update (Wednesday routine) goes in testUpdated.
+const testsUpdated = "2026-12-03";
+const testUpdated: Record<string, string> = {};
 
 const pages: Page[] = [
   ["", 1, "weekly"],
   ...allDefinitions
     .filter((def) => !noindexTestPaths.includes(`/${def.slug}`))
-    .map((def) => [`/${def.slug}`, 0.8, "monthly"] satisfies Page),
-  ["/about", 0.5, "monthly"],
+    .map((def) => [`/${def.slug}`, 0.8, "monthly", testUpdated[def.slug] ?? testsUpdated] satisfies Page),
+  ["/about", 0.5, "monthly", testsUpdated],
   ["/partners", 0.4, "monthly"],
 ];
 
@@ -52,9 +58,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
 }
 
 function pageEntries(): MetadataRoute.Sitemap {
-  return pages.flatMap(([path, priority, changeFrequency]) =>
+  return pages.flatMap(([path, priority, changeFrequency, updated]) =>
     indexedLocales.map((locale) => ({
       url: `${site.url}/${locale}${path}`,
+      ...(updated ? { lastModified: updated } : {}),
       changeFrequency,
       priority,
       alternates: { languages: hreflang((l) => `${site.url}/${l}${path}`) },

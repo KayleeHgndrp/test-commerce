@@ -94,8 +94,10 @@ publiceren helpt dan niet; sterkere bestaande pagina's wel. Akkoord Studio 27 no
    en natuurlijk beantwoorden. Niet vertalen, per taal de woorden die mensen daar gebruiken.
 3. Link vanuit minstens twee bestaande artikelen in elke taal naar deze test waar dat past.
 4. `npm run check:content`, `npm run check:dashes` en `npm run build` moeten slagen.
-5. Noteer in `gsc-log.md` welke test is verbeterd, met datum.
-6. Branch `seo/testpagina-JJJJ-MM-DD`, commit, pull request naar main. Automatisch publiceren = ja: mergen.
+5. Zet in `app/sitemap.ts` bij `testUpdated` de test op de datum van vandaag (eerlijke lastmod, zodat Google ziet dat de pagina veranderd is).
+   Verandert de tekst op alle testpagina's tegelijk, zet dan `testsUpdated` op vandaag.
+6. Noteer in `gsc-log.md` welke test is verbeterd, met datum.
+7. Branch `seo/testpagina-JJJJ-MM-DD`, commit, pull request naar main. Automatisch publiceren = ja: mergen.
 
 ## Nieuw artikel (alleen vrijdag om 6:40, zie bijsturing 27 nov)
 
