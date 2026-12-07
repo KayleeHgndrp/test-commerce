@@ -2,6 +2,7 @@
 title: "Afvisningsfølsomhed: derfor rammer lille kritik dig så hårdt"
 description: "Én bemærkning fra chefen, og hele aftenen er ødelagt. Hvad afvisningsfølsomhed er, hvorfor kritik gør så ondt, hvordan du genkender det hos dig selv, og hvad der faktisk hjælper."
 date: 2026-11-09
+updated: 2026-12-07
 author: "Redaktionen hos Personality Reveal"
 category: "Forhold"
 tags: [afvisningsfølsomhed, kritik, frygt for afvisning, feedback, selvværd]
@@ -23,7 +24,7 @@ faq:
 
 Kritik rammer så hårdt, når du er følsom over for afvisning, fordi hovedet ikke hører "det her kan blive bedre", men "de kan ikke lide mig". Afvisningsfølsomhed er tendensen til at forvente afvisning, hurtigt at se den i uklare situationer og reagere stærkt på den. Næsten alle har lidt af det. Hos nogle er det så stærkt, at en lille bemærkning kan ødelægge en hel dag.
 
-Den gode nyhed er, at mønsteret kan genkendes og blødes op. Her kan du læse, hvor det kommer fra, tre situationer du sikkert kender, hvordan du opdager det hos dig selv, og hvad du kan gøre, næste gang en bemærkning lander hårdere, end den burde.
+Et lille eksempel. Din chef skriver klokken fire: "Kan du lige kigge forbi i morgen tidlig?" En person tænker, at det nok handler om planlægningen, og glemmer det. Den, der er følsom over for afvisning, bruger aftenen på at gennemgå, hvad der kan være gået galt. Samme sætning, en helt anden aften. Mønsteret kan genkendes og blødes op, og skridtene længere nede hjælper de fleste.
 
 ## Hvad er afvisningsfølsomhed?
 
@@ -42,7 +43,7 @@ De fleste ligger ikke lige højt på alle fire. Nogen kan være meget opmærksom
 
 ## Hvorfor tager jeg kritik så tungt?
 
-Det er spørgsmålet, mange skriver i søgefeltet sent om aftenen, efter en bemærkning der stadig kører rundt i hovedet. Der er flere grunde, og de forstærker hinanden.
+Der er flere grunde, og de forstærker hinanden.
 
 **Afvisning gør ondt på alle.** Mennesker er flokdyr. I det meste af historien var det farligt at blive holdt uden for gruppen. I et kendt studie fra 2003 lod Naomi Eisenberger, Matthew Lieberman og Kipling Williams deltagere spille et simpelt boldspil på en skærm, hvor de andre spillere pludselig holdt op med at kaste bolden til dem. På hjerneskanningen blev områder aktive, som også spiller en rolle i det ubehagelige ved fysisk smerte. Det betyder ikke, at afvisning er det samme som en brækket arm. Men det betyder, at "det gør ondt" er mere end en talemåde.
 
@@ -133,9 +134,21 @@ Et følsomt alarmsystem kan ikke bare slukkes. Men du kan lære at svare det på
 
 Mange, der er følsomme over for afvisning, overtænker også. Ligger du vågen og genspiller en samtale, finder du konkrete råd til de aftener i vores artikel om [tegn på at du overtænker](/da/blog/tegn-pa-at-du-overtaenker).
 
+## Sådan giver du feedback til en, der er følsom over for afvisning
+
+Måske læser du det her på grund af en anden: en kollega, din partner eller dit barn, der lader til at falde sammen ved hver bemærkning. Et par ting gør feedback lettere at høre for dem, uden at du skal gå på listesko.
+
+- **Vær konkret om adfærden.** "Den anden side kan undværes" lander bedre end "det her er for langt".
+- **Sig også, hvad der stadig er godt.** Det er som regel sandt, og det holder bemærkningen i den rigtige størrelse.
+- **Vælg tidspunktet.** En kort bemærkning i gruppechatten eller lige før weekenden giver timer til selv at fylde resten ud.
+- **Sig, hvad du vil med det.** "Jeg siger det, fordi jeg gerne vil have, at forslaget går igennem" fjerner meget gætteri.
+- **Følg kort op.** "Var det klart, eller lød det hårdere, end jeg mente?"
+
+Du er ikke ansvarlig for andres følelser. Men klar og rolig feedback sparer jer begge for en aften med gætterier.
+
 ## Hvad afvisningsfølsomhed-testen siger, og hvad den ikke siger
 
-Vores [afvisningsfølsomhed-test](/da/rejection-sensitivity) består af udsagn om hverdagssituationer. Ved hvert udsagn angiver du, hvor enig du er. Bagefter ser du en score på de fire sider fra denne artikel: at forvente afvisning, at opfatte den, at reagere stærkt og at undgå. For hver side får du en forklaring og praktiske råd.
+Vores [afvisningsfølsomhed-test](/da/rejection-sensitivity) består af udsagn om hverdagssituationer. Ved hvert udsagn angiver du, hvor enig du er. Det er gratis at tage testen, og du ser med det samme de fire sider, den måler: at forvente afvisning, at opfatte den, at reagere stærkt og at undgå. Din score for hver side, med forklaring og praktiske råd, står i den fulde rapport, som du betaler for.
 
 Det hjælper, fordi "jeg er følsom" er vagt. Den, der mest undgår, har brug for andre skridt end den, der mest reagerer stærkt. Ved du, hvilken side der er stærkest hos dig, ved du, hvor du kan begynde.
 
@@ -143,4 +156,4 @@ Hvad testen ikke gør: den stiller ingen diagnose, siger intet om ADHD eller and
 
 Det er menneskeligt at være følsom over for afvisning. Men hvis frygten holder dig fra at søge job, få venner eller sige, hvad du mener, kan det hjælpe at tale med en psykolog. Metoder som kognitiv adfærdsterapi virker godt for mange med dette mønster.
 
-Næste gang en lille bemærkning rammer hårdt, så giv dig selv en time, før du drager en konklusion. Og vil du vide, hvilken side af afvisningsfølsomhed der er stærkest hos dig, tager den [gratis test](/da/rejection-sensitivity) cirka ti minutter.
+Næste gang en lille bemærkning rammer hårdt, så giv dig selv en time, før du drager en konklusion. Og vil du vide, hvilken side af afvisningsfølsomhed der er stærkest hos dig, tager [testen](/da/rejection-sensitivity) cirka ti minutter. Det er gratis at tage den, og den fulde rapport viser din score for hver side.

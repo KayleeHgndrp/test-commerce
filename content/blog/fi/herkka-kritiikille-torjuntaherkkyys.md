@@ -2,6 +2,7 @@
 title: "Herkkä kritiikille: miksi pienikin moite sattuu niin paljon"
 description: "Yksi esihenkilön kommentti, ja koko ilta menee pilalle. Mitä torjuntaherkkyys on, miksi kritiikki sattuu niin paljon, miten tunnistat sen itsessäsi ja mikä oikeasti auttaa."
 date: 2026-11-09
+updated: 2026-12-07
 author: "Personality Revealin toimitus"
 category: "Ihmissuhteet"
 tags: [torjuntaherkkyys, kritiikki, hylätyksi tulemisen pelko, palaute, itsetunto]
@@ -23,7 +24,7 @@ faq:
 
 Kritiikki sattuu niin paljon, kun olet herkkä torjunnalle, koska mielesi ei kuule "tämän voi tehdä paremmin" vaan "he eivät pidä minusta". Torjuntaherkkyys tarkoittaa taipumusta odottaa torjuntaa, nähdä se nopeasti epäselvissä tilanteissa ja reagoida siihen voimakkaasti. Lähes jokaisella on sitä vähän. Joillakin se on niin vahvaa, että yksi pieni kommentti voi pilata koko päivän.
 
-Hyvä uutinen on, että tämän kaavan voi oppia tunnistamaan ja pehmentämään. Tästä luet, mistä se tulee, kolme tilannetta jotka luultavasti tunnet, miten huomaat sen itsessäsi ja mitä voit tehdä, kun kommentti seuraavan kerran osuu kovemmin kuin pitäisi.
+Pieni esimerkki. Esihenkilösi kirjoittaa kello neljä: "Ehditkö käydä huomenna aamulla?" Joku ajattelee, että asia koskee varmaan aikataulua, ja unohtaa sen. Torjunnalle herkkä käyttää illan miettien, mitä on mahdollisesti tehnyt väärin. Sama lause, täysin eri ilta. Tämän kaavan voi oppia tunnistamaan ja pehmentämään, ja alempana olevat askeleet auttavat useimpia.
 
 ## Mitä torjuntaherkkyys on?
 
@@ -42,7 +43,7 @@ Useimmilla kaikki neljä eivät ole yhtä korkealla. Joku voi olla hyvin tarkka 
 
 ## Miksi kritiikki sattuu niin paljon?
 
-Tämän kysymyksen moni kirjoittaa hakukenttään myöhään illalla, kun jokin kommentti pyörii yhä mielessä. Syitä on useita, ja ne vahvistavat toisiaan.
+Syitä on useita, ja ne vahvistavat toisiaan.
 
 **Torjunta sattuu kaikkiin.** Ihminen on laumaeläin. Suurimman osan historiaa ryhmän ulkopuolelle jääminen oli vaarallista. Tunnetussa vuoden 2003 tutkimuksessa Naomi Eisenberger, Matthew Lieberman ja Kipling Williams pelauttivat osallistujilla yksinkertaista pallopeliä ruudulla. Yhtäkkiä muut pelaajat lakkasivat syöttämästä palloa heille. Aivokuvissa aktivoituivat alueet, joilla on rooli myös fyysisen kivun epämiellyttävyydessä. Se ei tarkoita, että torjunta olisi sama asia kuin murtunut käsi. Mutta se tarkoittaa, että "se sattuu" on enemmän kuin sanonta.
 
@@ -133,9 +134,21 @@ Herkkää hälytysjärjestelmää ei voi vain sammuttaa. Mutta voit oppia vastaa
 
 Moni torjunnalle herkkä myös ylianalysoi. Jos makaat valveilla ja käyt keskustelua läpi yhä uudelleen, löydät konkreettisia vinkkejä sellaisiin iltoihin artikkelistamme [merkeistä, että ylianalysoit](/fi/blog/merkit-etta-ylianalysoit).
 
+## Näin annat palautetta torjunnalle herkälle
+
+Ehkä luet tätä jonkun toisen takia: työkaverin, kumppanin tai lapsen, joka tuntuu romahtavan jokaisesta kommentista. Muutama asia tekee palautteesta helpomman kuulla, eikä sinun silti tarvitse kulkea varpaillasi.
+
+- **Puhu konkreettisesti toiminnasta.** "Toisen sivun voi poistaa" menee paremmin perille kuin "tämä on liian pitkä".
+- **Kerro myös, mikä on yhä hyvin.** Se on yleensä totta, ja se pitää kommentin oikeassa mittakaavassa.
+- **Valitse hetki.** Lyhyt kommentti ryhmächatissa tai juuri ennen viikonloppua antaa toiselle tunteja täyttää loput itse.
+- **Kerro tarkoituksesi.** "Sanon tämän, koska haluan, että ehdotus menee läpi" säästää paljon arvailua.
+- **Tarkista lyhyesti jälkikäteen.** "Oliko tuo selvä, vai kuulostiko se tylymmältä kuin tarkoitin?"
+
+Et ole vastuussa toisen tunteista. Selkeä ja rauhallinen palaute säästää kuitenkin teiltä molemmilta illan arvailulta.
+
 ## Mitä torjuntaherkkyystesti kertoo ja mitä ei
 
-[Torjuntaherkkyystestimme](/fi/rejection-sensitivity) koostuu väittämistä, jotka liittyvät arjen tilanteisiin. Jokaisen kohdalla kerrot, kuinka samaa mieltä olet. Lopuksi näet tuloksen tämän artikkelin neljästä puolesta: torjunnan odottaminen, sen havaitseminen, voimakas reagointi ja välttely. Jokaisesta saat selityksen ja käytännön vinkkejä.
+[Torjuntaherkkyystestimme](/fi/rejection-sensitivity) koostuu väittämistä, jotka liittyvät arjen tilanteisiin. Jokaisen kohdalla kerrot, kuinka samaa mieltä olet. Testin tekeminen on maksutonta, ja näet heti, mitä neljää puolta se mittaa: torjunnan odottaminen, sen havaitseminen, voimakas reagointi ja välttely. Tuloksesi jokaisesta puolesta sekä selitykset ja käytännön vinkit löytyvät täydestä raportista, joka on maksullinen.
 
 Siitä on apua, koska "olen herkkä" on epämääräinen. Joka lähinnä välttelee, tarvitsee eri askeleet kuin se, joka lähinnä reagoi voimakkaasti. Kun tiedät, mikä puoli on sinulla vahvin, tiedät mistä aloittaa.
 
@@ -143,4 +156,4 @@ Mitä testi ei tee: se ei anna diagnoosia, ei kerro mitään ADHD:sta tai muista
 
 Torjunnalle herkkä oleminen on inhimillistä. Mutta jos pelko estää sinua hakemasta töitä, ystävystymästä tai sanomasta mitä ajattelet, psykologin kanssa puhuminen voi auttaa. Esimerkiksi kognitiivinen käyttäytymisterapia toimii monella, jolla on tällainen kaava.
 
-Kun pieni kommentti seuraavan kerran osuu kovaa, anna itsellesi tunti ennen kuin teet johtopäätöksiä. Ja jos haluat tietää, mikä torjuntaherkkyyden puoli on sinulla vahvin, [maksuton testi](/fi/rejection-sensitivity) vie noin kymmenen minuuttia.
+Kun pieni kommentti seuraavan kerran osuu kovaa, anna itsellesi tunti ennen kuin teet johtopäätöksiä. Ja jos haluat tietää, mikä torjuntaherkkyyden puoli on sinulla vahvin, [testi](/fi/rejection-sensitivity) vie noin kymmenen minuuttia. Sen tekeminen on maksutonta, ja täysi raportti näyttää tuloksesi jokaisesta puolesta.

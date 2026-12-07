@@ -2,6 +2,7 @@
 title: "Afwijzingsgevoeligheid: waarom kleine kritiek zo hard binnenkomt"
 description: "Eén opmerking van je leidinggevende en je avond is verpest. Wat afwijzingsgevoeligheid is, waarom kritiek zo hard aankomt, hoe je het bij jezelf herkent en wat echt helpt."
 date: 2026-11-09
+updated: 2026-12-07
 author: "Redactie Personality Reveal"
 category: "Relaties"
 tags: [afwijzingsgevoeligheid, kritiek, angst voor afwijzing, feedback, eigenwaarde]
@@ -23,7 +24,7 @@ faq:
 
 Kritiek komt zo hard binnen als je gevoelig bent voor afwijzing, omdat je hoofd niet "dit kan beter" hoort, maar "ze vinden mij niet goed". Afwijzingsgevoeligheid is de neiging om afwijzing te verwachten, haar snel te zien in onduidelijke situaties en er heftig op te reageren. Bijna iedereen heeft er iets van. Bij sommige mensen is het zo sterk dat één kleine opmerking een hele dag verpest.
 
-Het goede nieuws: je kunt dit patroon leren herkennen en zachter maken. Hieronder lees je waar het vandaan komt, drie momenten die je waarschijnlijk kent, hoe je het bij jezelf ziet en wat je kunt doen als een opmerking weer eens harder aankomt dan nodig.
+Een klein voorbeeld. Je leidinggevende stuurt om vier uur een berichtje: "Kun je morgenochtend even langskomen?" De een denkt dat het vast over de planning gaat en vergeet het. Wie gevoelig is voor afwijzing, zit de hele avond te bedenken wat er mis kan zijn gegaan. Dezelfde zin, een totaal andere avond. Dat patroon kun je leren herkennen en zachter maken, en de stappen verderop helpen de meeste mensen.
 
 ## Wat is afwijzingsgevoeligheid?
 
@@ -42,7 +43,7 @@ De meeste mensen scoren niet op alle vier even hoog. Iemand kan heel alert zijn 
 
 ## Waarom raakt kritiek me zo?
 
-Dit is de vraag die veel mensen 's avonds laat googelen, na een opmerking die nog steeds door hun hoofd spookt. Er zijn een paar redenen, en ze versterken elkaar.
+Er zijn een paar redenen, en ze versterken elkaar.
 
 **Afwijzing doet bij iedereen pijn.** Mensen zijn groepsdieren. Het grootste deel van de geschiedenis was uit de groep liggen gevaarlijk. In een bekend onderzoek uit 2003 lieten Naomi Eisenberger, Matthew Lieberman en Kipling Williams mensen een eenvoudig balspel op een scherm spelen, waarin de andere spelers ineens niet meer naar hen overgooiden. Op de hersenscans werden gebieden actief die ook een rol spelen bij het onaangename gevoel van lichamelijke pijn. Dat betekent niet dat afwijzing hetzelfde is als een gebroken arm. Het betekent wel dat "het doet pijn" meer is dan een uitdrukking.
 
@@ -133,9 +134,21 @@ Een gevoelig alarmsysteem zet je niet zomaar uit. Je kunt wel leren er anders op
 
 Veel mensen die gevoelig zijn voor afwijzing piekeren ook veel. Lig je wakker van een gesprek dat je steeds opnieuw afspeelt, dan vind je in ons artikel over [de signalen dat je een piekeraar bent](/nl/blog/ben-ik-een-piekeraar-signalen) concrete tips voor die avonden.
 
+## Feedback geven aan iemand die gevoelig is voor afwijzing
+
+Misschien lees je dit vanwege iemand anders: een collega, je partner of je kind die bij elke opmerking lijkt in te storten. Een paar dingen maken feedback voor zo iemand beter te horen, zonder dat je op eieren hoeft te lopen.
+
+- **Wees concreet over het gedrag.** "De tweede pagina kan eruit" komt beter aan dan "dit is te lang".
+- **Zeg ook wat goed blijft.** Meestal klopt dat ook, en het houdt de opmerking in verhouding.
+- **Kies het moment.** Een korte opmerking in de groepsapp of vlak voor het weekend geeft iemand uren om de rest zelf in te vullen.
+- **Noem je bedoeling.** "Ik zeg dit omdat ik wil dat dit voorstel het haalt" scheelt veel giswerk.
+- **Check kort na.** "Was dat duidelijk, of kwam het harder over dan ik bedoelde?"
+
+Je bent niet verantwoordelijk voor de gevoelens van een ander. Maar duidelijke, rustige feedback scheelt jullie allebei een avond raden.
+
 ## Wat de afwijzingsgevoeligheid test wel en niet zegt
 
-Onze [afwijzingsgevoeligheid test](/nl/rejection-sensitivity) bestaat uit uitspraken over alledaagse situaties. Bij elke uitspraak geef je aan in hoeverre je het ermee eens bent. Daarna zie je een score op de vier kanten uit dit artikel: afwijzing verwachten, afwijzing zien, heftig reageren en vermijden. Per kant krijg je uitleg en praktische tips.
+Onze [afwijzingsgevoeligheid test](/nl/rejection-sensitivity) bestaat uit uitspraken over alledaagse situaties. Bij elke uitspraak geef je aan in hoeverre je het ermee eens bent. De test invullen is gratis, en je ziet meteen welke vier kanten hij meet: afwijzing verwachten, afwijzing zien, heftig reageren en vermijden. Je score per kant, met uitleg en praktische tips, staat in het volledige rapport, dat betaald is.
 
 Dat helpt, want "ik ben gevoelig" is vaag. Iemand die vooral vermijdt, heeft andere stappen nodig dan iemand die vooral heftig reageert. Weet je welke kant bij jou het sterkst is, dan weet je waar je kunt beginnen.
 
@@ -143,4 +156,4 @@ Wat de test niet doet: hij geeft geen diagnose, zegt niets over ADHD of een ande
 
 Gevoelig zijn voor afwijzing is menselijk. Maar houdt de angst je tegen om te solliciteren, vriendschappen aan te gaan of te zeggen wat je denkt, dan kan het helpen om met een psycholoog te praten. Een aanpak zoals cognitieve gedragstherapie werkt voor veel mensen met dit patroon goed.
 
-Komt een kleine opmerking de volgende keer hard binnen, geef jezelf dan een uur voordat je een conclusie trekt. En wil je weten welke kant van afwijzingsgevoeligheid bij jou het sterkst is, dan duurt de [gratis test](/nl/rejection-sensitivity) ongeveer tien minuten.
+Komt een kleine opmerking de volgende keer hard binnen, geef jezelf dan een uur voordat je een conclusie trekt. En wil je weten welke kant van afwijzingsgevoeligheid bij jou het sterkst is, dan duurt de [test](/nl/rejection-sensitivity) ongeveer tien minuten. Invullen is gratis, en het volledige rapport laat je score per kant zien.
