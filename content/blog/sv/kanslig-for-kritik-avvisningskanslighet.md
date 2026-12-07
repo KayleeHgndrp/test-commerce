@@ -2,6 +2,7 @@
 title: "Känslig för kritik: därför gör en liten kommentar så ont"
 description: "En kommentar från chefen och hela kvällen är förstörd. Vad avvisningskänslighet är, varför kritik tar så hårt, hur du känner igen det hos dig själv och vad som faktiskt hjälper."
 date: 2026-11-09
+updated: 2026-12-07
 author: "Redaktionen på Personality Reveal"
 category: "Relationer"
 tags: [avvisningskänslighet, kritik, rädsla för att bli avvisad, feedback, självkänsla]
@@ -23,7 +24,7 @@ faq:
 
 Kritik gör så ont när du är känslig för avvisning eftersom hjärnan inte hör "det här kan bli bättre" utan "de gillar inte mig". Avvisningskänslighet är tendensen att förvänta sig avvisning, att snabbt se den i oklara situationer och att reagera starkt på den. Nästan alla har lite av det. Hos vissa är det så starkt att en liten kommentar kan förstöra en hel dag.
 
-Det goda är att mönstret går att känna igen och mildra. Här läser du var det kommer ifrån, tre situationer du förmodligen känner igen, hur du märker det hos dig själv och vad du kan göra nästa gång en kommentar landar hårdare än den borde.
+Ett litet exempel. Din chef skriver klockan fyra: "Kan du titta förbi i morgon bitti?" En person tänker att det nog gäller planeringen och glömmer det. Den som är känslig för avvisning ägnar kvällen åt att gå igenom vad som kan ha gått fel. Samma mening, en helt annan kväll. Mönstret går att känna igen och mildra, och stegen längre ner hjälper de flesta.
 
 ## Vad är avvisningskänslighet?
 
@@ -42,7 +43,7 @@ De flesta ligger inte lika högt på alla fyra. Någon kan vara mycket uppmärks
 
 ## Varför tar jag kritik så hårt?
 
-Det är frågan många skriver in i sökrutan sent på kvällen, efter en kommentar som fortfarande snurrar i huvudet. Det finns flera skäl, och de förstärker varandra.
+Det finns flera skäl, och de förstärker varandra.
 
 **Avvisning gör ont för alla.** Människor är flockdjur. Under större delen av historien var det farligt att hamna utanför gruppen. I en känd studie från 2003 lät Naomi Eisenberger, Matthew Lieberman och Kipling Williams deltagare spela ett enkelt bollspel på en skärm, där de andra spelarna plötsligt slutade passa till dem. I hjärnavbildningen aktiverades områden som också spelar en roll i det obehagliga med fysisk smärta. Det betyder inte att avvisning är samma sak som en bruten arm. Men det betyder att "det gör ont" är mer än ett uttryck.
 
@@ -133,9 +134,21 @@ Ett känsligt larmsystem går inte att bara stänga av. Men du kan lära dig att
 
 Många som är känsliga för avvisning övertänker också. Ligger du vaken och spelar upp ett samtal om och om igen, finns det konkreta tips för sådana kvällar i vår artikel om [tecken på att du övertänker](/sv/blog/tecken-pa-att-du-overtanker).
 
+## Så ger du feedback till någon som är känslig för avvisning
+
+Kanske läser du det här på grund av någon annan: en kollega, din partner eller ditt barn som verkar falla ihop vid varje kommentar. Några saker gör feedback lättare att ta emot för dem, utan att du behöver gå på tå.
+
+- **Var konkret om beteendet.** "Andra sidan kan strykas" landar bättre än "det här är för långt".
+- **Säg också vad som fortfarande är bra.** Det brukar vara sant, och det håller kommentaren i rätt proportion.
+- **Välj tillfälle.** En kort kommentar i gruppchatten eller precis före helgen ger timmar att fylla i resten själv.
+- **Säg vad du vill med det.** "Jag säger det här för att jag vill att förslaget ska gå igenom" tar bort mycket gissande.
+- **Stäm av kort efteråt.** "Var det tydligt, eller lät det hårdare än jag menade?"
+
+Du ansvarar inte för någon annans känslor. Men tydlig och lugn feedback besparar er båda en kväll av gissningar.
+
 ## Vad testet av avvisningskänslighet säger och inte säger
 
-Vårt [test av avvisningskänslighet](/sv/rejection-sensitivity) består av påståenden om vardagliga situationer. För varje påstående anger du hur mycket du håller med. Efteråt ser du ett resultat för de fyra sidorna i den här artikeln: att förvänta sig avvisning, att uppfatta den, att reagera starkt och att undvika. För varje sida får du en förklaring och praktiska tips.
+Vårt [test av avvisningskänslighet](/sv/rejection-sensitivity) består av påståenden om vardagliga situationer. För varje påstående anger du hur mycket du håller med. Det är gratis att göra testet, och du ser direkt vilka fyra sidor det mäter: att förvänta sig avvisning, att uppfatta den, att reagera starkt och att undvika. Ditt resultat för varje sida, med förklaring och praktiska tips, finns i den fullständiga rapporten, som du betalar för.
 
 Det hjälper, eftersom "jag är känslig" är vagt. Den som främst undviker behöver andra steg än den som främst reagerar starkt. Vet du vilken sida som är starkast hos dig, vet du var du kan börja.
 
@@ -143,4 +156,4 @@ Det testet inte gör: det ställer ingen diagnos, säger ingenting om adhd eller
 
 Att vara känslig för avvisning är mänskligt. Men om rädslan hindrar dig från att söka jobb, skaffa vänner eller säga vad du tycker kan det hjälpa att prata med en psykolog. Metoder som kognitiv beteendeterapi fungerar bra för många med det här mönstret.
 
-Nästa gång en liten kommentar tar hårt, ge dig själv en timme innan du drar en slutsats. Och vill du veta vilken sida av avvisningskänslighet som är starkast hos dig tar [gratistestet](/sv/rejection-sensitivity) ungefär tio minuter.
+Nästa gång en liten kommentar tar hårt, ge dig själv en timme innan du drar en slutsats. Och vill du veta vilken sida av avvisningskänslighet som är starkast hos dig tar [testet](/sv/rejection-sensitivity) ungefär tio minuter. Det är gratis att göra det, och den fullständiga rapporten visar ditt resultat för varje sida.

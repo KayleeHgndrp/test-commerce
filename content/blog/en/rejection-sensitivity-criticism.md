@@ -2,6 +2,7 @@
 title: "Rejection sensitivity: why small criticism hurts so much"
 description: "One remark from your manager and your whole evening is gone. What rejection sensitivity is, why criticism lands so hard, how to recognise it in yourself and what actually helps."
 date: 2026-11-09
+updated: 2026-12-07
 author: "Personality Reveal editorial team"
 category: "Relationships"
 tags: [rejection sensitivity, criticism, fear of rejection, feedback, self worth]
@@ -23,7 +24,7 @@ faq:
 
 Criticism hurts so much when you are sensitive to rejection because your mind does not hear "this can be better", it hears "they do not like me". Rejection sensitivity is the tendency to expect rejection, to spot it quickly in unclear situations and to react strongly to it. Almost everyone has some of it. For some people it is so strong that one small remark can ruin a whole day.
 
-The good news is that this pattern can be recognised and softened. Below you will read where it comes from, three moments you probably know from your own life, how to see it in yourself and what you can do the next time a comment hits harder than it should.
+A small example. Your manager sends a message at four o'clock: "Can you drop by tomorrow morning?" One person thinks it is probably about the planning and forgets about it. Someone who is sensitive to rejection spends the evening going over what they might have done wrong. Same sentence, a completely different evening. That pattern can be recognised and softened, and the steps further down help most people.
 
 ## What is rejection sensitivity?
 
@@ -42,7 +43,7 @@ Most people are not equally high on all four. Someone can be very alert to signs
 
 ## Why does criticism hurt so much?
 
-This is the question many people type into Google late at night, after a comment that is still going round in their head. There are a few reasons, and they reinforce each other.
+There are a few reasons, and they reinforce each other.
 
 **Rejection is painful for everyone.** People are social animals. For most of human history, being pushed out of the group was dangerous. In a well known study from 2003, Naomi Eisenberger, Matthew Lieberman and Kipling Williams had people play a simple ball game on a screen in which the other players suddenly stopped passing to them. In the brain scans, areas became active that also play a role in the distress of physical pain. That does not mean that rejection is the same as a broken arm. It does mean that "it hurts" is more than a figure of speech.
 
@@ -133,9 +134,21 @@ You cannot simply switch off a sensitive alarm system. You can learn to respond 
 
 Many people who are sensitive to rejection also tend to overthink. If you lie awake replaying a conversation, our article on [the signs that you are an overthinker](/en/blog/signs-you-are-an-overthinker) has concrete tips for those evenings.
 
+## How to give feedback to someone who is sensitive to rejection
+
+Maybe you are reading this because of someone else: a colleague, your partner or your child who seems to fall apart at every comment. A few things make feedback easier for them to hear, without you having to walk on eggshells.
+
+- **Be specific about the behaviour.** "The second page can go" lands better than "this is too long".
+- **Also say what is still good.** It is usually true, and it keeps the comment in proportion.
+- **Choose the moment.** A short remark in the group chat or just before the weekend gives someone hours to fill in the rest themselves.
+- **Say what you are aiming for.** "I am telling you this because I want this proposal to get through" saves a lot of guessing.
+- **Check in briefly afterwards.** "Was that clear, or did it come across harsher than I meant?"
+
+You are not responsible for someone else's feelings. But clear, calm feedback saves both of you an evening of guessing.
+
 ## What the rejection sensitivity test does and does not tell you
 
-Our [rejection sensitivity test](/en/rejection-sensitivity) consists of statements about everyday situations. You indicate how much you agree with each one. Afterwards you see a score on the four sides from this article: anticipating rejection, perceiving rejection, reacting strongly and avoiding. For each side you get an explanation and practical tips.
+Our [rejection sensitivity test](/en/rejection-sensitivity) consists of statements about everyday situations. You indicate how much you agree with each one. Taking the test is free, and you see right away which four sides it measures: anticipating rejection, perceiving rejection, reacting strongly and avoiding. Your score on each side, with an explanation and practical tips per side, is in the full report, which is paid.
 
 That helps because "I am sensitive" is vague. Someone who mainly avoids needs different steps than someone who mainly reacts strongly. Knowing your strongest side tells you where to start.
 
@@ -143,4 +156,4 @@ What the test does not do: it does not give a diagnosis, it does not say anythin
 
 Rejection sensitivity is human. But if the fear of rejection keeps you from applying for jobs, making friends or saying what you think, it can help to talk to a psychologist. Approaches such as cognitive behavioural therapy work well for many people with this pattern.
 
-The next time a small comment hits hard, give yourself an hour before you draw a conclusion. And if you want to know which side of rejection sensitivity is strongest for you, the [free test](/en/rejection-sensitivity) takes about ten minutes.
+The next time a small comment hits hard, give yourself an hour before you draw a conclusion. And if you want to know which side of rejection sensitivity is strongest for you, the [test](/en/rejection-sensitivity) takes about ten minutes. Taking it is free, and the full report shows your score on each side.

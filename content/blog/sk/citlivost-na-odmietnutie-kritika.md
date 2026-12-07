@@ -2,6 +2,7 @@
 title: "Citlivosť na odmietnutie: prečo aj malá kritika tak bolí"
 description: "Jedna poznámka od šéfky a celý večer je pokazený. Čo je citlivosť na odmietnutie, prečo kritika tak bolí, ako ju u seba spoznať a čo naozaj pomáha."
 date: 2026-11-09
+updated: 2026-12-07
 author: "Redakcia Personality Reveal"
 category: "Vzťahy"
 tags: [citlivosť na odmietnutie, kritika, strach z odmietnutia, spätná väzba, sebavedomie]
@@ -23,7 +24,7 @@ faq:
 
 Kritika tak bolí, keď si citlivý na odmietnutie, pretože tvoja hlava nepočuje „toto môže byť lepšie“, ale „nemajú ma radi“. Citlivosť na odmietnutie je sklon odmietnutie očakávať, rýchlo ho vidieť v nejasných situáciách a silno naň reagovať. Takmer každý ju má trochu. U niekoho je taká silná, že jedna drobná poznámka dokáže pokaziť celý deň.
 
-Dobrá správa je, že tento vzorec sa dá spoznať a zmierniť. Prečítaš si tu, odkiaľ sa berie, o troch situáciách, ktoré asi poznáš, ako si ho u seba všimnúť a čo robiť, keď ťa nejaká poznámka nabudúce zasiahne viac, než by mala.
+Malý príklad. Šéfka ti o štvrtej napíše: „Môžeš sa zajtra ráno zastaviť?“ Niekto si pomyslí, že ide asi o plánovanie, a zabudne na to. Kto je citlivý na odmietnutie, strávi večer premýšľaním, čo mohol urobiť zle. Rovnaká veta, úplne iný večer. Tento vzorec sa dá spoznať a zmierniť a kroky nižšie pomáhajú väčšine ľudí.
 
 ## Čo je citlivosť na odmietnutie?
 
@@ -42,7 +43,7 @@ Väčšina ľudí nemá všetky štyri rovnako vysoko. Niekto môže byť veľmi
 
 ## Prečo ma kritika tak bolí?
 
-Túto otázku mnohí píšu do vyhľadávača neskoro večer, po poznámke, ktorá im stále víri v hlave. Dôvodov je niekoľko a navzájom sa posilňujú.
+Dôvodov je niekoľko a navzájom sa posilňujú.
 
 **Odmietnutie bolí každého.** Ľudia sú spoločenské bytosti. Väčšinu dejín bolo vylúčenie zo skupiny nebezpečné. V známej štúdii z roku 2003 nechali Naomi Eisenberger, Matthew Lieberman a Kipling Williams účastníkov hrať na obrazovke jednoduchú hru s loptou, v ktorej im ostatní hráči zrazu prestali prihrávať. Na snímkach mozgu sa aktivovali oblasti, ktoré hrajú úlohu aj v nepríjemnom prežívaní fyzickej bolesti. Neznamená to, že odmietnutie je to isté ako zlomená ruka. Znamená to však, že „bolí to“ je viac než len slovné spojenie.
 
@@ -133,9 +134,21 @@ Citlivý poplašný systém sa nedá len tak vypnúť. Môžeš sa však nauči�
 
 Mnohí ľudia citliví na odmietnutie tiež veľa premýšľajú. Ak ležíš hore a stále dookola si prehrávaš rozhovor, konkrétne tipy na takéto večery nájdeš v našom článku o tom, [ako spoznať, že príliš premýšľaš, a ako prestať](/sk/blog/prilis-premyslam-znaky-ako-prestat).
 
+## Ako dávať spätnú väzbu niekomu, kto je citlivý na odmietnutie
+
+Možno toto čítaš kvôli niekomu inému: kvôli kolegovi, partnerovi alebo dieťaťu, ktoré sa pri každej poznámke akoby zrúti. Pár vecí pomôže, aby spätnú väzbu lepšie počuli, a ty pritom nemusíš chodiť po špičkách.
+
+- **Hovor konkrétne o správaní.** „Druhá strana môže preč“ znie lepšie než „je to príliš dlhé“.
+- **Povedz aj to, čo je stále dobré.** Väčšinou je to pravda a poznámka si tak zachová správnu veľkosť.
+- **Vyber si chvíľu.** Krátka poznámka v skupinovom chate alebo tesne pred víkendom dá druhému hodiny na to, aby si zvyšok domyslel sám.
+- **Povedz, o čo ti ide.** „Hovorím to, lebo chcem, aby ten návrh prešiel“ ušetrí veľa hádania.
+- **Krátko sa uisti.** „Bolo to jasné, alebo to vyznelo tvrdšie, než som chcel?“
+
+Za pocity druhých nie si zodpovedný. Jasná a pokojná spätná väzba však obom ušetrí večer dohadov.
+
 ## Čo test citlivosti na odmietnutie povie a čo nie
 
-Náš [test citlivosti na odmietnutie](/sk/rejection-sensitivity) sa skladá z výrokov o bežných situáciách. Pri každom označíš, nakoľko s ním súhlasíš. Potom uvidíš výsledok pre štyri stránky z tohto článku: očakávanie odmietnutia, jeho vnímanie, silnú reakciu a vyhýbanie. Ku každej dostaneš vysvetlenie a praktické tipy.
+Náš [test citlivosti na odmietnutie](/sk/rejection-sensitivity) sa skladá z výrokov o bežných situáciách. Pri každom označíš, nakoľko s ním súhlasíš. Vyplnenie testu je zadarmo a hneď uvidíš, ktoré štyri stránky meria: očakávanie odmietnutia, jeho vnímanie, silnú reakciu a vyhýbanie. Tvoj výsledok pre každú stránku, s vysvetlením a praktickými tipmi, nájdeš v plnej správe, ktorá je platená.
 
 To pomáha, pretože „som citlivý“ je hmlisté. Kto sa hlavne vyhýba, potrebuje iné kroky ako ten, kto hlavne silno reaguje. Keď vieš, ktorá stránka je u teba najsilnejšia, vieš, kde začať.
 
@@ -143,4 +156,4 @@ To pomáha, pretože „som citlivý“ je hmlisté. Kto sa hlavne vyhýba, potr
 
 Byť citlivý na odmietnutie je ľudské. Ak ti však strach bráni hlásiť sa na miesta, nadväzovať priateľstvá alebo hovoriť, čo si myslíš, môže pomôcť rozhovor so psychológom. Prístupy ako kognitívno behaviorálna terapia u mnohých ľudí s týmto vzorcom fungujú dobre.
 
-Keď ťa nabudúce drobná poznámka silno zasiahne, daj si hodinu, kým vyvodíš záver. A ak chceš vedieť, ktorá stránka citlivosti na odmietnutie je u teba najsilnejšia, [bezplatný test](/sk/rejection-sensitivity) zaberie asi desať minút.
+Keď ťa nabudúce drobná poznámka silno zasiahne, daj si hodinu, kým vyvodíš záver. A ak chceš vedieť, ktorá stránka citlivosti na odmietnutie je u teba najsilnejšia, [test](/sk/rejection-sensitivity) zaberie asi desať minút. Vyplniť ho môžeš zadarmo a plná správa ti ukáže výsledok pre každú stránku.
