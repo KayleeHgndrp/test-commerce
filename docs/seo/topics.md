@@ -23,6 +23,8 @@ Zet na publicatie de datum en de Engelse slug erbij. Voeg nieuwe onderwerpen toe
 
 ## Wachtrij
 
+Maandagcheck 7 dec 2026: strengths boven trauma gezet. De trauma-test is sinds 3 dec een gezondheidstest op noindex, dus een vrijdagartikel daarover zou naar een pagina linken die niet in Google staat. Geen nieuwe zoekvragen: de enige zoekvragen in de focustalen op positie 8 tot 30 (overtænkning test, bluffsyndromet test, a- eller b-menneske test, 16 persoonlijkheden, afwijzingsgevoeligheid) hebben al een artikel of staan al bovenaan.
+
 Maandagcheck 23 nov 2026: chronotype en imposter direct onder big-five-vs-mbti gezet. Search Console 28 dagen: "døgnrytme test" DA pos 9 en "a eller b menneske test" DA pos 8 (chronotype), "bluffsyndromet test" SV pos 10 (imposter), nog zonder eigen artikel. big-five-vs-mbti blijft bovenaan vanwege "personlighedstest" DA (pos 24 tot 30, ruim 70 vertoningen).
 
 Bovenste twee toegevoegd op 16 nov 2026 (maandagcheck): ADHD en autisme bij volwassenen hebben zoekvragen op positie 8 tot 30 in FI, CS, HR, RO en ET en nog geen eigen artikel.
@@ -34,8 +36,8 @@ Taalvoorrang (9 nov 2026): de meeste vertoningen komen uit DA, SV, CS, DE en FI,
 | translationKey | Onderwerp | Test | Zoekvraag (en) |
 |---|---|---|---|
 | imposter-syndrome-new-job | Imposter syndroom in een nieuwe baan | imposter | imposter syndrome new job (SV: bluffsyndromet test) |
-| trauma-signs-ptsd | Signalen van onverwerkt trauma, en wanneer het PTSS kan zijn | trauma | trauma test |
 | strengths-talent-test | Wat zijn je talenten? Zo ontdek je je sterkste kanten | strengths | talent test |
+| trauma-signs-ptsd | Signalen van onverwerkt trauma, en wanneer het PTSS kan zijn | trauma | trauma test |
 | procrastination-types | De vier soorten uitstellers, en welke jij bent | procrastination | types of procrastinators |
 | career-test-what-job-suits-me | Welk beroep past bij mijn persoonlijkheid | career | what job suits my personality |
 | attachment-styles-after-fight | Wat elke hechtingsstijl doet na een ruzie | attachment | attachment styles after an argument |
