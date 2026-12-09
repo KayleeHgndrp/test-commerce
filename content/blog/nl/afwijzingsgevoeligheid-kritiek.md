@@ -132,7 +132,7 @@ Een gevoelig alarmsysteem zet je niet zomaar uit. Je kunt wel leren er anders op
 
 **8. Vertel het aan mensen dicht bij je.** Een partner of goede vriend die weet dat een kort "oké" je onrustig kan maken, voegt makkelijker een woord toe. Dat is geen zwakte, dat is goed communiceren.
 
-Veel mensen die gevoelig zijn voor afwijzing piekeren ook veel. Lig je wakker van een gesprek dat je steeds opnieuw afspeelt, dan vind je in ons artikel over [de signalen dat je een piekeraar bent](/nl/blog/ben-ik-een-piekeraar-signalen) concrete tips voor die avonden.
+Veel mensen die gevoelig zijn voor afwijzing piekeren ook veel. Lig je wakker van een gesprek dat je steeds opnieuw afspeelt, dan vind je in ons artikel over [de signalen dat je een piekeraar bent](/nl/blog/ben-ik-een-piekeraar-signalen) concrete tips voor die avonden. De [piekertest](/nl/overthinking) laat zien of gesprekken terugspoelen of malen over het verleden bij jou de sterkste cirkel is.
 
 ## Feedback geven aan iemand die gevoelig is voor afwijzing
 

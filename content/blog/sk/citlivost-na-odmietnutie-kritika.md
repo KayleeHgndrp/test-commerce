@@ -132,7 +132,7 @@ Citlivý poplašný systém sa nedá len tak vypnúť. Môžeš sa však nauči�
 
 **8. Povedz to blízkym.** Partner alebo dobrý kamarát, ktorý vie, že krátke „ok“ ťa môže znepokojiť, ľahšie pridá slovo navyše. To nie je slabosť, to je dobrá komunikácia.
 
-Mnohí ľudia citliví na odmietnutie tiež veľa premýšľajú. Ak ležíš hore a stále dookola si prehrávaš rozhovor, konkrétne tipy na takéto večery nájdeš v našom článku o tom, [ako spoznať, že príliš premýšľaš, a ako prestať](/sk/blog/prilis-premyslam-znaky-ako-prestat).
+Mnohí ľudia citliví na odmietnutie tiež veľa premýšľajú. Ak ležíš hore a stále dookola si prehrávaš rozhovor, konkrétne tipy na takéto večery nájdeš v našom článku o tom, [ako spoznať, že príliš premýšľaš, a ako prestať](/sk/blog/prilis-premyslam-znaky-ako-prestat). [Test nadmerného premýšľania](/sk/overthinking) ukáže, či je tvojou najsilnejšou slučkou prehrávanie rozhovorov, alebo vŕtanie sa v minulosti.
 
 ## Ako dávať spätnú väzbu niekomu, kto je citlivý na odmietnutie
 

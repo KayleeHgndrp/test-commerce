@@ -105,7 +105,7 @@ Piekeren ziet er bij iedereen anders uit, en wat helpt hangt af van welk patroon
 
 Schrijf de antwoorden een week lang op. De meeste mensen zijn verrast hoe vaak hetzelfde thema terugkomt. Wil je een overzichtelijker beeld, dan meet de [gratis piekertest](/nl/overthinking) precies deze vier patronen: malen over het verleden, zorgen over de toekomst, besluiteloosheid en sociale momenten terugspoelen.
 
-Piekeren hangt ook samen met andere patronen. Mensen die zich veel zorgen maken over hoe anderen hen zien, herkennen zich vaak in [people pleasen](/nl/people-pleaser). En het eindeloos teruglezen van een appje dat onbeantwoord blijft, beschreven we uitgebreid in ons artikel over [angstige hechting en appen](/nl/blog/angstige-hechting-appen).
+Piekeren hangt ook samen met andere patronen. Mensen die zich veel zorgen maken over hoe anderen hen zien, herkennen zich vaak in [people pleasen](/nl/people-pleaser). En het eindeloos teruglezen van een appje dat onbeantwoord blijft, beschreven we uitgebreid in ons artikel over [angstige hechting en appen](/nl/blog/angstige-hechting-appen). En word je snel moe van drukke dagen, lawaai en de stemming van anderen, en lig je daarna wakker om alles te verwerken, dan verklaart de [HSP-test](/nl/hsp) misschien een deel.
 
 Piekeren en angst gaan vaak samen, maar ze zijn niet hetzelfde. Wil je zien hoeveel angst erbij zit, dan gebruikt de [gratis angsttest](/nl/anxiety) de GAD-7, een korte vragenlijst die ook huisartsen gebruiken. En draaien je gedachten vooral om kritiek of om nee zeggen, lees dan ook onze artikelen over [afwijzingsgevoeligheid](/nl/blog/afwijzingsgevoeligheid-kritiek) en [nee zeggen zonder schuldgevoel](/nl/blog/nee-zeggen-zonder-schuldgevoel).
 
@@ -153,7 +153,7 @@ Piekeren in de nacht begint vaak overdag. Een paar gewoontes maken je avonden li
 
 ## Wat de piekertest wel en niet zegt
 
-Onze [piekertest](/nl/overthinking) vraagt hoe vaak bepaalde gedachten en situaties bij jou voorkomen en geeft een score op vier patronen: malen, zorgen over de toekomst, besluiteloosheid en sociale momenten terugspoelen. Je ziet welke hoog en welke laag zijn, en je krijgt bij elk patroon praktische tips.
+Onze [piekertest](/nl/overthinking) vraagt hoe vaak bepaalde gedachten en situaties bij jou voorkomen en geeft een score op vier patronen: malen, zorgen over de toekomst, besluiteloosheid en sociale momenten terugspoelen. Invullen is gratis en direct daarna zie je welke vier patronen de test meet. Je score per patroon, met praktische tips, staat in het volledige rapport.
 
 Wat de test wel doet: je woorden geven voor iets wat vaak vaag voelt. Weten dat jouw grootste valkuil het terugspoelen van sociale momenten is en niet zorgen over de toekomst, helpt je de juiste stappen te kiezen. Het kan ook een goed begin zijn van een gesprek met je partner, een vriend of een therapeut.
 

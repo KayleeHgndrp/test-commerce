@@ -1,9 +1,9 @@
 {
   "name": "Erityisherkkyystesti",
   "tagline": "Selvitä, kuinka syvästi käsittelet aistimuksia, tunteita ja kauneutta.",
-  "intro": "Jotkut ihmiset ottavat maailman vastaan ja käsittelevät sitä voimakkaammin kuin toiset. Tämä testi tutkii erityisherkkyyden neljää puolta: kuinka nopeasti ylikuormitut, kuinka syvästi tunnet ja pohdit, kuinka herkät aistisi ovat ja kuinka voimakkaasti reagoit kauneuteen. Erityisherkkyys on normaali persoonallisuuden piirre, ei häiriö. Vastaa sen mukaan, millainen yleensä olet. Testi vie noin kymmenen minuuttia.",
-  "seoTitle": "Erityisherkkyystesti: oletko erityisherkkä (HSP)?",
-  "seoDescription": "Oletko erityisherkkä? Tee ilmainen 10 minuutin HSP-testi ylikuormittumisesta, tunteiden syvyydestä, aisteista ja esteettisyydestä ja saat käytännön vinkit.",
+  "intro": "Oletko erityisherkkä, vai kuormitutko vain välillä nopeasti? Tämä HSP-testi tarkastelee erityisherkkyyden neljää puolta: kuinka nopeasti ylikuormitut, kuinka syvästi tunnet ja pohdit asioita, kuinka herkät aistisi ovat ja kuinka voimakkaasti kauneus koskettaa sinua. Erityisherkkyys on tavallinen persoonallisuuden piirre, ei häiriö. Vastaa sen mukaan, millainen yleensä olet, älä sen mukaan, miltä tänään tuntuu. Testi on ilmainen ja vie noin kymmenen minuuttia.",
+  "seoTitle": "Erityisherkkyys testi: oletko erityisherkkä (HSP)?",
+  "seoDescription": "Oletko erityisherkkä? Tee HSP-testi ilmaiseksi noin kymmenessä minuutissa: ylikuormittuminen, tunteet, aistit ja kauneus. Ei tiliä tarvita.",
   "items": [
     "Nautin hienovaraisista tuoksuista, kuten kukkien tai sateen tuoksusta.",
     "Kauppakeskukset tuntuvat minusta kaoottisilta ja väsyttäviltä.",
@@ -136,5 +136,33 @@
       "high": "Kauneus liikuttaa sinua syvästi. Musiikki, taide, luonto ja hyvin tehdyt asiat voivat koskettaa sinua perin pohjin, ja paikan tunnelma vaikuttaa voimakkaasti mielialaasi. Tämä rikas sisäinen reaktio on ilon, luovuuden ja merkityksen lähde. Tee sille tilaa: ympäröi itsesi asioilla, jotka koet kauniiksi, ja varaa aikaa luonnolle, musiikille tai luovalle työlle. Kun elämä tuntuu raskaalta, kauneus voi olla yksi luotettavimmista tavoistasi palautua."
     }
   },
-  "summary": "Erityisherkkyys on yleinen, normaali piirre, johon liittyy sekä vahvuuksia että haasteita. Alla näet, miten sijoitut neljällä osa-alueella; korkeammat pisteet tarkoittavat suurempaa herkkyyttä. Tuloksesi kuvaavat omiin vastauksiisi perustuvia taipumuksia eivätkä ole diagnoosi."
+  "summary": "Erityisherkkyys on yleinen, normaali piirre, johon liittyy sekä vahvuuksia että haasteita. Alla näet, miten sijoitut neljällä osa-alueella; korkeammat pisteet tarkoittavat suurempaa herkkyyttä. Tuloksesi kuvaavat omiin vastauksiisi perustuvia taipumuksia eivätkä ole diagnoosi.",
+  "guide": {
+    "title": "Näin luet HSP-testin tuloksesi",
+    "paragraphs": [
+      "Testi tarkastelee erityisherkkyyden neljää puolta: kuinka nopeasti ylikuormitut, kuinka syvästi tunnet ja pohdit, kuinka herkät aistisi ovat ja kuinka voimakkaasti kauneus koskettaa sinua. Käsitteen esitteli yhdysvaltalainen psykologi Elaine Aron 1990-luvulla. Jokainen puoli saa oman pistemääränsä, ja mitä korkeampi se on, sitä herkempi olet juuri sillä alueella. Aronin arvion mukaan erityisherkkä on noin joka viides tai kuudes ihminen. Jos tunnistat itsesi, et siis ole yksin.",
+      "Yhdistelmä kertoo enemmän kuin pelkkä nimitys. Kuvittele kaksi ihmistä, jotka molemmat sanovat olevansa erityisherkkiä. Ensimmäinen saa korkeat pisteet tunteiden syvyydessä ja kauneudessa mutta matalat ylikuormittumisessa: hän itkee hääpuheen aikana ja miettii elokuvaa vielä monta päivää, mutta viihtyy avokonttorissa mainiosti. Toinen saa korkeat pisteet ylikuormittumisessa ja aisteissa ja keskitasoa tunteissa: hän lähtee syntymäpäiviltä tunnin jälkeen. Ei siksi, ettei hän pitäisi ihmisistä, vaan koska musiikki, kolme keskustelua yhtä aikaa ja keittiön kirkas valo tulevat kaikki kerralla. Sama sana, aivan eri tarpeet arjessa.",
+      "Ylikuormittuminen on puoli, jonka useimmat tunnistavat ensimmäisenä. Se ei tarkoita, että olisit heikko. Sinun mittarisi vain täyttyy nopeammin. Huomaat sen ehkä siitä, että tiuskaiset kiireisen päivän lopuksi, tarvitset hiljaisuutta lauantain kauppareissun jälkeen tai et pysty ajattelemaan, kun joku katsoo olan yli. Auttaa, kun palautumista pitää osana päivää eikä palkintona: yksi meno vähemmän viikossa, kuulokkeet bussissa ja kertominen kotiväelle, että kaksikymmentä minuuttia omaa aikaa töiden jälkeen ei ole torjumista.",
+      "Myös matalat pisteet kertovat jotain. Jos aistiherkkyytesi on matala mutta tunteiden syvyys korkea, et juuri huomaa kahvilan hälinää, mutta siellä käyty keskustelu pyörii mielessä koko illan. Parisuhteessa tai työyhteisössä erilaiset pisteet selittävät usein vanhoja kitkoja: toinen haluaa radion päälle, toinen ei silloin kuule omia ajatuksiaan. Kumpikaan ei ole väärässä. Otatte vain vastaan eri määrän ärsykkeitä.",
+      "Tiedä, mitä testi kertoo ja mitä ei. Se perustuu omiin vastauksiisi, joten se näyttää, miten näet itsesi. Erityisherkkyys ei ole diagnoosi, ja ylikuormittumista voi liittyä myös autismiin, ADHD:hen, ahdistukseen tai uupumukseen. Jos olet ollut uupunut viikkoja tai ylikuormittuminen on viime aikoina pahentunut selvästi, puhu lääkärin kanssa. Testin tekeminen on ilmaista. Heti sen jälkeen näet ne neljä puolta, joita testi mittaa; pisteesi jokaisella puolella selityksineen ja vinkkeineen ovat koko raportissa."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Onko erityisherkkyys häiriö?",
+      "a": "Ei. Erityisherkkyys on persoonallisuuden piirre, tavallinen ero siinä, kuinka voimakkaasti ihmiset vastaanottavat ja käsittelevät ärsykkeitä. Se ei ole virallinen diagnoosi, eikä lääkäri määritä sitä. Jos se vaikeuttaa arkea, apu kohdistuu yleensä siihen, mikä tekee siitä raskasta, kuten stressiin, huonoon uneen tai ahdistukseen."
+    },
+    {
+      "q": "Mikä ero on erityisherkkyydellä ja autismilla?",
+      "a": "Kummassakin voi esiintyä voimakkaita reaktioita ääniin, valoon tai kosketukseen. Autismi on kehityksellinen poikkeavuus, joka vaikuttaa myös sosiaaliseen vuorovaikutukseen ja rutiinien tarpeeseen, ja sen tutkii psykologi tai lääkäri. Erityisherkkyys on piirre ilman näitä muita tuntomerkkejä. Jos tunnistat itsessäsi muutakin kuin herkkyyttä, lue lisää aikuisen autismista tai kysy lääkäriltä tutkimuksista."
+    },
+    {
+      "q": "Kuinka moni on erityisherkkä?",
+      "a": "Käsitteen esitellyt psykologi Elaine Aron arvioi, että erityisherkkä on noin joka viides tai kuudes ihminen, sekä miehiä että naisia. Kyse on liukuvasta asteikosta eikä kahdesta vaihtoehdosta, joten moni saa korkeat pisteet yhdellä tai kahdella puolella ja keskitasoa muilla."
+    },
+    {
+      "q": "Mitä saan ilmaiseksi?",
+      "a": "Testin tekeminen on ilmaista, eikä tiliä tarvita. Viimeisen kysymyksen jälkeen näet ne neljä herkkyyden puolta, joita testi mittaa. Pisteesi jokaisella puolella, niiden merkitys ja käytännön vinkit ovat koko raportissa, jonka maksat kerran. Tilausta ei ole."
+    }
+  ]
 }

@@ -1,9 +1,9 @@
 {
   "name": "Test for særligt sensitive (HSP)",
   "tagline": "Find ud af, hvor dybt du bearbejder sanseindtryk, følelser og skønhed.",
-  "intro": "Nogle mennesker optager og bearbejder verden mere intenst end andre. Denne test udforsker fire sider af høj sensitivitet: hvor hurtigt du bliver overstimuleret, hvor dybt du føler og reflekterer, hvor følsomme dine sanser er, og hvor stærkt du reagerer på skønhed. Høj sensitivitet er et normalt personlighedstræk, ikke en lidelse. Svar ud fra, hvordan du som regel er. Det tager omkring ti minutter.",
-  "seoTitle": "HSP-test: Er du en særligt sensitiv person?",
-  "seoDescription": "Er du særligt sensitiv? Tag den gratis HSP-test på 10 minutter om overstimulering, følelsesmæssig dybde, sanser og æstetik, og få praktiske tips.",
+  "intro": "Er du særligt sensitiv, eller bliver du bare nogle gange hurtigt overstimuleret? Denne HSP-test ser på fire sider af høj sensitivitet: hvor hurtigt du bliver overstimuleret, hvor dybt du føler og tænker over tingene, hvor følsomme dine sanser er, og hvor stærkt skønhed rører dig. At være særligt sensitiv er et normalt personlighedstræk, ikke en diagnose. Svar ud fra, hvordan du plejer at være, ikke hvordan du har det i dag. Testen er gratis og tager omkring ti minutter.",
+  "seoTitle": "HSP test: Er jeg særligt sensitiv? Gratis test",
+  "seoDescription": "Er du særligt sensitiv eller højsensitiv? Tag HSP-testen gratis på cirka ti minutter: overstimulering, følelser, sanser og skønhed. Uden konto.",
   "items": [
     "Jeg nyder fine dufte som blomster eller regn.",
     "Indkøbscentre føles kaotiske og trættende for mig.",
@@ -136,5 +136,33 @@
       "high": "Du bliver dybt berørt af skønhed. Musik, kunst, natur og godt håndværk kan bevæge dig stærkt, og stemningen på et sted påvirker dit humør meget. Den rige indre reaktion er en kilde til glæde, kreativitet og mening. Giv plads til den: Omgiv dig med ting, du synes er smukke, og sæt tid af til natur, musik eller kreativt arbejde. Når livet føles tungt, kan skønhed være en af dine mest pålidelige måder at komme til kræfter på."
     }
   },
-  "summary": "Høj sensitivitet er et almindeligt, normalt træk, der rummer både styrker og udfordringer. Nedenfor kan du se, hvordan du scorer på fire aspekter; højere scorer betyder større sensitivitet. Dine resultater beskriver tendenser ud fra dine egne svar og er ikke en diagnose."
+  "summary": "Høj sensitivitet er et almindeligt, normalt træk, der rummer både styrker og udfordringer. Nedenfor kan du se, hvordan du scorer på fire aspekter; højere scorer betyder større sensitivitet. Dine resultater beskriver tendenser ud fra dine egne svar og er ikke en diagnose.",
+  "guide": {
+    "title": "Sådan læser du dit resultat af HSP-testen",
+    "paragraphs": [
+      "Testen ser på fire sider af høj sensitivitet: hvor hurtigt du bliver overstimuleret, hvor dybt du føler og reflekterer, hvor følsomme dine sanser er, og hvor stærkt skønhed rører dig. Begrebet kommer fra den amerikanske psykolog Elaine Aron, som beskrev det i 1990'erne. Hver side får sin egen score, og jo højere scoren er, jo mere sensitiv er du på det punkt. Aron vurderer, at omkring 15 til 20 procent af alle mennesker er særligt sensitive. Kan du genkende dig selv, er du altså langt fra den eneste.",
+      "Kombinationen fortæller mere end ordet HSP. Tag to personer, der begge kalder sig særligt sensitive. Den ene scorer højt på følelsesmæssig dybde og skønhed, men lavt på overstimulering: hun græder til en bryllupstale og tænker på en film i flere dage, men har det fint i et storrumskontor. Den anden scorer højt på overstimulering og sanser og middel på følelser: han går hjem fra en fødselsdag efter en time. Ikke fordi han ikke kan lide gæsterne, men fordi musikken, tre samtaler på én gang og det skarpe lys i køkkenet rammer ham samtidig. Samme ord, helt forskellige behov i hverdagen.",
+      "Overstimulering er den score, de fleste kender sig selv i først. Det betyder ikke, at du er svag. Dit batteri er bare hurtigere brugt. Du mærker det måske, når du bliver kort for hovedet sidst på en travl dag, når du har brug for stilhed efter Netto en lørdag, eller når du ikke kan tænke, fordi nogen kigger dig over skulderen. Det hjælper at se pauser som en del af dagen og ikke som en belønning: én aftale mindre om ugen, høretelefoner i toget, og at sige til dem, du bor med, at tyve minutter alene efter arbejde ikke er en afvisning.",
+      "Lave scorer siger også noget. Har du lav sansefølsomhed men høj følelsesmæssig dybde, lægger du knap mærke til larmen på en café, men samtalen derinde sidder i dig hele aftenen. I et parforhold eller på en arbejdsplads forklarer forskellige scorer tit gamle irritationer: den ene vil have radioen tændt, den anden kan ikke høre sine egne tanker. Ingen af jer tager fejl. I tager bare forskellige mængder ind.",
+      "Vid, hvad testen kan, og hvad den ikke kan. Den bygger på dine egne svar og viser, hvordan du ser dig selv. Høj sensitivitet er ikke en diagnose, og overstimulering kan også høre sammen med autisme, ADHD, angst eller stress. Har du været drænet i flere uger, eller er overstimuleringen blevet meget værre for nylig, så tal med din læge. Testen er gratis at tage. Lige bagefter ser du de fire sider, den måler; din score på hver side med forklaring og råd står i den fulde rapport."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Er det en diagnose at være særligt sensitiv?",
+      "a": "Nej. Høj sensitivitet er et personlighedstræk, en normal forskel i hvor stærkt mennesker opfanger og bearbejder indtryk. Det er ikke en officiel diagnose, og en læge kan ikke stille den. Fylder det meget i hverdagen, handler hjælpen som regel om det, der gør det tungt, for eksempel stress, dårlig søvn eller angst."
+    },
+    {
+      "q": "Hvad er forskellen på HSP og autisme?",
+      "a": "Begge kan give stærke reaktioner på lyd, lys eller berøring. Autisme er en udviklingsforstyrrelse, som også påvirker social kommunikation og behovet for faste rutiner, og den bliver udredt af en psykiater eller psykolog. Høj sensitivitet er et træk uden de andre kendetegn. Genkender du mere end bare sensitivitet, så læs om autisme hos voksne eller spørg din læge om en udredning."
+    },
+    {
+      "q": "Hvor mange er særligt sensitive?",
+      "a": "Elaine Aron, psykologen bag begrebet, vurderer, at omkring 15 til 20 procent af alle er særligt sensitive, både mænd og kvinder. Det er en glidende skala og ikke et ja eller nej, så mange scorer højt på en eller to sider og middel på resten."
+    },
+    {
+      "q": "Hvad får jeg gratis?",
+      "a": "Det er gratis at tage testen, og du skal ikke oprette en konto. Efter sidste spørgsmål ser du de fire sider af sensitivitet, testen måler. Din score på hver side med forklaring og konkrete råd står i den fulde rapport, som du betaler for én gang. Der er intet abonnement."
+    }
+  ]
 }

@@ -1,9 +1,9 @@
 {
   "name": "Overtænkning-test",
   "tagline": "Find ud af, hvor dine tanker kører fast, og hvordan du løsner dem.",
-  "intro": "Denne test udforsker fire almindelige mønstre af overtænkning: at dvæle ved fortiden, bekymre sig om fremtiden, have svært ved beslutninger og genspille sociale øjeblikke. Svar ud fra, hvor ofte hvert udsagn passer på dig i hverdagen. Det tager omkring ti minutter og viser dig, hvilke tankemønstre der optager mest af din mentale energi.",
-  "seoTitle": "Overtænkning test: overtænker du? Gratis test",
-  "seoDescription": "Overtænker du alt? Testen måler grublerier, bekymring, ubeslutsomhed og social genafspilning på cirka 10 minutter. Gratis at tage, uden konto.",
+  "intro": "Spiller du samtaler igen og igen, ser du mest det, der kan gå galt, eller går du i stå ved små valg? Denne test for overtænkning ser på fire almindelige mønstre: at gruble over fortiden, at bekymre sig om fremtiden, at have svært ved beslutninger og at genspille sociale øjeblikke. Svar ud fra, hvor ofte hvert udsagn passer på dig i hverdagen. Testen er gratis, tager omkring ti minutter og viser, hvilke tankemønstre der bruger mest af din energi.",
+  "seoTitle": "Overtænkning test: Overtænker du? Gratis test",
+  "seoDescription": "Overtænker du alt? Gratis test på cirka ti minutter om grublerier, bekymringer, ubeslutsomhed og at genspille samtaler. Uden konto.",
   "items": [
     "Jeg genspiller mine fejl i hovedet længe efter, at de er sket.",
     "Jeg forestiller mig de værst tænkelige scenarier, før tingene sker.",
@@ -136,5 +136,33 @@
       "high": "Dine svar tyder på, at du ofte genspiller sociale situationer og bekymrer dig om, hvad andre tænker om dig. Det kan få møder, beskeder og sammenkomster til at føles trættende og kan holde dig tilbage fra at knytte bånd til andre. Prøv at fange de hårde fortolkninger og lede efter en venligere, mere realistisk forklaring. Bed en ven, du stoler på, om et realitetstjek en gang imellem. Hvis social bekymring påvirker dit humør meget eller får dig til at undgå mennesker, kan en kvalificeret fagperson hjælpe dig med at opbygge mere selvtillid i sociale situationer."
     }
   },
-  "summary": "Overtænkning kan vise sig på forskellige måder: at se tilbage, se frem, køre fast i valg eller genspille sociale øjeblikke. Nedenfor kan du se, hvor ofte hvert mønster viser sig i dine svar. Højere scorer betyder, at mønsteret viser sig oftere. Dette er et redskab til selvrefleksion, ikke en diagnose."
+  "summary": "Overtænkning kan vise sig på forskellige måder: at se tilbage, se frem, køre fast i valg eller genspille sociale øjeblikke. Nedenfor kan du se, hvor ofte hvert mønster viser sig i dine svar. Højere scorer betyder, at mønsteret viser sig oftere. Dette er et redskab til selvrefleksion, ikke en diagnose.",
+  "guide": {
+    "title": "Sådan læser du dit resultat af overtænkningstesten",
+    "paragraphs": [
+      "Testen ser på fire mønstre af overtænkning: grublerier over fortiden, bekymring for fremtiden, ubeslutsomhed og social genafspilning. Hvert mønster får sin egen score, og jo højere scoren er, jo oftere fylder det i din hverdag. Psykologien skelner med vilje mellem de to første. Grublerier kigger tilbage og spørger hvorfor. Bekymringer kigger frem og spørger hvad nu hvis. Psykologen Susan Nolen-Hoeksema viste i sin forskning, at grublerier oftere holder en trist stemning ved lige end løser problemet. De fleste har et eller to mønstre, der stikker ud.",
+      "Kombinationen viser, hvor dine tanker sidder fast. Har du høj score på social genafspilning og grublerier, ligger du i sengen efter en middag og hører den joke, du lavede, igen og igen, og spekulerer på, om den faldt dårligt. Har du høj score på bekymring og ubeslutsomhed, har du haft de samme faner med sommerhuse åbne i en uge, fordi der kan være noget galt med dem alle. Begge dele er overtænkning, men tankespiralen er forskellig, og det er vejen ud også.",
+      "Hvert mønster har sit eget første skridt. Ved grublerier: spørg dig selv, om du kommer tættere på et svar. Hvis ikke, så stop og lav noget med hænderne, for eksempel madlavning eller at rydde en skuffe op. Ved bekymringer: skriv bekymringen ned, beslut hvad du kan gøre ved den i dag, og gem resten til et fast kvarter med bekymringstid senere. Ved ubeslutsomhed: skær ned til to muligheder, sæt en deadline og accepter godt nok. Ved social genafspilning: læs beskeden én gang og spørg så dig selv, hvilket bevis du faktisk har for, at nogen er irriteret.",
+      "Lave scorer tæller også. Lav score på alle fire betyder ikke, at du aldrig tænker tingene igennem. Det betyder, at tankerne ikke hænger ved længe. Dine scorer flytter sig også med din situation. Mange scorer højere i en travl måned end i en rolig, så det kan give mening at tage testen igen senere og sammenligne.",
+      "Vid, hvad testen kan, og hvad den ikke kan. Den bygger på dine egne svar og er ikke en diagnose. Overtænkning kender næsten alle, men den kan også være en del af angst, depression eller stress. Har den holdt dig vågen i flere uger, eller står den i vejen for arbejde og forhold, så tal med din læge eller en psykolog. Testen er gratis at tage. Lige bagefter ser du de fire mønstre, den måler; din score på hvert mønster med forklaring og råd står i den fulde rapport."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Er overtænkning en diagnose?",
+      "a": "Nej. Overtænkning er en tankevane, ikke en diagnose. Næsten alle gør det en gang imellem, især når de er trætte eller stressede. Det kan dog være en del af angst eller depression, så varer det i ugevis og går ud over søvnen eller hverdagen, så tal med din læge."
+    },
+    {
+      "q": "Hvad er forskellen på overtænkning og angst?",
+      "a": "Overtænkning handler om tanker, der kører i ring. En angstlidelse er bredere: angsten er stærk, svær at styre, kommer med kropslige symptomer som hjertebanken eller spændinger og står i vejen for hverdagen i lang tid. Overtænkning kan være en del af angst, men mange overtænker uden at have en angstlidelse."
+    },
+    {
+      "q": "Hvordan stopper jeg med at overtænke?",
+      "a": "Find først ud af, hvilket mønster der er stærkest hos dig, for de kræver hver sit skridt. At skrive en bekymring ned én gang, sætte en deadline for et valg og røre dig afbryder alle tankespiralen. At skubbe tankerne væk virker som regel dårligere end at give dem et fast tidspunkt og sted."
+    },
+    {
+      "q": "Hvad får jeg gratis?",
+      "a": "Det er gratis at tage testen, og du skal ikke oprette en konto. Efter sidste spørgsmål ser du de fire mønstre, testen måler. Din score på hvert mønster med forklaring og konkrete råd står i den fulde rapport, som du betaler for én gang. Der er intet abonnement."
+    }
+  ]
 }

@@ -1,9 +1,9 @@
 {
   "name": "Test vysoké citlivosti (HSP)",
   "tagline": "Zjistěte, jak hluboce zpracováváte vjemy, emoce a krásu.",
-  "intro": "Někteří lidé vnímají a zpracovávají svět intenzivněji než ostatní. Tento test zkoumá čtyři stránky vysoké citlivosti: jak rychle se stanete přestimulovanými, jak hluboce cítíte a přemýšlíte, jak citlivé jsou vaše smysly a jak silně reagujete na krásu. Vysoká citlivost je normální osobnostní rys, ne porucha. Odpovídejte podle toho, jací obvykle jste. Zabere vám to asi deset minut.",
-  "seoTitle": "Test vysoké citlivosti: jste vysoce citlivý člověk?",
-  "seoDescription": "Jste vysoce citlivý člověk (HSP)? Udělejte si pětiminutový test zdarma o přestimulování, emoční hloubce, smyslech a estetice s praktickými tipy.",
+  "intro": "Jste vysoce citlivý člověk, nebo jen občas rychle dostanete všeho dost? Tento HSP test sleduje čtyři stránky vysoké citlivosti: jak rychle se přestimulujete, jak hluboce prožíváte a přemýšlíte, jak citlivé máte smysly a jak silně na vás působí krása. Vysoká citlivost je běžný osobnostní rys, ne porucha. Odpovídejte podle toho, jací obvykle jste, ne jak se cítíte zrovna dnes. Vyplnění je zdarma a zabere asi deset minut.",
+  "seoTitle": "HSP test: jsem vysoce citlivý člověk? Test zdarma",
+  "seoDescription": "Jste vysoce citlivý člověk? Vyplňte HSP test zdarma, zabere asi deset minut: přestimulování, emoce, smysly a vnímání krásy. Bez registrace.",
   "items": [
     "Těší mě jemné vůně, například květin nebo deště.",
     "Nákupní centra mi připadají chaotická a únavná.",
@@ -136,5 +136,33 @@
       "high": "Krása vás hluboce dojímá. Hudba, umění, příroda a dobře zpracované věci se vás mohou hluboce dotknout a atmosféra místa silně ovlivňuje vaši náladu. Tato bohatá vnitřní odezva je zdrojem radosti, kreativity a smyslu. Udělejte jí místo: obklopte se věcmi, které vám připadají krásné, a plánujte si čas na přírodu, hudbu nebo tvůrčí práci. Když je život těžký, může být krása jedním z vašich nejspolehlivějších způsobů, jak načerpat sílu."
     }
   },
-  "summary": "Vysoká citlivost je běžný, normální rys, který s sebou přináší silné stránky i výzvy. Níže vidíte své skóre ve čtyřech aspektech; vyšší skóre znamená vyšší citlivost. Vaše výsledky popisují sklony založené na vašich vlastních odpovědích a nejsou diagnózou."
+  "summary": "Vysoká citlivost je běžný, normální rys, který s sebou přináší silné stránky i výzvy. Níže vidíte své skóre ve čtyřech aspektech; vyšší skóre znamená vyšší citlivost. Vaše výsledky popisují sklony založené na vašich vlastních odpovědích a nejsou diagnózou.",
+  "guide": {
+    "title": "Jak číst výsledek HSP testu",
+    "paragraphs": [
+      "Test sleduje čtyři stránky vysoké citlivosti: jak rychle se přestimulujete, jak hluboce prožíváte a přemýšlíte, jak citlivé máte smysly a jak silně na vás působí krása. Pojem zavedla americká psycholožka Elaine Aronová v devadesátých letech. Každá stránka má vlastní skóre a čím je vyšší, tím jste v dané oblasti citlivější. Podle Aronové je vysoce citlivých zhruba 15 až 20 procent lidí. Pokud se v tom poznáváte, rozhodně nejste sami.",
+      "Kombinace řekne víc než samotná nálepka. Představte si dva lidi, kteří o sobě oba říkají, že jsou HSP. První má vysoké skóre v emoční hloubce a vnímání krásy, ale nízké v přestimulování: rozpláče se u svatební řeči a o filmu přemýšlí ještě několik dní, přitom v open space kanceláři pracuje bez potíží. Druhý má vysoké skóre v přestimulování a smyslech a průměrné v emocích: z oslavy narozenin odchází po hodině. Ne proto, že by mu lidé vadili, ale protože hudba, tři rozhovory najednou a ostré světlo v kuchyni na něj dopadají současně. Stejné slovo, úplně jiné potřeby.",
+      "Přestimulování je oblast, kterou většina lidí pozná jako první. Neznamená to, že jste slabí. Jen se vám rychleji naplní pomyslná nádoba. Poznáte to třeba tak, že na konci náročného dne vyjedete na partnera, po sobotním nákupu v supermarketu potřebujete ticho, nebo se nedokážete soustředit, když vám někdo kouká přes rameno. Pomáhá brát odpočinek jako součást dne, ne jako odměnu: o jednu schůzku týdně méně, sluchátka v tramvaji a říct lidem, se kterými bydlíte, že dvacet minut o samotě po práci není odmítnutí.",
+      "I nízké skóre něco říká. Kdo má nízkou smyslovou citlivost, ale vysokou emoční hloubku, si hluku v kavárně skoro nevšimne, ale rozhovor, který tam vedl, ho provází celý večer. Ve vztahu nebo v týmu rozdílné skóre často vysvětlí staré třenice: jeden chce puštěné rádio, druhý pak neslyší vlastní myšlenky. Nikdo z vás nemá pravdu víc. Jen každý vnímáte jiné množství podnětů.",
+      "Vězte, co test umí a co ne. Vychází z vašich vlastních odpovědí, takže ukazuje, jak vidíte sami sebe. Vysoká citlivost není diagnóza a přestimulování může souviset i s autismem, ADHD, úzkostí nebo vyhořením. Pokud jste vyčerpaní už několik týdnů nebo se přestimulování v poslední době výrazně zhoršilo, promluvte si se svým praktickým lékařem. Vyplnění testu je zdarma. Hned potom uvidíte čtyři oblasti, které test měří; skóre v každé z nich s vysvětlením a tipy najdete v plné zprávě."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Je vysoká citlivost porucha?",
+      "a": "Ne. Vysoká citlivost je osobnostní rys, tedy běžný rozdíl v tom, jak silně lidé vnímají a zpracovávají podněty. Není to oficiální diagnóza a lékař ji nestanovuje. Pokud vám komplikuje každodenní život, pomoc se obvykle zaměřuje na to, co ji zhoršuje, třeba stres, špatný spánek nebo úzkost."
+    },
+    {
+      "q": "Jaký je rozdíl mezi HSP a autismem?",
+      "a": "U obojího se mohou objevit silné reakce na zvuk, světlo nebo dotek. Autismus je vývojová porucha, která ovlivňuje i sociální komunikaci a potřebu stálých rutin, a diagnostikuje ji psycholog nebo psychiatr. Vysoká citlivost je rys bez těchto dalších znaků. Pokud u sebe poznáváte víc než jen citlivost, přečtěte si něco o autismu u dospělých nebo se poraďte s lékařem."
+    },
+    {
+      "q": "Kolik lidí je vysoce citlivých?",
+      "a": "Elaine Aronová, psycholožka, která pojem zavedla, odhaduje, že vysoce citlivých je asi 15 až 20 procent lidí, mužů i žen. Jde o plynulou škálu, ne o ano nebo ne, takže mnoho lidí má vysoké skóre v jedné nebo dvou oblastech a ve zbytku průměrné."
+    },
+    {
+      "q": "Co dostanu zdarma?",
+      "a": "Vyplnění testu je zdarma a nepotřebujete účet. Po poslední otázce uvidíte čtyři oblasti citlivosti, které test měří. Skóre v každé oblasti s vysvětlením a praktickými tipy je v plné zprávě, kterou zaplatíte jednou. Žádné předplatné není."
+    }
+  ]
 }

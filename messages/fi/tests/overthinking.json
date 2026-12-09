@@ -1,9 +1,9 @@
 {
   "name": "Ylianalysointitesti",
   "tagline": "Selvitä, mihin ajatuksesi jumiutuvat ja miten saat ne purettua.",
-  "intro": "Tämä testi tutkii ylianalysoinnin neljää yleistä kuviota: menneiden vatvomista, tulevaisuuden murehtimista, päätöksenteon vaikeutta ja sosiaalisten tilanteiden uudelleen läpikäymistä. Vastaa sen mukaan, kuinka usein kukin väittämä pitää paikkansa arjessasi. Testi vie noin kymmenen minuuttia ja näyttää, mitkä ajatuskehät vievät eniten henkistä energiaasi.",
-  "seoTitle": "Ylianalysointitesti: ilmainen testi verkossa",
-  "seoDescription": "Mietitkö kaikkea liikaa? Tee 10 minuutin testi vatvomisesta, huolehtimisesta, päättämättömyydestä ja jälkipuinnista ja saat vinkit mielen rauhoittamiseen.",
+  "intro": "Käytkö keskusteluja läpi yhä uudelleen, näetkö lähinnä sen, mikä voi mennä pieleen, tai jumitutko pieniinkin valintoihin? Tämä ylianalysointitesti tarkastelee neljää yleistä kuviota: menneiden vatvomista, tulevaisuuden murehtimista, päätöksenteon vaikeutta ja sosiaalisten tilanteiden jälkipuintia. Vastaa sen mukaan, kuinka usein kukin väittämä pitää paikkansa arjessasi. Testi on ilmainen, vie noin kymmenen minuuttia ja näyttää, mitkä ajatuskehät vievät eniten energiaasi.",
+  "seoTitle": "Ylianalysointi testi: mietitkö liikaa? Ilmainen testi",
+  "seoDescription": "Mietitkö kaikkea liikaa? Ilmainen testi, noin kymmenen minuuttia: vatvominen, huolehtiminen, päättämättömyys ja keskustelujen jälkipuinti.",
   "items": [
     "Käyn virheitäni mielessäni läpi vielä pitkään niiden jälkeen.",
     "Kuvittelen pahimpia skenaarioita ennen kuin asiat tapahtuvat.",
@@ -136,5 +136,33 @@
       "high": "Vastaustesi perusteella käyt usein sosiaalisia tilanteita läpi uudelleen ja murehdit sitä, mitä muut ajattelevat sinusta. Tämä voi saada tapaamiset, viestit ja kokoontumiset tuntumaan väsyttäviltä ja estää sinua luomasta yhteyksiä muihin. Yritä huomata ankarat tulkinnat ja etsi ystävällisempi, realistisempi selitys. Pyydä luotettavalta ystävältä silloin tällöin todellisuustarkistusta. Jos sosiaalinen huoli vaikuttaa voimakkaasti mielialaasi tai saa sinut välttelemään ihmisiä, pätevä ammattilainen voi auttaa sinua rakentamaan enemmän itsevarmuutta sosiaalisissa tilanteissa."
     }
   },
-  "summary": "Ylianalysointi voi näkyä eri tavoin: taaksepäin katsomisena, eteenpäin katsomisena, valintoihin jumiutumisena tai sosiaalisten hetkien jälkipuintina. Alla näet, kuinka usein kukin kuvio esiintyy vastauksissasi. Korkeammat pisteet tarkoittavat, että kuvio näkyy useammin. Tämä on itsetutkiskelun työkalu, ei diagnoosi."
+  "summary": "Ylianalysointi voi näkyä eri tavoin: taaksepäin katsomisena, eteenpäin katsomisena, valintoihin jumiutumisena tai sosiaalisten hetkien jälkipuintina. Alla näet, kuinka usein kukin kuvio esiintyy vastauksissasi. Korkeammat pisteet tarkoittavat, että kuvio näkyy useammin. Tämä on itsetutkiskelun työkalu, ei diagnoosi.",
+  "guide": {
+    "title": "Näin luet ylianalysointitestin tuloksesi",
+    "paragraphs": [
+      "Testi tarkastelee neljää ylianalysoinnin kuviota: menneiden vatvomista, tulevaisuuden murehtimista, päättämättömyyttä ja sosiaalista jälkipuintia. Jokainen kuvio saa oman pistemääränsä, ja mitä korkeampi se on, sitä useammin kuvio näkyy arjessasi. Psykologiassa kaksi ensimmäistä erotetaan tarkoituksella. Vatvominen katsoo taaksepäin ja kysyy miksi. Murehtiminen katsoo eteenpäin ja kysyy entä jos. Psykologi Susan Nolen-Hoeksema osoitti tutkimuksissaan, että vatvominen pikemminkin pitää yllä alakuloa kuin ratkaisee ongelman. Useimmilla erottuu yksi tai kaksi kuviota.",
+      "Yhdistelmä näyttää, mihin ajatuksesi jäävät jumiin. Jos saat korkeat pisteet jälkipuinnissa ja vatvomisessa, makaat illallisen jälkeen sängyssä ja kuulet heittämäsi vitsin yhä uudelleen ja mietit, menikö se huonosti. Jos saat korkeat pisteet murehtimisessa ja päättämättömyydessä, sinulla on ollut samat mökkivuokrauksen välilehdet auki viikon, koska jokaisessa vaihtoehdossa voi olla jokin vika. Molemmat ovat ylianalysointia, mutta kehä on erilainen, ja siksi myös tie ulos.",
+      "Jokaisella kuviolla on oma ensimmäinen askeleensa. Vatvomisessa kysy itseltäsi: olenko lähempänä vastausta? Jos et, lopeta ja tee jotain käsilläsi, kuten ruokaa tai laatikon siivousta. Murehtimisessa kirjoita huoli ylös, päätä mitä voit tehdä sille tänään ja säästä loput myöhemmäksi kiinteään vartin huoliaikaan. Päättämättömyydessä karsi vaihtoehdot kahteen, aseta takaraja ja tyydy riittävän hyvään. Jälkipuinnissa lue viesti kerran ja kysy sitten, mitä todisteita sinulla oikeasti on siitä, että joku on ärtynyt.",
+      "Myös matalat pisteet merkitsevät jotain. Matalat pisteet kaikissa neljässä eivät tarkoita, ettet koskaan pohtisi asioita kunnolla. Ne tarkoittavat, etteivät ajatukset jää pitkäksi aikaa kiinni. Pisteet myös muuttuvat tilanteen mukaan. Moni saa kiireisenä kuukautena korkeammat pisteet kuin rauhallisena, joten testi kannattaa ehkä tehdä myöhemmin uudelleen ja verrata.",
+      "Tiedä, mitä testi kertoo ja mitä ei. Se perustuu omiin vastauksiisi eikä ole diagnoosi. Ylianalysoinnin tuntevat lähes kaikki, mutta se voi olla myös osa ahdistusta, masennusta tai uupumusta. Jos se on pitänyt sinut valveilla viikkoja tai haittaa työtä ja ihmissuhteita, puhu lääkärin tai psykologin kanssa. Testin tekeminen on ilmaista. Heti sen jälkeen näet ne neljä kuviota, joita testi mittaa; pisteesi jokaisessa kuviossa selityksineen ja vinkkeineen ovat koko raportissa."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Onko ylianalysointi mielenterveyden häiriö?",
+      "a": "Ei. Ylianalysointi on ajattelutottumus, ei diagnoosi. Lähes kaikki tekevät sitä joskus, varsinkin väsyneinä tai stressaantuneina. Se voi kuitenkin olla osa ahdistuneisuushäiriötä tai masennusta, joten jos se jatkuu viikkoja ja vaikuttaa uneen tai arkeen, puhu lääkärin kanssa."
+    },
+    {
+      "q": "Mikä ero on ylianalysoinnilla ja ahdistuksella?",
+      "a": "Ylianalysoinnissa ajatukset kiertävät kehää. Ahdistuneisuushäiriö on laajempi: pelko on voimakasta ja vaikeasti hallittavaa, siihen liittyy kehon oireita kuten sydämentykytystä tai jännitystä, ja se haittaa arkea pitkään. Ylianalysointi voi olla osa ahdistusta, mutta moni miettii asioita liikaa ilman ahdistuneisuushäiriötä."
+    },
+    {
+      "q": "Miten lopetan liiallisen miettimisen?",
+      "a": "Selvitä ensin, mikä kuvio on sinulla vahvin, koska jokainen vaatii eri askeleen. Huolen kirjoittaminen kerran ylös, takarajan asettaminen päätökselle ja liikkuminen katkaisevat kaikki kehän. Ajatusten työntäminen pois toimii yleensä huonommin kuin niille annettu kiinteä aika ja paikka."
+    },
+    {
+      "q": "Mitä saan ilmaiseksi?",
+      "a": "Testin tekeminen on ilmaista, eikä tiliä tarvita. Viimeisen kysymyksen jälkeen näet ne neljä kuviota, joita testi mittaa. Pisteesi jokaisessa kuviossa, niiden merkitys ja käytännön vinkit ovat koko raportissa, jonka maksat kerran. Tilausta ei ole."
+    }
+  ]
 }

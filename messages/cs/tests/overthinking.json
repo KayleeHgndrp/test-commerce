@@ -1,9 +1,9 @@
 {
   "name": "Test přemýšlení a přemítání",
   "tagline": "Zjistěte, kde se vaše myšlenky zasekávají a jak je rozmotat.",
-  "intro": "Tento test zkoumá čtyři běžné vzorce přehnaného přemýšlení: zabývání se minulostí, obavy z budoucnosti, potíže s rozhodováním a přehrávání společenských situací. Odpovídejte podle toho, jak často na vás jednotlivá tvrzení v každodenním životě sedí. Zabere vám to asi deset minut a ukáže vám, které myšlenkové smyčky vám berou nejvíc duševní energie.",
-  "seoTitle": "Test přemýšlení: máte sklon věci přehnaně řešit?",
-  "seoDescription": "Řešíte všechno příliš? Udělejte si pětiminutový test o přemítání, obavách, nerozhodnosti a přehrávání rozhovorů a získejte tipy, jak zklidnit mysl.",
+  "intro": "Přehráváte si rozhovory pořád dokola, vidíte hlavně to, co se může pokazit, nebo se zaseknete i na malých rozhodnutích? Tento test přehnaného přemýšlení sleduje čtyři běžné vzorce: přemítání o minulosti, obavy z budoucnosti, potíže s rozhodováním a přehrávání společenských situací. Odpovídejte podle toho, jak často na vás jednotlivá tvrzení v běžném životě sedí. Vyplnění je zdarma, zabere asi deset minut a ukáže, které myšlenkové smyčky vám berou nejvíc energie.",
+  "seoTitle": "Test přemýšlení: přemýšlíte příliš? Test zdarma",
+  "seoDescription": "Přemýšlíte o všem příliš? Test zdarma, zabere asi deset minut: přemítání o minulosti, obavy, nerozhodnost a přehrávání rozhovorů. Bez registrace.",
   "items": [
     "Své chyby si v hlavě přehrávám ještě dlouho poté, co se staly.",
     "Než se věci stanou, představuji si ty nejhorší scénáře.",
@@ -136,5 +136,33 @@
       "high": "Vaše odpovědi naznačují, že si často přehráváte společenské interakce a trápíte se tím, co si o vás myslí ostatní. Kvůli tomu mohou být porady, zprávy i setkání únavné a může vám to bránit v navazování vztahů. Zkuste zachytit tvrdé výklady a hledat laskavější, realističtější vysvětlení. Čas od času požádejte důvěryhodného přítele o ověření reality. Pokud starosti ve společenských situacích silně ovlivňují vaši náladu nebo vás vedou k vyhýbání se lidem, kvalifikovaný odborník vám může pomoci získat ve společenských situacích více sebedůvěry."
     }
   },
-  "summary": "Přehnané přemýšlení se může projevovat různě: ohlížením se zpět, hleděním dopředu, uvíznutím u rozhodnutí nebo přehráváním společenských chvil. Níže vidíte, jak často se jednotlivé vzorce objevují ve vašich odpovědích. Vyšší skóre znamená, že se vzorec objevuje častěji. Jde o nástroj k sebereflexi, ne o diagnózu."
+  "summary": "Přehnané přemýšlení se může projevovat různě: ohlížením se zpět, hleděním dopředu, uvíznutím u rozhodnutí nebo přehráváním společenských chvil. Níže vidíte, jak často se jednotlivé vzorce objevují ve vašich odpovědích. Vyšší skóre znamená, že se vzorec objevuje častěji. Jde o nástroj k sebereflexi, ne o diagnózu.",
+  "guide": {
+    "title": "Jak číst výsledek testu přemýšlení",
+    "paragraphs": [
+      "Test sleduje čtyři vzorce přehnaného přemýšlení: přemítání o minulosti, obavy z budoucnosti, nerozhodnost a přehrávání společenských situací. Každý vzorec má vlastní skóre a čím je vyšší, tím častěji se ve vašem životě objevuje. Psychologie ty první dva záměrně rozlišuje. Přemítání se dívá zpátky a ptá se proč. Obavy se dívají dopředu a ptají se co když. Psycholožka Susan Nolen-Hoeksemová ve svém výzkumu ukázala, že přemítání spíš udržuje smutnou náladu, než aby vyřešilo problém. Většina lidí má jeden nebo dva vzorce, které vyčnívají.",
+      "Kombinace ukáže, kde se vaše myšlenky zasekávají. Kdo má vysoké skóre v přehrávání situací a v přemítání, leží po večeři s přáteli v posteli a pořád dokola slyší vtip, který řekl, a přemýšlí, jestli nevyzněl špatně. Kdo má vysoké skóre v obavách a nerozhodnosti, má už týden otevřené stejné záložky s chatami na dovolenou, protože každá možnost může mít nějakou vadu. Obojí je přehnané přemýšlení, ale smyčka je jiná, a proto je jiná i cesta ven.",
+      "Každý vzorec má svůj první krok. U přemítání se zeptejte: blížím se k odpovědi? Pokud ne, přestaňte a dělejte něco rukama, třeba vařte nebo uklízejte šuplík. U obav si starost zapište, rozhodněte, co s ní můžete udělat dnes, a zbytek si nechte na pevně danou čtvrthodinu na starosti později. U nerozhodnosti zužte výběr na dvě možnosti, stanovte si termín a spokojte se s dost dobrým řešením. U přehrávání situací si zprávu přečtěte jednou a pak se zeptejte, jaký důkaz vlastně máte, že je někdo naštvaný.",
+      "Nízké skóre se počítá taky. Nízké skóre ve všech čtyřech neznamená, že o věcech nikdy pořádně nepřemýšlíte. Znamená to, že se myšlenky dlouho nedrží. Skóre se navíc mění podle situace. Hodně lidí má v hektickém měsíci vyšší skóre než v klidném, takže může být užitečné udělat test později znovu a porovnat výsledky.",
+      "Vězte, co test umí a co ne. Vychází z vašich vlastních odpovědí a není to diagnóza. Přehnané přemýšlení zná skoro každý, ale může být i součástí úzkosti, deprese nebo vyhoření. Pokud vás už několik týdnů nenechá spát nebo vám komplikuje práci a vztahy, promluvte si s praktickým lékařem nebo psychologem. Vyplnění testu je zdarma. Hned potom uvidíte čtyři vzorce, které test měří; skóre u každého z nich s vysvětlením a tipy najdete v plné zprávě."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Je přehnané přemýšlení duševní porucha?",
+      "a": "Ne. Přehnané přemýšlení je myšlenkový zvyk, ne diagnóza. Skoro každý to občas zažívá, hlavně když je unavený nebo ve stresu. Může však být součástí úzkostné poruchy nebo deprese, takže pokud trvá týdny a ovlivňuje spánek nebo běžný život, promluvte si s lékařem."
+    },
+    {
+      "q": "Jaký je rozdíl mezi přehnaným přemýšlením a úzkostí?",
+      "a": "Přehnané přemýšlení znamená, že se myšlenky točí v kruhu. Úzkostná porucha je širší: strach je silný, těžko se ovládá, přichází s tělesnými příznaky jako bušení srdce nebo napětí a dlouhodobě narušuje běžný život. Přemýšlení může být součástí úzkosti, ale spousta lidí přemýšlí příliš, aniž by měla úzkostnou poruchu."
+    },
+    {
+      "q": "Jak přestat příliš přemýšlet?",
+      "a": "Nejdřív zjistěte, který vzorec je u vás nejsilnější, protože každý potřebuje jiný krok. Zapsat si starost jednou, dát si termín na rozhodnutí a hýbat se, to všechno smyčku přeruší. Odhánět myšlenky obvykle funguje hůř, než jim dát pevný čas a místo."
+    },
+    {
+      "q": "Co dostanu zdarma?",
+      "a": "Vyplnění testu je zdarma a nepotřebujete účet. Po poslední otázce uvidíte čtyři vzorce, které test měří. Skóre u každého vzorce s vysvětlením a praktickými tipy je v plné zprávě, kterou zaplatíte jednou. Žádné předplatné není."
+    }
+  ]
 }

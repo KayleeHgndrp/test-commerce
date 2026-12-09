@@ -105,7 +105,7 @@ Overtænkning ser forskellig ud fra person til person, og hvad der hjælper, afh
 
 Skriv svarene ned i en uge. De fleste bliver overraskede over, hvor tit det samme tema vender tilbage. Hvis du vil have et mere overskueligt billede, måler den [gratis overtænkning-test](/da/overthinking) netop de fire mønstre: grublerier, bekymring for fremtiden, ubeslutsomhed og social genafspilning.
 
-Overtænkning hænger også sammen med andre mønstre. Dem, der bekymrer sig meget om, hvordan andre ser dem, genkender sig ofte i at være [pleaser](/da/people-pleaser). Og at læse en ubesvaret besked igen og igen har vi beskrevet grundigt i vores artikel om [ængstelig tilknytning og beskeder](/da/blog/aengstelig-tilknytning-beskeder).
+Overtænkning hænger også sammen med andre mønstre. Dem, der bekymrer sig meget om, hvordan andre ser dem, genkender sig ofte i at være [pleaser](/da/people-pleaser). Og at læse en ubesvaret besked igen og igen har vi beskrevet grundigt i vores artikel om [ængstelig tilknytning og beskeder](/da/blog/aengstelig-tilknytning-beskeder). Og bliver du hurtigt træt af travle dage, larm og andres humør, og ligger du bagefter vågen for at bearbejde det hele, kan [HSP-testen](/da/hsp) måske forklare en del af det.
 
 Overtænkning og angst hænger ofte sammen, men de er ikke det samme. Vil du se, hvor meget angst der er med i billedet, bruger den [gratis angsttest](/da/anxiety) GAD-7, et kort spørgeskema som læger også bruger. Og kredser dine tanker mest om kritik eller om at sige fra, så læs også vores artikler om [afvisningsfølsomhed](/da/blog/afvisningsfoelsomhed-kritik) og [at sige nej uden dårlig samvittighed](/da/blog/sig-nej-uden-darlig-samvittighed).
 
@@ -153,7 +153,7 @@ Natlige grublerier begynder ofte om dagen. Nogle få vaner kan gøre dine aftene
 
 ## Hvad overtænkning-testen kan og ikke kan sige
 
-Vores [overtænkning-test](/da/overthinking) spørger, hvor ofte bestemte tanker og situationer sker for dig, og giver point på fire mønstre: grublerier, bekymring for fremtiden, ubeslutsomhed og social genafspilning. Du kan se, hvilke der er høje, og hvilke der er lave, og du får praktiske råd til hvert af dem.
+Vores [overtænkning-test](/da/overthinking) spørger, hvor ofte bestemte tanker og situationer sker for dig, og giver point på fire mønstre: grublerier, bekymring for fremtiden, ubeslutsomhed og social genafspilning. Testen er gratis, og lige bagefter ser du, hvilke fire mønstre den måler. Din score på hvert mønster med praktiske råd står i den fulde rapport.
 
 Det, testen kan, er at give dig ord for noget, der ofte føles uklart. At vide, at din største fælde er social genafspilning og ikke bekymring for fremtiden, hjælper dig med at vælge de rigtige skridt. Den kan også være en god indgang til en samtale med din partner, en ven eller en terapeut.
 

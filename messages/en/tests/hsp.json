@@ -1,9 +1,9 @@
 {
   "name": "Highly Sensitive Person Test",
   "tagline": "Find out how deeply you process sensations, emotions and beauty.",
-  "intro": "Some people take in and process the world more intensely than others. This test explores four sides of high sensitivity: how quickly you become overstimulated, how deeply you feel and reflect, how sensitive your senses are and how strongly you respond to beauty. High sensitivity is a normal personality trait, not a disorder. Answer based on how you usually are. It takes about ten minutes.",
-  "seoTitle": "Highly Sensitive Person Test: Are you an HSP?",
-  "seoDescription": "Are you a highly sensitive person? Take this free 10-minute HSP test on overstimulation, emotional depth, senses and aesthetics with practical tips.",
+  "intro": "Are you a highly sensitive person, or do you just get overwhelmed easily now and then? This HSP test looks at four sides of high sensitivity: how quickly you become overstimulated, how deeply you feel and reflect, how sensitive your senses are and how strongly beauty moves you. High sensitivity is a normal personality trait, not a disorder. Answer for how you usually are, not for how you feel today. The test is free to take and takes about ten minutes.",
+  "seoTitle": "HSP Test: Am I a Highly Sensitive Person? Free test",
+  "seoDescription": "Am I highly sensitive? Take the free HSP test in about ten minutes and see how overstimulation, emotions, senses and beauty affect you. No account needed.",
   "items": [
     "I enjoy delicate scents like flowers or rain.",
     "Shopping centres feel chaotic and tiring to me.",
@@ -136,5 +136,33 @@
       "high": "You are deeply moved by beauty. Music, art, nature and well-crafted things can touch you profoundly, and the atmosphere of a place strongly affects your mood. This rich inner response is a source of joy, creativity and meaning. Make room for it: surround yourself with things you find beautiful and schedule time for nature, music or creative work. When life feels heavy, beauty can be one of your most reliable ways to restore yourself."
     }
   },
-  "summary": "High sensitivity is a common, normal trait that comes with both strengths and challenges. Below you see how you score on four aspects; higher scores mean greater sensitivity. Your results describe tendencies based on your own answers and are not a diagnosis."
+  "summary": "High sensitivity is a common, normal trait that comes with both strengths and challenges. Below you see how you score on four aspects; higher scores mean greater sensitivity. Your results describe tendencies based on your own answers and are not a diagnosis.",
+  "guide": {
+    "title": "How to read your HSP test result",
+    "paragraphs": [
+      "The test looks at four sides of high sensitivity: how quickly you become overstimulated, how deeply you feel and reflect, how sensitive your senses are and how strongly beauty moves you. The idea comes from psychologist Elaine Aron, who described it in the 1990s and called it sensory processing sensitivity. Each side gets its own score, and a higher score means more sensitive on that side. Aron estimates that roughly 15 to 20 percent of people are highly sensitive, so if you recognise yourself, you are far from alone.",
+      "The combination says more than the label. Picture two people who would both call themselves HSP. The first scores high on emotional depth and beauty but low on overstimulation: they cry at a wedding speech and think about a film for days, yet work happily in an open plan office. The second scores high on overstimulation and senses but only average on emotional depth: they leave a birthday party after an hour, not because they dislike the people, but because the music, three conversations and the bright kitchen light all come in at once. Same word, very different needs in daily life.",
+      "Overstimulation is the score most people recognise first. It does not mean you are weak. It means your tank is full sooner. You might notice it as snapping at someone at the end of a busy day, needing silence after the supermarket on a Saturday, or not being able to think while someone watches you work. What helps is treating recovery as part of the day instead of a reward: one appointment less, headphones on the train, and telling the people you live with that twenty minutes alone after work is not a rejection.",
+      "Low scores tell you something too. Someone with low sensory sensitivity and high emotional depth hardly notices a noisy café, but the conversation they had there stays with them all evening. In a couple or a team, different scores often explain old friction: one person wants the radio on, the other cannot hear themselves think. Neither is wrong. You simply take in different amounts.",
+      "Know what this test can and cannot tell you. It is a self report, so it shows how you see yourself. High sensitivity is not a diagnosis, and overstimulation can also come with autism, ADHD, anxiety or burnout. If you have felt drained for weeks, or overstimulation has got much worse recently, talk to your GP. The test is free to take. Right after it you see the four sides it measures; your score on each side, with an explanation and tips, is in the full report."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is being highly sensitive a disorder?",
+      "a": "No. High sensitivity is a personality trait, a normal difference in how strongly people take in and process what happens around them. It is not an official diagnosis and no doctor diagnoses HSP. If it gets in the way of daily life, the help is usually aimed at what makes it heavy, such as stress, poor sleep or anxiety."
+    },
+    {
+      "q": "What is the difference between HSP and autism?",
+      "a": "Both can come with strong reactions to sound, light or touch. Autism is a developmental condition that also affects social communication and the need for routine and predictability, and it is diagnosed by a professional. High sensitivity is a trait without those other features. If you recognise more than sensitivity alone, read up on autism in adults or ask your GP about an assessment."
+    },
+    {
+      "q": "How common is high sensitivity?",
+      "a": "Elaine Aron, the psychologist who introduced the term, estimates that about 15 to 20 percent of people are highly sensitive. It occurs in both men and women. Because it is a sliding scale rather than a yes or no, many people score high on one or two sides and average on the rest."
+    },
+    {
+      "q": "What do I get for free?",
+      "a": "Taking the test is free and you do not need an account. After the last question you see the four sides of sensitivity the test measures. Your score on each side, with what it means and practical tips, is in the full report, which you pay for once. There is no subscription."
+    }
+  ]
 }

@@ -1,9 +1,9 @@
 {
   "name": "Overthinking Test",
   "tagline": "Discover where your thoughts get stuck and how to unwind them.",
-  "intro": "This test explores four common patterns of overthinking: dwelling on the past, worrying about the future, struggling with decisions and replaying social moments. Answer based on how often each statement fits you in daily life. It takes about ten minutes and shows you which thinking loops take up most of your mental energy.",
-  "seoTitle": "Overthinking Test: Free online overthinking check",
-  "seoDescription": "Do you overthink everything? Take this 10-minute test on rumination, worry, indecision and social replay and get practical tips to quiet your mind.",
+  "intro": "Do you keep replaying conversations, picturing what could go wrong or getting stuck on small choices? This overthinking test looks at four common patterns: dwelling on the past, worrying about the future, struggling with decisions and replaying social moments. Answer based on how often each statement fits you in daily life. The test is free to take, takes about ten minutes and shows which thinking loops take up most of your energy.",
+  "seoTitle": "Overthinking Test: Do I overthink everything? Free",
+  "seoDescription": "Do you overthink everything? Free overthinking test, about ten minutes: dwelling on the past, worry, indecision and replaying conversations. No account.",
   "items": [
     "I replay my mistakes in my head long after they happen.",
     "I imagine worst-case scenarios before things happen.",
@@ -136,5 +136,33 @@
       "high": "Your answers suggest you often replay social interactions and worry about what others think of you. This can make meetings, messages and gatherings feel tiring and can hold you back from connecting with others. Try to catch harsh interpretations and look for a kinder, more realistic explanation. Ask a trusted friend for a reality check now and then. If social worry strongly affects your mood or makes you avoid people, a qualified professional can help you build more confidence in social situations."
     }
   },
-  "summary": "Overthinking can show up in different ways: looking back, looking ahead, getting stuck on choices or replaying social moments. Below you see how often each pattern appears in your answers. Higher scores mean the pattern shows up more often. This is a self-reflection tool, not a diagnosis."
+  "summary": "Overthinking can show up in different ways: looking back, looking ahead, getting stuck on choices or replaying social moments. Below you see how often each pattern appears in your answers. Higher scores mean the pattern shows up more often. This is a self-reflection tool, not a diagnosis.",
+  "guide": {
+    "title": "How to read your overthinking test result",
+    "paragraphs": [
+      "The test looks at four patterns of overthinking: dwelling on the past (rumination), worrying about the future, struggling with decisions and replaying social moments. Each pattern gets its own score, and a higher score means it shows up more often in your daily life. Psychology separates the first two on purpose. Rumination goes back over what already happened and asks why. Worry looks ahead and asks what if. The psychologist Susan Nolen-Hoeksema showed in her research that rumination tends to keep a low mood going rather than solve the problem. Most people have one or two patterns that stand out.",
+      "The combination tells you where your thoughts get stuck. Someone with high social replay and high rumination comes home from a dinner, lies in bed and hears the joke they made again and again, wondering if it landed badly. Someone with high future worry and high indecision has had the same holiday tabs open for a week, because every option has a possible downside. Both are overthinking, but the loop is different, and so is the way out.",
+      "Each pattern has its own first step. For rumination, ask yourself: am I getting closer to an answer? If not, stop and do something with your hands, like cooking or tidying a drawer. For future worry, write the worry down, decide what you can do about it today, and park the rest in a fixed fifteen minutes of worry time later. For indecision, cut the options to two, set a deadline and accept good enough. For social replay, read the message once, then ask what evidence you actually have that someone is annoyed.",
+      "Low scores matter too. Low on all four does not mean you never think things through. It means thoughts do not stick for long. Your scores also move with your circumstances. Many people score higher in a stressful month than in a calm one, so it can be useful to take the test again later and compare.",
+      "Know what this test can and cannot tell you. It is a self report, not a diagnosis. Overthinking is a habit almost everyone knows, but it can also be part of anxiety, depression or burnout. If it has kept you awake for weeks or gets in the way of work and relationships, talk to your GP or a psychologist. The test is free to take. Right after it you see the four patterns it measures; your score on each pattern, with an explanation and tips, is in the full report."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is overthinking a mental disorder?",
+      "a": "No. Overthinking is a habit of mind, not a diagnosis. Almost everyone does it sometimes, especially when tired or stressed. It can be part of an anxiety disorder or depression, though, so if it lasts for weeks and affects your sleep or daily life, talk to your GP."
+    },
+    {
+      "q": "What is the difference between overthinking and anxiety?",
+      "a": "Overthinking is about thoughts going round in circles. An anxiety disorder is broader: the fear is strong, hard to control, comes with physical symptoms such as a racing heart or tension, and gets in the way of daily life for a long time. Overthinking can be part of anxiety, but plenty of people overthink without having an anxiety disorder."
+    },
+    {
+      "q": "How do I stop overthinking?",
+      "a": "Start by finding out which pattern is strongest for you, because each needs a different step. Writing a worry down once, setting a deadline for a decision and moving your body all interrupt the loop. Trying to push thoughts away usually works less well than giving them a fixed time and place."
+    },
+    {
+      "q": "What do I get for free?",
+      "a": "Taking the test is free and you do not need an account. After the last question you see the four patterns the test measures. Your score on each pattern, with what it means and practical tips, is in the full report, which you pay for once. There is no subscription."
+    }
+  ]
 }
