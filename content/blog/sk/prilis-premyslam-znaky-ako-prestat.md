@@ -105,7 +105,7 @@ Overthinking nevyzerá u každého rovnako a to, čo pomáha, závisí od toho, 
 
 Zapisuj si odpovede jeden týždeň. Väčšina ľudí je prekvapená, ako často sa vracia tá istá téma. Ak chceš prehľadnejší obraz, [bezplatný test nadmerného premýšľania](/sk/overthinking) meria práve tieto štyri vzorce: rumináciu, obavy z budúcnosti, nerozhodnosť a prehrávanie spoločenských situácií.
 
-Nadmerné premýšľanie súvisí aj s ďalšími vzorcami. Ľudia, ktorí si robia veľké starosti s tým, ako ich vidia ostatní, sa často spoznajú v [snahe vyhovieť všetkým](/sk/people-pleaser). A nekonečné čítanie správy, na ktorú neprišla odpoveď, sme podrobne opísali v článku o [úzkostnej citovej väzbe a správach](/sk/blog/uzkostna-citova-vazba-spravy).
+Nadmerné premýšľanie súvisí aj s ďalšími vzorcami. Ľudia, ktorí si robia veľké starosti s tým, ako ich vidia ostatní, sa často spoznajú v [snahe vyhovieť všetkým](/sk/people-pleaser). A nekonečné čítanie správy, na ktorú neprišla odpoveď, sme podrobne opísali v článku o [úzkostnej citovej väzbe a správach](/sk/blog/uzkostna-citova-vazba-spravy). A ak ťa rýchlo vyčerpajú náročné dni, hluk a nálady druhých a potom ležíš hore a všetko to spracúvaš, časť z toho možno vysvetlí [HSP test](/sk/hsp).
 
 Premýšľanie v kruhu a úzkosť idú často spolu, ale nie sú to isté. Ak chceš vidieť, koľko je v tom úzkosti, [test úzkosti zadarmo](/sk/anxiety) používa GAD-7, krátky dotazník, s ktorým pracujú aj lekári. A ak sa tvoje myšlienky točia hlavne okolo kritiky alebo okolo toho, ako povedať nie, viac nájdeš v našich článkoch o [citlivosti na odmietnutie](/sk/blog/citlivost-na-odmietnutie-kritika) a o tom, [ako povedať nie bez výčitiek](/sk/blog/ako-povedat-nie-bez-vycitiek).
 
@@ -153,7 +153,7 @@ Nočné premieľanie často začína cez deň. Pár zvykov môže tvoje večery 
 
 ## Čo test nadmerného premýšľania povie a čo nie
 
-Náš [test nadmerného premýšľania](/sk/overthinking) sa pýta, ako často sa ti stávajú určité myšlienky a situácie, a hodnotí štyri vzorce: rumináciu, obavy z budúcnosti, nerozhodnosť a prehrávanie spoločenských situácií. Uvidíš, ktoré sú vysoko a ktoré nízko, a ku každému dostaneš praktické tipy.
+Náš [test nadmerného premýšľania](/sk/overthinking) sa pýta, ako často sa ti stávajú určité myšlienky a situácie, a hodnotí štyri vzorce: rumináciu, obavy z budúcnosti, nerozhodnosť a prehrávanie spoločenských situácií. Vyplnenie je zadarmo a hneď potom uvidíš, ktoré štyri vzorce test meria. Skóre pri každom vzorci s praktickými tipmi nájdeš v plnej správe.
 
 Čo dokáže: dať ti slová pre niečo, čo často pôsobí hmlisto. Vedieť, že tvojou hlavnou slabinou je prehrávanie spoločenských situácií, a nie obavy z budúcnosti, ti pomôže vybrať správne kroky. Môže to byť aj dobrý začiatok rozhovoru s partnerom, kamarátkou alebo terapeutom.
 

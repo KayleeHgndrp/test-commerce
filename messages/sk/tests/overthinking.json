@@ -1,9 +1,9 @@
 {
   "name": "Test nadmerného premýšľania",
   "tagline": "Zistite, kde sa vaše myšlienky zasekávajú a ako ich uvoľniť.",
-  "intro": "Tento test skúma štyri bežné vzorce nadmerného premýšľania: vŕtanie sa v minulosti, obavy z budúcnosti, ťažkosti s rozhodovaním a prehrávanie spoločenských situácií. Odpovedajte podľa toho, ako často sa vás jednotlivé tvrdenia týkajú v každodennom živote. Zaberie vám to asi desať minút a ukáže, ktoré myšlienkové slučky vám berú najviac duševnej energie.",
-  "seoTitle": "Test nadmerného premýšľania: bezplatný online test",
-  "seoDescription": "Premýšľate nad všetkým priveľa? Urobte si 10-minútový test o ruminácii, obavách, nerozhodnosti a prehrávaní situácií a získajte tipy na upokojenie mysle.",
+  "intro": "Prehrávate si rozhovory stále dookola, vidíte hlavne to, čo sa môže pokaziť, alebo sa zaseknete aj pri malých rozhodnutiach? Tento test nadmerného premýšľania sleduje štyri bežné vzorce: vŕtanie sa v minulosti, obavy z budúcnosti, ťažkosti s rozhodovaním a prehrávanie spoločenských situácií. Odpovedajte podľa toho, ako často sa vás jednotlivé tvrdenia v bežnom živote týkajú. Vyplnenie je zadarmo, zaberie asi desať minút a ukáže, ktoré myšlienkové slučky vám berú najviac energie.",
+  "seoTitle": "Test nadmerného premýšľania: premýšľate priveľa?",
+  "seoDescription": "Premýšľate nad všetkým priveľa? Test zadarmo, zaberie asi desať minút: vŕtanie sa v minulosti, obavy, nerozhodnosť a prehrávanie rozhovorov.",
   "items": [
     "Svoje chyby si v hlave prehrávam ešte dlho po tom, čo sa stali.",
     "Ešte skôr, než sa niečo stane, si predstavujem najhoršie scenáre.",
@@ -136,5 +136,33 @@
       "high": "Vaše odpovede naznačujú, že si často prehrávate spoločenské interakcie a trápite sa tým, čo si o vás myslia iní. Porady, správy aj stretnutia vás tak môžu unavovať a brániť vám v nadväzovaní kontaktov. Skúste zachytiť tvrdé interpretácie a hľadať láskavejšie, realistickejšie vysvetlenie. Občas požiadajte dôveryhodného priateľa, aby vám pomohol overiť realitu. Ak obavy v spoločnosti výrazne ovplyvňujú vašu náladu alebo vedú k tomu, že sa ľuďom vyhýbate, kvalifikovaný odborník vám môže pomôcť získať v spoločenských situáciách viac istoty."
     }
   },
-  "summary": "Nadmerné premýšľanie sa môže prejavovať rôzne: pohľadom späť, pohľadom dopredu, zaseknutím sa pri rozhodnutiach alebo prehrávaním spoločenských chvíľ. Nižšie vidíte, ako často sa každý vzorec objavuje vo vašich odpovediach. Vyššie skóre znamená, že sa vzorec objavuje častejšie. Je to nástroj sebareflexie, nie diagnóza."
+  "summary": "Nadmerné premýšľanie sa môže prejavovať rôzne: pohľadom späť, pohľadom dopredu, zaseknutím sa pri rozhodnutiach alebo prehrávaním spoločenských chvíľ. Nižšie vidíte, ako často sa každý vzorec objavuje vo vašich odpovediach. Vyššie skóre znamená, že sa vzorec objavuje častejšie. Je to nástroj sebareflexie, nie diagnóza.",
+  "guide": {
+    "title": "Ako čítať výsledok testu nadmerného premýšľania",
+    "paragraphs": [
+      "Test sleduje štyri vzorce nadmerného premýšľania: vŕtanie sa v minulosti (rumináciu), obavy z budúcnosti, nerozhodnosť a prehrávanie spoločenských situácií. Každý vzorec má vlastné skóre a čím je vyššie, tým častejšie sa vo vašom živote objavuje. Psychológia tie prvé dva zámerne rozlišuje. Ruminácia sa pozerá dozadu a pýta sa prečo. Obavy sa pozerajú dopredu a pýtajú sa čo ak. Psychologička Susan Nolen-Hoeksemová vo svojom výskume ukázala, že ruminácia skôr udržiava smutnú náladu, než by vyriešila problém. Väčšina ľudí má jeden alebo dva vzorce, ktoré vyčnievajú.",
+      "Kombinácia ukáže, kde sa vaše myšlienky zasekávajú. Kto má vysoké skóre v prehrávaní situácií a v ruminácii, leží po večeri s priateľmi v posteli a stále dookola počuje vtip, ktorý povedala, a premýšľa, či nevyznel zle. Kto má vysoké skóre v obavách a nerozhodnosti, má už týždeň otvorené tie isté záložky s chatami na dovolenku, lebo každá možnosť môže mať nejakú chybu. Oboje je nadmerné premýšľanie, ale slučka je iná, a preto je iná aj cesta von.",
+      "Každý vzorec má svoj prvý krok. Pri ruminácii sa opýtajte: blížim sa k odpovedi? Ak nie, prestaňte a robte niečo rukami, napríklad varte alebo upracte šuplík. Pri obavách si starosť zapíšte, rozhodnite, čo s ňou môžete urobiť dnes, a zvyšok si nechajte na pevne stanovenú štvrťhodinu na starosti neskôr. Pri nerozhodnosti zúžte výber na dve možnosti, stanovte si termín a uspokojte sa s dosť dobrým riešením. Pri prehrávaní situácií si správu prečítajte raz a potom sa opýtajte, aký dôkaz vlastne máte, že je niekto nahnevaný.",
+      "Nízke skóre sa počíta tiež. Nízke skóre vo všetkých štyroch neznamená, že o veciach nikdy poriadne nepremýšľate. Znamená to, že myšlienky sa dlho nedržia. Skóre sa navyše mení podľa situácie. Veľa ľudí má v hektickom mesiaci vyššie skóre ako v pokojnom, takže môže byť užitočné urobiť test neskôr znova a porovnať výsledky.",
+      "Vedzte, čo test dokáže a čo nie. Vychádza z vašich vlastných odpovedí a nie je to diagnóza. Nadmerné premýšľanie pozná takmer každý, ale môže byť aj súčasťou úzkosti, depresie alebo vyhorenia. Ak vás už niekoľko týždňov nenechá spať alebo vám komplikuje prácu a vzťahy, porozprávajte sa so všeobecným lekárom alebo psychológom. Vyplnenie testu je zadarmo. Hneď potom uvidíte štyri vzorce, ktoré test meria; skóre pri každom z nich s vysvetlením a tipmi nájdete v plnej správe."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Je nadmerné premýšľanie duševná porucha?",
+      "a": "Nie. Nadmerné premýšľanie je myšlienkový zvyk, nie diagnóza. Takmer každý to občas zažíva, hlavne keď je unavený alebo v strese. Môže však byť súčasťou úzkostnej poruchy alebo depresie, takže ak trvá týždne a ovplyvňuje spánok alebo bežný život, porozprávajte sa s lekárom."
+    },
+    {
+      "q": "Aký je rozdiel medzi nadmerným premýšľaním a úzkosťou?",
+      "a": "Nadmerné premýšľanie znamená, že sa myšlienky točia v kruhu. Úzkostná porucha je širšia: strach je silný, ťažko sa ovláda, prichádza s telesnými príznakmi ako búšenie srdca alebo napätie a dlhodobo narúša bežný život. Premýšľanie môže byť súčasťou úzkosti, ale veľa ľudí premýšľa priveľa bez toho, aby mali úzkostnú poruchu."
+    },
+    {
+      "q": "Ako prestať priveľa premýšľať?",
+      "a": "Najprv zistite, ktorý vzorec je u vás najsilnejší, lebo každý potrebuje iný krok. Zapísať si starosť raz, dať si termín na rozhodnutie a hýbať sa, to všetko slučku preruší. Odháňať myšlienky zvyčajne funguje horšie, než im dať pevný čas a miesto."
+    },
+    {
+      "q": "Čo dostanem zadarmo?",
+      "a": "Vyplnenie testu je zadarmo a nepotrebujete účet. Po poslednej otázke uvidíte štyri vzorce, ktoré test meria. Skóre pri každom vzorci s vysvetlením a praktickými tipmi je v plnej správe, ktorú zaplatíte raz. Žiadne predplatné nie je."
+    }
+  ]
 }

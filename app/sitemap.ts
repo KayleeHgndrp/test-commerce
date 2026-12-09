@@ -14,7 +14,7 @@ type Page = [path: string, priority: number, changeFrequency: "weekly" | "monthl
 // indexed language). Only move it when the text on those pages changes, so Google can trust the
 // lastmod value. A test that gets its own update (Wednesday routine) goes in testUpdated.
 const testsUpdated = "2026-12-03";
-const testUpdated: Record<string, string> = {};
+const testUpdated: Record<string, string> = { hsp: "2026-12-09", overthinking: "2026-12-09", personality: "2026-12-09" };
 
 const pages: Page[] = [
   ["", 1, "weekly"],

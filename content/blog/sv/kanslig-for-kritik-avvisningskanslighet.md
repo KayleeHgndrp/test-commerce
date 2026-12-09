@@ -132,7 +132,7 @@ Ett känsligt larmsystem går inte att bara stänga av. Men du kan lära dig att
 
 **8. Berätta för dem som står dig nära.** En partner eller nära vän som vet att ett kort "ok" kan göra dig orolig lägger lättare till ett ord. Det är inte svaghet, det är bra kommunikation.
 
-Många som är känsliga för avvisning övertänker också. Ligger du vaken och spelar upp ett samtal om och om igen, finns det konkreta tips för sådana kvällar i vår artikel om [tecken på att du övertänker](/sv/blog/tecken-pa-att-du-overtanker).
+Många som är känsliga för avvisning övertänker också. Ligger du vaken och spelar upp ett samtal om och om igen, finns det konkreta tips för sådana kvällar i vår artikel om [tecken på att du övertänker](/sv/blog/tecken-pa-att-du-overtanker). [Testet för övertänkande](/sv/overthinking) visar om sociala repriser eller ältande om det som hänt är din starkaste loop.
 
 ## Så ger du feedback till någon som är känslig för avvisning
 

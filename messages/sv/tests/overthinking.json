@@ -1,9 +1,9 @@
 {
   "name": "Test för övertänkande",
   "tagline": "Upptäck var dina tankar fastnar och hur du lossar dem.",
-  "intro": "Det här testet utforskar fyra vanliga mönster av övertänkande: att älta det förflutna, att oroa sig för framtiden, att ha svårt med beslut och att spela upp sociala stunder i huvudet. Svara utifrån hur ofta varje påstående stämmer in på dig i vardagen. Det tar ungefär tio minuter och visar vilka tankeloopar som tar mest av din mentala energi.",
-  "seoTitle": "Test för övertänkande: Gratis test online",
-  "seoDescription": "Övertänker du allt? Gör det här 10-minuterstestet om ältande, oro, obeslutsamhet och sociala repriser och få praktiska tips för att lugna tankarna.",
+  "intro": "Spelar du upp samtal om och om igen, ser du mest det som kan gå fel eller fastnar du på små val? Det här testet för övertänkande tittar på fyra vanliga mönster: att älta det som hänt, att oroa sig för framtiden, att ha svårt med beslut och att spela upp sociala stunder i huvudet. Svara utifrån hur ofta varje påstående stämmer in på dig i vardagen. Testet är gratis, tar ungefär tio minuter och visar vilka tankeloopar som tar mest energi.",
+  "seoTitle": "Övertänkande test: övertänker du? Gratis test",
+  "seoDescription": "Övertänker du allt? Gratis test på ungefär tio minuter om ältande, oro, obeslutsamhet och att spela upp samtal igen. Inget konto behövs.",
   "items": [
     "Jag spelar upp mina misstag i huvudet långt efter att de hänt.",
     "Jag föreställer mig värsta tänkbara scenarier innan saker händer.",
@@ -136,5 +136,33 @@
       "high": "Dina svar tyder på att du ofta spelar upp sociala möten igen och oroar dig för vad andra tycker om dig. Det kan göra möten, meddelanden och sammankomster tröttsamma och hålla dig tillbaka från att knyta an till andra. Försök att fånga hårda tolkningar och leta efter en vänligare, mer realistisk förklaring. Be en vän du litar på om en verklighetskontroll då och då. Om social oro starkt påverkar ditt humör eller får dig att undvika människor kan en kvalificerad yrkesperson hjälpa dig att bygga mer självförtroende i sociala situationer."
     }
   },
-  "summary": "Övertänkande kan visa sig på olika sätt: att blicka bakåt, att blicka framåt, att fastna i val eller att spela upp sociala stunder igen. Nedan ser du hur ofta varje mönster förekommer i dina svar. Högre poäng innebär att mönstret förekommer oftare. Det här är ett verktyg för självreflektion, ingen diagnos."
+  "summary": "Övertänkande kan visa sig på olika sätt: att blicka bakåt, att blicka framåt, att fastna i val eller att spela upp sociala stunder igen. Nedan ser du hur ofta varje mönster förekommer i dina svar. Högre poäng innebär att mönstret förekommer oftare. Det här är ett verktyg för självreflektion, ingen diagnos.",
+  "guide": {
+    "title": "Så läser du ditt resultat på testet för övertänkande",
+    "paragraphs": [
+      "Testet tittar på fyra mönster av övertänkande: ältande om det som hänt, oro för framtiden, obeslutsamhet och sociala repriser. Varje mönster får en egen poäng, och ju högre poäng, desto oftare dyker det upp i din vardag. Psykologin skiljer medvetet på de två första. Ältande blickar bakåt och frågar varför. Oro blickar framåt och frågar tänk om. Psykologen Susan Nolen-Hoeksema visade i sin forskning att ältande oftare håller kvar en nedstämdhet än löser problemet. De flesta har ett eller två mönster som sticker ut.",
+      "Kombinationen visar var tankarna fastnar. Den som har höga poäng på sociala repriser och ältande ligger i sängen efter en middag och hör skämtet hon drog om och om igen, och undrar om det tog illa. Den som har höga poäng på framtidsoro och obeslutsamhet har haft samma flikar med stugor uppe i en vecka, eftersom alla alternativ kan ha någon nackdel. Båda övertänker, men loopen ser olika ut, och därför också vägen ut.",
+      "Varje mönster har sitt eget första steg. Vid ältande: fråga dig om du kommer närmare ett svar. Om inte, sluta och gör något med händerna, som att laga mat eller rensa en låda. Vid framtidsoro: skriv ner oron, bestäm vad du kan göra åt den i dag och spara resten till en fast kvart med orostid senare. Vid obeslutsamhet: skala ner till två alternativ, sätt en deadline och nöj dig med tillräckligt bra. Vid sociala repriser: läs meddelandet en gång och fråga dig sedan vilka bevis du faktiskt har för att någon är irriterad.",
+      "Låga poäng räknas också. Låga poäng på alla fyra betyder inte att du aldrig tänker igenom saker. Det betyder att tankarna inte fastnar länge. Dina poäng följer också med din situation. Många får högre poäng under en stressig månad än under en lugn, så det kan vara värt att göra testet igen senare och jämföra.",
+      "Var medveten om vad testet kan och inte kan. Det bygger på dina egna svar och är ingen diagnos. Övertänkande känner nästan alla igen, men det kan också vara en del av ångest, depression eller utmattning. Har det hållit dig vaken i flera veckor eller står det i vägen för jobb och relationer, prata med vårdcentralen eller en psykolog. Testet är gratis att göra. Direkt efteråt ser du de fyra mönster som testet mäter; dina poäng på varje mönster, med förklaring och tips, finns i den fullständiga rapporten."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Är övertänkande en psykisk sjukdom?",
+      "a": "Nej. Övertänkande är en tankevana, inte en diagnos. Nästan alla gör det ibland, särskilt när de är trötta eller stressade. Det kan däremot vara en del av ångest eller depression, så om det pågår i veckor och påverkar sömnen eller vardagen, prata med vårdcentralen."
+    },
+    {
+      "q": "Vad är skillnaden mellan övertänkande och ångest?",
+      "a": "Övertänkande handlar om tankar som går runt i cirklar. Ett ångestsyndrom är bredare: rädslan är stark, svår att styra, kommer med kroppsliga symtom som hjärtklappning eller spänningar och står i vägen för vardagen under lång tid. Övertänkande kan vara en del av ångest, men många övertänker utan att ha ett ångestsyndrom."
+    },
+    {
+      "q": "Hur slutar jag övertänka?",
+      "a": "Ta först reda på vilket mönster som är starkast hos dig, eftersom de kräver olika steg. Att skriva ner en oro en gång, sätta en deadline för ett beslut och röra på sig bryter alla loopen. Att trycka bort tankarna fungerar oftast sämre än att ge dem en fast tid och plats."
+    },
+    {
+      "q": "Vad får jag gratis?",
+      "a": "Det är gratis att göra testet och du behöver inget konto. Efter sista frågan ser du de fyra mönster som testet mäter. Dina poäng på varje mönster, med vad de betyder och praktiska tips, finns i den fullständiga rapporten som du betalar för en gång. Det finns ingen prenumeration."
+    }
+  ]
 }

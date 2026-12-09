@@ -1,9 +1,9 @@
 {
   "name": "Overdenken Test",
   "tagline": "Ontdek waar je gedachten vastlopen en hoe je ze losmaakt.",
-  "intro": "Deze test verkent vier veelvoorkomende patronen van overdenken: blijven hangen in het verleden, piekeren over de toekomst, moeite met beslissen en sociale momenten steeds opnieuw afspelen. Antwoord op basis van hoe vaak elke uitspraak in je dagelijks leven bij je past. Het kost ongeveer tien minuten en laat zien welke denkcirkels de meeste mentale energie kosten.",
-  "seoTitle": "Overdenken Test | Gratis online check: denk jij te veel?",
-  "seoDescription": "Denk je overal te veel over na? Test van 10 minuten over piekeren, zorgen, besluiteloosheid en sociaal terugblikken, met tips voor een rustiger hoofd.",
+  "intro": "Speel je gesprekken steeds opnieuw af, zie je vooral wat er mis kan gaan of kom je niet uit kleine keuzes? Deze piekertest kijkt naar vier patronen van te veel nadenken: blijven hangen in het verleden, piekeren over de toekomst, moeite met beslissen en sociale momenten achteraf opnieuw afspelen. Antwoord op basis van hoe vaak elke uitspraak in je dagelijks leven klopt. Invullen is gratis, kost ongeveer tien minuten en laat zien welke denkcirkels de meeste energie kosten.",
+  "seoTitle": "Pieker test: denk jij te veel na? Gratis test",
+  "seoDescription": "Pieker je veel of denk je overal te veel over na? Gratis test van ongeveer tien minuten over piekeren, zorgen, twijfelen en gesprekken nadenken.",
   "items": [
     "Ik speel mijn fouten nog lang in mijn hoofd af nadat ze gebeurd zijn.",
     "Ik stel me het ergste scenario voor voordat dingen gebeuren.",
@@ -136,5 +136,33 @@
       "high": "Je antwoorden laten zien dat je sociale interacties vaak opnieuw afspeelt en je zorgen maakt over wat anderen van je vinden. Daardoor kunnen afspraken, berichten en bijeenkomsten vermoeiend voelen, en het kan je tegenhouden om contact te maken met anderen. Probeer harde interpretaties te betrappen en zoek naar een mildere, realistischere verklaring. Vraag af en toe een vriend die je vertrouwt om een realiteitscheck. Hebben sociale zorgen veel invloed op je stemming of ga je mensen erdoor vermijden, dan kan een gekwalificeerde professional je helpen meer zelfvertrouwen op te bouwen in sociale situaties."
     }
   },
-  "summary": "Overdenken kan zich op verschillende manieren uiten: terugkijken, vooruitkijken, vastlopen op keuzes of sociale momenten opnieuw afspelen. Hieronder zie je hoe vaak elk patroon in je antwoorden voorkomt. Hogere scores betekenen dat het patroon vaker voorkomt. Dit is een hulpmiddel voor zelfreflectie, geen diagnose."
+  "summary": "Overdenken kan zich op verschillende manieren uiten: terugkijken, vooruitkijken, vastlopen op keuzes of sociale momenten opnieuw afspelen. Hieronder zie je hoe vaak elk patroon in je antwoorden voorkomt. Hogere scores betekenen dat het patroon vaker voorkomt. Dit is een hulpmiddel voor zelfreflectie, geen diagnose.",
+  "guide": {
+    "title": "Zo lees je je uitslag van de piekertest",
+    "paragraphs": [
+      "De test kijkt naar vier patronen van te veel nadenken: blijven hangen in het verleden, piekeren over de toekomst, moeite met beslissen en sociale momenten opnieuw afspelen. Elk patroon krijgt een eigen score, en hoe hoger de score, hoe vaker het in je dagelijks leven voorkomt. De psychologie maakt bewust onderscheid tussen de eerste twee. Malen over het verleden vraagt steeds waarom het zo ging. Piekeren over de toekomst vraagt steeds wat als. Psycholoog Susan Nolen-Hoeksema liet in haar onderzoek zien dat malen een sombere stemming eerder in stand houdt dan dat het een probleem oplost. De meeste mensen hebben een of twee patronen die eruit springen.",
+      "De combinatie laat zien waar je gedachten vastlopen. Wie hoog scoort op sociale momenten afspelen en op malen, ligt na een etentje in bed en hoort de grap die hij maakte steeds opnieuw, met de vraag of die verkeerd viel. Wie hoog scoort op zorgen om de toekomst en op besluiteloosheid, heeft al een week dezelfde tabbladen met vakantiehuisjes open, omdat aan elke optie wel iets kan mankeren. Allebei piekeren, maar de cirkel is anders en de uitweg dus ook.",
+      "Elk patroon heeft een eigen eerste stap. Bij malen: vraag jezelf af of je dichter bij een antwoord komt. Zo niet, stop en doe iets met je handen, zoals koken of een la opruimen. Bij zorgen om de toekomst: schrijf de zorg op, bepaal wat je er vandaag aan kunt doen en bewaar de rest voor een vast kwartier piekertijd later op de dag. Bij besluiteloosheid: breng het terug tot twee opties, kies een deadline en neem genoegen met goed genoeg. Bij gesprekken nadenken: lees het appje één keer terug en vraag je dan af welk bewijs je eigenlijk hebt dat iemand geïrriteerd is.",
+      "Lage scores tellen ook mee. Laag op alle vier betekent niet dat je nooit ergens goed over nadenkt. Het betekent dat gedachten niet lang blijven plakken. Je scores bewegen ook mee met je situatie. Veel mensen scoren in een drukke maand hoger dan in een rustige, dus het kan nuttig zijn de test later nog eens te doen en te vergelijken.",
+      "Weet wat deze test wel en niet kan. Het is een zelfrapportage, geen diagnose. Piekeren kent bijna iedereen, maar het kan ook horen bij angst, depressie of een burn-out. Houdt het je al weken uit je slaap of zit het je werk en relaties in de weg, praat dan met je huisarts of een psycholoog. Invullen is gratis. Direct na de test zie je de vier patronen die de test meet; je score per patroon, met uitleg en tips, staat in het volledige rapport."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is piekeren een stoornis?",
+      "a": "Nee. Piekeren is een denkgewoonte, geen diagnose. Bijna iedereen doet het weleens, vooral als je moe of gestrest bent. Het kan wel deel zijn van een angststoornis of depressie. Duurt het weken en heeft het invloed op je slaap of je dagelijks leven, praat dan met je huisarts."
+    },
+    {
+      "q": "Wat is het verschil tussen piekeren en een angststoornis?",
+      "a": "Bij piekeren draaien gedachten in rondjes. Een angststoornis is breder: de angst is sterk, moeilijk te stoppen, gaat samen met lichamelijke klachten zoals hartkloppingen of spanning en zit je lange tijd in je dagelijks leven in de weg. Piekeren kan bij angst horen, maar veel mensen piekeren zonder dat ze een angststoornis hebben."
+    },
+    {
+      "q": "Hoe stop ik met piekeren?",
+      "a": "Kijk eerst welk patroon bij jou het sterkst is, want elk patroon vraagt een andere stap. Een zorg één keer opschrijven, een deadline voor een keuze zetten en bewegen onderbreken allemaal de cirkel. Gedachten wegduwen werkt meestal slechter dan ze een vaste tijd en plek geven."
+    },
+    {
+      "q": "Wat krijg ik gratis?",
+      "a": "Het invullen van de test is gratis en je hebt geen account nodig. Na de laatste vraag zie je de vier patronen die de test meet. Je score per patroon, met wat die betekent en praktische tips, staat in het volledige rapport, dat je één keer betaalt. Er is geen abonnement."
+    }
+  ]
 }

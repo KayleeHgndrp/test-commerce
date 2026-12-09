@@ -105,7 +105,7 @@ Till sist kan sängen bli förknippad med ältande. Om du ligger vaken och grubb
 
 Skriv ner svaren under en vecka. De flesta blir förvånade över hur ofta samma tema kommer tillbaka. Vill du ha en tydligare bild mäter det [kostnadsfria testet för övertänkande](/sv/overthinking) just de här fyra mönstren: ältande, framtidsoro, obeslutsamhet och sociala repriser.
 
-Övertänkande hänger också ihop med andra mönster. Den som oroar sig mycket för hur andra ser en känner ofta igen sig i att [vilja vara till lags](/sv/people-pleaser). Och att läsa ett obesvarat meddelande om och om igen har vi beskrivit utförligt i vår artikel om [ängslig anknytning och sms](/sv/blog/angslig-anknytning-sms).
+Övertänkande hänger också ihop med andra mönster. Den som oroar sig mycket för hur andra ser en känner ofta igen sig i att [vilja vara till lags](/sv/people-pleaser). Och att läsa ett obesvarat meddelande om och om igen har vi beskrivit utförligt i vår artikel om [ängslig anknytning och sms](/sv/blog/angslig-anknytning-sms). Och blir du snabbt trött av intensiva dagar, ljud och andras humör, och ligger sedan vaken och bearbetar allt, kan [HSP-testet](/sv/hsp) kanske förklara en del.
 
 Övertänkande och ångest hänger ofta ihop, men de är inte samma sak. Vill du se hur mycket ångest som finns med använder det [gratis ångesttestet](/sv/anxiety) GAD-7, ett kort frågeformulär som även läkare använder. Och kretsar tankarna mest kring kritik eller kring att säga nej, läs då också våra artiklar om [avvisningskänslighet](/sv/blog/kanslig-for-kritik-avvisningskanslighet) och [att säga nej utan dåligt samvete](/sv/blog/saga-nej-utan-daligt-samvete).
 
@@ -153,7 +153,7 @@ Om du mest övertänker val, sätt upp en regel för de små: två alternativ, f
 
 ## Vad testet för övertänkande säger och inte säger
 
-Vårt [test för övertänkande](/sv/overthinking) frågar hur ofta vissa tankar och situationer händer dig och ger poäng på fyra mönster: ältande, framtidsoro, obeslutsamhet och sociala repriser. Du ser vilka som är höga och vilka som är låga och får praktiska tips för vart och ett.
+Vårt [test för övertänkande](/sv/overthinking) frågar hur ofta vissa tankar och situationer händer dig och ger poäng på fyra mönster: ältande, framtidsoro, obeslutsamhet och sociala repriser. Testet är gratis och direkt efteråt ser du vilka fyra mönster det mäter. Dina poäng på varje mönster, med praktiska tips, finns i den fullständiga rapporten.
 
 Det testet kan göra är att ge dig ord för något som ofta känns diffust. Att veta att din största fälla är sociala repriser och inte framtidsoro hjälper dig att välja rätt steg. Det kan också vara ett bra sätt att börja ett samtal med din partner, en vän eller en terapeut.
 

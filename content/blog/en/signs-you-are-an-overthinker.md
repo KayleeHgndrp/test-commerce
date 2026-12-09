@@ -105,7 +105,7 @@ Overthinking looks different from person to person, and the steps that help depe
 
 Write the answers down for a week. Most people are surprised how often the same theme comes back. If you want a more structured picture, the [free overthinking test](/en/overthinking) measures exactly these four patterns: dwelling on the past, worrying about the future, indecision and social replay.
 
-Overthinking also links with other patterns. People who worry a lot about how others see them often recognise themselves in [people pleasing](/en/people-pleaser), and replaying unanswered messages is something we described in detail in our article on [anxious attachment and texting](/en/blog/anxious-attachment-texting).
+Overthinking also links with other patterns. People who worry a lot about how others see them often recognise themselves in [people pleasing](/en/people-pleaser), and replaying unanswered messages is something we described in detail in our article on [anxious attachment and texting](/en/blog/anxious-attachment-texting). And if busy days, noise and other people's moods wear you out quickly and you lie awake processing all of it, the [highly sensitive person test](/en/hsp) may explain part of what is going on.
 
 Overthinking and anxiety often go together, but they are not the same thing. If you want to see how much anxiety is in the mix, the [free anxiety test](/en/anxiety) uses the GAD-7, a short questionnaire that doctors also use for screening. And if your thoughts mostly circle around criticism or around saying no, our articles on [rejection sensitivity](/en/blog/rejection-sensitivity-criticism) and [saying no without guilt](/en/blog/how-to-say-no-without-guilt) go deeper into those patterns.
 
@@ -153,7 +153,7 @@ Night time overthinking often starts in the daytime. A few habits can make your 
 
 ## What the overthinking test can and cannot tell you
 
-Our [overthinking test](/en/overthinking) asks how often certain thoughts and situations happen to you and scores four patterns: rumination, future worry, indecision and social replay. You see which ones are high, which are low, and you get practical tips for each.
+Our [overthinking test](/en/overthinking) asks how often certain thoughts and situations happen to you and scores four patterns: rumination, future worry, indecision and social replay. Taking it is free, and right after it you see which four patterns it measures. Your score on each pattern, with practical tips, is in the full report.
 
 What it can do is give you language for something that often feels vague. Knowing that your main issue is social replay, not worry about the future, helps you choose the right steps. It can also be a good way to start a conversation with a partner, a friend or a therapist.
 

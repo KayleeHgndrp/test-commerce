@@ -1,9 +1,9 @@
 {
   "name": "Hoogsensitiviteitstest",
   "tagline": "Ontdek hoe diep je indrukken, emoties en schoonheid verwerkt.",
-  "intro": "Sommige mensen nemen de wereld intenser op en verwerken haar dieper dan anderen. Deze test verkent vier kanten van hoogsensitiviteit: hoe snel je overprikkeld raakt, hoe diep je voelt en reflecteert, hoe gevoelig je zintuigen zijn en hoe sterk je reageert op schoonheid. Hoogsensitiviteit is een normale persoonlijkheidseigenschap, geen stoornis. Antwoord op basis van hoe je meestal bent. Het kost ongeveer tien minuten.",
-  "seoTitle": "HSP-test: Ben jij hoogsensitief?",
-  "seoDescription": "Ben jij hoogsensitief? Doe deze gratis HSP-test van 10 minuten over overprikkeling, emotionele diepgang, zintuigen en esthetiek, met praktische tips.",
+  "intro": "Ben je hoogsensitief, of raak je gewoon af en toe snel overprikkeld? Deze HSP-test kijkt naar vier kanten van hoogsensitiviteit: hoe snel je overprikkeld raakt, hoe diep je voelt en nadenkt, hoe gevoelig je zintuigen zijn en hoe sterk schoonheid je raakt. Hoogsensitiviteit is een normale eigenschap, geen stoornis. Antwoord op basis van hoe je meestal bent, niet hoe je je vandaag voelt. Invullen is gratis en kost ongeveer tien minuten.",
+  "seoTitle": "HSP test: ben ik hoogsensitief? Gratis test",
+  "seoDescription": "Ben ik hoogsensitief? Doe de HSP-test gratis in ongeveer tien minuten: overprikkeling, emoties, zintuigen en schoonheid. Zonder account.",
   "items": [
     "Ik geniet van subtiele geuren zoals bloemen of regen.",
     "Winkelcentra voelen chaotisch en vermoeiend voor me.",
@@ -136,5 +136,33 @@
       "high": "Je wordt diep geraakt door schoonheid. Muziek, kunst, natuur en goed gemaakte dingen kunnen je diep ontroeren, en de sfeer van een plek heeft sterke invloed op je stemming. Die rijke innerlijke reactie is een bron van vreugde, creativiteit en betekenis. Maak er ruimte voor: omring jezelf met dingen die je mooi vindt en plan tijd in voor natuur, muziek of creatief werk. Als het leven zwaar voelt, kan schoonheid een van je betrouwbaarste manieren zijn om op te laden."
     }
   },
-  "summary": "Hoogsensitiviteit is een veelvoorkomende, normale eigenschap met zowel sterke kanten als uitdagingen. Hieronder zie je hoe je scoort op vier aspecten; hogere scores betekenen een grotere gevoeligheid. Je uitkomsten beschrijven neigingen op basis van je eigen antwoorden en zijn geen diagnose."
+  "summary": "Hoogsensitiviteit is een veelvoorkomende, normale eigenschap met zowel sterke kanten als uitdagingen. Hieronder zie je hoe je scoort op vier aspecten; hogere scores betekenen een grotere gevoeligheid. Je uitkomsten beschrijven neigingen op basis van je eigen antwoorden en zijn geen diagnose.",
+  "guide": {
+    "title": "Zo lees je je uitslag van de HSP-test",
+    "paragraphs": [
+      "De test kijkt naar vier kanten van hoogsensitiviteit: hoe snel je overprikkeld raakt, hoe diep je voelt en nadenkt, hoe gevoelig je zintuigen zijn en hoe sterk schoonheid je raakt. Het begrip komt van de Amerikaanse psycholoog Elaine Aron, die het in de jaren negentig beschreef. Elke kant krijgt een eigen score, en hoe hoger de score, hoe gevoeliger je op dat punt bent. Volgens Aron is ongeveer 15 tot 20 procent van de mensen hoogsensitief. Herken je jezelf, dan ben je dus lang niet de enige.",
+      "Je combinatie zegt meer dan het etiket. Neem twee mensen die zichzelf allebei hoogsensitief noemen. De eerste scoort hoog op emotionele diepgang en schoonheid, maar laag op overprikkeling: ze huilt bij een speech op een bruiloft en denkt dagen na over een film, maar werkt prima in een kantoortuin. De tweede scoort hoog op overprikkeling en zintuigen, en gemiddeld op emotionele diepgang: hij gaat na een uur weg van een verjaardag. Niet omdat hij de mensen niet leuk vindt, maar omdat de muziek, drie gesprekken door elkaar en het felle licht in de keuken allemaal tegelijk binnenkomen. Hetzelfde woord, totaal andere behoeftes.",
+      "Overprikkeling is de score die de meeste mensen als eerste herkennen. Het betekent niet dat je zwak bent. Je emmer is alleen sneller vol. Je merkt het bijvoorbeeld als je aan het eind van een drukke dag kortaf doet tegen je huisgenoot, als je na de supermarkt op zaterdag even niemand wilt horen, of als je niet kunt nadenken terwijl iemand over je schouder meekijkt. Wat helpt: zie herstel als deel van je dag in plaats van als beloning. Eén afspraak minder in de week, een koptelefoon in de trein, en tegen je huisgenoten zeggen dat twintig minuten alleen na je werk geen afwijzing is.",
+      "Lage scores zeggen ook iets. Wie laag scoort op zintuigen maar hoog op emotionele diepgang, hoort het lawaai in een druk café nauwelijks, maar het gesprek dat daar gevoerd werd, blijft de hele avond hangen. In een relatie of team verklaren verschillende scores vaak oude ergernissen: de een wil de radio aan, de ander kan dan niet nadenken. Niemand heeft gelijk. Jullie nemen gewoon verschillende hoeveelheden op.",
+      "Weet wat deze test wel en niet kan. Het is een zelfrapportage, dus hij laat zien hoe je jezelf ziet. Hoogsensitiviteit is geen diagnose, en overprikkeling kan ook horen bij autisme, ADHD, angst of een burn-out. Ben je al weken uitgeput of is de overprikkeling de laatste tijd veel erger geworden, praat dan met je huisarts. Invullen is gratis. Direct na de test zie je de vier kanten die de test meet; je score per kant, met uitleg en tips, staat in het volledige rapport."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is hoogsensitiviteit een stoornis?",
+      "a": "Nee. Hoogsensitiviteit is een persoonlijkheidseigenschap: een normaal verschil in hoe sterk mensen prikkels opnemen en verwerken. Het is geen officiële diagnose en een arts stelt het ook niet vast. Zit het je dagelijks leven in de weg, dan richt hulp zich meestal op wat het zwaar maakt, zoals stress, slecht slapen of angst."
+    },
+    {
+      "q": "Wat is het verschil tussen hoogsensitief en autisme?",
+      "a": "Bij allebei kun je sterk reageren op geluid, licht of aanraking. Autisme is een ontwikkelingsstoornis die ook invloed heeft op sociale communicatie en de behoefte aan vaste patronen, en wordt vastgesteld door een psycholoog of psychiater. Hoogsensitiviteit is een eigenschap zonder die andere kenmerken. Herken je meer dan alleen gevoeligheid, lees dan over autisme bij volwassenen of vraag je huisarts om een verwijzing."
+    },
+    {
+      "q": "Hoeveel mensen zijn hoogsensitief?",
+      "a": "Elaine Aron, de psycholoog die het begrip bedacht, schat dat ongeveer 15 tot 20 procent van de mensen hoogsensitief is, bij mannen en vrouwen. Omdat het een glijdende schaal is en geen ja of nee, scoren veel mensen hoog op een of twee kanten en gemiddeld op de rest."
+    },
+    {
+      "q": "Wat krijg ik gratis?",
+      "a": "Het invullen van de test is gratis en je hebt geen account nodig. Na de laatste vraag zie je de vier kanten van gevoeligheid die de test meet. Je score per kant, met wat die betekent en praktische tips, staat in het volledige rapport, dat je één keer betaalt. Er is geen abonnement."
+    }
+  ]
 }

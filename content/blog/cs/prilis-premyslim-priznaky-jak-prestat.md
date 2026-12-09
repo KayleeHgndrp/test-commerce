@@ -105,7 +105,7 @@ Overthinking nevypadá u každého stejně a to, co pomáhá, závisí na tom, k
 
 Zapisuj si odpovědi jeden týden. Většina lidí je překvapená, jak často se vrací stejné téma. Pokud chceš přehlednější obrázek, [bezplatný test přemýšlení a přemítání](/cs/overthinking) měří právě tyto čtyři vzorce: přemítání, obavy z budoucnosti, nerozhodnost a přehrávání společenských situací.
 
-Přehnané přemýšlení souvisí i s dalšími vzorci. Lidé, kteří si dělají velké starosti s tím, jak je vidí ostatní, se často poznají ve [vyhovování druhým](/cs/people-pleaser). A nekonečné pročítání zprávy, na kterou nepřišla odpověď, jsme podrobně popsali v článku o [úzkostné citové vazbě a zprávách](/cs/blog/uzkostna-citova-vazba-zpravy).
+Přehnané přemýšlení souvisí i s dalšími vzorci. Lidé, kteří si dělají velké starosti s tím, jak je vidí ostatní, se často poznají ve [vyhovování druhým](/cs/people-pleaser). A nekonečné pročítání zprávy, na kterou nepřišla odpověď, jsme podrobně popsali v článku o [úzkostné citové vazbě a zprávách](/cs/blog/uzkostna-citova-vazba-zpravy). A pokud tě rychle vyčerpají náročné dny, hluk a nálady druhých a pak ležíš vzhůru a všechno to zpracováváš, část toho možná vysvětlí [HSP test](/cs/hsp).
 
 Přemýšlení v kruhu a úzkost jdou často ruku v ruce, ale nejsou totéž. Pokud chceš vidět, kolik je v tom úzkosti, [test úzkosti zdarma](/cs/anxiety) používá GAD-7, krátký dotazník, se kterým pracují i lékaři. A pokud se tvé myšlenky točí hlavně kolem kritiky nebo kolem toho, jak říct ne, víc najdeš v našich článcích o [citlivosti na odmítnutí](/cs/blog/citlivost-na-odmitnuti-kritika) a o tom, [jak říkat ne bez výčitek](/cs/blog/jak-rikat-ne-bez-vycitek).
 
@@ -153,7 +153,7 @@ Noční přemítání často začíná ve dne. Pár zvyků může tvé večery o
 
 ## Co test přemýšlení řekne a co ne
 
-Náš [test přemýšlení a přemítání](/cs/overthinking) se ptá, jak často se ti stávají určité myšlenky a situace, a hodnotí čtyři vzorce: přemítání, obavy z budoucnosti, nerozhodnost a přehrávání společenských situací. Uvidíš, které jsou vysoko a které nízko, a ke každému dostaneš praktické tipy.
+Náš [test přemýšlení a přemítání](/cs/overthinking) se ptá, jak často se ti stávají určité myšlenky a situace, a hodnotí čtyři vzorce: přemítání, obavy z budoucnosti, nerozhodnost a přehrávání společenských situací. Vyplnění je zdarma a hned potom uvidíš, které čtyři vzorce test měří. Skóre u každého vzorce s praktickými tipy najdeš v plné zprávě.
 
 Co dokáže: dát ti slova pro něco, co často působí mlhavě. Vědět, že tvou hlavní slabinou je přehrávání společenských situací, a ne obavy z budoucnosti, ti pomůže vybrat správné kroky. Může to být i dobrý začátek rozhovoru s partnerem, kamarádkou nebo terapeutem.
 

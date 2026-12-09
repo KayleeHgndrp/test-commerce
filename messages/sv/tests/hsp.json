@@ -1,9 +1,9 @@
 {
   "name": "Test för högkänslighet (HSP)",
   "tagline": "Ta reda på hur djupt du bearbetar intryck, känslor och skönhet.",
-  "intro": "Vissa människor tar in och bearbetar världen mer intensivt än andra. Det här testet utforskar fyra sidor av högkänslighet: hur snabbt du blir överstimulerad, hur djupt du känner och reflekterar, hur känsliga dina sinnen är och hur starkt du reagerar på skönhet. Högkänslighet är ett normalt personlighetsdrag, inte en störning. Svara utifrån hur du brukar vara. Det tar ungefär tio minuter.",
-  "seoTitle": "Test för högkänslighet: Är du HSP?",
-  "seoDescription": "Är du en högkänslig person? Gör det här gratis 10-minuterstestet om överstimulering, känslodjup, sinnen och estetik och få praktiska tips.",
+  "intro": "Är du högkänslig, eller blir du bara lätt överstimulerad ibland? Det här HSP-testet tittar på fyra sidor av högkänslighet: hur snabbt du blir överstimulerad, hur djupt du känner och funderar, hur känsliga dina sinnen är och hur starkt skönhet berör dig. Högkänslighet är ett normalt personlighetsdrag, inte en diagnos. Svara utifrån hur du brukar vara, inte hur du mår just i dag. Testet är gratis och tar ungefär tio minuter.",
+  "seoTitle": "HSP test: Är jag högkänslig? Gratis test",
+  "seoDescription": "Är du högkänslig? Gör HSP-testet gratis på ungefär tio minuter: överstimulering, känslodjup, sinnen och skönhet. Inget konto behövs.",
   "items": [
     "Jag tycker om subtila dofter som blommor eller regn.",
     "Köpcentrum känns kaotiska och tröttsamma för mig.",
@@ -136,5 +136,33 @@
       "high": "Du blir djupt berörd av skönhet. Musik, konst, natur och välgjorda saker kan beröra dig på djupet, och stämningen på en plats påverkar starkt ditt humör. Den rika inre reaktionen är en källa till glädje, kreativitet och mening. Ge den utrymme: omge dig med saker du tycker är vackra och planera in tid för natur, musik eller kreativt arbete. När livet känns tungt kan skönhet vara ett av dina mest pålitliga sätt att återhämta dig."
     }
   },
-  "summary": "Högkänslighet är ett vanligt, normalt drag som för med sig både styrkor och utmaningar. Nedan ser du hur du ligger till på fyra aspekter; högre poäng innebär större känslighet. Dina resultat beskriver tendenser utifrån dina egna svar och är ingen diagnos."
+  "summary": "Högkänslighet är ett vanligt, normalt drag som för med sig både styrkor och utmaningar. Nedan ser du hur du ligger till på fyra aspekter; högre poäng innebär större känslighet. Dina resultat beskriver tendenser utifrån dina egna svar och är ingen diagnos.",
+  "guide": {
+    "title": "Så läser du ditt resultat på HSP-testet",
+    "paragraphs": [
+      "Testet tittar på fyra sidor av högkänslighet: hur snabbt du blir överstimulerad, hur djupt du känner och reflekterar, hur känsliga dina sinnen är och hur starkt skönhet berör dig. Begreppet kommer från den amerikanska psykologen Elaine Aron, som beskrev det på 1990-talet. Varje sida får en egen poäng, och ju högre poäng, desto känsligare är du just där. Aron uppskattar att ungefär 15 till 20 procent av alla människor är högkänsliga. Känner du igen dig är du alltså långt ifrån ensam.",
+      "Kombinationen säger mer än etiketten. Tänk dig två personer som båda kallar sig högkänsliga. Den ena får höga poäng på känslodjup och skönhet men låga på överstimulering: hon gråter till ett bröllopstal och tänker på en film i flera dagar, men trivs bra i ett öppet kontorslandskap. Den andra får höga poäng på överstimulering och sinnen men medel på känslodjup: han går hem från ett kalas efter en timme. Inte för att han ogillar folket, utan för att musiken, tre samtal samtidigt och det skarpa ljuset i köket kommer in på en gång. Samma ord, helt olika behov i vardagen.",
+      "Överstimulering är det de flesta känner igen först. Det betyder inte att du är svag. Din bägare blir bara full fortare. Du kanske märker det när du fräser åt någon i slutet av en stressig dag, när du behöver tystnad efter matbutiken en lördag, eller när du inte kan tänka för att någon tittar över axeln på dig. Det hjälper att se återhämtning som en del av dagen och inte som en belöning: en aktivitet mindre i veckan, hörlurar på pendeltåget, och att säga till dem du bor med att tjugo minuter ensam efter jobbet inte handlar om dem.",
+      "Låga poäng säger också något. Den som har låg sensorisk känslighet men högt känslodjup märker knappt sorlet på ett kafé, men samtalet som fördes där sitter kvar hela kvällen. I en relation eller på jobbet förklarar olika poäng ofta gamla irritationer: den ena vill ha radion på, den andra hör inte sina egna tankar. Ingen har fel. Ni tar bara in olika mycket.",
+      "Var medveten om vad testet kan och inte kan. Det bygger på dina egna svar och visar hur du ser på dig själv. Högkänslighet är ingen diagnos, och överstimulering kan också höra ihop med autism, adhd, ångest eller utmattning. Har du varit slutkörd i flera veckor, eller har överstimuleringen blivit mycket värre på sistone, prata med vårdcentralen. Testet är gratis att göra. Direkt efteråt ser du de fyra sidor som testet mäter; dina poäng på varje sida, med förklaring och tips, finns i den fullständiga rapporten."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Är högkänslighet en diagnos?",
+      "a": "Nej. Högkänslighet är ett personlighetsdrag, en normal skillnad i hur starkt människor tar in och bearbetar intryck. Det är ingen officiell diagnos och en läkare kan inte ställa den. Om det ställer till det i vardagen handlar hjälpen oftast om det som gör det tungt, till exempel stress, dålig sömn eller ångest."
+    },
+    {
+      "q": "Vad är skillnaden mellan HSP och autism?",
+      "a": "Båda kan ge starka reaktioner på ljud, ljus eller beröring. Autism är en neuropsykiatrisk funktionsnedsättning som också påverkar social kommunikation och behovet av rutiner, och den utreds av en psykolog eller läkare. Högkänslighet är ett drag utan de andra kännetecknen. Känner du igen mer än bara känslighet, läs om autism hos vuxna eller fråga vårdcentralen om en utredning."
+    },
+    {
+      "q": "Hur många är högkänsliga?",
+      "a": "Elaine Aron, psykologen bakom begreppet, uppskattar att ungefär 15 till 20 procent av alla är högkänsliga, både män och kvinnor. Det är en glidande skala och inget ja eller nej, så många får höga poäng på en eller två sidor och medel på resten."
+    },
+    {
+      "q": "Vad får jag gratis?",
+      "a": "Det är gratis att göra testet och du behöver inget konto. Efter sista frågan ser du de fyra sidor av känslighet som testet mäter. Dina poäng på varje sida, med vad de betyder och praktiska tips, finns i den fullständiga rapporten som du betalar för en gång. Det finns ingen prenumeration."
+    }
+  ]
 }

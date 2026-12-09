@@ -132,7 +132,7 @@ Et følsomt alarmsystem kan ikke bare slukkes. Men du kan lære at svare det på
 
 **8. Fortæl det til dem, der står dig nær.** En partner eller god ven, der ved, at et kort "ok" kan gøre dig urolig, tilføjer lettere et ord. Det er ikke svaghed, det er god kommunikation.
 
-Mange, der er følsomme over for afvisning, overtænker også. Ligger du vågen og genspiller en samtale, finder du konkrete råd til de aftener i vores artikel om [tegn på at du overtænker](/da/blog/tegn-pa-at-du-overtaenker).
+Mange, der er følsomme over for afvisning, overtænker også. Ligger du vågen og genspiller en samtale, finder du konkrete råd til de aftener i vores artikel om [tegn på at du overtænker](/da/blog/tegn-pa-at-du-overtaenker). [Overtænkning-testen](/da/overthinking) viser, om det er genspilning af samtaler eller grublerier over fortiden, der fylder mest hos dig.
 
 ## Sådan giver du feedback til en, der er følsom over for afvisning
 

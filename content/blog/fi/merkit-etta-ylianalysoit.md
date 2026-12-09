@@ -113,7 +113,7 @@ Ylianalysointi näyttää eri ihmisillä erilaiselta, ja se, mikä auttaa, riipp
 
 Kirjoita vastaukset ylös viikon ajan. Useimmat yllättyvät siitä, kuinka usein sama teema palaa. Jos haluat jäsennellymmän kuvan, [maksuton ylianalysointitesti](/fi/overthinking) mittaa juuri näitä neljää mallia: vatvomista, tulevaisuuden murehtimista, päättämättömyyttä ja sosiaalista jälkipuintia.
 
-Ylianalysointi liittyy myös muihin malleihin. Ne, jotka murehtivat paljon sitä, miten muut heidät näkevät, tunnistavat itsensä usein [miellyttäjästä](/fi/people-pleaser). Vastaamattoman viestin loputonta uudelleenlukemista käsittelimme tarkasti artikkelissamme [ahdistuneesta kiintymyksestä ja viesteistä](/fi/blog/ahdistunut-kiintymys-viestit).
+Ylianalysointi liittyy myös muihin malleihin. Ne, jotka murehtivat paljon sitä, miten muut heidät näkevät, tunnistavat itsensä usein [miellyttäjästä](/fi/people-pleaser). Vastaamattoman viestin loputonta uudelleenlukemista käsittelimme tarkasti artikkelissamme [ahdistuneesta kiintymyksestä ja viesteistä](/fi/blog/ahdistunut-kiintymys-viestit). Ja jos kiireiset päivät, melu ja muiden mielialat uuvuttavat sinut nopeasti ja makaat sen jälkeen valveilla käsittelemässä kaikkea, [erityisherkkyystesti](/fi/hsp) voi selittää osan siitä.
 
 Ylianalysointi ja ahdistus kulkevat usein yhdessä, mutta ne eivät ole sama asia. Jos haluat nähdä, kuinka paljon ahdistusta mukana on, [ilmainen ahdistustesti](/fi/anxiety) käyttää GAD-7-kyselyä, jota myös lääkärit käyttävät. Ja jos ajatuksesi pyörivät lähinnä kritiikin tai ei-sanomisen ympärillä, lue myös artikkelimme [kritiikkiherkkyydestä](/fi/blog/herkka-kritiikille-torjuntaherkkyys) ja siitä, [miten sanoa ei ilman syyllisyyttä](/fi/blog/miten-sanoa-ei-ilman-syyllisyytta).
 
@@ -161,7 +161,7 @@ Jos ylianalysoit erityisesti valintoja, tee itsellesi sääntö pieniin päätö
 
 ## Mitä ylianalysointitesti kertoo ja mitä ei
 
-[Ylianalysointitestimme](/fi/overthinking) kysyy, kuinka usein tietyt ajatukset ja tilanteet sinulle tapahtuvat, ja pisteyttää neljä mallia: vatvomisen, tulevaisuuden murehtimisen, päättämättömyyden ja sosiaalisen jälkipuinnin. Näet, mitkä ovat korkealla ja mitkä matalalla, ja saat jokaiseen käytännön vinkkejä.
+[Ylianalysointitestimme](/fi/overthinking) kysyy, kuinka usein tietyt ajatukset ja tilanteet sinulle tapahtuvat, ja pisteyttää neljä mallia: vatvomisen, tulevaisuuden murehtimisen, päättämättömyyden ja sosiaalisen jälkipuinnin. Testin tekeminen on ilmaista, ja heti sen jälkeen näet, mitä neljää mallia se mittaa. Pisteesi jokaisessa mallissa käytännön vinkkeineen ovat koko raportissa.
 
 Testi voi antaa sinulle sanoja asialle, joka tuntuu usein epämääräiseltä. Kun tiedät, että suurin ansasi on sosiaalinen jälkipuinti eikä tulevaisuuden murehtiminen, on helpompi valita oikeat askeleet. Testi voi myös olla hyvä tapa aloittaa keskustelu kumppanin, ystävän tai terapeutin kanssa.
 
