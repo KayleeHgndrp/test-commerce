@@ -25,7 +25,7 @@ Volgende test: 2026-12-23
 | ----- | ---- | -- |
 | 2026-11-11 | anxiety (GAD-7) | #22 (gemerged 13 nov) |
 | 2026-11-25 | ocd | #40 |
-| 2026-12-09 | self-esteem | #PRNR |
+| 2026-12-09 | self-esteem | #52 |
 
 ## Werkwijze per test
 
