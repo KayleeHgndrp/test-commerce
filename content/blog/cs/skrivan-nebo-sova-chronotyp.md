@@ -2,6 +2,7 @@
 title: "Skřivan, nebo sova? Co o tvém dni prozrazuje tvůj chronotyp"
 description: "Někdo je v sedm ráno svěží, jiný se pořádně probudí až po večeři. Co je chronotyp, jak poznáš, jestli jsi skřivan, nebo sova, proč je pondělí pro sovy tak těžké a jak si naplánovat den podle vlastního rytmu."
 date: 2026-12-04
+updated: 2026-12-11
 author: "Redakce Personality Reveal"
 category: "Pohoda"
 tags: [chronotyp, skřivan, sova, spánek, energie, cirkadiánní rytmus, sociální jet lag]
@@ -118,7 +119,7 @@ Obrať se na praktického lékaře, pokud nedokážeš usnout před druhou nebo 
 
 [Test chronotypu](/cs/chronotype) se ptá, jak čilý se cítíš v různých částech dne, kdy nejraději spíš a vstáváš a jak snadno se přizpůsobíš, když se ti změní rozvrh. Zabere zhruba deset minut. Odpovídej podle toho, co je ti přirozené, hlavně ve volné dny, ne podle toho, co od tebe chce současná práce.
 
-Dostaneš skóre ve čtyřech oblastech: ranní bdělost, večerní bdělost, doba spánku a pružnost. Zdarma hned uvidíš, která ze čtyř oblastí je u tebe nejsilnější. Celá zpráva ukáže všechna čtyři skóre s konkrétními radami, kdy se nejlépe soustředit, sportovat a spát.
+Dostaneš skóre ve čtyřech oblastech: ranní bdělost, večerní bdělost, doba spánku a pružnost. Vyplnit test je zdarma. Tvoje skóre v každé z nich, s konkrétními radami, kdy se nejlépe soustředit, sportovat a spát, najdeš v plné zprávě, která je placená.
 
 Test ti dá vhled do tvého vlastního vzorce. Není to spánkové vyšetření a nemůže stanovit diagnózu poruchy spánku. Tvůj výsledek se může v průběhu let i posunout, jednoduše proto, že se hodiny mění s věkem. Když za pár let vyjde jinak, neznamená to, že se test mýlil.
 

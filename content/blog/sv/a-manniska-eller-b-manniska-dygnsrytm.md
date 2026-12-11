@@ -2,6 +2,7 @@
 title: "A-människa eller B-människa? Vad din dygnsrytm säger om din dag"
 description: "Vissa är skarpa klockan sju på morgonen, andra vaknar inte på riktigt förrän efter middagen. Vad en kronotyp är, hur du vet om du är A- eller B-människa, varför måndagar är så tunga för B-människor och hur du planerar dagen efter din egen rytm."
 date: 2026-12-04
+updated: 2026-12-11
 author: "Redaktionen på Personality Reveal"
 category: "Välmående"
 tags: [dygnsrytm, a-människa, b-människa, kronotyp, sömn, energi, social jetlag]
@@ -118,7 +119,7 @@ Prata med en läkare eller vårdcentralen om du inte kan somna före två eller 
 
 [Kronotyptestet](/sv/chronotype) frågar hur pigg du känner dig vid olika tider på dygnet, när du helst sover och går upp och hur lätt du anpassar dig när ditt schema ändras. Det tar ungefär tio minuter. Svara utifrån vad som känns naturligt, särskilt på lediga dagar, och inte utifrån vad ditt nuvarande jobb kräver.
 
-Du får poäng på fyra områden: pigghet på morgonen, pigghet på kvällen, sovtider och flexibilitet. Gratis ser du direkt vilket av de fyra som är starkast hos dig. Den fullständiga rapporten visar alla fyra poäng med konkreta råd om de bästa timmarna för fokus, träning och sömn.
+Du får poäng på fyra områden: pigghet på morgonen, pigghet på kvällen, sovtider och flexibilitet. Det är gratis att göra testet. Dina poäng på varje område, med konkreta råd om de bästa timmarna för fokus, träning och sömn, finns i den fullständiga rapporten, som kostar pengar.
 
 Testet ger insikt i ditt eget mönster. Det är ingen sömnutredning och kan inte ställa någon diagnos. Ditt resultat kan också förändras med åren, helt enkelt för att din klocka följer med åldern. Får du ett annat resultat om några år betyder det inte att testet hade fel.
 

@@ -2,6 +2,7 @@
 title: "Aamuihminen vai iltaihminen? Mitä kronotyyppisi kertoo päivästäsi"
 description: "Toinen on terävä jo seitsemältä aamulla, toinen herää kunnolla vasta illallisen jälkeen. Mikä kronotyyppi on, mistä tunnistat oletko aamuihminen vai iltavirkku, miksi maanantai on iltaihmiselle niin raskas ja miten suunnittelet päiväsi oman rytmisi mukaan."
 date: 2026-12-04
+updated: 2026-12-11
 author: "Personality Revealin toimitus"
 category: "Hyvinvointi"
 tags: [kronotyyppi, aamuihminen, iltaihminen, iltavirkku, uni, vireys, vuorokausirytmi]
@@ -118,7 +119,7 @@ Käänny lääkärin puoleen, jos et saa unta ennen kahta tai kolmea yöllä, va
 
 [Kronotyyppitesti](/fi/chronotype) kysyy, kuinka virkeäksi tunnet itsesi eri aikoina päivästä, milloin mieluiten nukut ja heräät ja kuinka helposti sopeudut, kun aikataulusi muuttuu. Siihen menee noin kymmenen minuuttia. Vastaa sen mukaan, mikä tuntuu luontevalta etenkin vapaapäivinä, ei sen mukaan, mitä nykyinen työsi sinulta vaatii.
 
-Saat pisteet neljällä alueella: aamun vireys, illan vireys, uniajat ja joustavuus. Ilmaiseksi näet heti, mikä neljästä on sinulla vahvin. Koko raportti näyttää kaikki neljä tulosta ja konkreettiset neuvot parhaista tunneista keskittymiselle, liikunnalle ja unelle.
+Saat pisteet neljällä alueella: aamun vireys, illan vireys, uniajat ja joustavuus. Testin tekeminen on ilmaista. Pisteesi kullakin alueella sekä konkreettiset neuvot parhaista tunneista keskittymiselle, liikunnalle ja unelle ovat koko raportissa, joka on maksullinen.
 
 Testi antaa tietoa omasta rytmistäsi. Se ei ole unitutkimus, eikä se voi diagnosoida unihäiriötä. Tuloksesi voi myös muuttua vuosien mittaan yksinkertaisesti siksi, että kello liikkuu iän mukana. Jos saat muutaman vuoden päästä eri tuloksen, se ei tarkoita, että testi olisi ollut väärässä.
 

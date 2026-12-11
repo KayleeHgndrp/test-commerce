@@ -2,6 +2,7 @@
 title: "Ochtendmens of avondmens? Wat je chronotype zegt over je dag"
 description: "De een is om zeven uur 's ochtends scherp, de ander wordt pas na het avondeten echt wakker. Wat een chronotype is, hoe je herkent welk type jij bent, waarom maandag voor avondmensen zo zwaar voelt en hoe je je dag op je eigen ritme plant."
 date: 2026-12-04
+updated: 2026-12-11
 author: "Redactie Personality Reveal"
 category: "Welzijn"
 tags: [chronotype, ochtendmens, avondmens, slaap, energie, sociale jetlag]
@@ -118,7 +119,7 @@ Ga naar de huisarts als je ook met moeite niet voor twee of drie uur 's nachts i
 
 De [chronotypetest](/nl/chronotype) vraagt hoe alert je je op verschillende momenten van de dag voelt, wanneer je het liefst slaapt en opstaat en hoe makkelijk je je aanpast als je rooster verandert. Invullen duurt ongeveer tien minuten. Antwoord vanuit wat natuurlijk voelt, vooral op vrije dagen, en niet vanuit wat je huidige baan van je vraagt.
 
-Je krijgt scores op vier onderdelen: alertheid in de ochtend, alertheid in de avond, slaaptijden en flexibiliteit. Gratis zie je direct welk van de vier bij jou het sterkst is. Het volledige rapport toont alle vier de scores met concreet advies over de beste uren voor geconcentreerd werk, sport en slaap.
+Je krijgt scores op vier onderdelen: alertheid in de ochtend, alertheid in de avond, slaaptijden en flexibiliteit. De test maken is gratis. Je score per onderdeel, met concreet advies over de beste uren voor geconcentreerd werk, sport en slaap, staat in het volledige rapport, en dat is betaald.
 
 De test geeft inzicht in je eigen patroon. Het is geen slaaponderzoek en hij kan geen slaapstoornis vaststellen. Je uitslag kan over de jaren ook verschuiven, simpelweg omdat je klok meebeweegt met je leeftijd. Als je over een paar jaar een andere uitslag krijgt, zegt dat niet dat de test fout zat.
 
