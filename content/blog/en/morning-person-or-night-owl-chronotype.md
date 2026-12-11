@@ -2,6 +2,7 @@
 title: "Morning person or night owl? What your chronotype says about your day"
 description: "Some people are sharp at 7 a.m., others only wake up properly after dinner. What a chronotype is, how to tell which one you have, why Mondays feel so heavy for night owls and how to plan your day around your own rhythm."
 date: 2026-12-04
+updated: 2026-12-11
 author: "Personality Reveal editorial team"
 category: "Wellbeing"
 tags: [chronotype, morning person, night owl, sleep, energy, social jetlag]
@@ -118,7 +119,7 @@ Talk to your doctor if you cannot fall asleep before 2 or 3 a.m. even when you t
 
 The [chronotype test](/en/chronotype) asks how alert you feel at different times of day, when you prefer to sleep and wake, and how easily you adapt when your schedule changes. It takes about ten minutes. Answer based on what feels natural, especially on free days, not on what your current job forces you to do.
 
-You get scores on four dimensions: morning alertness, evening alertness, sleep timing and flexibility. For free you see straight away which of the four is strongest for you. The full report shows all four scores with concrete advice on the best hours for focus, exercise and sleep.
+You get scores on four dimensions: morning alertness, evening alertness, sleep timing and flexibility. Taking the test is free. Your score on each of them, with concrete advice on the best hours for focus, exercise and sleep, is in the full report, which is paid.
 
 The test gives you insight into your own pattern. It is not a sleep study and it cannot diagnose a sleep disorder. Your result can also shift over the years, simply because your clock moves with age. Taking it again in a few years is not a sign that the test was wrong.
 

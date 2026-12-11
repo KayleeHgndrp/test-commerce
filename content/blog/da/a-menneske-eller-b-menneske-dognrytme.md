@@ -2,6 +2,7 @@
 title: "A-menneske eller B-menneske? Hvad din døgnrytme siger om din dag"
 description: "Nogle er skarpe klokken syv om morgenen, andre vågner først rigtigt efter aftensmaden. Hvad en kronotype er, hvordan du finder ud af, om du er A- eller B-menneske, hvorfor mandag er så tung for B-mennesker, og hvordan du planlægger dagen efter din egen døgnrytme."
 date: 2026-12-04
+updated: 2026-12-11
 author: "Redaktionen hos Personality Reveal"
 category: "Trivsel"
 tags: [døgnrytme, a-menneske, b-menneske, kronotype, søvn, energi, social jetlag]
@@ -118,7 +119,7 @@ Tal med din læge, hvis du ikke kan falde i søvn før klokken to eller tre om n
 
 [Kronotypetesten](/da/chronotype) spørger, hvor vågen du føler dig på forskellige tidspunkter af døgnet, hvornår du helst sover og står op, og hvor let du tilpasser dig, når dit skema ændrer sig. Den tager cirka ti minutter. Svar ud fra, hvad der føles naturligt, især på fridage, og ikke ud fra, hvad dit nuværende job kræver af dig.
 
-Du får scorer på fire områder: energi om morgenen, energi om aftenen, sovetider og fleksibilitet. Gratis ser du med det samme, hvilket af de fire der er stærkest hos dig. Den fulde rapport viser alle fire scorer med konkrete råd om de bedste timer til fordybelse, træning og søvn.
+Du får scorer på fire områder: energi om morgenen, energi om aftenen, sovetider og fleksibilitet. Det er gratis at tage testen. Din score på hvert område, med konkrete råd om de bedste timer til fordybelse, træning og søvn, står i den fulde rapport, som koster penge.
 
 Testen giver indsigt i dit eget mønster. Den er ikke en søvnundersøgelse, og den kan ikke stille en diagnose. Dit resultat kan også flytte sig med årene, ganske enkelt fordi dit ur følger med alderen. Får du et andet resultat om et par år, betyder det ikke, at testen tog fejl.
 

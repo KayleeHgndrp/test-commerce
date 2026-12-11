@@ -2,6 +2,7 @@
 title: "Škovránok, alebo sova? Čo o tvojom dni prezrádza tvoj chronotyp"
 description: "Niekto je o siedmej ráno svieži, iný sa poriadne prebudí až po večeri. Čo je chronotyp, ako zistíš, či si škovránok, alebo sova, prečo je pondelok pre sovy taký ťažký a ako si naplánovať deň podľa vlastného rytmu."
 date: 2026-12-04
+updated: 2026-12-11
 author: "Redakcia Personality Reveal"
 category: "Pohoda"
 tags: [chronotyp, škovránok, sova, spánok, energia, cirkadiánny rytmus, sociálny jet lag]
@@ -118,7 +119,7 @@ Obráť sa na všeobecného lekára, ak nedokážeš zaspať pred druhou alebo t
 
 [Test chronotypu](/sk/chronotype) sa pýta, ako čulý sa cítiš v rôznych častiach dňa, kedy najradšej spíš a vstávaš a ako ľahko sa prispôsobíš, keď sa ti zmení rozvrh. Trvá približne desať minút. Odpovedaj podľa toho, čo je ti prirodzené, najmä vo voľné dni, nie podľa toho, čo od teba chce súčasná práca.
 
-Dostaneš skóre v štyroch oblastiach: ranná bdelosť, večerná bdelosť, čas spánku a pružnosť. Zadarmo hneď uvidíš, ktorá zo štyroch oblastí je u teba najsilnejšia. Celá správa ukáže všetky štyri skóre s konkrétnymi radami, kedy sa najlepšie sústrediť, športovať a spať.
+Dostaneš skóre v štyroch oblastiach: ranná bdelosť, večerná bdelosť, čas spánku a pružnosť. Vyplniť test je zadarmo. Tvoje skóre v každej z nich, s konkrétnymi radami, kedy sa najlepšie sústrediť, športovať a spať, nájdeš v plnej správe, ktorá je platená.
 
 Test ti dá pohľad na tvoj vlastný vzorec. Nie je to spánkové vyšetrenie a nemôže stanoviť diagnózu poruchy spánku. Tvoj výsledok sa môže v priebehu rokov aj posunúť, jednoducho preto, že sa hodiny menia s vekom. Keď ti o pár rokov vyjde inak, neznamená to, že sa test mýlil.
 
