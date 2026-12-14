@@ -2,7 +2,7 @@
 title: "De vier hechtingsstijlen uitgelegd: veilig, angstig, vermijdend en angstig-vermijdend"
 description: "Wat de vier hechtingsstijlen echt betekenen, waar ze vandaan komen en hoe je ze terugziet op een gewone dinsdag. Met voorbeelden uit het dagelijks leven, een manier om je eigen stijl te herkennen en stappen die helpen."
 date: 2026-11-04
-updated: 2026-11-09
+updated: 2026-12-14
 author: "Redactie Personality Reveal"
 category: "Relaties"
 tags: [hechting, hechtingsstijlen, relaties, angstige hechting, vermijdende hechting]
@@ -26,7 +26,7 @@ faq:
 
 Er zijn vier hechtingsstijlen: veilig, angstig, vermijdend en angstig-vermijdend. Ze beschrijven hoe je reageert als je nabijheid zoekt, bang bent die kwijt te raken of je er juist benauwd door voelt. Twee dingen bepalen je stijl: hoeveel je je zorgen maakt over afwijzing, en hoe prettig je het vindt om op iemand te leunen.
 
-Dat klinkt abstract, dus dit artikel houdt het concreet. Je leest waar de stijlen vandaan komen, hoe elke stijl eruitziet op een gewone dag, drie situaties waarin de vier stijlen heel verschillend reageren en wat echt helpt als je jezelf herkent in een van de onveilige stijlen.
+Stel je twee mensen voor die hetzelfde appje krijgen van iemand met wie ze sinds een maand daten: "Drukke week, spreek je snel." De een stuurt "Succes!" terug en gaat koken. De ander leest het vijf keer, kijkt wanneer de ander voor het laatst online was en vraagt zich af wat er mis is gegaan. Hetzelfde bericht, een heel andere avond. Het verschil zit in wat ieder van hen verwacht dat er nu gaat gebeuren, en precies die verwachting beschrijft een hechtingsstijl.
 
 ## Waar hechtingsstijlen vandaan komen
 
@@ -71,11 +71,15 @@ Bij een vermijdende stijl, ook wel afwijzend-vermijdend genoemd, voelt zelfstand
 
 Dat betekent niet dat het ze niets kan schelen. Onderzoek wijst erop dat ook zij stress voelen in relaties, maar die wegdrukken of omzetten in praktische dingen. Wordt een gesprek emotioneel, dan begint iemand met een vermijdende stijl ineens over de planning, verandert van onderwerp of moet nodig even hardlopen.
 
-### Angstig-vermijdende hechting
+Een vermijdende hechtingsstijl valt makkelijk niet op, want van buiten lijkt het op ontspannenheid. Signalen die die kant op wijzen: je wordt onrustig als je partner maanden vooruit wil plannen, je ziet iemands minpunten ineens scherper zodra het serieus wordt, je zegt "het gaat prima" terwijl je bedoelt "laat het nou maar", en na een weekend samen verlang je naar een paar dagen voor jezelf. Los zegt geen van die dingen veel. Samen vormen ze een patroon.
+
+### Angstig-vermijdende of gedesorganiseerde hechting
 
 De angstig-vermijdende stijl combineert veel angst met veel vermijding. Je wilt nabijheid en je bent er bang voor. Komt iemand dichtbij, dan ontspant een deel van je en zet een ander deel zich schrap voor een teleurstelling. Trekt iemand zich terug, dan voel je het verlies sterk, en tegelijk misschien ook opluchting.
 
 Daardoor kunnen relaties voelen als een achtbaan, voor jezelf en voor de mensen om je heen. De ene week deel je veel, de week erna heb je afstand nodig en weet je zelf niet goed waarom. Deze stijl hangt vaak samen met ervaringen waarin de mensen die troost hadden moeten geven ook een bron van spanning waren. Dat is niet altijd zo, en het is nooit iets om je voor te schamen.
+
+Je ziet deze stijl vaak **gedesorganiseerde hechting** genoemd worden. Strikt genomen komt die term uit het onderzoek van Main en Solomon bij jonge kinderen, en is angstig-vermijdend de naam voor de stijl bij volwassenen. Online worden de twee woorden meestal voor hetzelfde patroon gebruikt. Zegt een test angstig-vermijdend en een artikel gedesorganiseerd, dan gaat het dus meestal over hetzelfde.
 
 ## Drie gewone momenten, vier reacties
 
@@ -115,7 +119,7 @@ Kijk ook naar je patronen over langere tijd. Merk je dat je interesse verliest p
 
 Speelt piekeren een grote rol in je antwoorden, dan herken je jezelf misschien ook in ons artikel over [de signalen dat je een piekeraar bent](/nl/blog/ben-ik-een-piekeraar-signalen). Angstige hechting en piekeren gaan vaak samen, zeker 's nachts.
 
-Je kunt ook onze gratis [hechtingsstijl test](/nl/attachment) doen. Die meet beide schalen apart en laat daarna zien welke van de vier stijlen het best bij je antwoorden past.
+Je kunt ook onze gratis [hechtingsstijl test](/nl/attachment) doen. Die meet beide schalen apart. Direct na de test zie je gratis welke van de vier stijlen het best bij je antwoorden past. Je scores op beide schalen staan in het volledige rapport.
 
 ## Hechtingsstijlen buiten de liefde: vriendschap en werk
 
@@ -154,7 +158,7 @@ Wees geduldig met jezelf. Een patroon dat je jarenlang hielp om je veilig te voe
 
 ## Wat de test wel en niet zegt
 
-Onze [hechtingsstijl test](/nl/attachment) geeft je een score op beide schalen en de stijl die daar het best bij past. Zo krijg je woorden voor wat je voelt, en een beginpunt voor een eerlijk gesprek met jezelf of met je partner.
+Na onze [hechtingsstijl test](/nl/attachment) zie je gratis welke van de vier stijlen het best bij je antwoorden past. Het volledige rapport geeft daarnaast je score op beide schalen, met uitleg. Zo krijg je woorden voor wat je voelt, en een beginpunt voor een eerlijk gesprek met jezelf of met je partner.
 
 Er zijn ook duidelijke grenzen. De test beschrijft hoe je nu geneigd bent te voelen en te reageren, op basis van je eigen antwoorden. Het is geen diagnose en het zegt niets definitiefs over je relatie of je verleden. Je antwoorden kunnen verschuiven door je huidige relatie, je stemming die week of een recente breuk. Veel mensen krijgen een jaar later een iets andere uitslag, vooral na een periode van verandering.
 
