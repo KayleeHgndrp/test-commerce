@@ -2,7 +2,7 @@
 title: "Neljä kiintymystyyliä aikuisilla: turvallinen, ahdistunut, välttelevä ja jäsentymätön"
 description: "Mitä neljä kiintymystyyliä oikeasti tarkoittavat, mistä ne tulevat ja miltä ne näyttävät ihan tavallisena tiistaina. Mukana arjen esimerkkejä, kysymyksiä oman tyylin tunnistamiseen ja keinoja, jotka auttavat."
 date: 2026-11-04
-updated: 2026-11-09
+updated: 2026-12-14
 author: "Personality Revealin toimitus"
 category: "Ihmissuhteet"
 tags: [kiintymys, kiintymystyylit, kiintymyssuhdemallit, parisuhde, ahdistunut kiintymys, välttelevä kiintymys]
@@ -26,7 +26,7 @@ faq:
 
 Kiintymystyylejä on neljä: turvallinen, ahdistunut, välttelevä ja pelokas-välttelevä, jota kutsutaan usein jäsentymättömäksi. Ne kuvaavat, miten reagoit, kun kaipaat läheisyyttä, pelkäät menettäväsi sen tai tunnet, että se ahdistaa. Tyylisi ratkaisee kaksi asiaa: kuinka paljon pelkäät torjutuksi tulemista ja kuinka helppoa sinun on nojata toiseen ihmiseen.
 
-Tämä kuulostaa abstraktilta, joten pysytellään konkreettisessa. Luet tässä artikkelissa, mistä kiintymystyylit ovat peräisin, miltä kukin tyyli näyttää tavallisena päivänä, kolmesta tilanteesta, joissa neljä tyyliä reagoivat aivan eri tavoin, ja siitä, mikä oikeasti auttaa, jos tunnistat itsesi jostakin turvattomasta tyylistä.
+Kuvittele kaksi ihmistä, jotka saavat saman viestin joltakulta, jota ovat tapailleet kuukauden: ”Hullu viikko, palataan pian.” Toinen vastaa ”Tsemppiä!” ja alkaa laittaa ruokaa. Toinen lukee viestin viisi kertaa, tarkistaa, milloin lähettäjä oli viimeksi linjoilla, ja miettii, mikä meni vikaan. Sama viesti, aivan erilainen ilta. Ero on siinä, mitä kumpikin odottaa tapahtuvan seuraavaksi, ja juuri sitä odotusta kiintymystyyli kuvaa.
 
 ## Mistä kiintymystyylit tulevat
 
@@ -71,11 +71,15 @@ Välttelevässä tyylissä itsenäisyys tuntuu turvalliselta ja liika läheisyys
 
 Se ei tarkoita, etteivät he välittäisi. Tutkimusten mukaan hekin kokevat stressiä ihmissuhteissa, mutta painavat sen pois mielestään tai suuntaavat sen käytännön asioihin. Kun keskustelu muuttuu tunnepitoiseksi, välttelevä ihminen alkaa yhtäkkiä puhua aikatauluista, vaihtaa aihetta tai hänen on päästävä lenkille.
 
+Välttelevää kiintymystä on helppo olla huomaamatta, koska ulospäin se näyttää rentoudelta. Merkkejä siihen suuntaan: sinua alkaa levottomuttaa, kun kumppani haluaa suunnitella kuukausia eteenpäin, huomaat toisen viat yhtäkkiä selvemmin juuri kun suhde alkaa vakavoitua, sanot ”ihan hyvin menee”, kun tarkoitat ”anna olla”, ja yhteisen viikonlopun jälkeen kaipaat muutamaa päivää omissa oloissasi. Yksittäin nämä eivät kerro paljon. Yhdessä ne muodostavat kaavan.
+
 ### Pelokas-välttelevä eli jäsentymätön kiintymys
 
 Pelokas-välttelevä tyyli yhdistää runsaan ahdistuksen ja runsaan välttelyn. Kaipaat läheisyyttä ja pelkäät sitä. Kun joku tulee lähelle, osa sinusta rentoutuu ja toinen osa valmistautuu pettymykseen. Kun joku vetäytyy, tunnet menetyksen voimakkaasti, mutta ehkä myös helpotusta.
 
 Siksi ihmissuhteet voivat tuntua vuoristoradalta sekä sinusta että ympärilläsi olevista. Yhtenä viikkona kerrot paljon, seuraavana tarvitset etäisyyttä etkä oikein tiedä miksi. Tähän tyyliin liittyy usein kokemuksia, joissa lohtua antamaan tarkoitetut ihmiset olivat myös jännityksen lähde. Aina niin ei ole, eikä se ole koskaan häpeän aihe.
+
+Sana **jäsentymätön** tulee alun perin Mary Mainin ja Judith Solomonin pienten lasten tutkimuksesta, kun taas pelokas-välttelevä on aikuisten tyylin nimi. Netissä sanoja käytetään yleensä samasta kaavasta. Jos yksi testi puhuu pelokkaasta välttelystä ja jokin artikkeli jäsentymättömästä kiintymyksestä, kyse on yleensä samasta asiasta.
 
 ## Kolme arjen hetkeä, neljä reaktiota
 
@@ -115,7 +119,7 @@ Katso myös toimintamallejasi pidemmällä aikavälillä. Huomaatko kiinnostukse
 
 Jos vatvominen vie vastauksissasi paljon tilaa, saatat tunnistaa itsesi myös artikkelistamme [merkeistä, että ylianalysoit](/fi/blog/merkit-etta-ylianalysoit). Ahdistunut kiintymys ja asioiden vatvominen kulkevat usein käsi kädessä, erityisesti öisin.
 
-Voit myös tehdä maksuttoman [kiintymystyylitestimme](/fi/attachment). Se mittaa molemmat asteikot erikseen ja näyttää sitten, mikä neljästä tyylistä sopii vastauksiisi parhaiten.
+Voit myös tehdä maksuttoman [kiintymystyylitestimme](/fi/attachment). Se mittaa molemmat asteikot erikseen. Heti testin jälkeen näet maksutta, mikä neljästä tyylistä sopii vastauksiisi parhaiten. Pisteesi molemmilla asteikoilla löytyvät koko raportista.
 
 ## Kiintymystyylit rakkauden ulkopuolella: ystävyys ja työ
 
@@ -154,7 +158,7 @@ Ole kärsivällinen itsesi kanssa. Toimintamalli, joka auttoi sinua tuntemaan ol
 
 ## Mitä testi kertoo ja mitä ei
 
-[Kiintymystyylitestimme](/fi/attachment) antaa sinulle pisteet molemmilla asteikoilla ja tyylin, joka sopii niihin parhaiten. Saat sanoja sille, mitä tunnet, ja lähtökohdan rehelliselle keskustelulle itsesi tai kumppanisi kanssa.
+[Kiintymystyylitestimme](/fi/attachment) jälkeen näet maksutta, mikä neljästä tyylistä sopii vastauksiisi parhaiten. Koko raportti kertoo lisäksi pisteesi molemmilla asteikoilla ja selittää ne. Saat sanoja sille, mitä tunnet, ja lähtökohdan rehelliselle keskustelulle itsesi tai kumppanisi kanssa.
 
 Testillä on myös selvät rajansa. Se kuvaa, miten sinulla on tapana tuntea ja reagoida juuri nyt, omien vastaustesi perusteella. Se ei ole diagnoosi, eikä se kerro mitään lopullista parisuhteestasi tai menneisyydestäsi. Vastauksesi voivat muuttua nykyisen suhteesi, sen viikon mielialan tai tuoreen eron myötä. Moni saa vuoden päästä hieman erilaisen tuloksen, varsinkin muutosten jälkeen.
 

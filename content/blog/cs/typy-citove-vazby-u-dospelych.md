@@ -2,7 +2,7 @@
 title: "4 typy citové vazby u dospělých: jistá, úzkostná, vyhýbavá a dezorganizovaná"
 description: "Co doopravdy znamenají čtyři typy citové vazby, odkud se berou a jak se projevují v obyčejné úterý. S příklady z běžného života, otázkami, podle kterých poznáš svůj styl, a kroky, které pomáhají."
 date: 2026-11-04
-updated: 2026-11-09
+updated: 2026-12-14
 author: "Redakce Personality Reveal"
 category: "Vztahy"
 tags: [citová vazba, typy citové vazby, vztahy, úzkostná citová vazba, vyhýbavá citová vazba]
@@ -26,7 +26,7 @@ faq:
 
 Existují čtyři typy citové vazby: jistá, úzkostná, vyhýbavá a bojácně vyhýbavá, které se často říká dezorganizovaná. Popisují, jak reaguješ, když hledáš blízkost, bojíš se, že o ni přijdeš, nebo tě naopak dusí. O tvém stylu rozhodují dvě věci: jak moc se bojíš odmítnutí a jak snadno se dokážeš o někoho opřít.
 
-Zní to abstraktně, proto se tenhle článek drží konkrétních věcí. Dozvíš se, odkud typy citové vazby pocházejí, jak každý z nich vypadá v obyčejný den, tři situace, ve kterých čtyři styly reagují úplně jinak, a co opravdu pomáhá, když se poznáš v některém z nejistých stylů.
+Představ si dva lidi, kterým přijde stejná zpráva od někoho, s kým randí měsíc: „Šílený týden, ozvu se.“ První odepíše „Držím palce!“ a jde vařit večeři. Druhý si zprávu přečte pětkrát, zkontroluje, kdy byl ten druhý naposledy online, a přemýšlí, co se pokazilo. Stejná zpráva, úplně jiný večer. Rozdíl je v tom, co každý z nich čeká, že se stane dál, a právě to očekávání popisuje typ citové vazby.
 
 ## Odkud se typy citové vazby berou
 
@@ -71,11 +71,15 @@ U vyhýbavého stylu, kterému se říká i odmítavě vyhýbavý, působí nez�
 
 To neznamená, že jim na ničem nezáleží. Výzkum naznačuje, že i oni ve vztazích prožívají stres, jen ho potlačují nebo ho přesměrují do praktických věcí. Když se rozhovor stočí k emocím, vyhýbavý člověk najednou začne řešit organizaci, změní téma nebo si potřebuje jít zaběhat.
 
+Vyhýbavou citovou vazbu je snadné přehlédnout, protože zvenku vypadá jako pohoda. Znaky, které ukazují tímhle směrem: jsi neklidný, když chce partner plánovat měsíce dopředu, chyby toho druhého najednou vidíš ostřeji právě ve chvíli, kdy to začíná být vážné, říkáš „jsem v pohodě“, když myslíš „nech to být“, a po společném víkendu toužíš po pár dnech jen pro sebe. Každý z těch znaků sám o sobě moc neřekne. Dohromady tvoří vzorec.
+
 ### Bojácně vyhýbavá neboli dezorganizovaná citová vazba
 
 Bojácně vyhýbavý styl spojuje vysokou úzkostnost s vysokou vyhýbavostí. Toužíš po blízkosti a zároveň se jí bojíš. Když se k tobě někdo přiblíží, část tebe se uvolní a jiná se připravuje na zklamání. Když se někdo vzdálí, silně cítíš ztrátu, a přesto možná i úlevu.
 
 Vztahy pak můžou připomínat horskou dráhu, pro tebe i pro lidi kolem. Jeden týden se hodně svěřuješ, další potřebuješ odstup a sám nevíš proč. Tento styl často souvisí se zkušenostmi, kdy lidé, kteří měli dávat útěchu, byli zároveň zdrojem napětí. Neplatí to vždy a nikdy to není důvod se stydět.
+
+Slovo **dezorganizovaná** pochází z výzkumu malých dětí, který vedly Mary Main a Judith Solomon, zatímco bojácně vyhýbavá je název stylu u dospělých. Na internetu se obě slova většinou používají pro stejný vzorec. Když tedy jeden test řekne bojácně vyhýbavá a článek dezorganizovaná, jde obvykle o totéž.
 
 ## Tři běžné chvíle, čtyři reakce
 
@@ -115,7 +119,7 @@ Všímej si i svých vzorců v delším čase. Ztrácíš zájem přesně ve chv
 
 Pokud v tvých odpovědích hraje velkou roli přemítání, možná se poznáš i v našem článku o tom, [podle čeho poznáš, že příliš přemýšlíš](/cs/blog/prilis-premyslim-priznaky-jak-prestat). Úzkostná vazba a přemítání jdou často ruku v ruce, hlavně v noci.
 
-Můžeš si také udělat náš bezplatný [test citové vazby](/cs/attachment). Měří obě škály zvlášť a pak ukáže, který ze čtyř stylů nejlépe odpovídá tvým odpovědím.
+Můžeš si také udělat náš bezplatný [test citové vazby](/cs/attachment). Měří obě škály zvlášť. Hned po testu zdarma uvidíš, který ze čtyř stylů nejlépe odpovídá tvým odpovědím. Skóre na obou škálách najdeš v celé zprávě.
 
 ## Citová vazba mimo lásku: přátelství a práce
 
@@ -154,7 +158,7 @@ Buď na sebe trpělivý. Vzorec, který ti léta pomáhal cítit se v bezpečí,
 
 ## Co test řekne a co ne
 
-Náš [test citové vazby](/cs/attachment) ti dá skóre na obou škálách a styl, který jim nejlépe odpovídá. Získáš tak slova pro to, co cítíš, a výchozí bod pro upřímný rozhovor se sebou nebo s partnerem.
+Po našem [testu citové vazby](/cs/attachment) zdarma uvidíš, který ze čtyř stylů nejlépe odpovídá tvým odpovědím. Celá zpráva k tomu přidá skóre na obou škálách s vysvětlením. Získáš tak slova pro to, co cítíš, a výchozí bod pro upřímný rozhovor se sebou nebo s partnerem.
 
 Má ale i jasné hranice. Test popisuje, jak teď obvykle cítíš a reaguješ, a to na základě tvých vlastních odpovědí. Není to diagnóza a neříká nic definitivního o tvém vztahu ani o tvé minulosti. Odpovědi se mohou posunout podle tvého současného vztahu, nálady v daném týdnu nebo nedávného rozchodu. Spousta lidí má po roce trochu jiný výsledek, hlavně po období změn.
 

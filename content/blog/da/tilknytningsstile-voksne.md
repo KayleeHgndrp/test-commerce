@@ -2,7 +2,7 @@
 title: "De fire tilknytningsstile hos voksne: tryg, ængstelig, undgående og desorganiseret"
 description: "Hvad de fire tilknytningsstile egentlig betyder, hvor de kommer fra, og hvordan de viser sig en helt almindelig tirsdag. Med eksempler fra hverdagen, spørgsmål, der hjælper dig med at genkende din stil, og skridt, der virker."
 date: 2026-11-04
-updated: 2026-11-09
+updated: 2026-12-14
 author: "Redaktionen hos Personality Reveal"
 category: "Forhold"
 tags: [tilknytning, tilknytningsstile, forhold, ængstelig tilknytning, undgående tilknytning]
@@ -26,7 +26,7 @@ faq:
 
 Der findes fire tilknytningsstile: tryg, ængstelig, undgående og frygtsom-undgående, som ofte kaldes desorganiseret. De beskriver, hvordan du reagerer, når du søger nærhed, er bange for at miste den eller føler dig kvalt af den. To ting afgør din stil: hvor meget du frygter at blive afvist, og hvor let det er for dig at læne dig op ad nogen.
 
-Det lyder abstrakt, så denne artikel holder sig til det konkrete. Du kan læse, hvor tilknytningsstilene kommer fra, hvordan hver stil ser ud på en almindelig dag, tre situationer, hvor de fire stile reagerer helt forskelligt, og hvad der virkelig hjælper, hvis du genkender dig selv i en af de utrygge stile.
+Forestil dig to mennesker, der får den samme sms fra en, de har datet i en måned: ”Vild uge, vi snakkes.” Den ene svarer ”Held og lykke!” og går i gang med aftensmaden. Den anden læser den fem gange, tjekker, hvornår den anden sidst var online, og spekulerer på, hvad der gik galt. Samme besked, to vidt forskellige aftener. Forskellen ligger i, hvad de hver især forventer, der sker nu, og netop den forventning er det, en tilknytningsstil beskriver.
 
 ## Hvor tilknytningsstilene kommer fra
 
@@ -71,11 +71,15 @@ Med en undgående stil, også kaldet afvisende-undgående, føles selvstændighe
 
 Det betyder ikke, at de er ligeglade. Forskning tyder på, at de også mærker stress i forhold, men skubber det væk eller lægger det over i praktiske ting. Når en samtale bliver følelsesladet, begynder en undgående person pludselig at tale om logistik, skifter emne eller skal lige ud at løbe.
 
+Undgående tilknytning er let at overse, fordi den udefra ligner afslappethed. Tegn, der peger i den retning: du bliver rastløs, når din partner vil planlægge måneder frem, du ser pludselig den andens fejl tydeligere, lige når det bliver alvorligt, du siger ”jeg har det fint”, når du mener ”lad det nu ligge”, og efter en weekend sammen længes du efter et par dage for dig selv. Hver for sig siger de ikke meget. Tilsammen danner de et mønster.
+
 ### Frygtsom-undgående eller desorganiseret tilknytning
 
 Den frygtsom-undgående stil kombinerer meget angst med meget undgåelse. Du ønsker nærhed og er bange for den. Når nogen kommer tæt på, slapper en del af dig af, mens en anden gør sig klar til skuffelse. Når nogen trækker sig, mærker du tabet stærkt, og alligevel måske også lettelse.
 
 Derfor kan forhold føles som en rutsjebane, for dig selv og for folk omkring dig. Den ene uge deler du meget, den næste har du brug for afstand og ved ikke helt hvorfor. Stilen hænger ofte sammen med oplevelser, hvor dem, der skulle give trøst, også var en kilde til uro. Sådan er det ikke altid, og det er aldrig noget at skamme sig over.
+
+Ordet **desorganiseret** stammer egentlig fra Main og Solomons forskning i små børn, mens frygtsom-undgående er navnet på stilen hos voksne. På nettet bruges de to ord mest om det samme mønster. Siger en test frygtsom-undgående og en artikel desorganiseret, handler det altså som regel om det samme.
 
 ## Tre hverdagsøjeblikke, fire reaktioner
 
@@ -115,7 +119,7 @@ Se også på dine mønstre over tid. Mister du interessen, lige når nogen blive
 
 Fylder tankemylder meget i dine svar, genkender du måske også dig selv i vores artikel om [tegn på, at du overtænker](/da/blog/tegn-pa-at-du-overtaenker). Ængstelig tilknytning og overtænkning går ofte hånd i hånd, især om natten.
 
-Du kan også tage vores gratis [tilknytningsstil-test](/da/attachment). Den måler begge skalaer hver for sig og viser derefter, hvilken af de fire stile der passer bedst til dine svar.
+Du kan også tage vores gratis [tilknytningsstil-test](/da/attachment). Den måler begge skalaer hver for sig. Lige efter testen ser du gratis, hvilken af de fire stile der passer bedst til dine svar. Dine scorer på begge skalaer står i den fulde rapport.
 
 ## Tilknytningsstile uden for kærligheden: venskab og arbejde
 
@@ -154,7 +158,7 @@ Hav tålmodighed med dig selv. Et mønster, der i mange år hjalp dig med at fø
 
 ## Hvad testen siger, og hvad den ikke siger
 
-Vores [tilknytningsstil-test](/da/attachment) giver dig en score på begge skalaer og den stil, der passer bedst. Så har du ord for det, du mærker, og et udgangspunkt for en ærlig samtale med dig selv eller din partner.
+Efter vores [tilknytningsstil-test](/da/attachment) ser du gratis, hvilken af de fire stile der passer bedst til dine svar. Den fulde rapport giver dig desuden din score på begge skalaer med en forklaring. Så har du ord for det, du mærker, og et udgangspunkt for en ærlig samtale med dig selv eller din partner.
 
 Der er også klare grænser. Testen beskriver, hvordan du har en tendens til at føle og reagere lige nu, ud fra dine egne svar. Den er ikke en diagnose og siger ikke noget endeligt om dit forhold eller din fortid. Dine svar kan rykke sig afhængigt af dit nuværende forhold, dit humør den uge eller et nyligt brud. Mange får et lidt andet resultat et år senere, især efter en periode med forandring.
 

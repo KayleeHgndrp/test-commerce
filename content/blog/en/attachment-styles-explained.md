@@ -2,7 +2,7 @@
 title: "The four attachment styles explained: secure, anxious, avoidant and fearful"
 description: "What the four attachment styles really mean, where they come from and how they show up on an ordinary Tuesday. With everyday examples, a way to recognise your own style and steps that help."
 date: 2026-11-04
-updated: 2026-11-09
+updated: 2026-12-14
 author: "Personality Reveal editorial team"
 category: "Relationships"
 tags: [attachment, attachment styles, relationships, anxious attachment, avoidant attachment]
@@ -26,7 +26,7 @@ faq:
 
 There are four attachment styles: secure, anxious, avoidant and fearful-avoidant. They describe how you tend to act when you want closeness, fear losing it or feel crowded by it. Your style is decided by two things: how much you worry about being rejected, and how comfortable you are with depending on someone.
 
-That sounds abstract, so this article keeps it concrete. You will read where the styles come from, what each one looks like on an ordinary day, three situations in which the four styles react very differently, and what actually helps if you recognise yourself in one of the insecure styles.
+Picture two people who get the same text from someone they have been dating for a month: "Crazy week, talk soon." The first one replies "Good luck!" and starts cooking dinner. The second reads it five times, checks when the other person was last online and wonders what went wrong. Same message, very different evening. What differs is what each of them expects to happen next, and that expectation is exactly what an attachment style describes.
 
 ## Where attachment styles come from
 
@@ -71,11 +71,15 @@ With an avoidant style, also called dismissive-avoidant, independence feels safe
 
 This does not mean avoidant people do not care. Research suggests they feel stress in relationships too, but they push it down or redirect it into practical things. When a conversation gets emotional, an avoidant person may suddenly start talking about logistics, change the subject or need to go for a run.
 
-### Fearful-avoidant attachment
+Avoidant attachment is easy to miss, because from the outside it looks like being relaxed. Signs that point in its direction: you feel restless when a partner wants to plan months ahead, you notice their flaws more clearly the moment things get serious, you say "I'm fine" when you mean "please leave it", and after a weekend together you crave a few days to yourself. None of these says much on its own. Together they form a pattern.
+
+### Fearful-avoidant or disorganized attachment
 
 The fearful-avoidant style combines high anxiety with high avoidance. You want closeness and you are afraid of it. When someone comes near, part of you relaxes and part of you braces for disappointment. When someone pulls away, you feel the loss strongly, yet you may also feel relieved.
 
 This can make relationships feel like a rollercoaster, for yourself and for the people around you. One week you share a lot, the next you need distance and cannot explain why. Fearful-avoidant attachment is often linked to experiences in which the people who should give comfort were also a source of stress. That is not always the case, and it is never a reason for shame.
+
+You will often see this style called **disorganized attachment**. Strictly speaking, that term comes from the research on young children by Main and Solomon, while fearful-avoidant is the name for the adult style. Online the two words are mostly used for the same pattern, so if one test says fearful-avoidant and an article says disorganized, they are usually talking about the same thing.
 
 ## Three everyday moments, four reactions
 
@@ -115,7 +119,7 @@ Also look at your patterns over time. Do you notice that you lose interest exact
 
 If worry is a big part of your answer, you may also recognise yourself in our article on [the signs that you are an overthinker](/en/blog/signs-you-are-an-overthinker). Anxious attachment and overthinking often travel together, especially at night.
 
-You can also take our free [attachment style test](/en/attachment). It measures both scales separately and then shows which of the four styles fits your answers best.
+You can also take our free [attachment style test](/en/attachment). It measures both scales separately. Right after the test you see for free which of the four styles fits your answers best. Your scores on both scales are in the full report.
 
 ## Attachment styles outside of love: friends and work
 
@@ -154,7 +158,7 @@ Be patient with yourself. A pattern that helped you feel safe for years does not
 
 ## What the test does and does not tell you
 
-Our [attachment style test](/en/attachment) gives you scores on both scales and the style that best matches them. That gives you words for what you feel, and a starting point for an honest conversation with yourself or your partner.
+After our [attachment style test](/en/attachment) you see for free which of the four styles best matches your answers. The full report adds your scores on both scales, with an explanation. That gives you words for what you feel, and a starting point for an honest conversation with yourself or your partner.
 
 There are also clear limits. The test describes how you tend to feel and react now, based on your own answers. It is not a diagnosis and it says nothing final about your relationship or your past. Your answers can shift depending on your current relationship, your mood that week or a recent break-up. Many people get a slightly different result a year later, especially after a period of change.
 
