@@ -166,7 +166,7 @@ To sa hodí, lebo „som people pleaser“ je dosť všeobecné. Kto sa hlavne v
 
 Čo test nerobí: nestanoví diagnózu a nepozná súvislosti tvojho života. Ak sa staráš o chorého rodiča alebo sa bojíš o prácu, môže byť častejšie áno rozumná voľba, a nie vzorec. Tvoje skóre je navyše snímka jednej chvíle. V stresovom období môže vyjsť vyššie ako zvyčajne.
 
-Ľudia, ktorí sa snažia vyhovieť všetkým, majú často aj vysoké skóre v prívetivosti, jednej z čŕt Veľkej päťky. Ak ťa zaujíma, kde si v nej a v ostatných štyroch črtách, ukáže ti to bezplatný [test osobnosti](/sk/personality).
+Ľudia, ktorí sa snažia vyhovieť všetkým, majú často aj vysoké skóre v prívetivosti, jednej z čŕt Veľkej päťky. Ak ťa zaujíma, kde si v nej a v ostatných štyroch črtách, ukáže ti to bezplatný [test osobnosti](/sk/personality). Za snahou vyhovieť všetkým býva často skutočná silná stránka, napríklad láskavosť alebo silný zmysel pre spravodlivosť. Náš [test charakterových silných stránok](/sk/character-strengths) ti ukáže, o ktoré cnosti sa opieraš najviac. To dobré na nich si nechaj, aj keď sa učíš hovoriť nie.
 
 Snaha vyhovieť všetkým nie je porucha. Ak ťa však neustále dávanie vyčerpáva alebo ti strach z reakcií druhých bráni žiť tak, ako chceš, môže pomôcť porozprávať sa so všeobecným lekárom alebo psychológom. Asertivite sa dá naučiť a nemusíš na to byť sám.
 

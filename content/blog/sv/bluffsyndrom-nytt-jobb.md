@@ -103,7 +103,7 @@ Nyfiken på vilken av de fyra som är starkast hos dig? Vårt [test för bluffsy
 Du kan inte stänga av känslan. Men du kan se till att den inte bestämmer vad du gör. De här stegen hjälper de flesta.
 
 1. **Fråga hur lång tid det tog för andra.** Fråga två kollegor hur lång tid det tog innan de kände sig hemma i jobbet. Svaret är nästan alltid längre än du tror, och det ger dig en realistisk måttstock.
-2. **För en kort bevislista.** Skriv varje fredag ner tre saker som gick bra under veckan, hur små de än är. Ett tack i chatten, ett problem du löste, en fråga du kunde svara på. Efter en månad har du något att läsa när rösten blir högljudd.
+2. **För en kort bevislista.** Skriv varje fredag ner tre saker som gick bra under veckan, hur små de än är. Ett tack i chatten, ett problem du löste, en fråga du kunde svara på. Efter en månad har du något att läsa när rösten blir högljudd. Har du svårt att säga vad du faktiskt är bra på kan vårt [talangtest](/sv/strengths) ge dig ord för det.
 3. **Be om feedback tidigt och konkret.** Vänta inte på utvecklingssamtalet. Fråga din chef efter två eller tre veckor: "Vad går bra, och vad vill du se mer av?" Ett konkret svar är mycket lättare att hantera än de historier du hittar på i tysthet.
 4. **Ställ en riktig fråga per möte.** Det känns riskabelt, men folk uppfattar oftast frågor som intresse, inte som svaghet. Och du lär dig snabbare.
 5. **Sätt en gräns för förberedelserna.** Bestäm i förväg hur mycket tid en uppgift är värd och lämna in när tiden är slut. Tillräckligt bra i tid slår perfekt tre dagar för sent.

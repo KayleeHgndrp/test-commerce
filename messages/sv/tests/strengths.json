@@ -1,9 +1,9 @@
 {
   "name": "Test av styrkor och talanger",
   "tagline": "Upptäck dina naturliga talanger och var de kommer till sin rätt på jobbet.",
-  "intro": "Alla har naturliga talanger: sätt att tänka, känna och handla som faller sig lätt och ger energi. Det här testet kartlägger dina talanger inom fyra områden: att få saker gjorda, att påverka andra, att bygga relationer och att tänka. Ange hur väl 100 korta påståenden passar dig. På ungefär tio minuter får du veta ditt starkaste område, vilka roller som passar dig och hur du kan använda dina talanger mer.",
-  "seoTitle": "Test av styrkor: Hitta dina naturliga talanger",
-  "seoDescription": "Upptäck ditt starkaste talangområde på 10 minuter: genomförande, påverkan, relationer eller tänkande. Gratis test med passande roller och praktiska tips.",
+  "intro": "Vilka är mina styrkor? Det är svårare att svara på än det låter. Det här talangtestet tittar på fyra områden: att få saker gjorda, att övertyga och mobilisera, att knyta an till andra, och att analysera och föreställa sig. Du tar ställning till 100 korta påståenden om vad som faller sig lätt för dig och vad som ger dig energi. Efteråt vet du var dina starkaste talanger finns och i vilken sorts arbete de gör mest nytta. Testet är gratis, tar ungefär tio minuter och du behöver inget konto.",
+  "seoTitle": "Talangtest: Vilka är mina styrkor? Gratis test online",
+  "seoDescription": "Vad är du naturligt bra på? Gör det gratis talangtestet och hitta ditt starkaste område: genomförande, påverkan, relationer eller analys.",
   "items": [
     "Jag får en riktig kick av att bocka av saker på min lista.",
     "Jag tycker om att övertyga folk att se saker på mitt sätt.",
@@ -136,5 +136,34 @@
       "high": "Tänkande är ditt starkaste talangområde. Du analyserar, lär dig, kopplar ihop idéer och föreställer dig framtida möjligheter med lätthet. Du trivs i roller som strateg, analytiker, forskare, konsult, data scientist, arkitekt, policyrådgivare eller produktdesigner. Använd talangen genom att ta dig an komplexa problem, forma långsiktiga planer och hjälpa andra att se helheten. Dela ditt tänkande i tydliga, enkla steg, och sätt deadlines så att analysen blir till handling i stället för oändlig reflektion."
     }
   },
-  "summary": "Dina talanger delas in i fyra breda områden. Nedan ser du hur starkt vart och ett framträder i dina svar, med ditt starkaste område markerat som ditt huvudsakliga talangområde. Fokusera på att utveckla ditt främsta område; för lägre områden är det ofta smartare att samarbeta med människor som är starka där än att tvinga dig själv."
+  "summary": "Dina talanger delas in i fyra breda områden. Nedan ser du hur starkt vart och ett framträder i dina svar, med ditt starkaste område markerat som ditt huvudsakliga talangområde. Fokusera på att utveckla ditt främsta område; för lägre områden är det ofta smartare att samarbeta med människor som är starka där än att tvinga dig själv.",
+  "guide": {
+    "title": "Så läser du resultatet från talangtestet",
+    "paragraphs": [
+      "Testet delar in dina talanger i fyra områden: att få saker gjorda, att övertyga och mobilisera, att knyta an och bygga band, och att analysera och föreställa sig. Gallups CliftonStrengths använder en liknande indelning i fyra domäner. Det här testet är inte det officiella CliftonStrengths och ger dig inte 34 separata teman, men det tittar på samma stora områden. En talang betyder här något som faller sig lätt och ger dig energi. Alltså inte något du har blivit bra på för att du var tvungen.",
+      "Den skillnaden betyder mer än man tror. Ta någon som har gjort budgeten för sitt team i sex år. Hon är bra på det, alla litar på henne, och ändå kommer att få saker gjorda ut som hennes lägsta område. Det är inget fel i testet. Ofta betyder det att förmågan är äkta men kostar energi, och att hon vaknar till liv när idéerna tas fram före budgeten, inte i kalkylarket. En bra fråga att ställa sig: efter vilka uppgifter är du trött men nöjd, och efter vilka är du bara trött?",
+      "Titta på kombinationen, inte bara på toppen. Två personer som båda har relationer som starkaste område kan arbeta väldigt olika. Är ditt näst starkaste område att analysera kanske du är kollegan som märker varför ett team hela tiden krockar och lugnt löser det. Är det att övertyga är du snarare den som får in alla i samma rum och går därifrån med ett beslut. Ditt starkaste område visar var din energi finns. Det näst starkaste visar hur du brukar använda den.",
+      "Ditt lägsta område är ingen svaghet som måste lagas. Det styrkebaserade synsättet, även Gallups, utgår från att människor växer mer av att bygga vidare på det som redan går lätt än av att täppa till luckor. I praktiken: får du lågt på att analysera behöver du inte bli teamets siffernörd. Men det hjälper att ha någon nära dig som är det, och att vänja dig vid att fråga \"vad missar vi?\" innan ett stort beslut.",
+      "Tre saker du kan göra den här veckan. Gå igenom förra veckans kalender och markera timmarna som passade ditt starkaste område. Fråga en kollega eller vän vad de skulle komma till dig för; svaret stämmer ofta med ditt starkaste område. Och välj en uppgift som du kan byta eller dela med någon vars talanger ligger någon annanstans.",
+      "Vet vad testet kan och inte kan säga. Det är en självskattning, så det visar hur du ser på dig själv just nu, och ett nytt jobb eller ett tufft år kan flytta bilden. Det säger ingenting om intelligens eller om hur långt du kan nå. Testet är gratis att göra. Direkt efteråt ser du ditt starkaste område med en kort beskrivning; ditt resultat på alla fyra områden, med passande roller och tips för vart och ett, finns i den fullständiga rapporten."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Är det samma sak som CliftonStrengths eller StrengthsFinder?",
+      "a": "Nej. CliftonStrengths, tidigare StrengthsFinder, är Gallups betalda test med 34 teman fördelade på fyra domäner. Det här talangtestet använder fyra liknande områden men har egna påståenden och ger dig inte de 34 temana. Det är ett bra första steg om du vill veta åt vilket håll dina talanger pekar innan du betalar för något."
+    },
+    {
+      "q": "Vad är skillnaden mellan en talang och en färdighet?",
+      "a": "En färdighet har du lärt dig. En talang faller sig naturligt och ger dig energi. Du kan vara skicklig på något som tömmer dig, till exempel noggrann planering när du hellre hittar på idéer. Testet frågar om det som känns naturligt, så ditt resultat kan skilja sig från det du gör på jobbet hela dagarna."
+    },
+    {
+      "q": "Kan mina talanger förändras?",
+      "a": "Dina grundläggande tendenser är ganska stabila hos vuxna, men hur de visar sig förändras med ditt arbete, ditt team och din livsfas. Någon med talang för relationer använder den kanske mot kunder i ett jobb och mot sitt eget team i nästa. Gör testet igen efter en stor förändring, som en ny roll, och se vad som har flyttat sig."
+    },
+    {
+      "q": "Vad får jag gratis?",
+      "a": "Det är gratis att göra testet och du behöver inget konto. Efter sista frågan ser du ditt starkaste talangområde med en kort beskrivning. Ditt resultat på alla fyra områden, med passande roller och praktiska tips, finns i den fullständiga rapporten, som du betalar för en gång. Det finns ingen prenumeration."
+    }
+  ]
 }

@@ -103,7 +103,7 @@ Haluatko tietää, mikä neljästä on sinulla vahvin? [Huijarisyndroomatesti](/
 Tunnetta ei voi sammuttaa. Voit kuitenkin huolehtia siitä, ettei se päätä, mitä teet. Nämä askeleet auttavat useimpia.
 
 1. **Kysy, kauanko muilla kesti.** Kysy kahdelta työkaverilta, kauanko kesti ennen kuin he tunsivat olonsa kotoisaksi tässä työssä. Vastaus on lähes aina pidempi kuin luulet, ja se antaa realistisen mittapuun.
-2. **Pidä lyhyttä todistelistaa.** Kirjoita joka perjantai ylös kolme asiaa, jotka menivät viikolla hyvin, vaikka ne olisivat pieniä. Kiitos chatissa, ratkaistu ongelma, kysymys, johon osasit vastata. Kuukauden päästä sinulla on jotain luettavaa, kun ääni päässä kovenee.
+2. **Pidä lyhyttä todistelistaa.** Kirjoita joka perjantai ylös kolme asiaa, jotka menivät viikolla hyvin, vaikka ne olisivat pieniä. Kiitos chatissa, ratkaistu ongelma, kysymys, johon osasit vastata. Kuukauden päästä sinulla on jotain luettavaa, kun ääni päässä kovenee. Jos sinun on vaikea sanoa, missä oikeastaan olet hyvä, [vahvuustestimme](/fi/strengths) antaa sille sanat.
 3. **Pyydä palautetta aikaisin ja konkreettisesti.** Älä odota kehityskeskustelua. Kysy esihenkilöltäsi kahden tai kolmen viikon kohdalla: "Mikä menee hyvin, ja mitä haluaisit nähdä enemmän?" Konkreettinen vastaus on paljon helpompi käsitellä kuin tarinat, joita keksit hiljaisuudessa.
 4. **Esitä yksi aito kysymys jokaisessa palaverissa.** Se tuntuu riskiltä, mutta ihmiset näkevät kysymykset yleensä kiinnostuksena eivätkä heikkoutena. Ja opit nopeammin.
 5. **Aseta valmistautumiselle raja.** Päätä etukäteen, paljonko aikaa tehtävä ansaitsee, ja palauta se, kun aika on käytetty. Riittävän hyvä ajallaan voittaa täydellisen kolme päivää myöhässä.

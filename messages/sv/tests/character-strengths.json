@@ -1,9 +1,9 @@
 {
   "name": "Test av karaktärsstyrkor",
   "tagline": "Ta reda på vilka grunddygder som gör dig till den du är.",
-  "intro": "Genom kulturer och århundraden återkommer sex grunddygder gång på gång: visdom, mod, medmänsklighet, rättvisa, måttfullhet och transcendens. Det här testet visar vilka av dem som är mest levande hos dig. Ta ställning till 100 korta påståenden om hur du tänker och handlar. Det tar ungefär tio minuter och ger dig en tydlig bild av dina signaturstyrkor och hur du kan använda dem mer.",
-  "seoTitle": "Test av karaktärsstyrkor: Upptäck dina grunddygder",
-  "seoDescription": "Vilka dygder kännetecknar dig? Gör det här gratis 10-minuterstestet om visdom, mod, medmänsklighet, rättvisa, måttfullhet och transcendens.",
+  "intro": "Vad står du för när det verkligen gäller? Det här testet av karaktärsstyrkor bygger på VIA-klassifikationen från psykologerna Christopher Peterson och Martin Seligman, som samlar karaktärsstyrkor under sex dygder: visdom, mod, medmänsklighet, rättvisa, måttfullhet och transcendens. Du tar ställning till 100 korta påståenden om hur du tänker och handlar. Efteråt vet du vilken dygd som är din signaturstyrka och hur du kan använda den mer medvetet. Testet är gratis, tar ungefär tio minuter och du behöver inget konto.",
+  "seoTitle": "Test av karaktärsstyrkor: vilka är dina dygder? Gratis",
+  "seoDescription": "Vilka karaktärsstyrkor har du? Gratis test byggt på VIA-modellen: visdom, mod, medmänsklighet, rättvisa, måttfullhet och transcendens.",
   "items": [
     "Jag älskar att hitta nya sätt att lösa gamla problem.",
     "Jag säger ifrån för det som är rätt, även när det är impopulärt.",
@@ -150,5 +150,34 @@
       "high": "Transcendens är en av dina signaturdygder. Du lägger märke till skönhet, känner tacksamhet, förblir hoppfull och tillför livet humor och mening. Det gör dig motståndskraftig och upplyftande att vara med. Använd den till att stötta andra i svåra tider, till exempel genom att hjälpa dem se en väg framåt eller dela en stund av lätthet. Se upp så att du inte viftar bort verkliga problem; hopp fungerar bäst i kombination med ärlig handling."
     }
   },
-  "summary": "Alla har alla sex dygderna i någon grad; det som skiljer är vilka du förlitar dig mest på. Nedan ser du hur starkt varje dygd framträder i dina svar, med den starkaste markerad som din signaturdygd. Lägre resultat är inte svagheter, utan områden där du kan växa när du själv väljer det."
+  "summary": "Alla har alla sex dygderna i någon grad; det som skiljer är vilka du förlitar dig mest på. Nedan ser du hur starkt varje dygd framträder i dina svar, med den starkaste markerad som din signaturdygd. Lägre resultat är inte svagheter, utan områden där du kan växa när du själv väljer det.",
+  "guide": {
+    "title": "Så läser du resultatet från testet av karaktärsstyrkor",
+    "paragraphs": [
+      "De sex dygderna i testet kommer från VIA-klassifikationen, som psykologerna Christopher Peterson och Martin Seligman publicerade 2004. De tittade på vad filosofer, religioner och kulturer genom historien har räknat som god karaktär, beskrev 24 karaktärsstyrkor och samlade dem under sex dygder. Det här testet mäter de sex dygderna, inte de 24 enskilda styrkorna. Du får alltså helhetsbilden, inte en rangordning av 24.",
+      "Så ser dygderna ut i vardagen. Visdom är nyfikenhet och gott omdöme: vännen som ställer frågan ingen annan tänkte på. Mod är att göra det som är rätt eller nödvändigt när det känns obekvämt, till exempel att säga på ett möte att planen inte kommer att hålla. Medmänsklighet är vänlighet och närhet. Rättvisa är schysshet och samarbete: kollegan som märker att den nya aldrig blir tillfrågad om lunch. Måttfullhet är självkontroll, tålamod och förmågan att förlåta. Transcendens handlar om tacksamhet, hopp, humor och mening.",
+      "Din signaturstyrka är den dygd som känns mest som du. En enkel kontroll: när du använder den får du energi i stället för att förlora energi, och du skulle sakna något om du inte kunde använda den. Kombinationen säger ännu mer. Någon som får högt på rättvisa och mod är kanske den som säger ifrån för andras skull, och tröttnar på folk som tittar bort. Någon som får högt på rättvisa och måttfullhet kan ha exakt samma värderingar men försvara dem lugnare, genom schyssta överenskommelser och tålamod.",
+      "Låga resultat är inga brister. Alla har alla sex dygderna i sig; ett lägre resultat betyder att du lutar dig mot den mindre ofta. Styrkor kan också överanvändas. Medmänsklighet utan lite rättvisa kan bli att alltid hjälpa och aldrig säga nej. Måttfullhet utan mod kan betyda att du håller sämjan när något egentligen borde sägas. Om ett av dina höga resultat ibland jobbar emot dig är det värt att titta närmare på.",
+      "Ett praktiskt steg den här veckan. I en välkänd studie av Martin Seligman och kollegor från 2005 kände sig personer som under en vecka använde en av sina starkaste styrkor på ett nytt sätt varje dag lyckligare, och effekten syntes fortfarande månader senare. Prova med din signaturstyrka. Med visdom: lär dig något om en kollegas arbete som du aldrig frågat om. Med mod: säg en ärlig sak som du annars skulle svälja. Med transcendens: skriv varje kväll ner tre saker som gick bra.",
+      "Vet vad testet kan och inte kan säga. Det är en självskattning, så det visar hur du ser på dig själv, och det säger något om vad du värdesätter, inte om vad du är skicklig på. Det är varken ett moraliskt omdöme eller en diagnos. Testet är gratis att göra. Direkt efteråt ser du din signaturstyrka med en kort beskrivning; ditt resultat på alla sex dygderna, med förklaring och tips för att utveckla dem, finns i den fullständiga rapporten."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Är det här VIA-testet?",
+      "a": "Nej. Den officiella VIA Survey från VIA Institute on Character mäter alla 24 karaktärsstyrkor. Det här testet bygger på samma klassifikation av Peterson och Seligman, men mäter de sex dygder som styrkorna hör till. Det har egna påståenden och är inte knutet till VIA Institute."
+    },
+    {
+      "q": "Vad är skillnaden mellan karaktärsstyrkor och personlighetsdrag?",
+      "a": "Personlighetsdrag, som i Big Five, beskriver hur du brukar bete dig: utåtriktad eller tillbakadragen, organiserad eller spontan. Karaktärsstyrkor handlar om egenskaper som allmänt ses som goda, som rättvisa, mod eller tacksamhet. Du kan vara tyst och introvert och ändå få väldigt högt på mod. Vill du veta dina personlighetsdrag passar ett Big Five personlighetstest bättre."
+    },
+    {
+      "q": "Kan man utveckla en karaktärsstyrka?",
+      "a": "Ja. Peterson och Seligman ser karaktärsstyrkor som förmågor som växer med övning, inte som fasta gåvor. Små dagliga handlingar fungerar bäst: en ärlig kommentar, en stund av tålamod, ett tack som du annars skulle hoppa över. De flesta har lättare att bygga vidare på en dygd som redan är stark än att börja med den lägsta."
+    },
+    {
+      "q": "Vad får jag gratis?",
+      "a": "Det är gratis att göra testet och du behöver inget konto. Efter sista frågan ser du din signaturstyrka med en kort beskrivning. Ditt resultat på alla sex dygderna, med vad de betyder för dig och praktiska tips, finns i den fullständiga rapporten, som du betalar för en gång. Det finns ingen prenumeration."
+    }
+  ]
 }

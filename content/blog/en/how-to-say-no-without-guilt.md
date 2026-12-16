@@ -166,7 +166,7 @@ That is useful because "I'm a people pleaser" is quite vague. Someone who mainly
 
 What the test does not do: it does not give a diagnosis, and it does not know the context of your life. If you care for a sick parent or are afraid of losing your job, saying yes more often can be a reasonable choice rather than a pattern. Your score is also a snapshot. In a stressful period it can be higher than usual.
 
-Many people pleasers also score high on agreeableness, one of the Big Five traits. If you are curious where you stand on that and the other four, the free [personality test](/en/personality) shows your profile.
+Many people pleasers also score high on agreeableness, one of the Big Five traits. If you are curious where you stand on that and the other four, the free [personality test](/en/personality) shows your profile. Behind people pleasing there is often a real strength, such as kindness or a strong sense of fairness. Our [character strengths test](/en/character-strengths) shows which virtues you lean on most, so you can keep what is good about them while you practise saying no.
 
 People pleasing is not a disorder. But if the constant giving leaves you exhausted, or if fear of other people's reactions keeps you from living the way you want, it can help to talk to your doctor or a psychologist. Assertiveness can be learned, and you do not have to learn it alone.
 

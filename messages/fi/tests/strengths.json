@@ -1,9 +1,9 @@
 {
   "name": "Vahvuustesti",
   "tagline": "Löydä luontaiset lahjakkuutesi ja se, missä ne loistavat työssä.",
-  "intro": "Jokaisella on luontaisia lahjakkuuksia: ajattelemisen, tuntemisen ja toimimisen tapoja, jotka tulevat helposti ja antavat energiaa. Tämä testi kartoittaa lahjakkuuksiasi neljällä alueella: asioiden aikaansaaminen, muihin vaikuttaminen, ihmissuhteiden rakentaminen ja ajattelu. Arvioi 100 lyhyttä väittämää sen mukaan, kuinka hyvin ne sopivat sinuun. Noin kymmenessä minuutissa saat tietää vahvimman alueesi, sinulle sopivat roolit ja sen, miten voit hyödyntää lahjakkuuksiasi enemmän.",
-  "seoTitle": "Vahvuustesti: löydä luontaiset lahjakkuutesi",
-  "seoDescription": "Löydä vahvin lahjakkuusalueesi 10 minuutissa: aikaansaaminen, vaikuttaminen, ihmissuhteet vai ajattelu. Ilmainen testi, sopivat roolit ja käytännön vinkit.",
+  "intro": "Mitkä ovat vahvuuteni? Siihen ei ole aina helppo vastata itse. Tämä vahvuustesti tarkastelee neljää aluetta: asioiden aikaansaamista, vaikuttamista ja innostamista, yhteyden luomista muihin sekä analysointia ja visiointia. Arvioit 100 lyhyttä väittämää siitä, mikä sujuu sinulta luontevasti ja mikä antaa energiaa. Sen jälkeen tiedät, missä vahvimmat lahjakkuutesi ovat ja millaisessa työssä ne pääsevät parhaiten oikeuksiinsa. Testi on ilmainen, vie noin kymmenen minuuttia, eikä tiliä tarvita.",
+  "seoTitle": "Vahvuustesti: mitkä ovat vahvuuteni? Ilmainen testi",
+  "seoDescription": "Missä olet luontaisesti hyvä? Ilmainen vahvuustesti näyttää vahvimman alueesi: aikaansaaminen, vaikuttaminen, ihmissuhteet vai analysointi.",
   "items": [
     "Saan todellista mielihyvää listani kohtien ruksaamisesta.",
     "Nautin ihmisten vakuuttamisesta näkemään asiat minun tavallani.",
@@ -136,5 +136,34 @@
       "high": "Ajattelu on vahvin lahjakkuusalueesi. Analysoit, opit, yhdistät ideoita ja kuvittelet tulevaisuuden mahdollisuuksia vaivattomasti. Kukoistat rooleissa, kuten strategi, analyytikko, tutkija, konsultti, data-analyytikko, arkkitehti, politiikka-asiantuntija tai tuotesuunnittelija. Hyödynnä tätä lahjakkuutta tarttumalla monimutkaisiin ongelmiin, muovaamalla pitkän aikavälin suunnitelmia ja auttamalla muita näkemään kokonaiskuvan. Jaa ajattelusi selkeinä, yksinkertaisina vaiheina ja aseta määräaikoja, jotta analyysi muuttuu toiminnaksi eikä loputtomaksi pohdinnaksi."
     }
   },
-  "summary": "Lahjakkuutesi jakautuvat neljälle laajalle alueelle. Alla näet, kuinka vahvasti kukin niistä näkyy vastauksissasi, ja vahvin alue on korostettu pääasiallisena lahjakkuusalueenasi. Keskity kehittämään vahvinta aluettasi; heikompien alueiden kohdalla on usein viisaampaa tehdä yhteistyötä niissä vahvojen ihmisten kanssa kuin pakottaa itseään."
+  "summary": "Lahjakkuutesi jakautuvat neljälle laajalle alueelle. Alla näet, kuinka vahvasti kukin niistä näkyy vastauksissasi, ja vahvin alue on korostettu pääasiallisena lahjakkuusalueenasi. Keskity kehittämään vahvinta aluettasi; heikompien alueiden kohdalla on usein viisaampaa tehdä yhteistyötä niissä vahvojen ihmisten kanssa kuin pakottaa itseään.",
+  "guide": {
+    "title": "Näin luet vahvuustestin tuloksen",
+    "paragraphs": [
+      "Testi jakaa lahjakkuutesi neljälle alueelle: aikaansaaminen, vaikuttaminen ja innostaminen, yhteyden luominen sekä analysointi ja visiointi. Gallupin CliftonStrengths käyttää samantapaista jakoa neljään osa-alueeseen. Tämä testi ei ole virallinen CliftonStrengths eikä anna sinulle 34 erillistä teemaa, mutta se katsoo samoja laajoja alueita. Lahjakkuus tarkoittaa tässä jotain, mikä sujuu helposti ja antaa energiaa. Ei siis jotain, missä olet tullut hyväksi, koska oli pakko.",
+      "Ero on isompi kuin miltä kuulostaa. Ajattele ihmistä, joka on tehnyt tiiminsä budjetin kuusi vuotta. Hän osaa sen, kaikki luottavat häneen, ja silti aikaansaaminen on hänen tuloksessaan heikoin alue. Se ei ole testin virhe. Usein se tarkoittaa, että taito on todellinen mutta vie energiaa, ja että hän herää eloon vasta ideointivaiheessa ennen budjettia, ei taulukon ääressä. Hyvä kysymys itsellesi: minkä tehtävien jälkeen olet väsynyt mutta tyytyväinen, ja minkä jälkeen vain väsynyt?",
+      "Katso yhdistelmää, älä pelkkää kärkeä. Kaksi ihmistä, joiden vahvin alue on yhteyden luominen, voivat tehdä työtä hyvin eri tavoin. Jos toiseksi vahvin alueesi on analysointi, olet ehkä se työkaveri, joka huomaa, miksi tiimi ajautuu jatkuvasti riitoihin, ja ratkaisee asian rauhassa. Jos se on vaikuttaminen, olet todennäköisemmin se, joka saa kaikki samaan huoneeseen ja lähtee sieltä päätöksen kanssa. Vahvin alue kertoo, missä energiasi on. Toinen kertoo, miten yleensä käytät sitä.",
+      "Heikoin alueesi ei ole vika, joka pitää korjata. Vahvuuksiin perustuva ajattelu, myös Gallupin, lähtee siitä, että ihminen kasvaa enemmän rakentamalla sen varaan, mikä jo sujuu, kuin paikkaamalla aukkoja. Käytännössä: jos analysointi jää matalaksi, sinun ei tarvitse ryhtyä tiimin numeronikkariksi. Auttaa kuitenkin, että lähelläsi on joku, joka on, ja että totut kysymään ennen isoa päätöstä: mitä me emme nyt näe?",
+      "Kolme asiaa, jotka voit tehdä tällä viikolla. Käy läpi viime viikon kalenteri ja merkitse tunnit, jotka sopivat vahvimpaan alueeseesi. Kysy työkaverilta tai ystävältä, missä asiassa he tulisivat juuri sinun luoksesi; vastaus osuu usein vahvimpaan alueeseesi. Ja valitse yksi tehtävä, jonka voit vaihtaa tai jakaa jonkun kanssa, jonka lahjakkuudet ovat muualla.",
+      "Tiedä, mitä testi kertoo ja mitä ei. Se on itsearvio, joten se näyttää, miten näet itsesi juuri nyt, ja uusi työ tai raskas vuosi voi muuttaa kuvaa. Se ei kerro mitään älykkyydestä eikä siitä, kuinka pitkälle voit päästä. Testin tekeminen on ilmaista. Heti sen jälkeen näet vahvimman alueesi lyhyen kuvauksen kera; pisteesi kaikilla neljällä alueella, sopivine rooleineen ja vinkkeineen, ovat koko raportissa."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Onko tämä sama kuin CliftonStrengths tai StrengthsFinder?",
+      "a": "Ei. CliftonStrengths, aiemmin StrengthsFinder, on Gallupin maksullinen testi, jossa on 34 teemaa neljällä osa-alueella. Tämä vahvuustesti käyttää neljää samantapaista aluetta, mutta siinä on omat väittämät eikä se anna 34 teemaa. Se on hyvä ensimmäinen askel, jos haluat tietää, mihin suuntaan lahjakkuutesi osoittavat, ennen kuin maksat mistään."
+    },
+    {
+      "q": "Mikä ero on lahjakkuudella ja taidolla?",
+      "a": "Taidon olet oppinut. Lahjakkuus tulee luontevasti ja antaa energiaa. Voit olla hyvin taitava jossakin, mikä uuvuttaa sinua, esimerkiksi tarkassa suunnittelussa, vaikka keksisit mieluummin ideoita. Testi kysyy siitä, mikä tuntuu luontevalta, joten tuloksesi voi poiketa siitä, mitä teet töissä koko päivän."
+    },
+    {
+      "q": "Voivatko lahjakkuuteni muuttua?",
+      "a": "Perustaipumukset ovat aikuisilla melko pysyviä, mutta niiden näkyminen muuttuu työn, tiimin ja elämänvaiheen mukana. Ihminen, jolla on lahjakkuutta yhteyden luomiseen, käyttää sitä yhdessä työssä asiakkaiden kanssa ja seuraavassa oman tiiminsä kanssa. Tee testi uudelleen ison muutoksen, kuten uuden roolin, jälkeen ja katso, mikä on muuttunut."
+    },
+    {
+      "q": "Mitä saan ilmaiseksi?",
+      "a": "Testin tekeminen on ilmaista, eikä tiliä tarvita. Viimeisen kysymyksen jälkeen näet vahvimman lahjakkuusalueesi lyhyen kuvauksen kera. Pisteesi kaikilla neljällä alueella, sopivine rooleineen ja käytännön vinkkeineen, ovat koko raportissa, jonka maksat kerran. Tilausta ei ole."
+    }
+  ]
 }

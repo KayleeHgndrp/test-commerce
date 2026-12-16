@@ -103,7 +103,7 @@ Zaujíma vás, ktorá zo štyroch podôb je u vás najsilnejšia? Náš [test sy
 Pocit vypnúť nejde. Môžete však zariadiť, aby nerozhodoval o tom, čo robíte. Väčšine ľudí pomáhajú tieto kroky.
 
 1. **Spýtajte sa, ako dlho to trvalo ostatným.** Spýtajte sa dvoch kolegov, za ako dlho sa v práci cítili ako doma. Odpoveď je takmer vždy dlhšia, než čakáte, a dá vám realistické meradlo.
-2. **Veďte si krátky zoznam dôkazov.** Každý piatok si zapíšte tri veci, ktoré sa v ten týždeň podarili, aj keď sú malé. Poďakovanie v chate, vyriešený problém, otázka, na ktorú ste poznali odpoveď. Po mesiaci máte čo čítať, keď je ten hlas hlasný.
+2. **Veďte si krátky zoznam dôkazov.** Každý piatok si zapíšte tri veci, ktoré sa v ten týždeň podarili, aj keď sú malé. Poďakovanie v chate, vyriešený problém, otázka, na ktorú ste poznali odpoveď. Po mesiaci máte čo čítať, keď je ten hlas hlasný. Ak ťažko hovoríte, v čom vlastne vynikáte, pomôže vám nájsť slová náš [test silných stránok](/sk/strengths).
 3. **Žiadajte o spätnú väzbu skoro a konkrétne.** Nečakajte na hodnotenie. Po dvoch alebo troch týždňoch sa spýtajte vedúceho: „Čo ide dobre a čoho by ste chceli vidieť viac?“ Konkrétna odpoveď sa zvláda oveľa ľahšie ako príbehy, ktoré si potichu vymýšľate.
 4. **Na každej porade položte jednu skutočnú otázku.** Pôsobí to riskantne, ale ľudia berú otázky zvyčajne ako záujem, nie ako slabosť. A rýchlejšie sa učíte.
 5. **Stanovte príprave hranicu.** Vopred si určte, koľko času si úloha zaslúži, a odovzdajte ju, keď čas vyprší. Dosť dobré a načas je lepšie ako dokonalé o tri dni neskôr.

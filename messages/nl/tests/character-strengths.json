@@ -1,9 +1,9 @@
 {
   "name": "Karaktersterktentest",
   "tagline": "Ontdek welke kerndeugden maken wie je bent.",
-  "intro": "In alle culturen en eeuwen keren zes kerndeugden steeds terug: wijsheid, moed, menselijkheid, rechtvaardigheid, matigheid en transcendentie. Deze test laat zien welke daarvan het sterkst in jou leven. Beoordeel 100 korte uitspraken over hoe je denkt en handelt. Het kost ongeveer tien minuten en geeft je een helder beeld van je kenmerkende sterktes en hoe je ze vaker kunt inzetten.",
-  "seoTitle": "Karaktersterktentest: Ontdek je kerndeugden",
-  "seoDescription": "Welke deugden typeren jou? Gratis test van 10 minuten over wijsheid, moed, menselijkheid, rechtvaardigheid, matigheid en transcendentie.",
+  "intro": "Welke karaktereigenschappen maken jou tot wie je bent? Deze karaktersterktentest is gebaseerd op de VIA-indeling van psychologen Christopher Peterson en Martin Seligman, die karaktersterkten onderbrengt in zes deugden: wijsheid, moed, menselijkheid, rechtvaardigheid, matigheid en transcendentie. Je beoordeelt 100 korte uitspraken over hoe je denkt en handelt. Daarna weet je wat je kenmerkende deugd is en hoe je die bewuster inzet, op je werk en in je persoonlijke ontwikkeling. Invullen is gratis, kost ongeveer tien minuten en je hebt geen account nodig.",
+  "seoTitle": "Karaktersterktentest: welke karaktereigenschappen heb jij?",
+  "seoDescription": "Welke karaktersterkten passen bij jou? Gratis test op basis van het VIA-model: wijsheid, moed, menselijkheid, rechtvaardigheid, matigheid en zingeving.",
   "items": [
     "Ik vind het heerlijk om nieuwe manieren te vinden om oude problemen op te lossen.",
     "Ik kom op voor wat juist is, ook als dat niet populair is.",
@@ -150,5 +150,34 @@
       "high": "Transcendentie is een van je kenmerkende deugden. Je ziet schoonheid, voelt dankbaarheid, blijft hoopvol en brengt humor en zingeving in het leven. Dat maakt je veerkrachtig en een opbeurend iemand om in de buurt te hebben. Gebruik het om anderen te steunen in moeilijke tijden, bijvoorbeeld door ze te helpen een weg vooruit te zien of een moment van lichtheid te delen. Pas op dat je echte problemen niet wegwuift; hoop werkt het best in combinatie met eerlijke actie."
     }
   },
-  "summary": "Iedereen heeft alle zes deugden in zekere mate; het verschil zit in welke je het meest gebruikt. Hieronder zie je hoe sterk elke deugd in je antwoorden naar voren komt, met je sterkste als je kenmerkende deugd. Lagere scores zijn geen zwaktes, maar gebieden waarin je kunt groeien als je daarvoor kiest."
+  "summary": "Iedereen heeft alle zes deugden in zekere mate; het verschil zit in welke je het meest gebruikt. Hieronder zie je hoe sterk elke deugd in je antwoorden naar voren komt, met je sterkste als je kenmerkende deugd. Lagere scores zijn geen zwaktes, maar gebieden waarin je kunt groeien als je daarvoor kiest.",
+  "guide": {
+    "title": "Zo lees je de uitslag van de karaktersterktentest",
+    "paragraphs": [
+      "De zes deugden in deze test komen uit de VIA-indeling, die psychologen Christopher Peterson en Martin Seligman in 2004 publiceerden. Ze keken naar wat filosofen, religies en culturen door de eeuwen heen als goed karakter zagen, beschreven 24 karaktersterkten en brachten die onder in zes deugden. Deze test meet die zes deugden, niet de 24 losse sterkten. Je krijgt dus het grote beeld, geen rangorde van 24.",
+      "Hoe de deugden er in het dagelijks leven uitzien. Wijsheid is nieuwsgierigheid en een goed oordeel: de vriendin die de vraag stelt waar niemand aan dacht. Moed is doen wat nodig of juist is als het ongemakkelijk voelt, bijvoorbeeld in een vergadering zeggen dat het plan niet gaat werken. Menselijkheid is vriendelijkheid en nabijheid. Rechtvaardigheid is eerlijkheid en samenwerken: de collega die opmerkt dat de nieuwe medewerker nooit wordt gevraagd voor de lunch. Matigheid is zelfbeheersing, geduld en kunnen vergeven. Transcendentie gaat over dankbaarheid, hoop, humor en zingeving.",
+      "Je kenmerkende deugd is degene die het meest als jezelf voelt. Een eenvoudige check: als je hem gebruikt, krijg je er energie van in plaats van dat het energie kost, en je zou iets missen als het niet meer kon. De combinatie zegt nog meer. Iemand die hoog scoort op rechtvaardigheid en moed is misschien degene die opkomt voor anderen, en raakt geïrriteerd door mensen die wegkijken. Iemand die hoog scoort op rechtvaardigheid en matigheid kan precies dezelfde waarden hebben, maar verdedigt ze rustiger, met eerlijke afspraken en geduld.",
+      "Lage scores zijn geen gebreken. Iedereen heeft alle zes de deugden in zich; een lagere score betekent dat je er minder vaak op leunt. Sterkten kun je ook te veel gebruiken. Menselijkheid zonder wat rechtvaardigheid wordt al snel altijd helpen en nooit nee zeggen. Matigheid zonder moed kan betekenen dat je de vrede bewaart terwijl er eigenlijk iets gezegd moet worden. Werkt een van je hoge scores soms tegen je, dan is dat de moeite waard om naar te kijken.",
+      "Een praktische stap voor deze week. In een bekend onderzoek van Martin Seligman en collega's uit 2005 voelden mensen die een week lang elke dag een van hun sterkste karaktersterkten op een nieuwe manier inzetten zich gelukkiger, en dat effect was maanden later nog te zien. Probeer het met je kenmerkende deugd. Bij wijsheid: leer iets over het werk van een collega waar je nooit naar vroeg. Bij moed: zeg één eerlijk ding dat je normaal zou inslikken. Bij transcendentie: schrijf elke avond drie dingen op die goed gingen.",
+      "Weet wat de test wel en niet kan. Het is een zelfrapportage, dus hij laat zien hoe je jezelf ziet, en hij zegt iets over wat je belangrijk vindt, niet over waar je vaardig in bent. Het is geen moreel oordeel en geen diagnose. Invullen is gratis. Direct na de test zie je je kenmerkende deugd met een korte omschrijving; je score op alle zes de deugden, met uitleg en tips om ze te ontwikkelen, staat in het volledige rapport."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is dit de VIA-test?",
+      "a": "Nee. De officiële VIA Survey van het VIA Institute on Character meet alle 24 karaktersterkten. Deze test is gebaseerd op dezelfde indeling van Peterson en Seligman, maar meet de zes deugden waaronder die sterkten vallen. Hij heeft eigen uitspraken en is niet verbonden aan het VIA Institute."
+    },
+    {
+      "q": "Wat is het verschil tussen karaktersterkten en persoonlijkheidskenmerken?",
+      "a": "Persoonlijkheidskenmerken, zoals in de Big Five, beschrijven hoe je je meestal gedraagt: extravert of terughoudend, georganiseerd of spontaan. Karaktersterkten gaan over eigenschappen die breed als goed worden gezien, zoals eerlijkheid, moed of dankbaarheid. Je kunt rustig en introvert zijn en toch heel hoog scoren op moed. Wil je je persoonlijkheidskenmerken weten, dan past een Big Five persoonlijkheidstest beter."
+    },
+    {
+      "q": "Kun je een karaktersterkte ontwikkelen?",
+      "a": "Ja. Peterson en Seligman zien karaktersterkten als vermogens die groeien als je ze oefent, niet als vaste gaven. Kleine dagelijkse acties werken het best: één eerlijke opmerking, één moment van geduld, één bedankje dat je anders zou overslaan. De meeste mensen vinden het makkelijker om te bouwen op een deugd die al sterk is dan te beginnen bij de laagste."
+    },
+    {
+      "q": "Wat krijg ik gratis?",
+      "a": "Het invullen van de test is gratis en je hebt geen account nodig. Na de laatste vraag zie je je kenmerkende deugd met een korte omschrijving. Je score op alle zes de deugden, met wat ze voor jou betekenen en praktische tips, staat in het volledige rapport, dat je één keer betaalt. Er is geen abonnement."
+    }
+  ]
 }

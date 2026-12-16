@@ -100,6 +100,8 @@ Ett Big Five-test passar bättre om du vill förstå dig själv mer exakt: varf�
 
 Du kan förstås också göra båda. Vårt [test av 16 personlighetstyper](/sv/16-types) mäter även hur mycket du lutar åt varje håll på de fyra skalorna, inte bara vilket håll. Då ser du om en bokstav är tydlig eller ligger nära mitten.
 
+Handlar din fråga mindre om hur du beter dig och mer om vad du står för? Då passar ett [test av karaktärsstyrkor](/sv/character-strengths) bättre. Det tittar på dygder som mod, rättvisa och självkontroll, inte på personlighetsdrag.
+
 ## Så får du ut mer av ditt resultat
 
 1. **Titta på siffrorna, inte bara på etiketten.** En bokstav som bygger på 51 procent säger inte mycket. Ett värde på 85 procent säger desto mer. Ligger du nära mitten på en skala, läs båda beskrivningarna och se vilka delar som stämmer.

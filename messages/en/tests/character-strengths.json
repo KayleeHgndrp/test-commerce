@@ -1,9 +1,9 @@
 {
   "name": "Character Strengths Test",
   "tagline": "Find out which core virtues make you who you are.",
-  "intro": "Across cultures and centuries, six core virtues come back again and again: wisdom, courage, humanity, justice, temperance and transcendence. This test shows which of them are most alive in you. Rate 100 short statements about how you think and act. It takes about ten minutes and gives you a clear picture of your signature strengths and how to use them more.",
-  "seoTitle": "Character Strengths Test: Discover your core virtues",
-  "seoDescription": "Which virtues define you? Take this free 10-minute character strengths test on wisdom, courage, humanity, justice, temperance and transcendence.",
+  "intro": "What do you stand for when it counts? This character strengths test is based on the VIA classification of psychologists Christopher Peterson and Martin Seligman, which groups character strengths under six virtues: wisdom, courage, humanity, justice, temperance and transcendence. You rate 100 short statements about how you think and act. Afterwards you know your signature virtue and how to use it more on purpose. The test is free to take, takes about ten minutes and you do not need an account.",
+  "seoTitle": "Character Strengths Test: Find Your Core Virtues, Free",
+  "seoDescription": "Which virtues define you? Free character strengths test based on the VIA model: wisdom, courage, humanity, justice, temperance and transcendence.",
   "items": [
     "I love finding new ways to solve old problems.",
     "I speak up for what is right, even when it is unpopular.",
@@ -150,5 +150,34 @@
       "high": "Transcendence is one of your signature virtues. You notice beauty, feel grateful, stay hopeful and bring humour and a sense of meaning to life. This makes you resilient and uplifting to be around. Use it to support others during difficult times, for example by helping them see a way forward or sharing a moment of lightness. Be careful not to brush aside real problems; hope works best when it is paired with honest action."
     }
   },
-  "summary": "Everyone has all six virtues to some degree; what differs is which ones you rely on most. Below you see how strongly each virtue shows up in your answers, with your strongest one highlighted as your signature virtue. Lower scores are not weaknesses, but areas you can grow when you choose to."
+  "summary": "Everyone has all six virtues to some degree; what differs is which ones you rely on most. Below you see how strongly each virtue shows up in your answers, with your strongest one highlighted as your signature virtue. Lower scores are not weaknesses, but areas you can grow when you choose to.",
+  "guide": {
+    "title": "How to read your character strengths result",
+    "paragraphs": [
+      "The six virtues in this test come from the VIA classification, which psychologists Christopher Peterson and Martin Seligman published in 2004. They looked at what philosophers, religions and cultures throughout history counted as good character, described 24 character strengths and grouped them under six virtues. This test measures those six virtues, not the 24 separate strengths, so you get the broad picture rather than a ranked list of 24.",
+      "What the virtues look like in daily life. Wisdom is curiosity and good judgement: the friend who asks the question nobody else thought of. Courage is doing what is right or needed when it is uncomfortable, like saying in a meeting that the plan will not work. Humanity is kindness and closeness. Justice is fairness and teamwork: the colleague who notices that the new person is never invited to lunch. Temperance is self control, patience and the ability to forgive. Transcendence covers gratitude, hope, humour and a sense of meaning.",
+      "Your signature virtue is the one that feels most like you. A simple check: using it gives you energy rather than costing it, and you would miss something if you could not use it at all. The combination tells you more. Someone high on justice and courage may be the one who speaks up for others, and gets tired of people who look away. Someone high on justice and temperance may hold exactly the same values but defend them more quietly, through fair agreements and patience.",
+      "Low scores are not flaws. Everyone has all six virtues to some degree; a lower score means you lean on that one less often. Strengths can also be overused. Humanity without some justice can turn into always helping and never saying no. Temperance without courage can mean you keep the peace when something really should be said. If one of your high scores sometimes works against you, that is worth looking at.",
+      "A practical step for this week. In a well known study by Martin Seligman and colleagues from 2005, people who used one of their top strengths in a new way every day for a week reported feeling happier, and the effect was still visible months later. Try it with your signature virtue. With wisdom, learn one thing about a colleague's work you never asked about. With courage, say one honest thing you would usually swallow. With transcendence, write down three things that went well each evening.",
+      "Know what the test can and cannot tell you. It is a self report, so it shows how you see yourself, and it says something about what you value rather than what you are skilled at. It is not a moral judgement and not a diagnosis. Taking the test is free. Right after it you see your signature virtue with a short description; your score on all six virtues, with what they mean and tips to grow them, is in the full report."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is this the VIA Survey?",
+      "a": "No. The official VIA Survey from the VIA Institute on Character measures all 24 character strengths. This test is based on the same classification by Peterson and Seligman, but measures the six virtues the strengths are grouped under. It has its own statements and is not affiliated with the VIA Institute."
+    },
+    {
+      "q": "What is the difference between character strengths and personality traits?",
+      "a": "Personality traits, such as those in the Big Five, describe how you tend to behave: outgoing or reserved, organised or spontaneous. Character strengths are about qualities that are widely valued as good, such as fairness, courage or gratitude. You can be quiet and introverted and still score very high on courage. If you want to know your traits, a Big Five personality test fits better."
+    },
+    {
+      "q": "Can you develop a character strength?",
+      "a": "Yes. Peterson and Seligman see character strengths as capacities that grow with practice, not fixed gifts. Small daily actions work best: one honest remark, one moment of patience, one thank you you would normally skip. Most people find it easier to build on a virtue that is already strong than to start from their lowest one."
+    },
+    {
+      "q": "What do I get for free?",
+      "a": "Taking the test is free and you do not need an account. After the last question you see your signature virtue with a short description. Your score on all six virtues, with what they mean for you and practical tips, is in the full report, which you pay for once. There is no subscription."
+    }
+  ]
 }

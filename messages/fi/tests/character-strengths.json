@@ -1,9 +1,9 @@
 {
   "name": "Luonteenvahvuustesti",
   "tagline": "Selvitä, mitkä perushyveet tekevät sinusta sinut.",
-  "intro": "Eri kulttuureissa ja vuosisatoina toistuvat yhä uudelleen kuusi perushyvettä: viisaus, rohkeus, inhimillisyys, oikeudenmukaisuus, kohtuullisuus ja henkisyys. Tämä testi näyttää, mitkä niistä ovat sinussa elävimpinä. Arvioi 100 lyhyttä väittämää siitä, miten ajattelet ja toimit. Testi vie noin kymmenen minuuttia ja antaa selkeän kuvan tunnusomaisista vahvuuksistasi ja siitä, miten voit hyödyntää niitä enemmän.",
-  "seoTitle": "Luonteenvahvuustesti: löydä perushyveesi",
-  "seoDescription": "Mitkä hyveet määrittävät sinua? Tee ilmainen 10 minuutin luonteenvahvuustesti viisaudesta, rohkeudesta, inhimillisyydestä, oikeudenmukaisuudesta ja muista.",
+  "intro": "Mitä puolustat, kun sillä on väliä? Tämä luonteenvahvuustesti perustuu psykologien Christopher Petersonin ja Martin Seligmanin VIA-luokitukseen, joka ryhmittelee luonteenvahvuudet kuuden hyveen alle: viisaus, rohkeus, inhimillisyys, oikeudenmukaisuus, kohtuullisuus ja henkisyys. Arvioit 100 lyhyttä väittämää siitä, miten ajattelet ja toimit. Sen jälkeen tiedät, mikä hyve on sinulle tunnusomaisin ja miten voit käyttää sitä tietoisemmin. Testi on ilmainen, vie noin kymmenen minuuttia, eikä tiliä tarvita.",
+  "seoTitle": "Luonteenvahvuustesti: mitkä ovat hyveesi? Ilmainen",
+  "seoDescription": "Mitkä luonteenvahvuudet kuvaavat sinua? Ilmainen VIA-malliin perustuva testi: viisaus, rohkeus, inhimillisyys, oikeudenmukaisuus ja muut.",
   "items": [
     "Rakastan uusien tapojen löytämistä vanhojen ongelmien ratkaisemiseen.",
     "Puolustan sitä, mikä on oikein, vaikka se olisi epäsuosittua.",
@@ -150,5 +150,34 @@
       "high": "Henkisyys on yksi tunnusomaisista hyveistäsi. Huomaat kauneuden, tunnet kiitollisuutta, pysyt toiveikkaana ja tuot elämään huumoria ja merkityksen tunnetta. Tämä tekee sinusta sinnikkään ja ilahduttavaa seuraa. Käytä sitä tukeaksesi muita vaikeina aikoina, esimerkiksi auttamalla heitä näkemään tie eteenpäin tai jakamalla keveyden hetken. Varo sivuuttamasta todellisia ongelmia; toivo toimii parhaiten, kun siihen yhdistyy rehellinen toiminta."
     }
   },
-  "summary": "Jokaisessa on kaikkia kuutta hyvettä jossain määrin; ero on siinä, mihin niistä nojaat eniten. Alla näet, kuinka vahvasti kukin hyve näkyy vastauksissasi, ja vahvin niistä on korostettu tunnusomaisena hyveenäsi. Matalammat pisteet eivät ole heikkouksia, vaan alueita, joilla voit kasvaa, kun niin päätät."
+  "summary": "Jokaisessa on kaikkia kuutta hyvettä jossain määrin; ero on siinä, mihin niistä nojaat eniten. Alla näet, kuinka vahvasti kukin hyve näkyy vastauksissasi, ja vahvin niistä on korostettu tunnusomaisena hyveenäsi. Matalammat pisteet eivät ole heikkouksia, vaan alueita, joilla voit kasvaa, kun niin päätät.",
+  "guide": {
+    "title": "Näin luet luonteenvahvuustestin tuloksen",
+    "paragraphs": [
+      "Testin kuusi hyvettä tulevat VIA-luokituksesta, jonka psykologit Christopher Peterson ja Martin Seligman julkaisivat vuonna 2004. He tutkivat, mitä filosofit, uskonnot ja kulttuurit ovat historian aikana pitäneet hyvänä luonteena, kuvasivat 24 luonteenvahvuutta ja ryhmittelivät ne kuuden hyveen alle. Tämä testi mittaa näitä kuutta hyvettä, ei 24 yksittäistä vahvuutta. Saat siis kokonaiskuvan, et 24 vahvuuden järjestystä.",
+      "Miltä hyveet näyttävät arjessa. Viisaus on uteliaisuutta ja hyvää arvostelukykyä: ystävä, joka kysyy sen, mitä kukaan muu ei tullut ajatelleeksi. Rohkeus on sitä, että teet oikein tai tarpeellisen silloinkin, kun se tuntuu epämukavalta, esimerkiksi sanot palaverissa, ettei suunnitelma toimi. Inhimillisyys on ystävällisyyttä ja läheisyyttä. Oikeudenmukaisuus on reiluutta ja yhteistyötä: työkaveri, joka huomaa, ettei uutta tulokasta koskaan pyydetä lounaalle. Kohtuullisuus on itsehillintää, kärsivällisyyttä ja kykyä antaa anteeksi. Henkisyys kattaa kiitollisuuden, toivon, huumorin ja merkityksellisyyden.",
+      "Tunnusomaisin hyveesi on se, joka tuntuu eniten sinulta. Yksinkertainen tarkistus: kun käytät sitä, se antaa energiaa eikä vie sitä, ja kaipaisit jotain, jos et voisi käyttää sitä lainkaan. Yhdistelmä kertoo vielä enemmän. Ihminen, jolla on korkeat pisteet oikeudenmukaisuudessa ja rohkeudessa, on ehkä se, joka puolustaa muita ja väsyy ihmisiin, jotka katsovat muualle. Ihminen, jolla on korkeat pisteet oikeudenmukaisuudessa ja kohtuullisuudessa, voi jakaa täsmälleen samat arvot mutta puolustaa niitä hiljaisemmin, reiluilla sopimuksilla ja kärsivällisyydellä.",
+      "Matalat pisteet eivät ole vikoja. Jokaisessa on kaikkia kuutta hyvettä; matalampi pistemäärä tarkoittaa, että nojaat siihen harvemmin. Vahvuuksia voi myös käyttää liikaa. Inhimillisyys ilman oikeudenmukaisuutta voi muuttua siihen, että autat aina etkä koskaan sano ei. Kohtuullisuus ilman rohkeutta voi tarkoittaa, että pidät rauhan silloinkin, kun jotain pitäisi sanoa. Jos jokin korkeista pisteistäsi joskus toimii sinua vastaan, siihen kannattaa kiinnittää huomiota.",
+      "Käytännön askel tälle viikolle. Martin Seligmanin ja kollegoiden tunnetussa tutkimuksessa vuodelta 2005 ihmiset, jotka viikon ajan käyttivät yhtä vahvimmista luonteenvahvuuksistaan joka päivä uudella tavalla, kokivat olevansa onnellisempia, ja vaikutus näkyi vielä kuukausien päästä. Kokeile sitä tunnusomaisimman hyveesi kanssa. Viisaus: opi jotain työkaverisi työstä, mitä et ole koskaan kysynyt. Rohkeus: sano yksi rehellinen asia, jonka yleensä nielisit. Henkisyys: kirjoita joka ilta muistiin kolme asiaa, jotka menivät hyvin.",
+      "Tiedä, mitä testi kertoo ja mitä ei. Se on itsearvio, joten se näyttää, miten näet itsesi, ja se kertoo, mitä arvostat, ei sitä, missä olet taitava. Se ei ole moraalinen tuomio eikä diagnoosi. Testin tekeminen on ilmaista. Heti sen jälkeen näet tunnusomaisimman hyveesi lyhyen kuvauksen kera; pisteesi kaikissa kuudessa hyveessä, selityksineen ja vinkkeineen niiden kehittämiseen, ovat koko raportissa."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Onko tämä VIA-testi?",
+      "a": "Ei. VIA Institute on Characterin virallinen VIA Survey mittaa kaikkia 24 luonteenvahvuutta. Tämä testi perustuu samaan Petersonin ja Seligmanin luokitukseen, mutta mittaa niitä kuutta hyvettä, joiden alle vahvuudet kuuluvat. Siinä on omat väittämät, eikä se liity VIA Instituteen."
+    },
+    {
+      "q": "Mikä ero on luonteenvahvuuksilla ja persoonallisuuden piirteillä?",
+      "a": "Persoonallisuuden piirteet, kuten Big Five, kuvaavat, miten yleensä käyttäydyt: ulospäinsuuntautuneesti vai pidättyvästi, järjestelmällisesti vai spontaanisti. Luonteenvahvuudet ovat ominaisuuksia, joita pidetään laajasti hyvinä, kuten oikeudenmukaisuus, rohkeus tai kiitollisuus. Voit olla hiljainen introvertti ja silti saada rohkeudesta erittäin korkeat pisteet. Jos haluat tietää persoonallisuuden piirteesi, Big Five persoonallisuustesti sopii paremmin."
+    },
+    {
+      "q": "Voiko luonteenvahvuutta kehittää?",
+      "a": "Voi. Peterson ja Seligman näkevät luonteenvahvuudet kykyinä, jotka kasvavat harjoittelemalla, eivät pysyvinä lahjoina. Pienet päivittäiset teot toimivat parhaiten: yksi rehellinen huomautus, yksi kärsivällinen hetki, yksi kiitos, jonka muuten jättäisit sanomatta. Useimmille on helpompaa rakentaa jo vahvan hyveen varaan kuin aloittaa heikoimmasta."
+    },
+    {
+      "q": "Mitä saan ilmaiseksi?",
+      "a": "Testin tekeminen on ilmaista, eikä tiliä tarvita. Viimeisen kysymyksen jälkeen näet tunnusomaisimman hyveesi lyhyen kuvauksen kera. Pisteesi kaikissa kuudessa hyveessä, mitä ne tarkoittavat sinulle ja käytännön vinkit, ovat koko raportissa, jonka maksat kerran. Tilausta ei ole."
+    }
+  ]
 }
