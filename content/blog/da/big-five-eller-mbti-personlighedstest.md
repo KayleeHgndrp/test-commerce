@@ -100,6 +100,8 @@ En Big Five-test passer bedre, hvis du vil forstå dig selv mere præcist: hvorf
 
 Du kan selvfølgelig også tage begge. Vores [test af de 16 personlighedstyper](/da/16-types) måler også, hvor meget du hælder til hver side på de fire skalaer, og ikke kun hvilken side. Så kan du se, om et bogstav er tydeligt eller ligger tæt på midten.
 
+Handler dit spørgsmål mindre om, hvordan du opfører dig, og mere om, hvad du står for? Så passer en [test af karakterstyrker](/da/character-strengths) bedre. Den ser på dyder som mod, retfærdighed og selvkontrol, ikke på personlighedstræk.
+
 ## Sådan får du mere ud af dit resultat
 
 1. **Se på tallene, ikke kun på etiketten.** Et bogstav baseret på 51 procent siger ikke ret meget. En score på 85 procent siger en hel del. Ligger du tæt på midten på en skala, så læs begge beskrivelser og se, hvilke dele der passer.

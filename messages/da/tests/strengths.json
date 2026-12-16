@@ -1,9 +1,9 @@
 {
   "name": "Test af dine styrker",
   "tagline": "Find dine naturlige talenter, og se, hvor de kommer til deres ret på arbejdet.",
-  "intro": "Alle har naturlige talenter: måder at tænke, føle og handle på, der falder let og giver energi. Denne test kortlægger dine talenter inden for fire områder: at få ting gjort, at påvirke andre, at opbygge relationer og at tænke. Vurder 100 korte udsagn ud fra, hvor godt de passer på dig. På omkring ti minutter lærer du dit stærkeste område at kende, hvilke roller der passer dig, og hvordan du kan bruge dine talenter mere.",
-  "seoTitle": "Styrketest: Find dine naturlige talenter",
-  "seoDescription": "Find dit stærkeste talentområde på 10 minutter: at få ting gjort, påvirke, knytte bånd eller tænke. Gratis test med ideelle roller og praktiske tips.",
+  "intro": "Hvad er mit talent? Det er ikke altid let at svare på selv. Denne talenttest ser på fire områder: at få ting gjort, at overbevise og mobilisere, at knytte bånd til andre, og at analysere og forestille sig. Du tager stilling til 100 korte udsagn om, hvad der falder dig let, og hvad der giver dig energi. Bagefter ved du, hvor dine stærkeste talenter ligger, og i hvilken slags arbejde de kommer bedst til deres ret. Testen er gratis at tage, tager omkring ti minutter, og du behøver ingen konto.",
+  "seoTitle": "Talenttest: Hvad er mit talent? Gratis styrketest",
+  "seoDescription": "Hvad er dit talent? Tag den gratis talenttest og find dit stærkeste område: at få ting gjort, at overbevise, at knytte bånd eller at analysere.",
   "items": [
     "Jeg får et ægte kick af at krydse ting af på min liste.",
     "Jeg nyder at overbevise folk om at se tingene, som jeg gør.",
@@ -136,5 +136,34 @@
       "high": "At tænke er dit stærkeste talentområde. Du analyserer, lærer, forbinder idéer og forestiller dig fremtidige muligheder med lethed. Du trives i roller som strateg, analytiker, forsker, konsulent, data scientist, arkitekt, politisk rådgiver eller produktdesigner. Brug talentet ved at tage fat på komplekse problemer, forme langsigtede planer og hjælpe andre med at se det store billede. Del din tænkning i klare, enkle trin, og sæt deadlines, så analyse bliver til handling frem for endeløs refleksion."
     }
   },
-  "summary": "Dine talenter falder inden for fire brede områder. Nedenfor kan du se, hvor stærkt hvert område viser sig i dine svar, med dit stærkeste område fremhævet som dit primære talentområde. Fokusér på at udvikle dit stærkeste område; ved de svagere områder er det ofte klogere at gå sammen med mennesker, der er stærke der, end at tvinge dig selv."
+  "summary": "Dine talenter falder inden for fire brede områder. Nedenfor kan du se, hvor stærkt hvert område viser sig i dine svar, med dit stærkeste område fremhævet som dit primære talentområde. Fokusér på at udvikle dit stærkeste område; ved de svagere områder er det ofte klogere at gå sammen med mennesker, der er stærke der, end at tvinge dig selv.",
+  "guide": {
+    "title": "Sådan læser du resultatet af talenttesten",
+    "paragraphs": [
+      "Testen fordeler dine talenter på fire områder: at få ting gjort, at overbevise og mobilisere, at knytte bånd, og at analysere og forestille sig. Gallups CliftonStrengths bruger en lignende opdeling i fire domæner. Denne test er ikke den officielle CliftonStrengths og giver dig ikke 34 separate temaer, men den ser på de samme store områder. Et talent betyder her noget, der falder dig let og giver dig energi. Altså ikke noget, du er blevet god til, fordi du var nødt til det.",
+      "Den forskel betyder mere, end man skulle tro. Tag en, der har lavet budgettet for sit team i seks år. Hun er god til det, alle regner med hende, og alligevel kommer at få ting gjort ud som hendes laveste område. Det er ikke en fejl i testen. Ofte betyder det, at evnen er ægte, men koster energi, og at hun først bliver levende i idéfasen før budgettet, ikke i regnearket. Et godt spørgsmål at stille dig selv: efter hvilke opgaver er du træt men tilfreds, og efter hvilke er du bare træt?",
+      "Se på kombinationen, ikke kun på toppen. To personer, der begge har at knytte bånd som stærkeste område, kan arbejde meget forskelligt. Er dit næststærkeste område at analysere, er du måske kollegaen, der opdager, hvorfor et team bliver ved med at støde sammen, og stille og roligt løser det. Er det at overbevise, er du snarere den, der får alle samlet i ét rum og går derfra med en beslutning. Dit stærkeste område viser, hvor din energi er. Det næste viser, hvordan du bruger den.",
+      "Dit laveste område er ikke en svaghed, du skal reparere. Den styrkebaserede tilgang, også Gallups, bygger på idéen om, at man vokser mere ved at bygge videre på det, der allerede falder let, end ved at lappe huller. I praksis: scorer du lavt på at analysere, behøver du ikke blive teamets talnørd. Men det hjælper at have en tæt på, der er det, og at vænne dig til at spørge \"hvad overser vi?\" før en stor beslutning.",
+      "Tre ting, du kan gøre i denne uge. Gå sidste uges kalender igennem og markér de timer, der passede til dit stærkeste område. Spørg en kollega eller ven, hvad de ville komme til dig for; svaret passer ofte til dit stærkeste område. Og vælg én opgave, du kan bytte eller dele med en, hvis talenter ligger et andet sted.",
+      "Vid, hvad testen kan og ikke kan. Det er en selvrapportering, så den viser, hvordan du ser dig selv lige nu, og et nyt job eller et hårdt år kan flytte billedet. Den siger intet om intelligens eller om, hvor langt du kan nå. Testen er gratis at tage. Lige bagefter ser du dit stærkeste område med en kort beskrivelse; din score på alle fire områder, med passende roller og tips til hvert, står i den fulde rapport."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Er det det samme som CliftonStrengths eller StrengthsFinder?",
+      "a": "Nej. CliftonStrengths, tidligere StrengthsFinder, er Gallups betalte test med 34 temaer fordelt på fire domæner. Denne talenttest bruger fire lignende områder, men har sine egne udsagn og giver dig ikke de 34 temaer. Den er et godt første skridt, hvis du vil vide, hvilken retning dine talenter peger i, før du betaler for noget."
+    },
+    {
+      "q": "Hvad er forskellen på et talent og en færdighed?",
+      "a": "En færdighed har du lært. Et talent falder dig naturligt og giver dig energi. Du kan være dygtig til noget, der dræner dig, for eksempel detaljeret planlægning, hvis du hellere vil finde på idéer. Testen spørger til det, der føles naturligt, så dit resultat kan være anderledes end det, du laver på arbejdet hele dagen."
+    },
+    {
+      "q": "Kan mine talenter ændre sig?",
+      "a": "Dine grundlæggende tilbøjeligheder er ret stabile hos voksne, men hvordan de viser sig, ændrer sig med dit arbejde, dit team og din livsfase. En med talent for at knytte bånd bruger det måske over for kunder i ét job og over for sit eget team i det næste. Tag testen igen efter en stor forandring, som en ny stilling, og se, hvad der har flyttet sig."
+    },
+    {
+      "q": "Hvad får jeg gratis?",
+      "a": "Det er gratis at tage testen, og du behøver ingen konto. Efter sidste spørgsmål ser du dit stærkeste talentområde med en kort beskrivelse. Din score på alle fire områder, med passende roller og praktiske tips, står i den fulde rapport, som du betaler for én gang. Der er intet abonnement."
+    }
+  ]
 }

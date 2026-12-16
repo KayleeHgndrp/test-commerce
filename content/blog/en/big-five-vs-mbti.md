@@ -100,6 +100,8 @@ A Big Five test fits better if you want to understand yourself more precisely: w
 
 And you can simply do both. Our [16 types test](/en/16-types) also measures how strongly you lean to each side of the four scales, not just which side, so you can see whether a letter is clear or close to the middle.
 
+Is your question less about how you behave and more about what you stand for? Then a [character strengths test](/en/character-strengths) fits better. It looks at virtues such as courage, fairness and self control rather than at traits.
+
 ## Practical steps to get more out of your result
 
 1. **Look at the numbers, not just the label.** A letter based on 51 percent tells you very little. A score of 85 percent tells you a lot. If a scale is near the middle, read both descriptions and see which parts fit.

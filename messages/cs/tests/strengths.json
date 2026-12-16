@@ -1,9 +1,9 @@
 {
   "name": "Test silných stránek",
   "tagline": "Objevte své přirozené talenty a kde v práci nejvíc vyniknou.",
-  "intro": "Každý má přirozené talenty: způsoby myšlení, cítění a jednání, které jdou snadno a dodávají energii. Tento test mapuje vaše talenty ve čtyřech oblastech: dotahování věcí, ovlivňování druhých, budování vztahů a myšlení. Ohodnoťte 100 krátkých tvrzení podle toho, jak dobře na vás sedí. Asi za deset minut zjistíte svou nejsilnější oblast, role, které vám sedí, a jak své talenty využívat víc.",
-  "seoTitle": "Test silných stránek: najděte své přirozené talenty",
-  "seoDescription": "Objevte za 10 minut svou nejsilnější oblast talentu: dotahování věcí, ovlivňování, vztahy, nebo myšlení. Test zdarma s ideálními rolemi a praktickými tipy.",
+  "intro": "V čem jsem dobrý? Odpovědět si na to sám není snadné. Tento talentový test se dívá na čtyři oblasti: dotahování věcí, přesvědčování a mobilizaci, budování vztahů a analýzu a představivost. Ohodnotíte 100 krátkých tvrzení o tom, co vám jde samo a co vám dodává energii. Pak víte, ve které oblasti leží vaše nejsilnější talenty a v jaké práci se nejlépe uplatní. Test je zdarma, zabere asi deset minut a nepotřebujete účet.",
+  "seoTitle": "Talentový test zdarma: test silných stránek online",
+  "seoDescription": "V čem jste přirozeně dobří? Talentový test zdarma ukáže vaši nejsilnější oblast: dotahování věcí, přesvědčování, vztahy, nebo analýzu.",
   "items": [
     "Odškrtávání položek na seznamu mi dodává opravdovou energii.",
     "Baví mě přesvědčovat lidi, aby viděli věci po mém.",
@@ -136,5 +136,34 @@
       "high": "Myšlení je vaší nejsilnější oblastí talentu. S lehkostí analyzujete, učíte se, propojujete myšlenky a představujete si budoucí možnosti. Daří se vám v rolích, jako je stratég, analytik, výzkumník, konzultant, datový vědec, architekt, poradce pro veřejné politiky nebo produktový designér. Využívejte tento talent tím, že se budete pouštět do složitých problémů, utvářet dlouhodobé plány a pomáhat druhým vidět širší souvislosti. Sdílejte své myšlenky v jasných, jednoduchých krocích a stanovujte si termíny, aby se analýza proměnila v činy, a ne v nekonečné přemítání."
     }
   },
-  "summary": "Vaše talenty spadají do čtyř širokých oblastí. Níže vidíte, jak silně se každá z nich projevuje ve vašich odpovědích, přičemž nejsilnější je zvýrazněna jako vaše hlavní oblast talentu. Soustřeďte se na rozvoj své nejsilnější oblasti; u slabších oblastí je často chytřejší spojit se s lidmi, kteří v nich vynikají, než se do nich nutit."
+  "summary": "Vaše talenty spadají do čtyř širokých oblastí. Níže vidíte, jak silně se každá z nich projevuje ve vašich odpovědích, přičemž nejsilnější je zvýrazněna jako vaše hlavní oblast talentu. Soustřeďte se na rozvoj své nejsilnější oblasti; u slabších oblastí je často chytřejší spojit se s lidmi, kteří v nich vynikají, než se do nich nutit.",
+  "guide": {
+    "title": "Jak číst výsledek talentového testu",
+    "paragraphs": [
+      "Test dělí vaše talenty do čtyř oblastí: dotahování věcí, přesvědčování a mobilizace, propojování a budování vztahů, analýza a představivost. Podobné rozdělení do čtyř domén používá i CliftonStrengths od Gallupu. Tento test není oficiální CliftonStrengths a nedává vám 34 samostatných témat, ale dívá se na stejné velké oblasti. Talent tu znamená něco, co vám jde snadno a dodává vám energii. Ne něco, v čem jste se zlepšili jen proto, že jste museli.",
+      "Ten rozdíl je důležitější, než se zdá. Vezměte si kolegyni, která šest let dělá rozpočet celého týmu. Jde jí to, všichni se na ni spoléhají, a přesto jí test vyjde dotahování věcí jako nejslabší oblast. To není chyba testu. Často to znamená, že dovednost je skutečná, ale stojí energii, a že ožije až při vymýšlení nápadů před rozpočtem, ne v tabulce samotné. Dobrá otázka pro vás: po kterých úkolech jste unavení, ale spokojení, a po kterých jen unavení?",
+      "Dívejte se na kombinaci, ne jen na první místo. Dva lidé, kterým vyšly jako nejsilnější vztahy, mohou pracovat úplně jinak. Pokud je vaše druhá oblast analýza, možná jste kolega, který pozná, proč se tým pořád hádá, a v klidu to vyřeší. Pokud je druhá přesvědčování, jste spíš ten, kdo všechny dostane do jedné místnosti a odchází s rozhodnutím. Nejsilnější oblast ukazuje, kde je vaše energie. Ta druhá ukazuje, jak ji obvykle používáte.",
+      "Nejslabší oblast není chyba, kterou musíte opravit. Přístup založený na silných stránkách, včetně toho Gallupova, vychází z myšlenky, že lidé rostou víc, když staví na tom, co jim už jde samo, než když záplatují mezery. V praxi: když vám vyjde nízko analýza, nemusíte se stát týmovým expertem na čísla. Pomůže ale mít někoho takového blízko sebe a zvyknout si před velkým rozhodnutím zeptat: co nám uniká?",
+      "Tři věci, které můžete udělat tento týden. Projděte si kalendář z minulého týdne a označte hodiny, které odpovídaly vaší nejsilnější oblasti. Zeptejte se kolegy nebo přítele, s čím by za vámi přišli; odpověď často sedí na vaši nejsilnější oblast. A vyberte jeden úkol, který můžete vyměnit nebo sdílet s někým, kdo má talenty jinde.",
+      "Vězte, co test umí a co ne. Je to sebehodnocení, takže ukazuje, jak se vidíte právě teď, a nová práce nebo těžký rok může obraz posunout. Neříká nic o inteligenci ani o tom, jak daleko to dotáhnete. Vyplnění testu je zdarma. Hned potom uvidíte svou nejsilnější oblast s krátkým popisem; skóre ve všech čtyřech oblastech, s vhodnými rolemi a tipy pro každou z nich, najdete v plné zprávě."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Je to totéž co CliftonStrengths nebo StrengthsFinder?",
+      "a": "Ne. CliftonStrengths, dříve StrengthsFinder, je placený test společnosti Gallup s 34 tématy ve čtyřech doménách. Tento talentový test používá čtyři podobné oblasti, ale má vlastní tvrzení a 34 témat vám nedá. Je to dobrý první krok, pokud chcete vědět, kterým směrem vaše talenty míří, dřív než za něco zaplatíte."
+    },
+    {
+      "q": "Jaký je rozdíl mezi talentem a dovedností?",
+      "a": "Dovednost jste se naučili. Talent vám jde přirozeně a dodává energii. Můžete být velmi zruční v něčem, co vás vyčerpává, třeba v pečlivém plánování, i když byste raději vymýšleli nápady. Test se ptá na to, co vám přijde přirozené, takže výsledek se může lišit od toho, co celý den děláte v práci."
+    },
+    {
+      "q": "Mohou se moje talenty změnit?",
+      "a": "Základní sklony jsou u dospělých poměrně stálé, ale to, jak se projevují, se mění s prací, týmem a životní fází. Člověk s talentem pro vztahy ho v jedné práci využije u zákazníků a v další u vlastního týmu. Udělejte si test znovu po velké změně, například v nové roli, a podívejte se, co se posunulo."
+    },
+    {
+      "q": "Co dostanu zdarma?",
+      "a": "Vyplnění testu je zdarma a nepotřebujete účet. Po poslední otázce uvidíte svou nejsilnější oblast talentu s krátkým popisem. Skóre ve všech čtyřech oblastech, s vhodnými rolemi a praktickými tipy, je v plné zprávě, kterou zaplatíte jednou. Není to předplatné."
+    }
+  ]
 }

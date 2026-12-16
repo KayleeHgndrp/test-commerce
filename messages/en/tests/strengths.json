@@ -1,9 +1,9 @@
 {
   "name": "Strengths Finder Test",
   "tagline": "Discover your natural talents and where they shine at work.",
-  "intro": "Everyone has natural talents: ways of thinking, feeling and acting that come easily and give energy. This test maps your talents across four domains: getting things done, influencing others, building relationships and thinking. Rate 100 short statements on how well they fit you. In about ten minutes you learn your strongest domain, the roles that suit you and how to use your talents more.",
-  "seoTitle": "Talent Test: Free Strengths Finder in 10 Minutes",
-  "seoDescription": "Discover your strongest talent domain in 10 minutes: getting things done, influencing, relating or thinking. Free test with ideal roles and practical tips.",
+  "intro": "What are you naturally good at? This talent test looks at four domains: getting things done, persuading and mobilising, connecting with people, and analysing and imagining. You rate 100 short statements about what comes easily to you and what gives you energy. Afterwards you know your strongest talent domain and the kind of work where it pays off. The test is free to take, takes about ten minutes and you do not need an account.",
+  "seoTitle": "Talent Test: Discover Your Strengths, Free and Online",
+  "seoDescription": "What are you naturally good at? This free talent test shows your strongest domain: getting things done, persuading, connecting or analysing.",
   "items": [
     "I get a real buzz from ticking items off my list.",
     "I enjoy convincing people to see things my way.",
@@ -136,5 +136,34 @@
       "high": "Thinking is your strongest talent domain. You analyse, learn, connect ideas and imagine future possibilities with ease. You thrive in roles such as strategist, analyst, researcher, consultant, data scientist, architect, policy adviser or product designer. Use this talent by tackling complex problems, shaping long-term plans and helping others see the bigger picture. Share your thinking in clear, simple steps, and set deadlines so analysis turns into action rather than endless reflection."
     }
   },
-  "summary": "Your talents fall into four broad domains. Below you see how strongly each one shows up in your answers, with your strongest domain highlighted as your main talent area. Focus on developing your top domain; for lower domains, it is often smarter to partner with people who are strong there than to force yourself."
+  "summary": "Your talents fall into four broad domains. Below you see how strongly each one shows up in your answers, with your strongest domain highlighted as your main talent area. Focus on developing your top domain; for lower domains, it is often smarter to partner with people who are strong there than to force yourself.",
+  "guide": {
+    "title": "How to read your talent test result",
+    "paragraphs": [
+      "The test sorts your talents into four domains: getting things done, persuading and mobilising, connecting and bonding, and analysing and imagining. Gallup's CliftonStrengths uses a similar split into four domains (executing, influencing, relationship building and strategic thinking). This test is not the official CliftonStrengths and does not give you 34 separate themes, but it looks at the same broad areas. A talent here means something that comes easily and gives you energy, not something you learned to do well because you had to.",
+      "That difference matters more than it sounds. Take someone who has done the budgets for their team for six years. They are good at it, people rely on them, and yet getting things done comes out as their lowest domain. That is not a mistake in the test. It often means the skill is real but costs energy, and that they come alive in the brainstorm before the budget, not in the spreadsheet. A good question to ask yourself: after which tasks do you feel tired but satisfied, and after which ones just tired?",
+      "Read the combination, not just the top. Two people with connecting as their strongest domain can work in very different ways. If your second domain is analysing, you may be the colleague who notices why a team keeps clashing and quietly sorts it out. If your second domain is persuading, you are more likely the one who gets everyone into the same room and leaves with a decision. The top domain shows where your energy is. The second shows how you tend to use it.",
+      "Your lowest domain is not a weakness you have to fix. The strengths approach, including Gallup's, starts from the idea that people grow more by building on what already comes easily than by patching what does not. In practice that means: if analysing scores low, you do not need to become the data person, but it helps to have someone near you who is, and to get used to asking \"what are we missing?\" before a big decision.",
+      "Three things you can do this week. Go through last week's calendar and mark the hours that fitted your strongest domain. Ask a colleague or friend what they would come to you for; the answer often matches your top domain. And pick one task you could swap or share with someone whose talents lie elsewhere.",
+      "Know what the test can and cannot tell you. It is a self report, so it shows how you see yourself right now, and a new job or a hard year can shift the picture. It says nothing about intelligence or about how far you can get. Taking the test is free. Right after it you see your strongest domain with a short description; your score on all four domains, with suitable roles and tips for each, is in the full report."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is this the same as CliftonStrengths or StrengthsFinder?",
+      "a": "No. CliftonStrengths, formerly called StrengthsFinder, is Gallup's paid assessment with 34 themes grouped into four domains. This test uses four similar broad domains but has its own statements and does not give you the 34 themes. It is a good first step if you want to know which direction your talents point in before you pay for anything."
+    },
+    {
+      "q": "What is the difference between a talent and a skill?",
+      "a": "A skill is something you have learned. A talent is something that comes naturally and gives you energy. You can be very skilled at something that drains you, such as detailed planning for someone who would rather come up with ideas. The test asks about what feels natural, so your result can differ from what you do at work all day."
+    },
+    {
+      "q": "Can my talents change?",
+      "a": "Your basic tendencies are fairly stable in adults, but how they show up changes with your work, your team and your stage of life. Someone with a talent for connecting may use it with customers in one job and with their own team in the next. Retake the test after a big change, such as a new role, to see what shifted."
+    },
+    {
+      "q": "What do I get for free?",
+      "a": "Taking the test is free and you do not need an account. After the last question you see your strongest talent domain with a short description. Your score on all four domains, with suitable roles and practical tips, is in the full report, which you pay for once. There is no subscription."
+    }
+  ]
 }

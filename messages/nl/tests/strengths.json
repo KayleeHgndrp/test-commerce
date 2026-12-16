@@ -1,9 +1,9 @@
 {
   "name": "Talententest",
   "tagline": "Ontdek je natuurlijke talenten en waar ze in je werk tot hun recht komen.",
-  "intro": "Iedereen heeft natuurlijke talenten: manieren van denken, voelen en handelen die vanzelf gaan en energie geven. Deze test brengt je talenten in kaart op vier domeinen: dingen voor elkaar krijgen, anderen beïnvloeden, relaties opbouwen en denken. Geef bij 100 korte uitspraken aan hoe goed ze bij je passen. In ongeveer tien minuten ontdek je je sterkste domein, de rollen die bij je passen en hoe je je talenten vaker kunt inzetten.",
-  "seoTitle": "Talententest: Ontdek je natuurlijke talenten",
-  "seoDescription": "Ontdek in 10 minuten je sterkste talentdomein: uitvoeren, beïnvloeden, verbinden of denken. Gratis test met ideale rollen en praktische tips.",
+  "intro": "Wat zijn mijn talenten? Die vraag beantwoord je niet zomaar. Deze talententest kijkt naar vier domeinen: dingen voor elkaar krijgen, overtuigen en mobiliseren, verbinden met mensen, en analyseren en verbeelden. Je geeft bij 100 korte uitspraken aan wat jou makkelijk afgaat en wat je energie geeft. Daarna weet je in welk domein je sterkste talenten liggen en in wat voor werk ze het best tot hun recht komen. Invullen is gratis, kost ongeveer tien minuten en je hebt geen account nodig.",
+  "seoTitle": "Talententest: wat zijn mijn talenten? Gratis online",
+  "seoDescription": "Wat zijn jouw talenten? Doe de gratis talententest en ontdek je sterkste domein: dingen voor elkaar krijgen, overtuigen, verbinden of analyseren.",
   "items": [
     "Ik krijg echt een kick van dingen afvinken op mijn lijstje.",
     "Ik vind het leuk om mensen van mijn kijk op dingen te overtuigen.",
@@ -136,5 +136,34 @@
       "high": "Denken is je sterkste talentdomein. Je analyseert, leert, verbindt ideeën en stelt je moeiteloos toekomstige mogelijkheden voor. Je bloeit op in rollen zoals strateeg, analist, onderzoeker, consultant, data scientist, architect, beleidsadviseur of productontwerper. Zet dit talent in door complexe problemen aan te pakken, langetermijnplannen vorm te geven en anderen te helpen het grote geheel te zien. Deel je denkwerk in duidelijke, eenvoudige stappen, en stel deadlines zodat analyse uitmondt in actie in plaats van eindeloze reflectie."
     }
   },
-  "summary": "Je talenten vallen uiteen in vier brede domeinen. Hieronder zie je hoe sterk elk domein in je antwoorden naar voren komt, met je sterkste als je belangrijkste talentgebied. Richt je op het ontwikkelen van je topdomein; voor lagere domeinen is het vaak slimmer om samen te werken met mensen die daar sterk in zijn dan om jezelf te forceren."
+  "summary": "Je talenten vallen uiteen in vier brede domeinen. Hieronder zie je hoe sterk elk domein in je antwoorden naar voren komt, met je sterkste als je belangrijkste talentgebied. Richt je op het ontwikkelen van je topdomein; voor lagere domeinen is het vaak slimmer om samen te werken met mensen die daar sterk in zijn dan om jezelf te forceren.",
+  "guide": {
+    "title": "Zo lees je de uitslag van de talententest",
+    "paragraphs": [
+      "De test verdeelt je talenten over vier domeinen: dingen voor elkaar krijgen, overtuigen en mobiliseren, verbinden, en analyseren en verbeelden. CliftonStrengths van Gallup werkt met een vergelijkbare indeling in vier domeinen. Deze test is niet de officiële CliftonStrengths en geeft je geen 34 losse thema's, maar kijkt wel naar dezelfde grote gebieden. Een talent betekent hier iets wat je makkelijk afgaat en je energie geeft. Dus niet iets wat je goed bent gaan doen omdat het nu eenmaal moest.",
+      "Dat verschil is groter dan het lijkt. Neem iemand die al zes jaar de begroting van het team maakt. Ze kan het goed, iedereen rekent op haar, en toch komt dingen voor elkaar krijgen als laagste domein uit de test. Dat is geen fout. Vaak betekent het dat de vaardigheid echt is, maar energie kost, en dat ze pas opleeft in het brainstormen vóór de begroting en niet in de spreadsheet zelf. Een goede vraag aan jezelf: na welke taken ben je moe maar voldaan, en na welke alleen maar moe?",
+      "Kijk naar de combinatie, niet alleen naar de top. Twee mensen met verbinden als sterkste domein kunnen heel anders werken. Is je tweede domein analyseren, dan ben je misschien de collega die doorheeft waarom een team steeds botst en dat rustig oplost. Is je tweede domein overtuigen, dan ben je eerder degene die iedereen in één ruimte krijgt en met een besluit naar buiten loopt. Je sterkste domein laat zien waar je energie zit. Het tweede laat zien hoe je die meestal inzet.",
+      "Je laagste domein is geen zwakte die je moet repareren. De talentgerichte aanpak, ook die van Gallup, gaat ervan uit dat mensen meer groeien door te bouwen op wat al vanzelf gaat dan door gaten te dichten. In de praktijk: scoort analyseren laag, dan hoef je niet de cijferaar van het team te worden. Het helpt wel om iemand in de buurt te hebben die dat wel is, en om er een gewoonte van te maken om vóór een groot besluit te vragen: wat zien we over het hoofd?",
+      "Drie dingen die je deze week kunt doen. Loop je agenda van vorige week door en markeer de uren die bij je sterkste domein pasten. Vraag een collega of vriend waarvoor ze bij jou zouden aankloppen; het antwoord past vaak bij je sterkste domein. En kies één taak die je kunt ruilen of delen met iemand bij wie de talenten ergens anders liggen.",
+      "Weet wat de test wel en niet kan. Het is een zelfrapportage, dus hij laat zien hoe je jezelf nu ziet. Een nieuwe baan of een zwaar jaar kan dat beeld verschuiven. Over intelligentie of over hoe ver je kunt komen zegt de test niets. Invullen is gratis. Direct na de test zie je je sterkste domein met een korte omschrijving; je score op alle vier de domeinen, met passende rollen en tips per domein, staat in het volledige rapport."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is dit hetzelfde als CliftonStrengths of StrengthsFinder?",
+      "a": "Nee. CliftonStrengths, vroeger StrengthsFinder, is de betaalde test van Gallup met 34 thema's in vier domeinen. Deze talententest gebruikt vier vergelijkbare domeinen, maar heeft eigen uitspraken en geeft je niet de 34 thema's. Het is een goede eerste stap als je wilt weten in welke richting je talenten wijzen voordat je ergens voor betaalt."
+    },
+    {
+      "q": "Wat is het verschil tussen een talent en een vaardigheid?",
+      "a": "Een vaardigheid heb je geleerd. Een talent gaat vanzelf en geeft je energie. Je kunt heel vaardig zijn in iets wat je leegtrekt, zoals strak plannen terwijl je eigenlijk liever ideeën bedenkt. De test vraagt naar wat natuurlijk voelt, dus je uitslag kan anders zijn dan wat je de hele dag op je werk doet."
+    },
+    {
+      "q": "Kunnen mijn talenten veranderen?",
+      "a": "Je basisneigingen zijn bij volwassenen redelijk stabiel, maar hoe ze zich laten zien verandert met je werk, je team en je levensfase. Iemand met talent voor verbinden zet dat in de ene baan in bij klanten en in de volgende bij het eigen team. Doe de test opnieuw na een grote verandering, zoals een nieuwe functie, en kijk wat er verschoven is."
+    },
+    {
+      "q": "Wat krijg ik gratis?",
+      "a": "Het invullen van de test is gratis en je hebt geen account nodig. Na de laatste vraag zie je je sterkste talentdomein met een korte omschrijving. Je score op alle vier de domeinen, met passende rollen en praktische tips, staat in het volledige rapport, dat je één keer betaalt. Er is geen abonnement."
+    }
+  ]
 }

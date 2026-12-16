@@ -1,9 +1,9 @@
 {
   "name": "Test charakterových silných stránok",
   "tagline": "Zistite, ktoré základné cnosti z vás robia toho, kým ste.",
-  "intro": "Naprieč kultúrami a storočiami sa znova a znova objavuje šesť základných cností: múdrosť, odvaha, ľudskosť, spravodlivosť, umiernenosť a transcendencia. Tento test ukáže, ktoré z nich sú vo vás najživšie. Ohodnoťte 100 krátkych tvrdení o tom, ako myslíte a konáte. Zaberie vám to asi desať minút a získate jasný obraz o svojich charakteristických silných stránkach a o tom, ako ich využívať viac.",
-  "seoTitle": "Test charakterových silných stránok: vaše cnosti",
-  "seoDescription": "Ktoré cnosti vás definujú? Urobte si bezplatný 10-minútový test silných stránok charakteru: múdrosť, odvaha, ľudskosť, spravodlivosť a ďalšie.",
+  "intro": "Za čím si stojíte, keď na tom záleží? Tento test charakterových silných stránok vychádza z klasifikácie VIA psychológov Christophera Petersona a Martina Seligmana, ktorá zaraďuje silné stránky charakteru pod šesť cností: múdrosť, odvahu, ľudskosť, spravodlivosť, umiernenosť a transcendenciu. Ohodnotíte 100 krátkych tvrdení o tom, ako myslíte a konáte. Potom viete, ktorá cnosť je pre vás najtypickejšia a ako ju vedome využívať viac. Test je zdarma, zaberie asi desať minút a nepotrebujete účet.",
+  "seoTitle": "Test charakterových silných stránok zdarma: vaše cnosti",
+  "seoDescription": "Ktoré cnosti vás vystihujú? Bezplatný test charakterových silných stránok podľa modelu VIA: múdrosť, odvaha, ľudskosť, spravodlivosť a ďalšie.",
   "items": [
     "Milujem hľadať nové spôsoby, ako riešiť staré problémy.",
     "Zastanem sa toho, čo je správne, aj keď to nie je populárne.",
@@ -150,5 +150,34 @@
       "high": "Transcendencia patrí k vašim charakteristickým cnostiam. Všímate si krásu, cítite vďačnosť, nestrácate nádej a do života vnášate humor a pocit zmyslu. Vďaka tomu ste odolní a vo vašej prítomnosti sa ľuďom uľaví. Využite to na podporu iných v ťažkých časoch, napríklad tým, že im pomôžete vidieť cestu vpred alebo sa s nimi podelíte o chvíľu ľahkosti. Dajte si pozor, aby ste neodsúvali skutočné problémy; nádej funguje najlepšie, keď ju sprevádza úprimné konanie."
     }
   },
-  "summary": "Každý má všetkých šesť cností v určitej miere; líši sa to, o ktoré sa opiera najviac. Nižšie vidíte, nakoľko sa každá cnosť prejavuje vo vašich odpovediach, pričom tá najsilnejšia je zvýraznená ako vaša charakteristická cnosť. Nižšie skóre nie sú slabiny, ale oblasti, ktoré môžete rozvíjať, keď sa tak rozhodnete."
+  "summary": "Každý má všetkých šesť cností v určitej miere; líši sa to, o ktoré sa opiera najviac. Nižšie vidíte, nakoľko sa každá cnosť prejavuje vo vašich odpovediach, pričom tá najsilnejšia je zvýraznená ako vaša charakteristická cnosť. Nižšie skóre nie sú slabiny, ale oblasti, ktoré môžete rozvíjať, keď sa tak rozhodnete.",
+  "guide": {
+    "title": "Ako čítať výsledok testu charakterových silných stránok",
+    "paragraphs": [
+      "Šesť cností v tomto teste pochádza z klasifikácie VIA, ktorú v roku 2004 zverejnili psychológovia Christopher Peterson a Martin Seligman. Skúmali, čo filozofi, náboženstvá a kultúry v priebehu dejín považovali za dobrý charakter, opísali 24 silných stránok charakteru a zoskupili ich pod šesť cností. Tento test meria týchto šesť cností, nie 24 jednotlivých silných stránok. Dostanete teda celkový obraz, nie poradie všetkých 24.",
+      "Ako cnosti vyzerajú v bežnom živote. Múdrosť je zvedavosť a dobrý úsudok: kamarátka, ktorá položí otázku, na ktorú nikto iný nepomyslel. Odvaha znamená urobiť to, čo je správne alebo potrebné, aj keď je to nepríjemné, napríklad povedať na porade, že plán nevyjde. Ľudskosť je láskavosť a blízkosť. Spravodlivosť je férovosť a tímová spolupráca: kolega, ktorý si všimne, že nového človeka nikto nevolá na obed. Umiernenosť je sebaovládanie, trpezlivosť a schopnosť odpustiť. Transcendencia zahŕňa vďačnosť, nádej, humor a zmysel.",
+      "Vaša najtypickejšia cnosť je tá, ktorá vám najviac pripadá ako vy. Jednoduchá kontrola: keď ju používate, energiu vám dodáva, nie berie, a niečo by vám chýbalo, keby ste ju používať nemohli. Kombinácia povie ešte viac. Človek s vysokým skóre v spravodlivosti a odvahe je možno ten, kto sa ozve za ostatných, a unavujú ho ľudia, ktorí sa pozerajú inam. Človek s vysokou spravodlivosťou a umiernenosťou môže mať presne rovnaké hodnoty, ale bráni ich pokojnejšie, férovými dohodami a trpezlivosťou.",
+      "Nízke skóre nie je chyba. Všetkých šesť cností má v sebe každý; nižšie skóre znamená, že sa o danú cnosť opierate menej často. Silné stránky sa dajú aj preháňať. Ľudskosť bez trochy spravodlivosti sa ľahko zmení na to, že vždy pomôžete a nikdy nepoviete nie. Umiernenosť bez odvahy môže znamenať, že udržiavate pokoj, aj keď by sa niečo povedať malo. Ak vám niektoré vysoké skóre občas škodí, oplatí sa na to pozrieť.",
+      "Praktický krok na tento týždeň. V známej štúdii Martina Seligmana a kolegov z roku 2005 sa ľudia, ktorí týždeň každý deň využívali jednu zo svojich najsilnejších stránok novým spôsobom, cítili šťastnejší, a účinok bol viditeľný ešte po mesiacoch. Skúste to so svojou najtypickejšou cnosťou. Pri múdrosti sa dozviete niečo o práci kolegu, na čo ste sa nikdy nepýtali. Pri odvahe povedzte jednu úprimnú vec, ktorú by ste inak prehltli. Pri transcendencii si každý večer zapíšte tri veci, ktoré sa podarili.",
+      "Vedzte, čo test dokáže a čo nie. Je to sebahodnotenie, takže ukazuje, ako sa vidíte, a vypovedá o tom, čo si ceníte, nie o tom, v čom ste zruční. Nie je to morálny súd ani diagnóza. Vyplnenie testu je zdarma. Hneď potom uvidíte svoju najtypickejšiu cnosť s krátkym popisom; skóre vo všetkých šiestich cnostiach, s vysvetlením a tipmi, ako ich rozvíjať, nájdete v plnej správe."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Je to test VIA?",
+      "a": "Nie. Oficiálny VIA Survey od VIA Institute on Character meria všetkých 24 silných stránok charakteru. Tento test vychádza z rovnakej klasifikácie Petersona a Seligmana, ale meria šesť cností, pod ktoré silné stránky patria. Má vlastné tvrdenia a s VIA Institute nie je spojený."
+    },
+    {
+      "q": "Aký je rozdiel medzi charakterovými silnými stránkami a osobnostnými črtami?",
+      "a": "Osobnostné črty, napríklad v modeli Veľkej päťky, opisujú, ako sa zvyčajne správate: spoločensky alebo zdržanlivo, organizovane alebo spontánne. Charakterové silné stránky sú vlastnosti, ktoré sa všeobecne považujú za dobré, ako spravodlivosť, odvaha alebo vďačnosť. Môžete byť tichý introvert a napriek tomu mať veľmi vysoké skóre v odvahe. Ak chcete poznať svoje osobnostné črty, lepšie sa hodí test Veľkej päťky."
+    },
+    {
+      "q": "Dá sa charakterová silná stránka rozvíjať?",
+      "a": "Áno. Peterson a Seligman chápu silné stránky charakteru ako schopnosti, ktoré rastú cvičením, nie ako pevne dané dary. Najlepšie fungujú malé každodenné kroky: jedna úprimná poznámka, chvíľa trpezlivosti, jedno poďakovanie, ktoré by ste inak vynechali. Väčšine ľudí ide ľahšie stavať na cnosti, ktorá je už silná, než začínať pri tej najslabšej."
+    },
+    {
+      "q": "Čo dostanem zdarma?",
+      "a": "Vyplnenie testu je zdarma a nepotrebujete účet. Po poslednej otázke uvidíte svoju najtypickejšiu cnosť s krátkym popisom. Skóre vo všetkých šiestich cnostiach, s tým, čo pre vás znamenajú, a praktickými tipmi, je v plnej správe, ktorú zaplatíte raz. Nie je to predplatné."
+    }
+  ]
 }

@@ -1,9 +1,9 @@
 {
   "name": "Test af karakterstyrker",
   "tagline": "Find ud af, hvilke grundlæggende dyder gør dig til den, du er.",
-  "intro": "På tværs af kulturer og århundreder vender seks grundlæggende dyder tilbage igen og igen: visdom, mod, medmenneskelighed, retfærdighed, mådehold og transcendens. Denne test viser, hvilke af dem der er mest levende i dig. Tag stilling til 100 korte udsagn om, hvordan du tænker og handler. Det tager omkring ti minutter og giver dig et klart billede af dine kendetegnende styrker, og hvordan du kan bruge dem mere.",
-  "seoTitle": "Karakterstyrker-test: Find dine grundlæggende dyder",
-  "seoDescription": "Hvilke dyder kendetegner dig? Tag den gratis test på 10 minutter om visdom, mod, medmenneskelighed, retfærdighed, mådehold og transcendens.",
+  "intro": "Hvad står du for, når det gælder? Denne test af karakterstyrker bygger på VIA-klassifikationen fra psykologerne Christopher Peterson og Martin Seligman, som samler karakterstyrker under seks dyder: visdom, mod, medmenneskelighed, retfærdighed, mådehold og transcendens. Du tager stilling til 100 korte udsagn om, hvordan du tænker og handler. Bagefter kender du din mest karakteristiske dyd, og hvordan du kan bruge den mere bevidst. Testen er gratis, tager omkring ti minutter, og du behøver ingen konto.",
+  "seoTitle": "Karakterstyrker test: Hvilke dyder kendetegner dig?",
+  "seoDescription": "Hvilke karakterstyrker har du? Gratis test bygget på VIA-modellen: visdom, mod, medmenneskelighed, retfærdighed, mådehold og transcendens.",
   "items": [
     "Jeg elsker at finde nye måder at løse gamle problemer på.",
     "Jeg siger fra for det, der er rigtigt, også når det er upopulært.",
@@ -150,5 +150,34 @@
       "high": "Transcendens er en af dine kendetegnende dyder. Du lægger mærke til skønhed, føler taknemmelighed, bevarer håbet og bringer humor og en følelse af mening ind i livet. Det gør dig robust og opløftende at være sammen med. Brug det til at støtte andre i svære tider, for eksempel ved at hjælpe dem med at se en vej frem eller dele et øjebliks lethed. Pas på ikke at feje reelle problemer til side; håb virker bedst sammen med ærlig handling."
     }
   },
-  "summary": "Alle har alle seks dyder i en vis grad; forskellen ligger i, hvilke man læner sig mest op ad. Nedenfor kan du se, hvor stærkt hver dyd viser sig i dine svar, med den stærkeste fremhævet som din kendetegnende dyd. Lavere scorer er ikke svagheder, men områder, du kan udvikle, når du vælger det."
+  "summary": "Alle har alle seks dyder i en vis grad; forskellen ligger i, hvilke man læner sig mest op ad. Nedenfor kan du se, hvor stærkt hver dyd viser sig i dine svar, med den stærkeste fremhævet som din kendetegnende dyd. Lavere scorer er ikke svagheder, men områder, du kan udvikle, når du vælger det.",
+  "guide": {
+    "title": "Sådan læser du resultatet af testen af karakterstyrker",
+    "paragraphs": [
+      "De seks dyder i testen kommer fra VIA-klassifikationen, som psykologerne Christopher Peterson og Martin Seligman udgav i 2004. De så på, hvad filosoffer, religioner og kulturer gennem historien har regnet for god karakter, beskrev 24 karakterstyrker og samlede dem under seks dyder. Denne test måler de seks dyder, ikke de 24 enkelte styrker. Du får altså det store billede, ikke en rangliste med 24.",
+      "Sådan ser dyderne ud i hverdagen. Visdom er nysgerrighed og god dømmekraft: vennen, der stiller det spørgsmål, ingen andre tænkte på. Mod er at gøre det rigtige eller nødvendige, når det er ubehageligt, for eksempel at sige på et møde, at planen ikke holder. Medmenneskelighed er venlighed og nærhed. Retfærdighed er fairness og samarbejde: kollegaen, der lægger mærke til, at den nye aldrig bliver spurgt med til frokost. Mådehold er selvkontrol, tålmodighed og evnen til at tilgive. Transcendens handler om taknemmelighed, håb, humor og mening.",
+      "Din karakteristiske dyd er den, der føles mest som dig. Et enkelt tjek: når du bruger den, giver den energi i stedet for at koste energi, og du ville savne noget, hvis du ikke kunne bruge den. Kombinationen siger endnu mere. En, der scorer højt på retfærdighed og mod, er måske den, der siger fra på andres vegne, og bliver træt af folk, der kigger væk. En, der scorer højt på retfærdighed og mådehold, kan have præcis de samme værdier, men forsvarer dem mere stille, gennem fair aftaler og tålmodighed.",
+      "Lave scorer er ikke fejl. Alle har alle seks dyder i sig; en lavere score betyder, at du læner dig mindre ofte op ad den. Styrker kan også bruges for meget. Medmenneskelighed uden lidt retfærdighed kan blive til altid at hjælpe og aldrig sige nej. Mådehold uden mod kan betyde, at du bevarer freden, når noget egentlig burde siges. Hvis en af dine høje scorer nogle gange arbejder imod dig, er det værd at se nærmere på.",
+      "Et praktisk skridt i denne uge. I et kendt studie af Martin Seligman og kolleger fra 2005 følte folk, der en uge brugte en af deres stærkeste styrker på en ny måde hver dag, sig gladere, og effekten kunne stadig ses måneder senere. Prøv det med din karakteristiske dyd. Med visdom: lær noget om en kollegas arbejde, som du aldrig har spurgt til. Med mod: sig én ærlig ting, du normalt ville sluge. Med transcendens: skriv hver aften tre ting ned, der gik godt.",
+      "Vid, hvad testen kan og ikke kan. Det er en selvrapportering, så den viser, hvordan du ser dig selv, og den siger noget om, hvad du værdsætter, ikke om hvad du er dygtig til. Den er hverken en moralsk dom eller en diagnose. Testen er gratis at tage. Lige bagefter ser du din karakteristiske dyd med en kort beskrivelse; din score på alle seks dyder, med forklaring og tips til at udvikle dem, står i den fulde rapport."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Er det VIA-testen?",
+      "a": "Nej. Den officielle VIA Survey fra VIA Institute on Character måler alle 24 karakterstyrker. Denne test bygger på den samme klassifikation fra Peterson og Seligman, men måler de seks dyder, styrkerne hører under. Den har sine egne udsagn og er ikke tilknyttet VIA Institute."
+    },
+    {
+      "q": "Hvad er forskellen på karakterstyrker og personlighedstræk?",
+      "a": "Personlighedstræk, som i Big Five, beskriver, hvordan du typisk opfører dig: udadvendt eller tilbageholdende, organiseret eller spontan. Karakterstyrker handler om egenskaber, der bredt ses som gode, som retfærdighed, mod eller taknemmelighed. Du kan være stille og introvert og alligevel score meget højt på mod. Vil du kende dine personlighedstræk, passer en Big Five personlighedstest bedre."
+    },
+    {
+      "q": "Kan man udvikle en karakterstyrke?",
+      "a": "Ja. Peterson og Seligman ser karakterstyrker som evner, der vokser med øvelse, ikke som faste gaver. Små daglige handlinger virker bedst: én ærlig bemærkning, ét øjeblik med tålmodighed, ét tak, du ellers ville springe over. De fleste har lettere ved at bygge videre på en dyd, der allerede er stærk, end at starte med den laveste."
+    },
+    {
+      "q": "Hvad får jeg gratis?",
+      "a": "Det er gratis at tage testen, og du behøver ingen konto. Efter sidste spørgsmål ser du din karakteristiske dyd med en kort beskrivelse. Din score på alle seks dyder, med hvad de betyder for dig og praktiske tips, står i den fulde rapport, som du betaler for én gang. Der er intet abonnement."
+    }
+  ]
 }

@@ -103,7 +103,7 @@ Er du nysgerrig efter, hvilken af de fire der fylder mest hos dig? Vores [impost
 Du kan ikke slukke for følelsen. Men du kan sørge for, at den ikke bestemmer, hvad du gør. De her skridt hjælper de fleste.
 
 1. **Spørg, hvor lang tid det tog andre.** Spørg to kolleger, hvor lang tid der gik, før de følte sig hjemme i jobbet. Svaret er næsten altid længere, end du tror, og det giver dig en realistisk målestok.
-2. **Før en kort bevisliste.** Skriv hver fredag tre ting ned, der gik godt i ugen, uanset hvor små. Et tak i chatten, et problem du løste, et spørgsmål du kunne svare på. Efter en måned har du noget at læse, når stemmen bliver høj.
+2. **Før en kort bevisliste.** Skriv hver fredag tre ting ned, der gik godt i ugen, uanset hvor små. Et tak i chatten, et problem du løste, et spørgsmål du kunne svare på. Efter en måned har du noget at læse, når stemmen bliver høj. Har du svært ved at sige, hvad du egentlig er god til, kan vores [talenttest](/da/strengths) give dig ord for det.
 3. **Bed om feedback tidligt og konkret.** Vent ikke til medarbejdersamtalen. Spørg din leder efter to til tre uger: "Hvad går godt, og hvad vil du gerne se mere af?" Et konkret svar er langt lettere at håndtere end de historier, du digter i stilhed.
 4. **Stil ét rigtigt spørgsmål per møde.** Det føles risikabelt, men folk opfatter som regel spørgsmål som interesse, ikke som svaghed. Og du lærer hurtigere.
 5. **Sæt en grænse for forberedelsen.** Beslut på forhånd, hvor meget tid en opgave fortjener, og aflever, når tiden er gået. Godt nok til tiden slår perfekt tre dage for sent.

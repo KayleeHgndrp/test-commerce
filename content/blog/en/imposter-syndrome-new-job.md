@@ -103,7 +103,7 @@ Curious which of the four is strongest for you? The [imposter syndrome test](/en
 You cannot switch the feeling off. You can make sure it does not decide what you do. These steps help most people.
 
 1. **Ask how long it took others.** Ask two colleagues how long it took them to feel at home in this job. The answer is almost always longer than you think, and it gives you a realistic yardstick.
-2. **Keep a short evidence list.** Every Friday, write down three things that went well that week, however small. A thank you in a chat, a problem you solved, a question you answered. After a month you have something to read when the voice gets loud.
+2. **Keep a short evidence list.** Every Friday, write down three things that went well that week, however small. A thank you in a chat, a problem you solved, a question you answered. After a month you have something to read when the voice gets loud. If you find it hard to say what you are actually good at, our [talent test](/en/strengths) can give you words for it.
 3. **Ask for feedback early and specifically.** Do not wait for your review. After two or three weeks, ask your manager: "What is going well, and what would you like to see more of?" A concrete answer is much easier to handle than the stories you make up in silence.
 4. **Ask one real question per meeting.** It feels risky, but people usually read questions as interest, not weakness. And you learn faster.
 5. **Set a limit on preparation.** Decide in advance how much time a task deserves, and hand it in when that time is up. Good enough on time beats perfect three days late.

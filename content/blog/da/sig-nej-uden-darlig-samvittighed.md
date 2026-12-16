@@ -166,7 +166,7 @@ Det er nyttigt, fordi "jeg er en pleaser" er ret vagt. Den, der mest undgår kon
 
 Hvad testen ikke gør: den stiller ingen diagnose og kender ikke sammenhængen i dit liv. Passer du en syg forælder eller er bange for at miste dit job, kan det være et fornuftigt valg at sige ja oftere i stedet for et mønster. Din score er også et øjebliksbillede. I en stresset periode kan den være højere end normalt.
 
-Mange pleasere scorer også højt på venlighed, et af de fem Big Five-træk. Er du nysgerrig efter, hvor du ligger på det og de fire andre, viser den gratis [personlighedstest](/da/personality) din profil.
+Mange pleasere scorer også højt på venlighed, et af de fem Big Five-træk. Er du nysgerrig efter, hvor du ligger på det og de fire andre, viser den gratis [personlighedstest](/da/personality) din profil. Bag trangen til at please andre ligger der ofte en ægte styrke, som venlighed eller en stærk retfærdighedssans. Vores [test af karakterstyrker](/da/character-strengths) viser, hvilke dyder du læner dig mest op ad, så du kan beholde det gode i dem, mens du øver dig i at sige nej.
 
 At være pleaser er ikke en lidelse. Men hvis al den given gør dig udmattet, eller hvis frygten for andres reaktioner holder dig fra at leve, som du gerne vil, kan det hjælpe at tale med din læge eller en psykolog. Man kan lære at stå ved sig selv, og du behøver ikke gøre det alene.
 

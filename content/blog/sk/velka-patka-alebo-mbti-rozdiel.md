@@ -100,6 +100,8 @@ Test Big Five sa hodí viac, ak chceš sám seba pochopiť presnejšie: prečo �
 
 Samozrejme môžeš urobiť oba. Náš [test 16 typov osobnosti](/sk/16-types) meria aj to, ako silno sa na každej zo štyroch škál prikláňaš k jednej strane, nielen ku ktorej. Uvidíš tak, či je písmeno jasné, alebo leží blízko stredu.
 
+Ide ti menej o to, ako sa správaš, a viac o to, za čím si stojíš? Potom sa viac hodí [test charakterových silných stránok](/sk/character-strengths). Pozerá sa na cnosti ako odvaha, spravodlivosť a sebaovládanie, nie na osobnostné črty.
+
 ## Ako z výsledku vyťažiť viac
 
 1. **Pozeraj sa na čísla, nielen na nálepku.** Písmeno založené na 51 percentách toho veľa nepovie. Skóre 85 percent povie veľa. Ak si na niektorej škále blízko stredu, prečítaj si oba opisy a sleduj, ktoré časti sedia.

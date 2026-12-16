@@ -103,7 +103,7 @@ Benieuwd welke van de vier bij jou het sterkst is? De [impostersyndroom test](/n
 Het gevoel uitzetten lukt niet. Wel kun je ervoor zorgen dat het niet bepaalt wat je doet. Deze stappen helpen de meeste mensen.
 
 1. **Vraag hoe lang het bij anderen duurde.** Vraag twee collega's hoe lang het duurde voordat ze zich thuis voelden in dit werk. Het antwoord is bijna altijd langer dan je denkt, en het geeft je een realistische maatstaf.
-2. **Houd een kort bewijslijstje bij.** Schrijf elke vrijdag drie dingen op die die week goed gingen, hoe klein ook. Een bedankje in de chat, een probleem dat je oploste, een vraag die je kon beantwoorden. Na een maand heb je iets om terug te lezen als het stemmetje hard wordt.
+2. **Houd een kort bewijslijstje bij.** Schrijf elke vrijdag drie dingen op die die week goed gingen, hoe klein ook. Een bedankje in de chat, een probleem dat je oploste, een vraag die je kon beantwoorden. Na een maand heb je iets om terug te lezen als het stemmetje hard wordt. Vind je het lastig om te zeggen waar je eigenlijk goed in bent, dan geeft onze [talententest](/nl/strengths) je daar woorden voor.
 3. **Vraag vroeg en concreet om feedback.** Wacht niet op je beoordelingsgesprek. Vraag na twee of drie weken aan je leidinggevende: "Wat gaat goed, en waar zou je meer van willen zien?" Een concreet antwoord is veel makkelijker te hanteren dan de verhalen die je in stilte verzint.
 4. **Stel één echte vraag per overleg.** Het voelt spannend, maar mensen zien vragen meestal als interesse, niet als zwakte. En je leert er sneller door.
 5. **Zet een grens aan je voorbereiding.** Bepaal vooraf hoeveel tijd een taak verdient en lever in als die tijd om is. Goed genoeg op tijd is beter dan perfect en drie dagen te laat.

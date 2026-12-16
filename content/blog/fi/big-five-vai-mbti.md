@@ -100,6 +100,8 @@ Big Five -testi sopii paremmin, jos haluat ymmärtää itseäsi tarkemmin: miksi
 
 Voit tietysti tehdä molemmat. [16 persoonallisuustyypin testimme](/fi/16-types) mittaa myös sitä, kuinka vahvasti kallistut kummallekin puolelle neljällä asteikolla, eikä vain sitä, kummalle puolelle. Näet siis, onko kirjain selvä vai lähellä keskikohtaa.
 
+Kiinnostaako sinua vähemmän se, miten käyttäydyt, ja enemmän se, mitä puolustat? Silloin [luonteenvahvuustesti](/fi/character-strengths) sopii paremmin. Se tarkastelee hyveitä, kuten rohkeutta, oikeudenmukaisuutta ja itsehillintää, eikä persoonallisuuden piirteitä.
+
 ## Näin saat tuloksesta enemmän irti
 
 1. **Katso lukuja, älä pelkkää nimikettä.** Kirjain, joka perustuu 51 prosenttiin, ei kerro paljon. 85 prosentin pistemäärä kertoo paljon. Jos olet jollain asteikolla lähellä keskikohtaa, lue molemmat kuvaukset ja katso, mitkä osat sopivat.

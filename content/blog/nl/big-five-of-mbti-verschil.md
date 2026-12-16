@@ -100,6 +100,8 @@ Een Big Five-test past beter als je jezelf preciezer wilt begrijpen: waarom somm
 
 Je kunt natuurlijk ook allebei doen. Onze [test met 16 persoonlijkheden](/nl/16-types) meet ook hoe sterk je op elk van de vier schalen naar een kant neigt, en niet alleen welke kant. Zo zie je of een letter duidelijk is of dicht bij het midden ligt.
 
+Gaat je vraag minder over hoe je je gedraagt en meer over waar je voor staat? Dan past een [karaktersterktentest](/nl/character-strengths) beter. Die kijkt naar deugden als moed, rechtvaardigheid en zelfbeheersing, niet naar persoonlijkheidskenmerken.
+
 ## Zo haal je meer uit je uitslag
 
 1. **Kijk naar de cijfers, niet alleen naar het label.** Een letter op basis van 51 procent zegt weinig. Een score van 85 procent zegt veel. Zit je op een schaal dicht bij het midden, lees dan beide beschrijvingen en kijk welke stukken passen.
