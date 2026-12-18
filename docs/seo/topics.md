@@ -8,6 +8,7 @@ Zet na publicatie de datum en de Engelse slug erbij. Voeg nieuwe onderwerpen toe
 
 | Datum | translationKey | Onderwerp | Test |
 |---|---|---|---|
+| 2026-12-18 | strengths-talent-test (en: how-to-find-your-talents) | Wat zijn mijn talenten? Zeven manieren om erachter te komen (energielijstje, flow, sneller leren, waarvoor mensen aankloppen, ergernis als keerzijde, jeugd, Reflected Best Self Exercise uit HBR 2005), wat als je denkt dat je geen talent hebt, vier domeinen en job crafting (Wrzesniewski en Dutton 2001), verschil met karaktersterktes, eerlijke testsectie en een plan voor vier weken (bovenaan de wachtrij; Search Console 1 t/m 14 nov: "talententest" NL 24 vertoningen pos 35, "talenten test" 23, "wat zijn mijn talenten test" 22, "talent tester" EN 20 pos 15, "hvad er mit talent" DA pos 27). Alleen in de 7 focustalen. Gratis uitslag = sterkste domein met korte omschrijving (outcome top). Links naar strengths (2x), character-strengths, impostersyndroom, nee zeggen, DISC en Big Five of MBTI. | strengths |
 | 2026-12-11 | imposter-syndrome-new-job (en: imposter-syndrome-new-job) | Impostersyndroom in een nieuwe baan: waarom het in de eerste maanden piekt, verschil met echt tekortschieten, wat helpt in de eerste 90 dagen (bovenaan de wachtrij; Search Console 1 t/m 14 nov: "bluffsyndromet test" SV pos 10, "imposter test" DA pos 11). Alleen in de 7 focustalen. Zelfde PR: chronotype-artikel beloofde ten onrechte dat de gratis uitslag de sterkste kant toont, rechtgezet in 7 talen. | imposter |
 | 2026-12-04 | chronotype-morning-evening (en: morning-person-or-night-owl-chronotype) | Ochtendmens of avondmens: wat je chronotype zegt, sociale jetlag en hoe je je dag op je ritme plant (bovenaan de wachtrij; Search Console 4 t/m 11 nov: "døgnrytme test" DA pos 9, "a eller b menneske test" en "a- eller b-menneske test" DA pos 8, geen gezondheidstest). Alleen in de 7 focustalen. | chronotype |
 | 2026-11-27 | big-five-vs-mbti (en: big-five-vs-mbti) | Big Five of MBTI: welke persoonlijkheidstest is betrouwbaarder, hokjes tegenover schalen en waarom je 16 persoonlijkheden-type kan wisselen (bovenaan de wachtrij; Search Console 28 dagen: "16 persoonlijkheden" NL pos 10, "16 persoonallisuustyyppiä" FI pos 9, "16 personlighedstyper test" DA pos 12,5, "big five" pos 39). Alleen in de 7 focustalen. | big-five, 16-types |
@@ -36,7 +37,6 @@ Taalvoorrang (9 nov 2026): de meeste vertoningen komen uit DA, SV, CS, DE en FI,
 
 | translationKey | Onderwerp | Test | Zoekvraag (en) |
 |---|---|---|---|
-| strengths-talent-test | Wat zijn je talenten? Zo ontdek je je sterkste kanten | strengths | talent test |
 | trauma-signs-ptsd | Signalen van onverwerkt trauma, en wanneer het PTSS kan zijn | trauma | trauma test |
 | procrastination-types | De vier soorten uitstellers, en welke jij bent | procrastination | types of procrastinators |
 | career-test-what-job-suits-me | Welk beroep past bij mijn persoonlijkheid | career | what job suits my personality |
