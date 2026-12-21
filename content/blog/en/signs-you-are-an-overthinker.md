@@ -2,7 +2,7 @@
 title: "Signs you are an overthinker, and how to stop at night"
 description: "Replaying conversations, imagining the worst, getting stuck on small choices. The signs of overthinking, why it gets worse at night and what actually helps you switch off."
 date: 2026-11-02
-updated: 2026-11-16
+updated: 2026-12-21
 author: "Personality Reveal editorial team"
 category: "Wellbeing"
 tags: [overthinking, rumination, worry, sleep, anxiety]
@@ -26,7 +26,7 @@ faq:
 
 You are probably an overthinker if you often replay conversations, picture what could go wrong before it happens, or spend far longer on small decisions than they deserve. Overthinking is not the same as being thoughtful. It is thinking that goes round in circles and leaves you more tired than before, and for many people it peaks the moment the lights go out.
 
-The good news is that it is a habit, and habits can be shifted. Below you will find the most common signs, three situations you may recognise, why the night is so hard, and what you can do about it this evening.
+A quick way to tell the difference: the next time a thought keeps coming back, give it ten minutes on paper. If after ten minutes you have a next step, a decision or a message you can send, you were thinking. If you are back at the same question with tighter shoulders than before, you were overthinking.
 
 ## What overthinking actually is
 
@@ -92,6 +92,12 @@ Second, you are tired. A tired brain is worse at putting things in perspective a
 Third, there is nothing you can do. You cannot call the bank, fix the report or talk to your partner while they are asleep. Worry thrives on problems you cannot act on yet, because the mind keeps trying to solve them anyway.
 
 Finally, the bed can become linked to thinking. If you lie awake worrying night after night, your brain learns that bed is the place where the thinking happens. That is why sleep experts often advise getting up when you cannot sleep, so the link is broken.
+
+### Overthinking or simply a night owl?
+
+Not every late night is overthinking. If you are wide awake at eleven but your head is calm, and you fall asleep easily at one on a free evening, your body clock may simply run later than your alarm. That is your chronotype, and tricks against worry will not change it.
+
+The two do get mixed up. A night owl who goes to bed at eleven because of an early start lies awake for an hour first, and that empty hour is exactly where the thinking begins. So ask yourself what you lie awake with: a calm but alert head, or the same three worries on repeat. Our article on [morning people and night owls](/en/blog/morning-person-or-night-owl-chronotype) explains how to recognise your own rhythm and what you can still adjust.
 
 ## How to recognise your own pattern
 

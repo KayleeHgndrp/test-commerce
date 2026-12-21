@@ -2,7 +2,7 @@
 title: "Jak říkat ne bez výčitek svědomí, když se snažíš vyhovět všem"
 description: "Řekneš ano dřív, než se stihneš zamyslet, a když už odmítneš, výčitky tě pronásledují celý večer. Proč je pro lidi, kteří chtějí vyhovět všem, tak těžké říct ne, jak ten vzorec poznat u sebe a co konkrétně říct."
 date: 2026-11-06
-updated: 2026-11-30
+updated: 2026-12-21
 author: "Redakce Personality Reveal"
 category: "Vztahy"
 tags: [vyhovování druhým, hranice, říkat ne, pocit viny, asertivita]
@@ -160,7 +160,7 @@ Někteří people pleaseři se nebojí ani tak samotného konfliktu jako chvíle
 
 ## Co test vyhovování druhým řekne a co ne
 
-Náš [test vyhovování druhým](/cs/people-pleaser) se ptá, jak často se ve tvém běžném životě objevují určité myšlenky a situace, a dá ti skóre ve čtyřech oblastech: potřeba uznání, potíže s hranicemi, zanedbávání sebe a vyhýbání se konfliktům. Uvidíš, které jsou vysoké a které nízké, a ke každé dostaneš praktické tipy.
+Náš [test vyhovování druhým](/cs/people-pleaser) se ptá, jak často se ve tvém běžném životě objevují určité myšlenky a situace, a dá ti skóre ve čtyřech oblastech: potřeba uznání, potíže s hranicemi, zanedbávání sebe a vyhýbání se konfliktům. Vyplnění je zdarma a hned potom uvidíš, které čtyři oblasti test měří. Skóre v každé oblasti, které jsou vysoké a které nízké, i praktické tipy ke každé najdeš v plné zprávě.
 
 To se hodí, protože „jsem people pleaser“ je dost obecné. Kdo se hlavně vyhýbá konfliktům, potřebuje jiné kroky než ten, kdo hlavně zanedbává vlastní odpočinek. Když znáš svou nejsilnější stránku, víš, kde začít.
 

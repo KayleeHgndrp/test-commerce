@@ -2,7 +2,7 @@
 title: "Tegn på at du overtænker, og sådan stopper du tankemylderet om aftenen"
 description: "Du genafspiller samtaler, forestiller dig det værste og går i stå ved små valg. Tegnene på at du tænker for meget, hvorfor det bliver værre om aftenen, og hvad der faktisk hjælper dig med at slappe af."
 date: 2026-11-02
-updated: 2026-11-16
+updated: 2026-12-21
 author: "Redaktionen hos Personality Reveal"
 category: "Trivsel"
 tags: [overtænkning, grublerier, bekymringer, søvn, tankemylder]
@@ -26,7 +26,7 @@ faq:
 
 Du overtænker sandsynligvis, hvis du ofte genafspiller samtaler i hovedet, på forhånd forestiller dig alt det, der kan gå galt, eller bruger langt mere tid på små beslutninger, end de fortjener. At overtænke er ikke det samme som at være eftertænksom. Det er tanker, der kører i ring og efterlader dig mere træt end før, og hos mange er de stærkest, lige når lyset slukkes.
 
-Den gode nyhed er, at det er en vane, og vaner kan ændres. Her finder du de mest almindelige tegn, tre situationer du måske genkender, forklaringen på hvorfor aftenen er så svær, og hvad du kan gøre allerede i aften.
+En hurtig måde at mærke forskellen på: Næste gang en tanke bliver ved med at komme tilbage, så giv den ti minutter på papir. Har du bagefter et næste skridt, en beslutning eller en besked, du kan sende, så tænkte du dig om. Er du efter ti minutter tilbage ved det samme spørgsmål med mere spændte skuldre end før, så overtænkte du.
 
 ## Hvad overtænkning egentlig er
 
@@ -92,6 +92,12 @@ For det andet er du træt. En træt hjerne er dårligere til at se tingene i per
 For det tredje kan du ikke gøre noget. Du kan ikke ringe til banken, gøre rapporten færdig eller tale med din partner, mens vedkommende sover. Bekymringer trives med problemer, du endnu ikke kan handle på, fordi hovedet alligevel forsøger at løse dem.
 
 Endelig kan sengen blive forbundet med grublerier. Hvis du ligger vågen og tænker nat efter nat, lærer hjernen, at sengen er stedet, hvor man tænker. Derfor råder søvneksperter ofte til at stå op, når man ikke kan sove, så forbindelsen bliver brudt.
+
+### Overtænkning eller bare et B-menneske?
+
+Ikke alle sene aftener handler om overtænkning. Er du lysvågen klokken elleve, men har et roligt hoved, og falder du let i søvn klokken et på en fri aften, så går dit indre ur måske bare senere end dit vækkeur. Det er din døgnrytme, og tricks mod bekymringer ændrer ikke på den.
+
+De to blandes dog tit sammen. Et B-menneske, der går i seng klokken elleve, fordi vækkeuret ringer tidligt, ligger først vågen en time, og det er præcis i den tomme time, at tankerne begynder at køre. Spørg derfor dig selv, hvad du ligger vågen med: et roligt, men vågent hoved, eller de samme tre bekymringer på gentagelse. Vores artikel om [A-menneske eller B-menneske](/da/blog/a-menneske-eller-b-menneske-dognrytme) forklarer, hvordan du genkender din egen rytme, og hvad du stadig kan justere.
 
 ## Sådan genkender du dit eget mønster
 

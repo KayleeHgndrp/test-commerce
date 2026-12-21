@@ -2,7 +2,7 @@
 title: "How to say no without feeling guilty when you are a people pleaser"
 description: "You say yes before you have even thought about it, and when you do say no, the guilt keeps you up. Why saying no is so hard for people pleasers, how to spot the pattern in yourself and what to actually say."
 date: 2026-11-06
-updated: 2026-11-30
+updated: 2026-12-21
 author: "Personality Reveal editorial team"
 category: "Relationships"
 tags: [people pleasing, boundaries, saying no, guilt, assertiveness]
@@ -160,7 +160,7 @@ Some people pleasers are not so much afraid of the conflict itself as of the mom
 
 ## What the people pleaser test does and does not tell you
 
-Our [people pleaser test](/en/people-pleaser) asks how often certain thoughts and situations occur in your daily life and gives you a score on four sides: need for approval, trouble with boundaries, self neglect and conflict avoidance. You see which ones are high and which are low, and you get practical tips for each.
+Our [people pleaser test](/en/people-pleaser) asks how often certain thoughts and situations occur in your daily life and gives you a score on four sides: need for approval, trouble with boundaries, self neglect and conflict avoidance. Taking it is free, and right after it you see the four sides it measures. Your score on each side, which ones are high and which are low, and practical tips for each are in the full report.
 
 That is useful because "I'm a people pleaser" is quite vague. Someone who mainly avoids conflict needs different steps than someone who mainly neglects their own rest. Knowing your strongest side tells you where to start.
 

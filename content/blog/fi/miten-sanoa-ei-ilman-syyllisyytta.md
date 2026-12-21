@@ -2,7 +2,7 @@
 title: "Miten sanoa ei ilman syyllisyyttä, kun haluat miellyttää kaikkia"
 description: "Sanot kyllä ennen kuin ehdit ajatella, ja kun lopulta sanot ei, syyllisyys seuraa sinua koko illan. Miksi kieltäytyminen on miellyttäjälle niin vaikeaa, miten tunnistat kaavan itsessäsi ja mitä voit käytännössä sanoa."
 date: 2026-11-06
-updated: 2026-11-30
+updated: 2026-12-21
 author: "Personality Revealin toimitus"
 category: "Ihmissuhteet"
 tags: [miellyttäminen, rajat, ein sanominen, syyllisyys, jämäkkyys]
@@ -162,7 +162,7 @@ Jotkut miellyttäjät eivät pelkää niinkään itse riitaa kuin hetkeä sen j�
 
 ## Mitä miellyttäjätesti kertoo ja mitä ei
 
-[Miellyttäjätestimme](/fi/people-pleaser) kysyy, kuinka usein tietyt ajatukset ja tilanteet esiintyvät arjessasi, ja antaa sinulle pisteet neljältä alueelta: hyväksynnän tarve, vaikeus asettaa rajoja, itsensä unohtaminen ja ristiriitojen välttely. Näet, mitkä ovat korkealla ja mitkä matalalla, ja saat jokaiseen käytännön vinkkejä.
+[Miellyttäjätestimme](/fi/people-pleaser) kysyy, kuinka usein tietyt ajatukset ja tilanteet esiintyvät arjessasi, ja antaa sinulle pisteet neljältä alueelta: hyväksynnän tarve, vaikeus asettaa rajoja, itsensä unohtaminen ja ristiriitojen välttely. Testin tekeminen on maksutonta, ja heti sen jälkeen näet, mitä neljää aluetta se mittaa. Pisteesi jokaiselta alueelta, mitkä ovat korkealla ja mitkä matalalla, sekä käytännön vinkit jokaiseen löytyvät täydestä raportista.
 
 Siitä on hyötyä, koska "olen miellyttäjä" on aika epämääräinen toteamus. Se, joka lähinnä välttelee ristiriitoja, tarvitsee erilaisia askelia kuin se, joka lähinnä laiminlyö omaa lepoaan. Kun tiedät vahvimman puolesi, tiedät mistä aloittaa.
 

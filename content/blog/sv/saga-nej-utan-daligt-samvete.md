@@ -2,7 +2,7 @@
 title: "Säga nej utan dåligt samvete när du vill vara alla till lags"
 description: "Du säger ja innan du hunnit tänka, och när du väl säger nej följer det dåliga samvetet med dig hela kvällen. Varför det är så svårt att säga nej när du vill vara alla till lags, hur du känner igen mönstret hos dig själv och vad du faktiskt kan säga."
 date: 2026-11-06
-updated: 2026-11-30
+updated: 2026-12-21
 author: "Redaktionen på Personality Reveal"
 category: "Relationer"
 tags: [vara till lags, gränser, säga nej, dåligt samvete, självhävdelse]
@@ -160,7 +160,7 @@ En del som vill vara till lags är inte så rädda för själva konflikten som f
 
 ## Vad testet för att vara till lags visar, och vad det inte visar
 
-Vårt [test för att vara till lags](/sv/people-pleaser) frågar hur ofta vissa tankar och situationer förekommer i din vardag och ger dig ett resultat på fyra sidor: behov av bekräftelse, svårigheter med gränser, självförsakelse och konfliktundvikande. Du ser vilka som är höga och vilka som är låga, och du får praktiska tips för var och en.
+Vårt [test för att vara till lags](/sv/people-pleaser) frågar hur ofta vissa tankar och situationer förekommer i din vardag och ger dig ett resultat på fyra sidor: behov av bekräftelse, svårigheter med gränser, självförsakelse och konfliktundvikande. Det är gratis att göra testet, och direkt efteråt ser du vilka fyra sidor det mäter. Ditt resultat på varje sida, vilka som är höga och låga, och praktiska tips för var och en finns i den fullständiga rapporten.
 
 Det är användbart eftersom "jag är en people pleaser" är ganska vagt. Den som främst undviker konflikter behöver andra steg än den som främst slarvar med sin egen vila. Vet du vilken sida som är starkast vet du var du ska börja.
 
