@@ -2,14 +2,18 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { hasLocale, locales } from "@/lib/i18n/locales";
 import { fmt, getTrust, getUi, hasMessages } from "@/lib/i18n/messages";
-import { pageSeo } from "@/lib/seo";
+import { metaDescription, pageSeo } from "@/lib/seo";
 import { formatPrice, site } from "@/lib/site";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/about">) {
   const { locale } = await params;
   if (!hasLocale(locale)) return {};
   const { about } = await getUi(locale);
-  return { title: { absolute: fmt(about.title, { site: site.name }) }, description: about.intro, ...pageSeo(locale, "/about") };
+  const trust = hasMessages(locale, "trust") ? await getTrust(locale) : null;
+  // "About X" alone says little in search results; add what the page offers (models and sources).
+  const name = fmt(about.title, { site: site.name });
+  const title = trust ? `${name} | ${trust.sourcesTitle}` : name;
+  return { title: { absolute: title }, description: metaDescription(about.intro), ...pageSeo(locale, "/about") };
 }
 
 export default async function About({ params }: PageProps<"/[locale]/about">) {
