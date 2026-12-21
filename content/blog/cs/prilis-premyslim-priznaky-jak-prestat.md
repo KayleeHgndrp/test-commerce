@@ -2,7 +2,7 @@
 title: "Příliš přemýšlíš? Znaky overthinkingu a jak večer přestat přemítat"
 description: "Přehrávání rozhovorů v hlavě, představování si toho nejhoršího, zasekávání se u drobných rozhodnutí. Znaky, že přemýšlíš příliš, proč se to večer zhoršuje a co opravdu pomáhá vypnout hlavu."
 date: 2026-11-02
-updated: 2026-11-16
+updated: 2026-12-21
 author: "Redakce Personality Reveal"
 category: "Pohoda"
 tags: [overthinking, přemítání, starosti, spánek, myšlenky v kruhu]
@@ -26,7 +26,7 @@ faq:
 
 Nejspíš příliš přemýšlíš, pokud si často přehráváš rozhovory v hlavě, předem si představuješ, co se může pokazit, nebo ti drobná rozhodnutí trvají mnohem déle, než by musela. Přehnané přemýšlení není totéž co rozvážnost. Jsou to myšlenky, které se točí v kruhu a nechávají tě unavenějšího, než jsi byl předtím, a u spousty lidí jsou nejsilnější přesně ve chvíli, kdy zhasne světlo.
 
-Dobrá zpráva je, že jde o zvyk, a zvyky se dají měnit. Níže najdeš nejčastější znaky, tři situace, které možná poznáš, vysvětlení, proč je večer tak těžký, a co můžeš udělat hned dnes.
+Rozdíl poznáš jednoduše: až se ti nějaká myšlenka bude pořád vracet, dej jí deset minut na papíře. Pokud pak máš další krok, rozhodnutí nebo zprávu, kterou můžeš odeslat, přemýšlel jsi. Pokud jsi po deseti minutách zpátky u stejné otázky a ramena máš ještě víc stažená, točil ses v kruhu.
 
 ## Co overthinking vlastně je
 
@@ -92,6 +92,12 @@ Zadruhé jsi unavený. Unavený mozek hůř vidí věci s odstupem a rychleji vn
 Zatřetí nemůžeš nic udělat. Nezavoláš do banky, nedokončíš zprávu a nepromluvíš si s partnerem, který spí. Starosti se živí problémy, se kterými zatím nic udělat nejde, protože mysl se je stejně snaží vyřešit.
 
 A nakonec se postel může začít pojit s přemítáním. Když noc co noc ležíš vzhůru a přemýšlíš, mozek se naučí, že postel je místo, kde se přemýšlí. Proto odborníci na spánek často radí vstát, když nemůžeš usnout, aby se tohle spojení přerušilo.
+
+### Přílišné přemýšlení, nebo prostě sova?
+
+Ne každý pozdní večer je přílišné přemýšlení. Pokud jsi v jedenáct úplně čilý, ale v hlavě máš klid, a ve volný večer bez potíží usneš v jednu, možná ti vnitřní hodiny prostě jdou později než budík. To je tvůj chronotyp a triky proti starostem ho nezmění.
+
+Obojí se ale často míchá. Sova, která jde spát v jedenáct, protože ráno brzy vstává, nejdřív hodinu leží vzhůru, a právě v té prázdné hodině se myšlenky rozjedou. Zeptej se proto sám sebe, s čím vzhůru ležíš: s klidnou, ale bdělou hlavou, nebo se stejnými třemi starostmi pořád dokola. Náš článek [skřivan, nebo sova](/cs/blog/skrivan-nebo-sova-chronotyp) vysvětluje, jak poznat svůj vlastní rytmus a co se dá ještě upravit.
 
 ## Jak poznat svůj vlastní vzorec
 

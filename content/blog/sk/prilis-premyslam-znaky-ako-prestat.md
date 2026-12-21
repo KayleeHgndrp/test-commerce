@@ -2,7 +2,7 @@
 title: "Príliš premýšľaš? Znaky overthinkingu a ako večer prestať rozmýšľať dookola"
 description: "Prehrávanie rozhovorov v hlave, predstavovanie si toho najhoršieho, zasekávanie sa pri drobných rozhodnutiach. Znaky, že príliš premýšľaš, prečo sa to večer zhoršuje a čo naozaj pomáha vypnúť hlavu."
 date: 2026-11-02
-updated: 2026-11-16
+updated: 2026-12-21
 author: "Redakcia Personality Reveal"
 category: "Pohoda"
 tags: [overthinking, nadmerné premýšľanie, starosti, spánok, myšlienky dookola]
@@ -26,7 +26,7 @@ faq:
 
 Pravdepodobne príliš premýšľaš, ak si často prehrávaš rozhovory v hlave, vopred si predstavuješ, čo sa môže pokaziť, alebo ti drobné rozhodnutia trvajú oveľa dlhšie, než by mali. Nadmerné premýšľanie nie je to isté ako rozvážnosť. Sú to myšlienky, ktoré sa točia dookola a nechávajú ťa unavenejšieho než predtým, a u mnohých ľudí sú najsilnejšie presne vtedy, keď zhasne svetlo.
 
-Dobrá správa je, že ide o zvyk, a zvyky sa dajú meniť. Nižšie nájdeš najčastejšie znaky, tri situácie, ktoré možno spoznáš, vysvetlenie, prečo je večer taký ťažký, a čo môžeš urobiť už dnes.
+Rozdiel spoznáš jednoducho: keď sa ti nejaká myšlienka bude stále vracať, daj jej desať minút na papieri. Ak potom máš ďalší krok, rozhodnutie alebo správu, ktorú môžeš poslať, premýšľal si. Ak si po desiatich minútach späť pri tej istej otázke a plecia máš ešte stiahnutejšie, točil si sa v kruhu.
 
 ## Čo overthinking vlastne je
 
@@ -92,6 +92,12 @@ Po druhé, si unavený. Unavený mozog horšie vidí veci s odstupom a rýchlej�
 Po tretie, nemôžeš nič urobiť. Nezavoláš do banky, nedokončíš správu a neporozprávaš sa s partnerom, ktorý spí. Starosti sa živia problémami, s ktorými zatiaľ nič urobiť nejde, pretože myseľ sa ich aj tak snaží vyriešiť.
 
 A nakoniec sa posteľ môže začať spájať s premieľaním. Keď noc čo noc ležíš hore a premýšľaš, mozog sa naučí, že posteľ je miesto, kde sa premýšľa. Preto odborníci na spánok často radia vstať, keď nemôžeš zaspať, aby sa toto spojenie prerušilo.
+
+### Nadmerné premýšľanie, alebo jednoducho sova?
+
+Nie každý neskorý večer je nadmerné premýšľanie. Ak si o jedenástej úplne čulý, ale v hlave máš pokoj, a vo voľný večer bez problémov zaspíš o jednej, možno ti vnútorné hodiny jednoducho idú neskôr ako budík. To je tvoj chronotyp a triky proti starostiam ho nezmenia.
+
+Oboje sa však často mieša. Sova, ktorá ide spať o jedenástej, pretože ráno skoro vstáva, najprv hodinu leží hore, a práve v tej prázdnej hodine sa myšlienky rozbehnú. Opýtaj sa preto sám seba, s čím ležíš hore: s pokojnou, ale bdelou hlavou, alebo s tými istými tromi starosťami stále dookola. Náš článok [škovránok, alebo sova](/sk/blog/skovranok-alebo-sova-chronotyp) vysvetľuje, ako spoznať svoj vlastný rytmus a čo sa dá ešte upraviť.
 
 ## Ako spoznať svoj vlastný vzorec
 

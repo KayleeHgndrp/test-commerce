@@ -2,7 +2,7 @@
 title: "Nee zeggen zonder schuldgevoel: zo doe je dat als pleaser"
 description: "Je zegt ja voordat je erover hebt nagedacht, en als je wel nee zegt, lig je er wakker van. Waarom nee zeggen zo lastig is als je een pleaser bent, hoe je het patroon bij jezelf herkent en wat je dan wel zegt."
 date: 2026-11-06
-updated: 2026-11-30
+updated: 2026-12-21
 author: "Redactie Personality Reveal"
 category: "Relaties"
 tags: [pleasen, grenzen, nee zeggen, schuldgevoel, assertiviteit]
@@ -160,7 +160,7 @@ Sommige pleasers zijn niet zozeer bang voor het conflict zelf, maar voor het mom
 
 ## Wat de pleaser test wel en niet zegt
 
-Onze [pleaser test](/nl/people-pleaser) vraagt hoe vaak bepaalde gedachten en situaties in je dagelijks leven voorkomen en geeft je een score op vier kanten: behoefte aan goedkeuring, moeite met grenzen, jezelf wegcijferen en conflicten vermijden. Je ziet welke hoog en welke laag zijn, en je krijgt bij elke kant praktische tips.
+Onze [pleaser test](/nl/people-pleaser) vraagt hoe vaak bepaalde gedachten en situaties in je dagelijks leven voorkomen en geeft je een score op vier kanten: behoefte aan goedkeuring, moeite met grenzen, jezelf wegcijferen en conflicten vermijden. Invullen is gratis, en direct daarna zie je welke vier kanten hij meet. Je score per kant, welke hoog en welke laag zijn, en praktische tips bij elke kant staan in het volledige rapport.
 
 Dat is handig, omdat "ik ben een pleaser" nogal vaag is. Iemand die vooral conflicten vermijdt, heeft andere stappen nodig dan iemand die vooral zijn eigen rust verwaarloost. Weet je wat je sterkste kant is, dan weet je waar je begint.
 

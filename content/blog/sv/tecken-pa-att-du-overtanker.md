@@ -2,7 +2,7 @@
 title: "Tecken på att du övertänker, och hur du slutar älta på kvällen"
 description: "Spela upp samtal i huvudet, föreställa dig det värsta, fastna i små val. Tecknen på att du tänker för mycket, varför det blir värre på kvällen och vad som faktiskt hjälper dig att varva ner."
 date: 2026-11-02
-updated: 2026-11-16
+updated: 2026-12-21
 author: "Redaktionen på Personality Reveal"
 category: "Välmående"
 tags: [övertänkande, ältande, oro, sömn, grubbel]
@@ -26,7 +26,7 @@ faq:
 
 Du övertänker troligen om du ofta spelar upp samtal i huvudet, föreställer dig i förväg vad som kan gå fel eller lägger mycket längre tid på små beslut än de förtjänar. Att övertänka är inte samma sak som att vara eftertänksam. Det är tankar som går i cirklar och lämnar dig tröttare än innan, och för många är de som starkast precis när lampan släcks.
 
-Det goda är att det är en vana, och vanor går att ändra. Här hittar du de vanligaste tecknen, tre situationer du kanske känner igen, varför kvällen är så svår och vad du kan göra redan i kväll.
+Ett snabbt sätt att märka skillnaden: Nästa gång en tanke fortsätter att komma tillbaka, ge den tio minuter på papper. Har du efteråt ett nästa steg, ett beslut eller ett meddelande du kan skicka, då tänkte du efter. Är du efter tio minuter tillbaka vid samma fråga med spändare axlar än innan, då övertänkte du.
 
 ## Vad övertänkande egentligen är
 
@@ -92,6 +92,12 @@ För det andra är du trött. En trött hjärna har svårare att se saker i pers
 För det tredje kan du inte göra något. Du kan inte ringa banken, skriva klart rapporten eller prata med din partner som sover. Oro frodas kring problem som du ännu inte kan göra något åt, eftersom huvudet ändå försöker lösa dem.
 
 Till sist kan sängen bli förknippad med ältande. Om du ligger vaken och grubblar natt efter natt lär sig hjärnan att sängen är platsen där man tänker. Därför råder sömnexperter ofta att man går upp när man inte kan sova, så att kopplingen bryts.
+
+### Övertänkande eller bara en B-människa?
+
+Alla sena kvällar handlar inte om övertänkande. Är du klarvaken klockan elva men lugn i huvudet, och somnar du lätt vid ett en ledig kväll, då går din inre klocka kanske bara senare än din väckarklocka. Det är din dygnsrytm, och knep mot oro ändrar inte på den.
+
+De två blandas ofta ihop. En B-människa som lägger sig klockan elva för att väckarklockan ringer tidigt ligger först vaken en timme, och det är precis i den tomma timmen som tankarna börjar snurra. Fråga dig därför vad du ligger vaken med: ett lugnt men piggt huvud, eller samma tre bekymmer om och om igen. Vår artikel om [A-människa eller B-människa](/sv/blog/a-manniska-eller-b-manniska-dygnsrytm) förklarar hur du känner igen din egen rytm och vad du fortfarande kan justera.
 
 ## Hur du känner igen ditt eget mönster
 

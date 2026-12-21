@@ -2,7 +2,7 @@
 title: "Sådan siger du nej uden dårlig samvittighed, når du er en pleaser"
 description: "Du siger ja, før du har nået at tænke, og når du endelig siger nej, følger den dårlige samvittighed med dig hele aftenen. Hvorfor det er så svært for en pleaser at sige nej, hvordan du genkender mønsteret hos dig selv, og hvad du konkret kan sige."
 date: 2026-11-06
-updated: 2026-11-30
+updated: 2026-12-21
 author: "Redaktionen hos Personality Reveal"
 category: "Forhold"
 tags: [pleaser, grænser, sige nej, dårlig samvittighed, gennemslagskraft]
@@ -160,7 +160,7 @@ Nogle pleasere er ikke så meget bange for selve konflikten som for øjeblikket 
 
 ## Hvad pleaser-testen siger, og hvad den ikke siger
 
-Vores [pleaser-test](/da/people-pleaser) spørger, hvor ofte bestemte tanker og situationer forekommer i din hverdag, og giver dig en score på fire sider: behov for anerkendelse, svært ved grænser, at tilsidesætte dig selv og konfliktskyhed. Du kan se, hvilke der er høje, og hvilke der er lave, og du får praktiske råd til hver af dem.
+Vores [pleaser-test](/da/people-pleaser) spørger, hvor ofte bestemte tanker og situationer forekommer i din hverdag, og giver dig en score på fire sider: behov for anerkendelse, svært ved grænser, at tilsidesætte dig selv og konfliktskyhed. Det er gratis at tage den, og lige bagefter ser du, hvilke fire sider den måler. Din score på hver side, hvilke der er høje og lave, og praktiske råd til hver af dem står i den fulde rapport.
 
 Det er nyttigt, fordi "jeg er en pleaser" er ret vagt. Den, der mest undgår konflikter, har brug for andre skridt end den, der mest forsømmer sin egen hvile. Kender du din stærkeste side, ved du, hvor du skal begynde.
 

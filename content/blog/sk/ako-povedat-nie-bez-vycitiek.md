@@ -2,7 +2,7 @@
 title: "Ako povedať nie bez výčitiek svedomia, keď sa snažíš vyhovieť všetkým"
 description: "Povieš áno skôr, než sa stihneš zamyslieť, a keď už odmietneš, výčitky ťa prenasledujú celý večer. Prečo je pre ľudí, ktorí chcú vyhovieť všetkým, také ťažké povedať nie, ako ten vzorec spoznať u seba a čo konkrétne povedať."
 date: 2026-11-06
-updated: 2026-11-30
+updated: 2026-12-21
 author: "Redakcia Personality Reveal"
 category: "Vzťahy"
 tags: [snaha vyhovieť, hranice, povedať nie, pocit viny, asertivita]
@@ -160,7 +160,7 @@ Niektorí people pleaseri sa neboja ani tak samotného konfliktu ako chvíle po 
 
 ## Čo test snahy vyhovieť všetkým povie a čo nie
 
-Náš [test snahy vyhovieť všetkým](/sk/people-pleaser) sa pýta, ako často sa v tvojom bežnom živote objavujú určité myšlienky a situácie, a dá ti skóre v štyroch oblastiach: potreba uznania, ťažkosti s hranicami, zanedbávanie seba a vyhýbanie sa konfliktom. Uvidíš, ktoré sú vysoké a ktoré nízke, a ku každej dostaneš praktické tipy.
+Náš [test snahy vyhovieť všetkým](/sk/people-pleaser) sa pýta, ako často sa v tvojom bežnom živote objavujú určité myšlienky a situácie, a dá ti skóre v štyroch oblastiach: potreba uznania, ťažkosti s hranicami, zanedbávanie seba a vyhýbanie sa konfliktom. Vyplnenie je zadarmo a hneď potom uvidíš, ktoré štyri oblasti test meria. Skóre v každej oblasti, ktoré sú vysoké a ktoré nízke, aj praktické tipy ku každej nájdeš v plnej správe.
 
 To sa hodí, lebo „som people pleaser“ je dosť všeobecné. Kto sa hlavne vyhýba konfliktom, potrebuje iné kroky ako ten, kto hlavne zanedbáva vlastný odpočinok. Keď poznáš svoju najsilnejšiu stránku, vieš, kde začať.
 

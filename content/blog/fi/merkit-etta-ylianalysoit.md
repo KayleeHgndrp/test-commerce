@@ -2,7 +2,7 @@
 title: "Merkit siitä, että ylianalysoit, ja miten lopetat vatvomisen illalla"
 description: "Käyt keskusteluja läpi päässäsi, kuvittelet pahinta ja jumitut pieniin valintoihin. Ylianalysoinnin merkit, miksi se pahenee iltaisin ja mikä oikeasti auttaa rauhoittumaan."
 date: 2026-11-02
-updated: 2026-11-16
+updated: 2026-12-21
 author: "Personality Revealin toimitus"
 category: "Hyvinvointi"
 tags: [ylianalysointi, vatvominen, murehtiminen, uni, ajatuskierre]
@@ -26,7 +26,7 @@ faq:
 
 Ylianalysoit todennäköisesti, jos käyt usein keskusteluja läpi päässäsi, kuvittelet etukäteen kaiken, mikä voi mennä pieleen, tai käytät pieniin päätöksiin paljon enemmän aikaa kuin ne ansaitsevat. Ylianalysointi ei ole sama asia kuin harkitsevaisuus. Ne ovat ajatuksia, jotka kiertävät kehää ja jättävät sinut väsyneemmäksi kuin ennen, ja monella ne ovat voimakkaimmillaan juuri silloin, kun valot sammuvat.
 
-Hyvä uutinen on, että kyse on tavasta, ja tapoja voi muuttaa. Tästä artikkelista löydät yleisimmät merkit, neljä tilannetta, jotka saatat tunnistaa, syyn siihen, miksi ilta on niin vaikea, sekä sen, mitä voit tehdä jo tänä iltana.
+Eron huomaa helposti: kun jokin ajatus seuraavan kerran palaa yhä uudelleen, anna sille kymmenen minuuttia paperilla. Jos sinulla on sen jälkeen seuraava askel, päätös tai viesti, jonka voit lähettää, mietit asiaa. Jos olet kymmenen minuutin päästä taas saman kysymyksen äärellä ja hartiat ovat entistä jännittyneemmät, ylianalysoit.
 
 ## Mitä ylianalysointi oikeastaan on
 
@@ -100,6 +100,12 @@ Toiseksi olet väsynyt. Väsyneet aivot suhteuttavat asioita huonommin ja huomaa
 Kolmanneksi et voi tehdä mitään. Et voi soittaa pankkiin, viimeistellä raporttia etkä jutella nukkuvan kumppanisi kanssa. Murehtiminen elää ongelmista, joihin et vielä voi vaikuttaa, koska mieli yrittää silti ratkaista ne.
 
 Lopuksi sänky voi alkaa liittyä vatvomiseen. Jos valvot ja mietit yö toisensa jälkeen, aivot oppivat, että sänky on paikka, jossa ajatellaan. Siksi unen asiantuntijat neuvovat usein nousemaan ylös, jos uni ei tule, jotta tämä yhteys katkeaa.
+
+### Ylianalysointia vai vain iltaihminen?
+
+Kaikki myöhäiset illat eivät ole ylianalysointia. Jos olet kello yksitoista täysin hereillä mutta mieli on rauhallinen, ja vapaana iltana nukahdat helposti kello yksi, sisäinen kellosi on ehkä yksinkertaisesti myöhemmässä kuin herätyskellosi. Se on kronotyyppisi, eivätkä huolia vastaan tarkoitetut keinot muuta sitä.
+
+Nämä kaksi menevät silti usein sekaisin. Iltaihminen, joka menee nukkumaan yhdeltätoista, koska herätys on aikaisin, makaa ensin tunnin valveilla, ja juuri siinä tyhjässä tunnissa ajatukset lähtevät liikkeelle. Kysy siis itseltäsi, minkä kanssa valvot: rauhallisen mutta virkeän mielen vai samojen kolmen huolen, jotka pyörivät yhä uudelleen. Artikkelimme [aamuihminen vai iltaihminen](/fi/blog/aamuihminen-vai-iltaihminen-kronotyyppi) kertoo, miten tunnistat oman rytmisi ja mitä voit vielä säätää.
 
 ## Miten tunnistat oman mallisi
 
