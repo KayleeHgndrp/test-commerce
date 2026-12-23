@@ -22,6 +22,7 @@ const testUpdated: Record<string, string> = {
   personality: "2026-12-09",
   strengths: "2026-12-16",
   "character-strengths": "2026-12-16",
+  codependency: "2026-12-23",
 };
 
 const pages: Page[] = [
