@@ -1,9 +1,9 @@
 {
   "name": "Big Five (OCEAN) -testi",
   "tagline": "Yksityiskohtainen katsaus persoonallisuuteesi kymmenen piirreosa-alueen kautta.",
-  "intro": "Big Five- eli OCEAN-malli on persoonallisuuspsykologian tutkituin viitekehys. Tässä yksityiskohtaisessa versiossa jokainen viidestä piirteestä jaetaan kahteen osa-alueeseen, joten saat profiilin kymmenestä puolesta itseäsi. Arvioi 100 lyhyttä väittämää; testi vie noin kymmenen minuuttia.",
-  "seoTitle": "Big Five (OCEAN) -testi: 10 osa-alueen profiili",
-  "seoDescription": "Mene viittä peruspiirrettä pidemmälle. Ilmainen 10 minuutin OCEAN-testi mittaa kymmenen persoonallisuuden osa-aluetta ja kertoo niiden merkityksen arjessa.",
+  "intro": "Useimmat Big Five -testit pysähtyvät viiteen pistemäärään. Tämä testi jakaa jokaisen piirteen kahteen osa-alueeseen persoonallisuustutkimuksen kymmenen osa-alueen mallin mukaan: älyllisyys ja esteettisyys, ahkeruus ja järjestelmällisyys, innostuneisuus ja jämäkkyys, myötätunto ja kohteliaisuus, tunteiden ailahtelevuus ja vetäytyminen. Arvioit 100 lyhyttä väittämää sen mukaan, kuinka hyvin ne kuvaavat sinua. Testi on ilmainen, eikä tiliä tarvita.",
+  "seoTitle": "Big 5 -persoonallisuustesti: profiili 10 osa-alueella",
+  "seoDescription": "Ilmainen Big Five -testi jakaa jokaisen OCEAN-piirteen kahteen osa-alueeseen, kuten innostuneisuuteen ja jämäkkyyteen. Näe, kumpi puoli ohjaa sinua.",
   "items": [
     "Nautin hankalien pulmien ratkaisemisesta.",
     "Kaunis auringonlasku voi pysäyttää minut.",
@@ -178,5 +178,34 @@
       "high": "Olet altis huolestumaan, epäilemään itseäsi ja tuntemaan alakuloa. Saatat lannistua helposti, murehtia sitä, mitä muut ajattelevat, tai tuntea vastoinkäymisten käyvän ylivoimaisiksi. Tämä herkkyys voi tehdä sinusta huolellisen ja harkitsevan, mutta se voi myös jarruttaa sinua. Vinkki: haasta ankara sisäinen puheesi kysymällä, mitä sanoisit ystävälle. Rakenna pieniä, tasapainottavia rutiineja, kuten liikuntaa ja säännöllistä unta. Jos nämä tunteet jatkuvat, harkitse keskustelua pätevän ammattilaisen kanssa."
     }
   },
-  "summary": "Jokainen Big Five -piirre näytetään kahtena osa-alueena, jotka pisteytetään 0–100 %: avoimuus (älyllisyys, esteettisyys), tunnollisuus (ahkeruus, järjestelmällisyys), ekstroversio (innostuneisuus, jämäkkyys), sovinnollisuus (myötätunto, kohteliaisuus) ja neuroottisuus (tunteiden ailahtelevuus, vetäytyminen). Mikään pistemäärä ei ole toista parempi. Tulokset kuvaavat sitä, miten näet itsesi, ja ne on tarkoitettu itsetutkiskeluun, ei diagnoosiksi."
+  "summary": "Jokainen Big Five -piirre näytetään kahtena osa-alueena, jotka pisteytetään 0–100 %: avoimuus (älyllisyys, esteettisyys), tunnollisuus (ahkeruus, järjestelmällisyys), ekstroversio (innostuneisuus, jämäkkyys), sovinnollisuus (myötätunto, kohteliaisuus) ja neuroottisuus (tunteiden ailahtelevuus, vetäytyminen). Mikään pistemäärä ei ole toista parempi. Tulokset kuvaavat sitä, miten näet itsesi, ja ne on tarkoitettu itsetutkiskeluun, ei diagnoosiksi.",
+  "guide": {
+    "title": "Näin luet kymmenen Big Five -osa-aluettasi",
+    "paragraphs": [
+      "Useimmat Big Five -testit antavat sinulle viisi pistemäärää. Tämä menee kerroksen syvemmälle. Se perustuu kymmenen osa-alueen malliin, jonka Colin DeYoung, Lena Quilty ja Jordan Peterson julkaisivat vuonna 2007. Mallissa jokainen piirre koostuu kahdesta osa-alueesta, jotka voivat vetää eri suuntiin. Avoimuus jakautuu älyllisyyteen ja esteettisyyteen, tunnollisuus ahkeruuteen ja järjestelmällisyyteen, ulospäinsuuntautuneisuus innostuneisuuteen ja jämäkkyyteen, sovinnollisuus myötätuntoon ja kohteliaisuuteen sekä neuroottisuus tunteiden ailahtelevuuteen ja vetäytymiseen. Jokainen osa-alue saa pistemäärän 0 ja 100 prosentin väliltä. Alle 35 on matala, 35 ja 65 välillä keskitaso ja yli 65 korkea.",
+      "Piirteen kaksi puoliskoa kertovat usein eri tarinan. Kuvittele kaksi ihmistä, joilla on sama keskitason tulos tunnollisuudessa. Toisen pöytä on täynnä papereita, mutta hän ei koskaan myöhästy määräajasta: korkea ahkeruus, matala järjestelmällisyys. Toisella on värikoodatut kansiot ja täydellinen tehtävälista, ja silti hän lykkää vaikeinta tehtävää perjantai-iltapäivään. Ulospäinsuuntautuneisuus toimii samoin. Ystävä, joka saa jokaiset syntymäpäivät vauhtiin mutta ei ikinä haluaisi vetää kokousta, saa korkeat pisteet innostuneisuudesta ja matalat jämäkkyydestä. Hiljainen tiiminvetäjä, joka ottaa ohjat ilman meteliä, näyttää päinvastaisen kuvion.",
+      "Jaolla on eniten merkitystä neuroottisuudessa, piirteessä, josta ihmiset useimmiten huolestuvat. Ailahtelevuus kertoo, kuinka nopeasti ärtymys ja mielialan vaihtelut nousevat: kiivastut, kun suunnitelma muuttuu, ja kymmenen minuutin päästä se on ohi. Vetäytyminen kertoo huolista, epävarmuudesta ja vetäytymisestä: näytät ulospäin rauhalliselta ja valvot asian takia yöllä. Ne tarvitsevat eri asioita. Korkeassa ailahtelevuudessa auttaa eniten lyhyt tauko ennen kuin vastaat. Korkeassa vetäytymisessä auttaa, kun kirjoitat huolen ylös ja vertaat sitä myöhemmin siihen, mitä oikeasti tapahtui. Sovinnollisuus jakautuu samaan tapaan. Myötätunto on sitä, kuinka paljon eläydyt muiden tunteisiin, kohteliaisuus sitä, kuinka paljon pidättäydyt ja kunnioitat sääntöjä. Sairaanhoitaja voi olla hyvin suorasanainen ja silti syvästi välittävä.",
+      "Siksi keskitason tulos viiden piirteen testissä voi tuntua epämääräiseltä. Jos toinen osa-alue on korkea ja toinen matala, keskiarvo osuu keskelle ja juuri hyödyllisin tieto katoaa. Jos jokin piirre ei ole koskaan tuntunut täysin omalta, kaksi osa-aluetta yleensä selittävät miksi.",
+      "Aloita siitä osa-alueesta, joka yllätti sinut eniten. Etsi tältä viikolta yksi hetki, jolloin se näkyi, ja kysy joltakulta, joka tuntee sinut hyvin, tunnistaako hän sen. Siitä, missä hänen kuvansa poikkeaa omastasi, opit yleensä eniten.",
+      "Tiedä, mitä testi voi kertoa ja mitä ei. Väittämät ovat omiamme, joten kyse ei ole virallisesta Big Five Aspect Scales -mittarista. Testi on itsearvio: pistemääräsi tulevat omista vastauksistasi eivätkä vertailusta suureen normiryhmään, ja raskas viikko voi nostaa ailahtelevuutta ja vetäytymistä. Testi on itsetutkiskelun väline, ei diagnoosi. Jos huolet tai mielialan vaihtelut haittaavat arkeasi, puhu asiasta terveyskeskuksessa."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Mikä ero tällä testillä on persoonallisuustestiin?",
+      "a": "Molemmat perustuvat Big Five -malliin. Persoonallisuustestimme antaa sinulle viisi laajaa piirrettä. Tämä testi jakaa jokaisen piirteen kahteen osa-alueeseen, joten saat kymmenen pistemäärää. Aloita persoonallisuustestillä, jos haluat nopean kokonaiskuvan, ja tee tämä, jos haluat ymmärtää, miksi jokin piirre sai sellaisen tuloksen kuin sai."
+    },
+    {
+      "q": "Mitkä ovat Big Five -mallin kymmenen osa-aluetta?",
+      "a": "Älyllisyys ja esteettisyys (avoimuus), ahkeruus ja järjestelmällisyys (tunnollisuus), innostuneisuus ja jämäkkyys (ulospäinsuuntautuneisuus), myötätunto ja kohteliaisuus (sovinnollisuus) sekä ailahtelevuus ja vetäytyminen (neuroottisuus). Jako on peräisin DeYoungin, Quiltyn ja Petersonin tutkimuksesta vuodelta 2007. He havaitsivat, että jokainen piirre koostuu kahdesta toisiinsa liittyvästä mutta erillisestä osasta."
+    },
+    {
+      "q": "Onko tämä virallinen Big Five Aspect Scales?",
+      "a": "Ei ole. Testi käyttää samoja kymmentä osa-aluetta, mutta väittämät ovat omiamme, eikä testiä ole validoitu psykologisena mittarina. Pidä sitä hyvin perusteltuna lähtökohtana itsetutkiskelulle, älä ammattilaisen arviona."
+    },
+    {
+      "q": "Mitä tässä Big Five -testissä saa ilmaiseksi?",
+      "a": "Testin tekeminen on ilmaista, eikä tiliä tarvita. Kun olet valmis, näet ne kymmenen osa-aluetta, joita testi mittaa. Pistemääräsi jokaisella osa-alueella, yhdistelmien merkitys ja käytännön vinkit ovat maksullisessa raportissa, ja siitä päätät vasta nähtyäsi ensimmäisen tuloksesi."
+    }
+  ]
 }

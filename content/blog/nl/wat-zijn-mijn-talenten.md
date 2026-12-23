@@ -122,7 +122,7 @@ Waar DISC kijkt naar je gedragsstijl in een team, kijkt een talententest naar wa
 
 Je komt online ook de term karaktersterktes tegen. Die komt uit de positieve psychologie. Christopher Peterson en Martin Seligman beschreven in 2004 24 karaktersterktes, zoals nieuwsgierigheid, eerlijkheid, vriendelijkheid en doorzettingsvermogen, verdeeld over zes deugden.
 
-Het verschil zit vooral in de vraag die je stelt. Een talent gaat over hoe je werkt en waar je energie van krijgt. Een karaktersterkte gaat over wat voor mens je bent en wat je belangrijk vindt. Iemand kan een talent voor overtuigen hebben en als karaktersterkte eerlijkheid, en juist die combinatie levert een verkoper op die klanten vertrouwen. Wil je die kant ook in kaart brengen, doe dan de [karaktersterktentest](/nl/character-strengths).
+Het verschil zit vooral in de vraag die je stelt. Een talent gaat over hoe je werkt en waar je energie van krijgt. Een karaktersterkte gaat over wat voor mens je bent en wat je belangrijk vindt. Iemand kan een talent voor overtuigen hebben en als karaktersterkte eerlijkheid, en juist die combinatie levert een verkoper op die klanten vertrouwen. Wil je die kant ook in kaart brengen, doe dan de [karaktersterktentest](/nl/character-strengths). Wil je liever door de bril van verhalen kijken naar wat je drijft? De [archetypentest](/nl/archetype) laat zien welke van twaalf figuren, zoals de Schepper, de Heerser of de Ontdekker, het best bij je past.
 
 ## Wat een talententest wel en niet zegt
 

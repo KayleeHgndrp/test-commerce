@@ -1,9 +1,9 @@
 {
   "name": "Big Five (OCEAN) Test",
   "tagline": "Een gedetailleerde blik op je persoonlijkheid, verdeeld over tien aspecten.",
-  "intro": "Het Big Five-model, ook wel OCEAN, is het best onderzochte model in de persoonlijkheidspsychologie. Deze uitgebreide versie verdeelt elk van de vijf eigenschappen in twee aspecten, zodat je een profiel krijgt op tien facetten van wie je bent. Beoordeel 100 korte uitspraken; het kost ongeveer tien minuten.",
-  "seoTitle": "Big Five (OCEAN) Test: Uitgebreid profiel op 10 aspecten",
-  "seoDescription": "Verder dan vijf basiseigenschappen. Deze gratis OCEAN-test van 10 minuten scoort je op tien aspecten en legt uit wat elk betekent in je dagelijks leven.",
+  "intro": "De meeste Big Five-tests stoppen bij vijf scores. Deze test splitst elke eigenschap in twee aspecten, volgens het model met tien aspecten uit de persoonlijkheidspsychologie: intellect en esthetiek, werklust en ordelijkheid, enthousiasme en assertiviteit, medeleven en beleefdheid, prikkelbaarheid en terugtrekking. Je geeft bij 100 korte uitspraken aan hoe goed ze bij je passen. De test is gratis en je hebt geen account nodig.",
+  "seoTitle": "Big Five persoonlijkheidstest: je profiel op 10 aspecten",
+  "seoDescription": "Gratis Big Five test die elke OCEAN-eigenschap in twee aspecten splitst, zoals enthousiasme en assertiviteit. Zie welke helft je echt drijft.",
   "items": [
     "Ik vind het leuk om lastige puzzels op te lossen.",
     "Een prachtige zonsondergang kan me stil doen staan.",
@@ -178,5 +178,34 @@
       "high": "Je bent vatbaar voor piekeren, twijfel aan jezelf en sombere buien. Misschien raak je snel ontmoedigd, maak je je zorgen over wat anderen denken of voel je je overweldigd door tegenslagen. Die gevoeligheid kan je zorgvuldig en bedachtzaam maken, maar ook tegenhouden. Tip: daag harde gedachten over jezelf uit door je af te vragen wat je tegen een vriend zou zeggen. Bouw kleine routines op die je stabiliteit geven, zoals beweging en een regelmatig slaapritme. Als deze gevoelens aanhouden, overweeg dan om met een gekwalificeerde professional te praten."
     }
   },
-  "summary": "Elke Big Five-eigenschap wordt weergegeven als twee aspecten, gescoord van 0 tot 100 %: openheid (intellect, esthetiek), consciëntieusheid (werklust, ordelijkheid), extraversie (enthousiasme, assertiviteit), vriendelijkheid (medeleven, beleefdheid) en neuroticisme (prikkelbaarheid, terugtrekking). Geen enkele score is beter dan een andere. De uitkomsten beschrijven hoe je jezelf ziet en zijn bedoeld voor zelfreflectie, niet als diagnose."
+  "summary": "Elke Big Five-eigenschap wordt weergegeven als twee aspecten, gescoord van 0 tot 100 %: openheid (intellect, esthetiek), consciëntieusheid (werklust, ordelijkheid), extraversie (enthousiasme, assertiviteit), vriendelijkheid (medeleven, beleefdheid) en neuroticisme (prikkelbaarheid, terugtrekking). Geen enkele score is beter dan een andere. De uitkomsten beschrijven hoe je jezelf ziet en zijn bedoeld voor zelfreflectie, niet als diagnose.",
+  "guide": {
+    "title": "Zo lees je je tien Big Five-aspecten",
+    "paragraphs": [
+      "De meeste Big Five-tests geven je vijf scores. Deze gaat een laag dieper. Hij gebruikt het model met tien aspecten dat Colin DeYoung, Lena Quilty en Jordan Peterson in 2007 publiceerden. Daarin bestaat elke eigenschap uit twee aspecten die uit elkaar kunnen lopen. Openheid wordt intellect en esthetiek, consciëntieusheid wordt werklust en ordelijkheid, extraversie wordt enthousiasme en assertiviteit, vriendelijkheid wordt medeleven en beleefdheid, en neuroticisme wordt prikkelbaarheid en terugtrekking. Elk aspect krijgt een score van 0 tot 100 procent. Onder de 35 is laag, tussen 35 en 65 gemiddeld en boven de 65 hoog.",
+      "De twee helften van een eigenschap vertellen vaak een ander verhaal. Neem twee mensen met dezelfde gemiddelde score op consciëntieusheid. De een heeft een bureau vol papieren maar mist nooit een deadline: veel werklust, weinig ordelijkheid. De ander heeft mappen op kleur en een perfecte takenlijst, en schuift de lastige klus toch door tot vrijdagmiddag. Bij extraversie werkt het net zo. De vriendin die op elk verjaardagsfeest de stemming maakt maar er niet aan moet denken een vergadering voor te zitten, scoort hoog op enthousiasme en laag op assertiviteit. De rustige teamleider die zonder ophef de leiding neemt, laat het omgekeerde zien.",
+      "Bij neuroticisme, de eigenschap waar mensen zich het vaakst zorgen over maken, maakt de splitsing het meeste uit. Prikkelbaarheid gaat over hoe snel ergernis en stemmingswisselingen opkomen: je schiet uit je slof als een plan verandert, en tien minuten later is het over. Terugtrekking gaat over zorgen, twijfel aan jezelf en je terugtrekken: je blijft van buiten rustig en ligt er 's nachts wakker van. Ze vragen iets anders. Bij veel prikkelbaarheid helpt een korte pauze voordat je reageert het meest. Bij veel terugtrekking helpt het om de zorg op te schrijven en later na te gaan wat er echt gebeurde. Vriendelijkheid splitst op dezelfde manier. Medeleven is hoeveel je meevoelt met anderen, beleefdheid is hoeveel je je inhoudt en regels respecteert. Een verpleegkundige kan heel direct zijn en tegelijk enorm betrokken.",
+      "Daarom voelt een gemiddelde score op een test met vijf eigenschappen soms vaag. Is het ene aspect hoog en het andere laag, dan komt het gemiddelde in het midden uit en valt juist de bruikbaarste informatie weg. Paste een eigenschap nooit helemaal bij je, dan verklaren de twee aspecten meestal waarom.",
+      "Begin bij het aspect dat je het meest verraste. Zoek deze week één moment waarop het zichtbaar werd, en vraag iemand die je goed kent of die het herkent. Waar het beeld van die ander afwijkt van het jouwe, leer je meestal het meest.",
+      "Weet wat de test wel en niet zegt. De uitspraken zijn door ons geschreven, dus dit is niet de officiële Big Five Aspect Scales. Het is een zelfrapportage: je scores komen uit je eigen antwoorden en niet uit een vergelijking met een grote normgroep, en een drukke week kan prikkelbaarheid en terugtrekking omhoog duwen. De test is bedoeld voor zelfreflectie, niet als diagnose. Staan zorgen of stemmingswisselingen je dagelijks leven in de weg, praat er dan over met je huisarts."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Wat is het verschil met de persoonlijkheidstest?",
+      "a": "Beide zijn gebaseerd op de Big Five. Onze persoonlijkheidstest geeft je vijf brede eigenschappen. Deze test splitst elke eigenschap in twee aspecten, zodat je tien scores krijgt. Begin met de persoonlijkheidstest als je snel een totaalbeeld wilt, en doe deze als je wilt weten waarom een eigenschap uitkwam zoals hij uitkwam."
+    },
+    {
+      "q": "Wat zijn de tien aspecten van de Big Five?",
+      "a": "Intellect en esthetiek (openheid), werklust en ordelijkheid (consciëntieusheid), enthousiasme en assertiviteit (extraversie), medeleven en beleefdheid (vriendelijkheid), en prikkelbaarheid en terugtrekking (neuroticisme). De indeling komt uit een onderzoek van DeYoung, Quilty en Peterson uit 2007. Zij vonden dat elke eigenschap uit twee verwante maar aparte delen bestaat."
+    },
+    {
+      "q": "Is dit de officiële Big Five Aspect Scales?",
+      "a": "Nee. De test gebruikt dezelfde tien aspecten, maar de uitspraken zijn door ons geschreven en de test is niet gevalideerd als psychologisch instrument. Zie hem als een goed onderbouwd startpunt voor zelfreflectie, niet als professionele beoordeling."
+    },
+    {
+      "q": "Wat is gratis aan deze Big Five test?",
+      "a": "De test doen is gratis en je hebt geen account nodig. Na afloop zie je de tien aspecten die de test meet. Je score per aspect, wat de combinaties betekenen en praktische tips staan in het betaalde rapport. Die keuze maak je pas als je je eerste uitslag hebt gezien."
+    }
+  ]
 }

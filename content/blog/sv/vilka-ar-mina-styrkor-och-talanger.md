@@ -122,7 +122,7 @@ Där DISC tittar på din beteendestil i en grupp, tittar ett talangtest på vad 
 
 Du stöter också på ordet karaktärsstyrkor på nätet. Det kommer från positiv psykologi. Christopher Peterson och Martin Seligman beskrev 2004 24 karaktärsstyrkor, till exempel nyfikenhet, ärlighet, vänlighet och uthållighet, fördelade på sex dygder.
 
-Skillnaden ligger mest i frågan du ställer. En talang handlar om hur du arbetar och vad som ger dig energi. En karaktärsstyrka handlar om vilken sorts människa du är och vad du tycker är viktigt. Någon kan ha en talang för att påverka och ärlighet som karaktärsstyrka, och just den kombinationen ger en säljare som kunderna litar på. Vill du kartlägga den sidan också, gör då [testet av karaktärsstyrkor](/sv/character-strengths).
+Skillnaden ligger mest i frågan du ställer. En talang handlar om hur du arbetar och vad som ger dig energi. En karaktärsstyrka handlar om vilken sorts människa du är och vad du tycker är viktigt. Någon kan ha en talang för att påverka och ärlighet som karaktärsstyrka, och just den kombinationen ger en säljare som kunderna litar på. Vill du kartlägga den sidan också, gör då [testet av karaktärsstyrkor](/sv/character-strengths). Vill du hellre se på vad som driver dig genom berättelsernas lins? [Arketyptestet](/sv/archetype) visar vilken av tolv gestalter, till exempel skaparen, härskaren eller upptäckaren, som passar dig bäst.
 
 ## Vad ett talangtest kan och inte kan säga
 

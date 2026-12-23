@@ -100,7 +100,7 @@ A Big Five test fits better if you want to understand yourself more precisely: w
 
 And you can simply do both. Our [16 types test](/en/16-types) also measures how strongly you lean to each side of the four scales, not just which side, so you can see whether a letter is clear or close to the middle.
 
-Is your question less about how you behave and more about what you stand for? Then a [character strengths test](/en/character-strengths) fits better. It looks at virtues such as courage, fairness and self control rather than at traits.
+Is your question less about how you behave and more about what you stand for? Then a [character strengths test](/en/character-strengths) fits better. It looks at virtues such as courage, fairness and self control rather than at traits. Looking for something more playful? The [archetype test](/en/archetype) shows which of twelve story characters, such as the Hero, the Sage or the Caregiver, comes through most in you. It is not a scientific model, but it can give you words for what drives you.
 
 ## Practical steps to get more out of your result
 

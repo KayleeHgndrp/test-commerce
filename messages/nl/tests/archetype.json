@@ -1,9 +1,9 @@
 {
   "name": "Archetypentest",
   "tagline": "Ontdek welke van de 12 klassieke archetypen jou drijft.",
-  "intro": "Verhalen over de hele wereld zijn gebouwd op een handvol terugkerende figuren: de held, de wijze, de rebel, de verzorger en meer. Deze test laat zien welke van deze 12 archetypen bepalen hoe je denkt, voelt en handelt. Geef bij 100 korte uitspraken aan hoe goed ze bij je passen. Het kost ongeveer tien minuten en laat je belangrijkste archetype plus je volledige profiel zien.",
-  "seoTitle": "Archetypentest: Ontdek je persoonlijkheidsarchetype",
-  "seoDescription": "Welke van de 12 archetypen ben jij? De Held, Wijze, Ontdekker, Schepper of Rebel? Doe deze gratis test van 10 minuten en krijg je persoonlijke profiel.",
+  "intro": "Verhalen over de hele wereld draaien om een handvol terugkerende figuren: de held, de wijze, de rebel, de verzorger en meer. Deze test laat zien welke van deze 12 archetypen bepalen hoe je denkt, voelt en handelt. Geef bij 100 korte uitspraken aan hoe goed ze bij je passen. Na afloop zie je gratis en zonder account je belangrijkste archetype met een korte uitleg.",
+  "seoTitle": "Archetypen test: welke van de 12 archetypen ben jij?",
+  "seoDescription": "De Held, de Wijze, de Ontdekker of de Verzorger? Ontdek gratis je belangrijkste archetype en zie hoe je archetypen samenwerken of botsen.",
   "items": [
     "Ik geloof dat de meeste mensen in de kern goed zijn.",
     "Ik moet begrijpen hoe dingen echt werken.",
@@ -192,5 +192,34 @@
       "high": "De Schepper is een leidende kracht in je. Je zit vol ideeën en voelt je het meest levend als je iets origineels maakt. Je verbeelding helpt je mogelijkheden te zien die anderen missen. Het risico is perfectionisme, onafgemaakte projecten of frustratie als er geen ruimte is om te creëren. Kies een paar projecten om af te maken in plaats van er veel te beginnen, en stel realistische deadlines. Bescherm tijd voor creatief werk, want voor jou is dat geen luxe maar een behoefte."
     }
   },
-  "summary": "Iedereen draagt meerdere archetypen in zich, maar meestal gaan er één of twee voorop. Hieronder zie je hoe sterk elk van de 12 archetypen in je antwoorden naar voren komt, met je sterkste als je belangrijkste archetype. Gebruik het profiel als spiegel om over na te denken, niet als vast etiket."
+  "summary": "Iedereen draagt meerdere archetypen in zich, maar meestal gaan er één of twee voorop. Hieronder zie je hoe sterk elk van de 12 archetypen in je antwoorden naar voren komt, met je sterkste als je belangrijkste archetype. Gebruik het profiel als spiegel om over na te denken, niet als vast etiket.",
+  "guide": {
+    "title": "Zo lees je de uitslag van je archetypentest",
+    "paragraphs": [
+      "Het idee van archetypen gaat terug op Carl Jung. Hij beschreef figuren die steeds terugkomen in mythen, sprookjes en dromen. De twaalf archetypen in deze test komen uit een latere, praktischere uitwerking: het model dat Margaret Mark en Carol S. Pearson in 2001 beschreven in hun boek The Hero and the Outlaw, oorspronkelijk om te verklaren waarom sommige merken aanvoelen als een personage. Je uitslag laat zien hoe sterk elk van de twaalf terugkomt in je antwoorden, en de sterkste is je belangrijkste archetype. Zie het als een bril uit de wereld van verhalen, niet als psychologische meting. Daar werkt het ook het best.",
+      "Mark en Pearson verdelen de twaalf over vier groepen, naar het verlangen erachter. Stabiliteit en controle: de Verzorger, de Heerser en de Schepper. Ergens bij horen: de Gewone Mens, de Minnaar en de Nar. Onafhankelijkheid: de Onschuldige, de Wijze en de Ontdekker. Iets bereiken en risico nemen: de Held, de Rebel en de Magiër (in hun boek heet de Rebel de Outlaw). Kijk in welke groepen je bovenste twee of drie vallen. Zitten ze in dezelfde groep, dan loopt dat verlangen als een rode draad door je keuzes.",
+      "Combinaties over groepen heen laten zien waar het schuurt. Iemand met de Ontdekker en de Verzorger bovenaan wil het liefst de koffer pakken en vertrekken, en voelt zich tegelijk verantwoordelijk voor iedereen thuis. Dat is degene die een reis boekt en hem afzegt omdat een vriendin hulp nodig heeft bij haar verhuizing. De Heerser naast de Nar wil dat alles goed geregeld is en heeft er een hekel aan altijd de serieuze te zijn. Als je die spanning benoemt, snap je vaak beter waarom je steeds dezelfde keuze maakt dan met je belangrijkste archetype alleen.",
+      "Elk archetype heeft een keerzijde als het de overhand krijgt. De Verzorger die nooit om hulp vraagt, de Held die niet kan stilzitten, de Wijze die blijft lezen in plaats van te beslissen, de Rebel die vecht tegen regels die mensen juist beschermen. Je laagste archetypen zijn geen zwakke punten. Ze laten zien welke rollen je zelden pakt. Met een lage Nar ben jij waarschijnlijk niet degene die de spanning breekt in een lastig overleg, en dat is prima, zolang iemand anders in je omgeving dat wel doet.",
+      "Gebruik je uitslag bij één echte situatie. Kies iets waar je vastzit en vraag je af hoe je belangrijkste archetype het zou aanpakken, en daarna hoe je laagste het zou doen. Dat tweede antwoord is vaak het antwoord dat je nog niet hebt geprobeerd. Schrijvers en mensen die een eigen merk opbouwen gebruiken dezelfde oefening om een stem te vinden die echt van hen is.",
+      "Wees eerlijk over wat deze test is. Anders dan de Big Five zijn de twaalf archetypen niet onderzocht als model van persoonlijkheid, en je uitslag laat zien wat je vandaag hebt geantwoord. Gebruik hem als spiegel en als bron van woorden, niet als vast label. Wil je een meting met onderzoek erachter, doe dan ook onze persoonlijkheidstest."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Wat zijn de 12 archetypen?",
+      "a": "De Onschuldige, de Wijze, de Ontdekker, de Rebel, de Magiër, de Held, de Minnaar, de Nar, de Gewone Mens, de Verzorger, de Heerser en de Schepper. Deze indeling in twaalf komt van Margaret Mark en Carol S. Pearson, die voortbouwden op het idee van archetypen van Carl Jung. Zij delen ze in naar vier verlangens: stabiliteit, ergens bij horen, onafhankelijkheid en iets bereiken."
+    },
+    {
+      "q": "Zijn archetypen wetenschappelijk?",
+      "a": "Maar ten dele. Het idee van archetypen van Jung heeft veel invloed gehad op psychologie en cultuur, maar het model met twaalf archetypen komt uit verhalen en marketing en is niet onderzocht zoals de Big Five. Daardoor is het een goed hulpmiddel om na te denken over wat je drijft en daar woorden voor te vinden, maar geen meting van je persoonlijkheid."
+    },
+    {
+      "q": "Kun je meer dan één archetype hebben?",
+      "a": "Ja. Iedereen draagt meerdere archetypen in zich, en meestal springen er twee of drie uit. Je belangrijkste archetype is gewoon het sterkste in je antwoorden. Hoe het samengaat met de volgende een of twee, zegt vaak meer dan het belangrijkste archetype alleen."
+    },
+    {
+      "q": "Wat is gratis aan de archetypentest?",
+      "a": "De test doen is gratis en je hebt geen account nodig. Na afloop zie je je belangrijkste archetype met een korte uitleg. Je scores op alle twaalf archetypen, met uitleg per archetype en praktische tips, staan in het betaalde rapport. Die keuze maak je pas als je je uitslag hebt gezien."
+    }
+  ]
 }

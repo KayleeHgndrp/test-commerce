@@ -100,7 +100,7 @@ Ett Big Five-test passar bättre om du vill förstå dig själv mer exakt: varf�
 
 Du kan förstås också göra båda. Vårt [test av 16 personlighetstyper](/sv/16-types) mäter även hur mycket du lutar åt varje håll på de fyra skalorna, inte bara vilket håll. Då ser du om en bokstav är tydlig eller ligger nära mitten.
 
-Handlar din fråga mindre om hur du beter dig och mer om vad du står för? Då passar ett [test av karaktärsstyrkor](/sv/character-strengths) bättre. Det tittar på dygder som mod, rättvisa och självkontroll, inte på personlighetsdrag.
+Handlar din fråga mindre om hur du beter dig och mer om vad du står för? Då passar ett [test av karaktärsstyrkor](/sv/character-strengths) bättre. Det tittar på dygder som mod, rättvisa och självkontroll, inte på personlighetsdrag. Letar du efter något mer lekfullt? [Arketyptestet](/sv/archetype) visar vilken av tolv gestalter från berättelsernas värld, till exempel hjälten, den visa eller omvårdaren, som syns starkast hos dig. Det är ingen vetenskaplig modell, men det ger dig ord för vad som driver dig.
 
 ## Så får du ut mer av ditt resultat
 

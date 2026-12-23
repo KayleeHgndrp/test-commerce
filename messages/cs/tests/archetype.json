@@ -1,9 +1,9 @@
 {
   "name": "Test archetypů",
   "tagline": "Objevte, který z 12 klasických archetypů vás pohání.",
-  "intro": "Příběhy po celém světě stojí na několika opakujících se postavách: hrdinovi, mudrci, rebelovi, pečovateli a dalších. Tento test ukáže, které z těchto 12 archetypů utvářejí to, jak myslíte, cítíte a jednáte. Ohodnoťte 100 krátkých tvrzení podle toho, jak dobře vás vystihují. Zabere vám to asi deset minut a odhalí váš hlavní archetyp i celý profil.",
-  "seoTitle": "Test archetypů: zjistěte svůj osobnostní archetyp",
-  "seoDescription": "Který z 12 archetypů jste vy? Hrdina, Mudrc, Objevitel, Tvůrce, nebo Rebel? Udělejte si desetiminutový test zdarma a získejte osobní profil archetypů.",
+  "intro": "Příběhy po celém světě stojí na několika opakujících se postavách: hrdinovi, mudrci, rebelovi, pečovateli a dalších. Tento test ukáže, které z těchto 12 archetypů utvářejí to, jak myslíte, cítíte a jednáte. Ohodnoťte 100 krátkých tvrzení podle toho, jak dobře vás vystihují. Po dokončení uvidíte zdarma a bez účtu svůj hlavní archetyp s krátkým popisem.",
+  "seoTitle": "Test archetypů zdarma: který z 12 archetypů jste?",
+  "seoDescription": "Hrdina, Mudrc, Objevitel, nebo Pečovatel? Zjistěte zdarma svůj hlavní archetyp a podívejte se, jak spolu vaše archetypy ladí nebo se přetahují.",
   "items": [
     "Věřím, že většina lidí je v jádru dobrá.",
     "Potřebuji pochopit, jak věci doopravdy fungují.",
@@ -192,5 +192,34 @@
       "high": "Tvůrce je ve vás vůdčí silou. Hýříte nápady a nejvíc naživu se cítíte, když vytváříte něco originálního. Vaše představivost vám pomáhá vidět možnosti, které ostatním unikají. Rizikem je perfekcionismus, nedokončené projekty nebo frustrace, když není prostor tvořit. Vyberte si několik projektů, které dokončíte, místo abyste začínali mnoho dalších, a stanovte si realistické termíny. Chraňte si čas na tvůrčí práci, protože pro vás není luxusem, ale potřebou."
     }
   },
-  "summary": "Každý v sobě nese několik archetypů, ale obvykle jeden nebo dva vedou. Níže vidíte, jak silně se každý z 12 archetypů projevuje ve vašich odpovědích, přičemž ten nejsilnější je zvýrazněn jako váš hlavní archetyp. Používejte profil jako zrcadlo k zamyšlení, ne jako pevnou nálepku."
+  "summary": "Každý v sobě nese několik archetypů, ale obvykle jeden nebo dva vedou. Níže vidíte, jak silně se každý z 12 archetypů projevuje ve vašich odpovědích, přičemž ten nejsilnější je zvýrazněn jako váš hlavní archetyp. Používejte profil jako zrcadlo k zamyšlení, ne jako pevnou nálepku.",
+  "guide": {
+    "title": "Jak číst výsledek testu archetypů",
+    "paragraphs": [
+      "Myšlenka archetypů sahá ke Carlu Jungovi, který popsal postavy, jež se znovu a znovu vracejí v mýtech, pohádkách a snech. Dvanáct archetypů v tomto testu pochází z pozdější a praktičtější verze: z modelu, který v roce 2001 popsaly Margaret Mark a Carol S. Pearson v knize The Hero and the Outlaw, původně proto, aby vysvětlily, proč některé značky působí jako postava z příběhu. Váš výsledek ukazuje, jak silně se každý z dvanácti archetypů objevuje ve vašich odpovědích, a ten nejsilnější je váš hlavní archetyp. Berte to jako pohled ze světa příběhů, ne jako psychologické měření. Tam také funguje nejlépe.",
+      "Mark a Pearson dělí dvanáct archetypů do čtyř skupin podle touhy, která za nimi stojí. Stabilita a kontrola: Pečovatel, Vládce a Tvůrce. Sounáležitost: Obyčejný člověk, Milenec a Šašek. Nezávislost: Neviňátko, Mudrc a Objevitel. Mistrovství a riziko: Hrdina, Rebel a Kouzelník (v knize se Rebel jmenuje Outlaw, tedy psanec). Podívejte se, do kterých skupin spadají vaše dva nebo tři nejsilnější. Pokud leží ve stejné skupině, táhne se ta touha jako červená nit vašimi rozhodnutími.",
+      "Kombinace napříč skupinami ukazují, kde to dře. Člověk s Objevitelem a Pečovatelem nahoře by nejradši sbalil batoh a odjel, a zároveň se cítí zodpovědný za všechny doma. To je ten, kdo zarezervuje cestu a pak ji zruší, protože kamarádka potřebuje pomoct se stěhováním. Vládce vedle Šaška chce mít všechno pořádně zorganizované a nesnáší, když je pořád ten vážný. Když takové přetahování pojmenujete, často lépe pochopíte, proč se pořád rozhodujete stejně, než kdybyste znali jen svůj hlavní archetyp.",
+      "Každý archetyp má odvrácenou stranu, když převezme vládu. Pečovatel, který nikdy nepožádá o pomoc, Hrdina, který neumí odpočívat, Mudrc, který dál čte místo toho, aby se rozhodl, Rebel, který bojuje proti pravidlům, jež lidi ve skutečnosti chrání. Vaše nejslabší archetypy nejsou slabiny. Ukazují, které role na sebe berete jen zřídka. S nízkým Šaškem asi nebudete ten, kdo uvolní napětí na složité poradě, a to je v pořádku, pokud to v okolí udělá někdo jiný.",
+      "Použijte výsledek na jednu skutečnou situaci. Vyberte si něco, v čem jste se zasekli, a zeptejte se, jak by to řešil váš hlavní archetyp a potom jak ten nejslabší. Druhá odpověď bývá ta, kterou jste ještě nezkusili. Spisovatelé a lidé, kteří budují vlastní značku, používají stejné cvičení, aby našli hlas, který je opravdu jejich.",
+      "Buďte k testu poctiví. Na rozdíl od Velké pětky nebylo dvanáct archetypů ověřeno jako model osobnosti a váš výsledek odráží odpovědi, které jste dali dnes. Používejte ho jako zrcadlo a zdroj slov, ne jako pevnou nálepku. Pokud chcete měření s výzkumem v pozadí, udělejte si i náš osobnostní test."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Jakých je 12 archetypů?",
+      "a": "Neviňátko, Mudrc, Objevitel, Rebel, Kouzelník, Hrdina, Milenec, Šašek, Obyčejný člověk, Pečovatel, Vládce a Tvůrce. Toto rozdělení na dvanáct pochází od Margaret Mark a Carol S. Pearson, které navázaly na Jungovu myšlenku archetypů. Řadí je podle čtyř tužeb: stabilita, sounáležitost, nezávislost a mistrovství."
+    },
+    {
+      "q": "Jsou archetypy vědecké?",
+      "a": "Jen zčásti. Jungova myšlenka archetypů hodně ovlivnila psychologii i kulturu, ale model dvanácti archetypů pochází z vyprávění příběhů a marketingu a nebyl ověřen tak jako Velká pětka. Je proto dobrým nástrojem k zamyšlení nad tím, co vás pohání, a k nalezení slov, ale ne měřením vaší osobnosti."
+    },
+    {
+      "q": "Můžu mít víc než jeden archetyp?",
+      "a": "Ano. Každý v sobě nosí několik archetypů a obvykle dva nebo tři vyčnívají. Váš hlavní archetyp je prostě ten nejsilnější ve vašich odpovědích. To, jak se kombinuje s dalšími jedním nebo dvěma, často řekne víc než hlavní archetyp sám."
+    },
+    {
+      "q": "Co je v testu archetypů zdarma?",
+      "a": "Vyplnění testu je zdarma a nepotřebujete účet. Po dokončení uvidíte svůj hlavní archetyp s krátkým popisem. Vaše skóre u všech dvanácti archetypů s vysvětlením každého z nich a praktickými tipy najdete v placeném rozboru. O něm se rozhodujete až poté, co uvidíte svůj výsledek."
+    }
+  ]
 }

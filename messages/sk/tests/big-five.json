@@ -1,9 +1,9 @@
 {
   "name": "Test Big Five (OCEAN)",
   "tagline": "Podrobný pohľad na vašu osobnosť v desiatich aspektoch.",
-  "intro": "Model Big Five, známy aj ako OCEAN alebo päťfaktorový model, je najdôkladnejšie preskúmaným rámcom v psychológii osobnosti. Táto podrobná verzia rozdeľuje každú z piatich čŕt na dva aspekty, takže získate profil v desiatich rovinách toho, kým ste. Ohodnoťte 100 krátkych tvrdení; zaberie vám to asi desať minút.",
-  "seoTitle": "Test Big Five (OCEAN): podrobný profil v 10 aspektoch",
-  "seoDescription": "Viac než len päť základných čŕt. Tento bezplatný 10-minútový test OCEAN vás ohodnotí v desiatich aspektoch osobnosti a vysvetlí, čo znamenajú pre váš život.",
+  "intro": "Väčšina testov Veľkej päťky končí pri piatich skóre. Tento test delí každú črtu na dva aspekty podľa modelu desiatich aspektov z psychológie osobnosti: intelekt a estetika, pracovitosť a poriadkumilovnosť, nadšenie a asertivita, súcit a zdvorilosť, výbušnosť a stiahnutosť. Pri 100 krátkych tvrdeniach označíte, nakoľko vás vystihujú. Test je zadarmo a nepotrebujete účet.",
+  "seoTitle": "Test Big Five zadarmo: Veľká päťka v 10 aspektoch",
+  "seoDescription": "Test Big Five zadarmo, ktorý delí každú črtu OCEAN na dva aspekty, napríklad nadšenie a asertivitu. Zistite, ktorá polovica črty vás naozaj riadi.",
   "items": [
     "Baví ma riešiť záludné hlavolamy.",
     "Krásny západ slnka ma dokáže úplne zastaviť.",
@@ -178,5 +178,34 @@
       "high": "Máte sklon k obavám, pochybnostiam o sebe a skleslej nálade. Možno ľahko strácate odvahu, trápi vás, čo si myslia iní, alebo vás nezdary zahlcujú. Táto citlivosť vás môže robiť opatrnými a premýšľavými, no zároveň vás môže brzdiť. Tip: kritický vnútorný hlas spochybnite otázkou, čo by ste povedali priateľovi. Budujte si malé rutiny, ktoré vám dodávajú stabilitu, napríklad pohyb a pravidelný spánok. Ak tieto pocity pretrvávajú, zvážte rozhovor s kvalifikovaným odborníkom."
     }
   },
-  "summary": "Každá črta modelu Big Five je zobrazená ako dva aspekty so skóre od 0 do 100 %: otvorenosť (intelekt, estetika), svedomitosť (pracovitosť, poriadkumilovnosť), extraverzia (nadšenie, asertivita), prívetivosť (súcit, zdvorilosť) a neurotizmus (výbušnosť, stiahnutosť). Žiadne skóre nie je lepšie než iné. Výsledky opisujú, ako vnímate sami seba, a slúžia na sebareflexiu, nie na diagnostiku."
+  "summary": "Každá črta modelu Big Five je zobrazená ako dva aspekty so skóre od 0 do 100 %: otvorenosť (intelekt, estetika), svedomitosť (pracovitosť, poriadkumilovnosť), extraverzia (nadšenie, asertivita), prívetivosť (súcit, zdvorilosť) a neurotizmus (výbušnosť, stiahnutosť). Žiadne skóre nie je lepšie než iné. Výsledky opisujú, ako vnímate sami seba, a slúžia na sebareflexiu, nie na diagnostiku.",
+  "guide": {
+    "title": "Ako čítať svojich desať aspektov Veľkej päťky",
+    "paragraphs": [
+      "Väčšina testov Veľkej päťky vám dá päť skóre. Tento ide o vrstvu hlbšie. Vychádza z modelu desiatich aspektov, ktorý v roku 2007 publikovali Colin DeYoung, Lena Quilty a Jordan Peterson. Každú črtu v ňom tvoria dva aspekty, ktoré sa môžu rozchádzať. Otvorenosť sa delí na intelekt a estetiku, svedomitosť na pracovitosť a poriadkumilovnosť, extraverzia na nadšenie a asertivitu, prívetivosť na súcit a zdvorilosť a neuroticizmus na výbušnosť a stiahnutosť. Každý aspekt dostane skóre od 0 do 100 percent. Pod 35 je nízke, 35 až 65 stredné a nad 65 vysoké.",
+      "Dve polovice jednej črty často rozprávajú odlišný príbeh. Predstavte si dvoch ľudí s rovnakým stredným skóre vo svedomitosti. Jeden má stôl zavalený papiermi, ale nikdy nezmešká termín: vysoká pracovitosť, nízka poriadkumilovnosť. Druhý má šanóny zoradené podľa farieb a dokonalý zoznam úloh, a napriek tomu najťažšiu robotu odkladá na piatok poobede. Pri extraverzii to funguje rovnako. Kamarátka, ktorá rozprúdi každú oslavu narodenín, ale nikdy by nechcela viesť poradu, má vysoké nadšenie a nízku asertivitu. Tichý vedúci tímu, ktorý bez okolkov prevezme riadenie, ukazuje opačný vzorec.",
+      "Najviac na rozdelení záleží pri neuroticizme, črte, kvôli ktorej si ľudia robia najväčšie starosti. Výbušnosť opisuje, ako rýchlo prichádza podráždenie a výkyvy nálad: vybuchnete, keď sa zmení plán, a o desať minút je po všetkom. Stiahnutosť opisuje obavy, pochybnosti o sebe a ústup do úzadia: navonok pôsobíte pokojne a v noci kvôli tomu nespíte. Každé z nich potrebuje niečo iné. Pri vysokej výbušnosti najviac pomôže krátka pauza, kým odpoviete. Pri vysokej stiahnutosti pomáha obavu zapísať a neskôr ju porovnať s tým, čo sa naozaj stalo. Prívetivosť sa delí podobne. Súcit je to, ako veľmi cítite s ostatnými, zdvorilosť to, ako veľmi sa krotíte a rešpektujete pravidlá. Zdravotná sestra môže byť veľmi priama a zároveň hlboko starostlivá.",
+      "Preto aj stredné skóre v teste s piatimi črtami niekedy pôsobí hmlisto. Keď je jeden aspekt vysoký a druhý nízky, priemer vyjde v strede a práve tá najužitočnejšia informácia zmizne. Ak vám niektorá črta nikdy celkom nesedela, dva aspekty zvyčajne vysvetlia prečo.",
+      "Začnite aspektom, ktorý vás najviac prekvapil. Nájdite tento týždeň jednu chvíľu, keď sa prejavil, a opýtajte sa niekoho, kto vás dobre pozná, či ho na vás spozná. Tam, kde sa jeho pohľad líši od vášho, sa zvyčajne dozviete najviac.",
+      "Vedzte, čo test povedať môže a čo nie. Tvrdenia sme napísali sami, takže nejde o oficiálne Big Five Aspect Scales. Ide o sebahodnotenie: vaše skóre vychádza z vašich vlastných odpovedí, nie z porovnania s veľkou normatívnou skupinou, a náročný týždeň môže výbušnosť aj stiahnutosť zvýšiť. Test slúži na sebapoznanie, nie je to diagnóza. Ak vám obavy alebo výkyvy nálad komplikujú bežný život, porozprávajte sa so svojím všeobecným lekárom."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Aký je rozdiel medzi týmto testom a testom osobnosti?",
+      "a": "Oba vychádzajú z Veľkej päťky. Náš test osobnosti vám dá päť širokých čŕt. Tento test delí každú črtu na dva aspekty, takže získate desať skóre. Ak chcete rýchly celkový obraz, začnite testom osobnosti. Tento si urobte, keď chcete pochopiť, prečo vám určitá črta vyšla tak, ako vyšla."
+    },
+    {
+      "q": "Akých je desať aspektov Veľkej päťky?",
+      "a": "Intelekt a estetika (otvorenosť), pracovitosť a poriadkumilovnosť (svedomitosť), nadšenie a asertivita (extraverzia), súcit a zdvorilosť (prívetivosť) a výbušnosť a stiahnutosť (neuroticizmus). Rozdelenie pochádza zo štúdie DeYounga, Quiltyovej a Petersona z roku 2007, ktorá zistila, že každú črtu tvoria dve príbuzné, ale samostatné časti."
+    },
+    {
+      "q": "Ide o oficiálne Big Five Aspect Scales?",
+      "a": "Nie. Test používa rovnakých desať aspektov, ale tvrdenia sme napísali sami a test nie je validovaný ako psychologický nástroj. Berte ho ako dobre podložený začiatok sebapoznania, nie ako odborné posúdenie."
+    },
+    {
+      "q": "Čo je v tomto teste Big Five zadarmo?",
+      "a": "Vyplnenie testu je zadarmo a nepotrebujete účet. Po dokončení uvidíte desať aspektov, ktoré test meria. Vaše skóre v každom aspekte, význam kombinácií a praktické tipy nájdete v platenom rozbore. O ňom sa rozhodujete až potom, ako uvidíte svoj prvý výsledok."
+    }
+  ]
 }

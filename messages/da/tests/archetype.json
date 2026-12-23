@@ -1,9 +1,9 @@
 {
   "name": "Arketypetest",
   "tagline": "Find ud af, hvilken af de 12 klassiske arketyper der driver dig.",
-  "intro": "Fortællinger over hele verden bygger på en håndfuld tilbagevendende figurer: helten, vismanden, rebellen, omsorgsgiveren og flere til. Denne test viser, hvilke af de 12 arketyper der præger den måde, du tænker, føler og handler på. Vurder 100 korte udsagn ud fra, hvor godt de beskriver dig. Det tager omkring ti minutter og afslører din førende arketype og hele din profil.",
-  "seoTitle": "Arketypetest: Find din personlighedsarketype",
-  "seoDescription": "Hvilken af de 12 arketyper er du? Helten, Vismanden, Opdageren, Skaberen eller Rebellen? Tag den gratis test på 10 minutter, og få din arketypeprofil.",
+  "intro": "Fortællinger over hele verden bygger på en håndfuld tilbagevendende figurer: helten, vismanden, rebellen, omsorgsgiveren og flere til. Denne test viser, hvilke af de 12 arketyper der præger den måde, du tænker, føler og handler på. Vurder 100 korte udsagn ud fra, hvor godt de beskriver dig. Når du er færdig, ser du gratis og uden konto din vigtigste arketype med en kort beskrivelse.",
+  "seoTitle": "Arketyper test: Hvilken af de 12 arketyper er du?",
+  "seoDescription": "Helten, Vismanden, Opdageren eller Omsorgsgiveren? Find gratis din vigtigste arketype, og se hvordan dine arketyper spiller sammen eller trækker imod.",
   "items": [
     "Jeg tror på, at de fleste mennesker er gode inderst inde.",
     "Jeg har brug for at forstå, hvordan tingene virkelig fungerer.",
@@ -192,5 +192,34 @@
       "high": "Skaberen er en førende kraft i dig. Du er fuld af idéer og føler dig mest levende, når du laver noget originalt. Din fantasi hjælper dig med at se muligheder, som andre overser. Risikoen er perfektionisme, ufærdige projekter eller frustration, når der ikke er plads til at skabe. Vælg nogle få projekter, du gør færdige, i stedet for at starte mange, og sæt realistiske deadlines. Beskyt tiden til kreativt arbejde, for for dig er det ikke en luksus, men et behov."
     }
   },
-  "summary": "Alle bærer på flere arketyper, men som regel går en eller to forrest. Nedenfor kan du se, hvor stærkt hver af de 12 arketyper viser sig i dine svar, med den stærkeste fremhævet som din primære arketype. Brug profilen som et spejl til refleksion, ikke som en fast etiket."
+  "summary": "Alle bærer på flere arketyper, men som regel går en eller to forrest. Nedenfor kan du se, hvor stærkt hver af de 12 arketyper viser sig i dine svar, med den stærkeste fremhævet som din primære arketype. Brug profilen som et spejl til refleksion, ikke som en fast etiket.",
+  "guide": {
+    "title": "Sådan læser du dit resultat i arketypetesten",
+    "paragraphs": [
+      "Tanken om arketyper går tilbage til Carl Jung, som beskrev figurer, der vender tilbage igen og igen i myter, eventyr og drømme. De tolv arketyper i denne test stammer fra en senere og mere praktisk udgave: den model, Margaret Mark og Carol S. Pearson beskrev i 2001 i bogen The Hero and the Outlaw, oprindeligt for at forklare, hvorfor nogle brands føles som en person. Dit resultat viser, hvor stærkt hver af de tolv træder frem i dine svar, og den stærkeste er din vigtigste arketype. Se det som en linse fra fortællingens verden, ikke som en psykologisk måling. Det er også dér, den virker bedst.",
+      "Mark og Pearson deler de tolv op i fire grupper efter den længsel, der ligger bag. Stabilitet og kontrol: Omsorgsgiveren, Herskeren og Skaberen. At høre til: Hvermandsen, Elskeren og Narren. Uafhængighed: Den Uskyldige, Vismanden og Opdageren. At mestre og tage chancer: Helten, Rebellen og Magikeren (i bogen hedder Rebellen the Outlaw). Se, hvilke grupper dine øverste to eller tre falder i. Ligger de i samme gruppe, går den længsel som en rød tråd gennem dine valg.",
+      "Kombinationer på tværs af grupper viser, hvor det gnider. En person med Opdageren og Omsorgsgiveren øverst vil gerne pakke tasken og tage af sted og føler sig samtidig ansvarlig for alle derhjemme. Det er typisk vedkommende, der bestiller en rejse og aflyser den, fordi en veninde skal have hjælp til at flytte. Herskeren ved siden af Narren vil have styr på tingene og hader at være den, der altid er seriøs. Når du sætter ord på den slags træk i hver sin retning, forstår du ofte bedre, hvorfor du bliver ved med at træffe det samme valg, end din vigtigste arketype alene kan forklare.",
+      "Hver arketype har en bagside, når den tager over. Omsorgsgiveren, der aldrig beder om hjælp, Helten, der ikke kan slappe af, Vismanden, der bliver ved med at læse i stedet for at beslutte sig, Rebellen, der kæmper mod regler, som faktisk beskytter folk. Dine laveste arketyper er ikke svagheder. De viser, hvilke roller du sjældent påtager dig. Med en lav score på Narren er du nok ikke den, der letter stemningen på et svært møde, og det er helt i orden, så længe en anden omkring dig gør det.",
+      "Brug dit resultat på en konkret situation. Vælg noget, hvor du sidder fast, og spørg dig selv, hvordan din vigtigste arketype ville gribe det an, og derefter hvordan din laveste ville. Det andet svar er tit det, du ikke har prøvet endnu. Forfattere og folk, der bygger deres eget brand, bruger den samme øvelse til at finde en stemme, der føles som deres egen.",
+      "Vær ærlig om, hvad testen er. I modsætning til Big Five er de tolv arketyper ikke undersøgt som en model for personlighed, og dit resultat afspejler de svar, du gav i dag. Brug det som et spejl og en kilde til ord, ikke som en fast etiket. Vil du have en måling med forskning bag, så tag også vores personlighedstest."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Hvad er de 12 arketyper?",
+      "a": "Den Uskyldige, Vismanden, Opdageren, Rebellen, Magikeren, Helten, Elskeren, Narren, Hvermandsen, Omsorgsgiveren, Herskeren og Skaberen. Inddelingen i tolv stammer fra Margaret Mark og Carol S. Pearson, som byggede videre på Carl Jungs idé om arketyper. De grupperer dem efter fire længsler: stabilitet, at høre til, uafhængighed og at mestre noget."
+    },
+    {
+      "q": "Er arketyper videnskabelige?",
+      "a": "Kun delvist. Jungs idé om arketyper har haft stor indflydelse på psykologi og kultur, men modellen med tolv arketyper kommer fra fortælling og markedsføring og er ikke undersøgt, som Big Five er. Derfor er den et godt redskab til at reflektere over og sætte ord på, hvad der driver dig, men ikke en måling af din personlighed."
+    },
+    {
+      "q": "Kan man have mere end én arketype?",
+      "a": "Ja. Alle bærer flere arketyper i sig, og som regel skiller to eller tre sig ud. Din vigtigste arketype er blot den stærkeste i dine svar. Hvordan den spiller sammen med de næste en eller to, siger tit mere end hovedarketypen alene."
+    },
+    {
+      "q": "Hvad er gratis i arketypetesten?",
+      "a": "Det er gratis at tage testen, og du skal ikke oprette en konto. Når du er færdig, ser du din vigtigste arketype med en kort beskrivelse. Dine scorer på alle tolv arketyper med en forklaring på hver og konkrete råd står i den betalte rapport, og den beslutning tager du først, når du har set dit resultat."
+    }
+  ]
 }

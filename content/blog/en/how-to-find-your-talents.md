@@ -122,7 +122,7 @@ Where DISC looks at your behavioural style in a team, a talent test looks at wha
 
 You'll also come across the term character strengths online. It comes from positive psychology. In 2004, Christopher Peterson and Martin Seligman described 24 character strengths, such as curiosity, honesty, kindness and perseverance, grouped under six virtues.
 
-The difference lies mainly in the question you're asking. A talent is about how you work and what energises you. A character strength is about what kind of person you are and what you value. Someone can have a talent for influencing and honesty as a character strength, and that combination is exactly what makes a salesperson customers trust. If you want to map that side as well, try the [character strengths test](/en/character-strengths).
+The difference lies mainly in the question you're asking. A talent is about how you work and what energises you. A character strength is about what kind of person you are and what you value. Someone can have a talent for influencing and honesty as a character strength, and that combination is exactly what makes a salesperson customers trust. If you want to map that side as well, try the [character strengths test](/en/character-strengths). Would you rather look at what drives you through the lens of stories? The [archetype test](/en/archetype) shows which of twelve characters, such as the Creator, the Ruler or the Explorer, fits you best.
 
 ## What a talent test can and can't tell you
 

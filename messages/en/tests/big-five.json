@@ -1,9 +1,9 @@
 {
   "name": "Big Five (OCEAN) Test",
   "tagline": "A detailed look at your personality across ten trait aspects.",
-  "intro": "The Big Five, or OCEAN, model is the most widely researched framework in personality psychology. This detailed version splits each of the five traits into two aspects, giving you a profile on ten facets of who you are. Rate 100 short statements; it takes about ten minutes.",
-  "seoTitle": "Big Five (OCEAN) Test: Detailed 10-aspect profile",
-  "seoDescription": "Go beyond the basic five traits. This free 10-minute OCEAN test scores you on ten personality aspects and explains what each one means for your daily life.",
+  "intro": "Most Big Five tests stop at five scores. This one splits each trait into two aspects, following the ten-aspect model from personality research: intellect and aesthetics, industriousness and orderliness, enthusiasm and assertiveness, compassion and politeness, volatility and withdrawal. You rate 100 short statements by how well they describe you. Taking the test is free and you do not need an account.",
+  "seoTitle": "Big Five Test (OCEAN): Your Profile on 10 Aspects",
+  "seoDescription": "Free Big Five test that splits each OCEAN trait into two aspects, like enthusiasm and assertiveness. See which half of a trait really drives you.",
   "items": [
     "I enjoy solving tricky puzzles.",
     "A beautiful sunset can stop me in my tracks.",
@@ -178,5 +178,34 @@
       "high": "You are prone to worry, self-doubt and low moods. You may feel easily discouraged, anxious about what others think or overwhelmed by setbacks. This sensitivity can make you careful and thoughtful, but it can also hold you back. Tip: challenge harsh self-talk by asking what you would say to a friend. Build small routines that steady you, such as exercise and regular sleep. If these feelings persist, consider talking to a qualified professional."
     }
   },
-  "summary": "Each Big Five trait is shown as two aspects, scored from 0 to 100 %: openness (intellect, aesthetics), conscientiousness (industriousness, orderliness), extraversion (enthusiasm, assertiveness), agreeableness (compassion, politeness) and neuroticism (volatility, withdrawal). No score is better than another. The results describe how you see yourself and are meant for self-reflection, not diagnosis."
+  "summary": "Each Big Five trait is shown as two aspects, scored from 0 to 100 %: openness (intellect, aesthetics), conscientiousness (industriousness, orderliness), extraversion (enthusiasm, assertiveness), agreeableness (compassion, politeness) and neuroticism (volatility, withdrawal). No score is better than another. The results describe how you see yourself and are meant for self-reflection, not diagnosis.",
+  "guide": {
+    "title": "How to read your ten Big Five aspects",
+    "paragraphs": [
+      "Most Big Five tests give you five scores. This one goes a level deeper. It uses the ten-aspect model that Colin DeYoung, Lena Quilty and Jordan Peterson published in 2007, in which each trait is split into two aspects that can move apart. Openness becomes intellect and aesthetics, conscientiousness becomes industriousness and orderliness, extraversion becomes enthusiasm and assertiveness, agreeableness becomes compassion and politeness, and neuroticism becomes volatility and withdrawal. Each aspect gets a score from 0 to 100 percent: below 35 is low, 35 to 65 is middle and above 65 is high.",
+      "The two halves of a trait often tell different stories. Picture two people with the same middle score on conscientiousness. One has a desk buried in paper but never misses a deadline: high industriousness, low orderliness. The other has colour coded folders and a perfect to do list, and still puts the hard task off until Friday afternoon. Extraversion works the same way. The friend who lights up a birthday party but would hate to chair a meeting scores high on enthusiasm and low on assertiveness. The quiet manager who takes charge without any fuss shows the opposite pattern.",
+      "The split matters most for neuroticism, the trait people tend to worry about. Volatility is about how quickly irritation and mood swings come up: you snap when plans change, and ten minutes later it has passed. Withdrawal is about worry, self doubt and pulling back: you stay calm on the outside and lie awake over it at night. They ask for different things. With high volatility, a short pause before you reply helps most. With high withdrawal, it helps to write the worry down and check it later against what actually happened. Agreeableness splits in a similar way. Compassion is how much you feel for others, politeness is how much you hold back and respect rules. A nurse can be blunt and deeply caring at the same time.",
+      "This is also why a middle score on a five trait test can feel vague. If one aspect is high and the other low, the average lands in the middle and the most useful information disappears. If a trait never quite fitted you, the two aspects usually explain why.",
+      "Start with the aspect that surprised you most. Look for one moment this week when it showed, and ask someone who knows you well whether they recognise it. Where their picture differs from yours is often where you learn the most.",
+      "Know what this test can and cannot tell you. The statements are our own, so this is not the official Big Five Aspect Scales. It is a self report: your scores come from your own answers, not from a comparison with a large norm group, and a stressful week can push volatility and withdrawal up. It is a tool for reflection, not a diagnosis. If worry or mood swings get in the way of your daily life, talk to your doctor."
+    ]
+  },
+  "faq": [
+    {
+      "q": "What is the difference between this test and the personality test?",
+      "a": "Both are based on the Big Five. Our personality test gives you five broad traits. This test splits each trait into two aspects, so you get ten scores. Start with the personality test for a quick overall picture, and take this one if you want to know why a trait came out the way it did."
+    },
+    {
+      "q": "What are the ten aspects of the Big Five?",
+      "a": "Intellect and aesthetics (openness), industriousness and orderliness (conscientiousness), enthusiasm and assertiveness (extraversion), compassion and politeness (agreeableness), and volatility and withdrawal (neuroticism). The division comes from a 2007 study by DeYoung, Quilty and Peterson, who found that each trait consists of two related but separate parts."
+    },
+    {
+      "q": "Is this the official Big Five Aspect Scales?",
+      "a": "No. It uses the same ten aspects, but the statements are written by us and the test has not been validated as a psychological instrument. Treat it as a well founded starting point for self reflection, not as a professional assessment."
+    },
+    {
+      "q": "What is free in this Big Five test?",
+      "a": "Taking the test is free and you do not need an account. When you finish, you see the ten aspects the test measures. Your score on each aspect, what the combinations mean and practical tips are in the paid report, and you only decide on that after you have seen your first result."
+    }
+  ]
 }

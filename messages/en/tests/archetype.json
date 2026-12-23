@@ -1,9 +1,9 @@
 {
   "name": "Archetype Test",
   "tagline": "Discover which of the 12 classic archetypes drives you.",
-  "intro": "Stories all over the world are built on a handful of recurring characters: the hero, the sage, the rebel, the caregiver and more. This test shows which of these 12 archetypes shape the way you think, feel and act. Rate 100 short statements on how well they describe you. It takes about ten minutes and reveals your leading archetype plus your full profile.",
-  "seoTitle": "Archetype Test: Find your personality archetype",
-  "seoDescription": "Which of the 12 archetypes are you? Hero, Sage, Explorer, Creator or Rebel? Take this free 10-minute test and get a personal archetype profile.",
+  "intro": "Stories all over the world are built on a handful of recurring characters: the hero, the sage, the rebel, the caregiver and more. This test shows which of these 12 archetypes shape the way you think, feel and act. Rate 100 short statements on how well they describe you. When you finish, you see your main archetype with a short description, free and without an account.",
+  "seoTitle": "Archetype Test: Which of the 12 Archetypes Are You?",
+  "seoDescription": "Hero, Sage, Explorer or Caregiver? Find your main archetype for free, see what drives you and how your archetypes pull together or against each other.",
   "items": [
     "I believe most people are good at heart.",
     "I need to understand how things really work.",
@@ -192,5 +192,34 @@
       "high": "The Creator is a leading force in you. You are full of ideas and feel most alive when you are making something original. Your imagination helps you see possibilities others miss. The risk is perfectionism, unfinished projects or frustration when there is no room to create. Choose a few projects to complete rather than starting many, and set realistic deadlines. Protect time for creative work, because for you it is not a luxury but a need."
     }
   },
-  "summary": "Everyone carries several archetypes, but usually one or two lead the way. Below you see how strongly each of the 12 archetypes shows up in your answers, with your strongest one highlighted as your main archetype. Use the profile as a mirror for reflection, not as a fixed label."
+  "summary": "Everyone carries several archetypes, but usually one or two lead the way. Below you see how strongly each of the 12 archetypes shows up in your answers, with your strongest one highlighted as your main archetype. Use the profile as a mirror for reflection, not as a fixed label.",
+  "guide": {
+    "title": "How to read your archetype result",
+    "paragraphs": [
+      "The idea of archetypes goes back to Carl Jung, who described figures that keep returning in myths, fairy tales and dreams. The twelve archetypes in this test come from a later and more practical version: the model Margaret Mark and Carol S. Pearson set out in 2001 in their book The Hero and the Outlaw, originally to explain why some brands feel like a character. Your result shows how strongly each of the twelve comes through in your answers, and the strongest one is your main archetype. Think of it as a lens from storytelling, not as a psychological measurement. That is also where it works best.",
+      "Mark and Pearson sort the twelve into four groups, by the longing behind them. Stability and control: the Caregiver, the Ruler and the Creator. Belonging: the Everyperson, the Lover and the Jester. Independence: the Innocent, the Sage and the Explorer. Mastery and risk: the Hero, the Rebel and the Magician (in their book the Rebel is called the Outlaw). Check which groups your top two or three fall into. If they sit in the same group, that longing is a clear thread through your choices.",
+      "Combinations across groups show where the tension is. Someone with the Explorer and the Caregiver near the top wants to pack a bag and go, and at the same time feels responsible for everyone at home. That is the person who books a trip and cancels it because a friend needs help with a move. The Ruler next to the Jester wants things properly organised and hates always being the serious one. Naming that pull often explains a choice you keep making better than your main archetype alone.",
+      "Every archetype has a downside when it takes over. The Caregiver who never asks for help, the Hero who cannot rest, the Sage who keeps reading instead of deciding, the Rebel who fights rules that actually protect people. Your lowest archetypes are not weaknesses. They show which roles you rarely take on. With a low Jester you are probably not the one who breaks the tension in a difficult meeting, and that is fine, as long as someone around you is.",
+      "Use your result with one real situation. Pick something where you feel stuck and ask how your main archetype would handle it, and then how your lowest one would. The second answer is often the one you have not tried yet. Writers and people building their own brand use the same exercise to find a voice that feels like their own.",
+      "Be honest about what this test is. Unlike the Big Five, the twelve archetypes have not been tested as a model of personality, and your result reflects the answers you gave today. Use it as a mirror and a source of words, not as a fixed label. If you want a measurement with research behind it, take our personality test as well."
+    ]
+  },
+  "faq": [
+    {
+      "q": "What are the 12 archetypes?",
+      "a": "The Innocent, the Sage, the Explorer, the Rebel, the Magician, the Hero, the Lover, the Jester, the Everyperson, the Caregiver, the Ruler and the Creator. This set of twelve comes from Margaret Mark and Carol S. Pearson, who built on Carl Jung's idea of archetypes. They group them by four longings: stability, belonging, independence and mastery."
+    },
+    {
+      "q": "Are archetypes scientific?",
+      "a": "Only partly. Jung's idea of archetypes is influential in psychology and culture, but the twelve archetype model comes from storytelling and branding and has not been tested the way the Big Five has. That makes it a good tool for reflection and for finding words for what drives you, but not a measurement of your personality."
+    },
+    {
+      "q": "Can I have more than one archetype?",
+      "a": "Yes. Everyone carries several archetypes, and usually two or three stand out. Your main archetype is simply the strongest in your answers. The way it combines with the next one or two often says more than the main archetype on its own."
+    },
+    {
+      "q": "What is free in the archetype test?",
+      "a": "Taking the test is free and you do not need an account. When you finish, you see your main archetype with a short description. Your scores on all twelve archetypes, with an explanation for each one and practical tips, are in the paid report, and you only decide on that after you have seen your result."
+    }
+  ]
 }

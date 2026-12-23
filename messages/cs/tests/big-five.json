@@ -1,9 +1,9 @@
 {
   "name": "Test Big Five (OCEAN)",
   "tagline": "Podrobný pohled na vaši osobnost v deseti aspektech.",
-  "intro": "Model Big Five neboli OCEAN je nejvíce prozkoumaný rámec v psychologii osobnosti. Tato podrobná verze dělí každý z pěti rysů na dva aspekty, takže získáte profil v deseti oblastech toho, kým jste. Ohodnoťte 100 krátkých tvrzení; zabere vám to asi deset minut.",
-  "seoTitle": "Test Big Five (OCEAN): podrobný profil 10 aspektů",
-  "seoDescription": "Víc než pět základních rysů: desetiminutový test OCEAN zdarma vás vyhodnotí v deseti aspektech osobnosti a vysvětlí, co znamenají pro váš život.",
+  "intro": "Většina testů Velké pětky končí u pěti skóre. Tento test dělí každý rys na dva aspekty podle modelu deseti aspektů z psychologie osobnosti: intelekt a estetika, pracovitost a pořádkumilovnost, nadšení a asertivita, soucit a zdvořilost, výbušnost a stažení se. U 100 krátkých tvrzení označíte, jak dobře vás vystihují. Test je zdarma a nepotřebujete účet.",
+  "seoTitle": "Test Big Five zdarma: Velká pětka v 10 aspektech",
+  "seoDescription": "Test Big Five zdarma, který dělí každý rys OCEAN na dva aspekty, třeba nadšení a asertivitu. Zjistěte, která polovina rysu vás opravdu řídí.",
   "items": [
     "Baví mě řešit záludné hádanky.",
     "Krásný západ slunce mě dokáže zastavit v půli kroku.",
@@ -178,5 +178,34 @@
       "high": "Máte sklon k obavám, pochybnostem o sobě a skleslé náladě. Možná snadno ztrácíte odvahu, trápíte se tím, co si myslí ostatní, nebo vás nezdary zahlcují. Tato citlivost vás může činit opatrnými a přemýšlivými, ale také vás může brzdit. Tip: zpochybňujte kritický vnitřní hlas tím, že se zeptáte, co byste řekli příteli. Budujte si drobné rutiny, které vás stabilizují, například pohyb a pravidelný spánek. Pokud tyto pocity přetrvávají, zvažte rozhovor s kvalifikovaným odborníkem."
     }
   },
-  "summary": "Každý rys Big Five je zobrazen jako dva aspekty hodnocené od 0 do 100 %: otevřenost (intelekt, estetika), svědomitost (pracovitost, pořádkumilovnost), extraverze (nadšení, asertivita), přívětivost (soucit, zdvořilost) a neuroticismus (výbušnost, stažení se). Žádné skóre není lepší než jiné. Výsledky popisují, jak vidíte sami sebe, a slouží k sebereflexi, ne k diagnóze."
+  "summary": "Každý rys Big Five je zobrazen jako dva aspekty hodnocené od 0 do 100 %: otevřenost (intelekt, estetika), svědomitost (pracovitost, pořádkumilovnost), extraverze (nadšení, asertivita), přívětivost (soucit, zdvořilost) a neuroticismus (výbušnost, stažení se). Žádné skóre není lepší než jiné. Výsledky popisují, jak vidíte sami sebe, a slouží k sebereflexi, ne k diagnóze.",
+  "guide": {
+    "title": "Jak číst svých deset aspektů Velké pětky",
+    "paragraphs": [
+      "Většina testů Velké pětky vám dá pět skóre. Tento jde o vrstvu hlouběji. Vychází z modelu deseti aspektů, který v roce 2007 publikovali Colin DeYoung, Lena Quilty a Jordan Peterson. Každý rys v něm tvoří dva aspekty, které se mohou rozcházet. Otevřenost se dělí na intelekt a estetiku, svědomitost na pracovitost a pořádkumilovnost, extraverze na nadšení a asertivitu, přívětivost na soucit a zdvořilost a neuroticismus na výbušnost a stažení se. Každý aspekt dostane skóre od 0 do 100 procent. Pod 35 je nízké, 35 až 65 střední a nad 65 vysoké.",
+      "Dvě poloviny jednoho rysu často vyprávějí odlišný příběh. Představte si dva lidi se stejným středním skóre ve svědomitosti. Jeden má stůl zavalený papíry, ale nikdy nezmešká termín: vysoká pracovitost, nízká pořádkumilovnost. Druhý má šanony seřazené podle barev a dokonalý seznam úkolů, a přesto tu nejtěžší práci odkládá na pátek odpoledne. U extraverze to funguje stejně. Kamarádka, která rozjede každou oslavu narozenin, ale nikdy by nechtěla vést poradu, má vysoké nadšení a nízkou asertivitu. Tichý vedoucí týmu, který bez okolků převezme řízení, ukazuje opačný vzorec.",
+      "Nejvíc na rozdělení záleží u neuroticismu, rysu, kvůli kterému si lidé dělají největší starosti. Výbušnost popisuje, jak rychle přichází podráždění a výkyvy nálad: vyletíte, když se změní plán, a za deset minut je po všem. Stažení se popisuje obavy, pochybnosti o sobě a ústup do ústraní: navenek působíte klidně a v noci kvůli tomu nespíte. Každé z nich potřebuje něco jiného. Při vysoké výbušnosti nejvíc pomůže krátká pauza, než odpovíte. Při vysokém stažení se pomáhá obavu zapsat a později ji porovnat s tím, co se opravdu stalo. Přívětivost se dělí podobně. Soucit je to, jak moc cítíte s ostatními, zdvořilost to, jak moc se krotíte a respektujete pravidla. Zdravotní sestra může být velmi přímá a zároveň hluboce starostlivá.",
+      "Proto také střední skóre v testu s pěti rysy někdy působí mlhavě. Když je jeden aspekt vysoký a druhý nízký, průměr vyjde uprostřed a právě ta nejužitečnější informace zmizí. Pokud vám některý rys nikdy úplně neseděl, dva aspekty obvykle vysvětlí proč.",
+      "Začněte aspektem, který vás nejvíc překvapil. Najděte tento týden jednu chvíli, kdy se projevil, a zeptejte se někoho, kdo vás dobře zná, jestli ho na vás pozná. Tam, kde se jeho pohled liší od vašeho, se obvykle dozvíte nejvíc.",
+      "Vězte, co test říct může a co ne. Tvrzení jsme napsali sami, takže nejde o oficiální Big Five Aspect Scales. Jde o sebehodnocení: vaše skóre vychází z vašich vlastních odpovědí, ne ze srovnání s velkou normativní skupinou, a náročný týden může výbušnost i stažení se zvýšit. Test slouží k sebepoznání, není to diagnóza. Pokud vám obavy nebo výkyvy nálad komplikují běžný život, promluvte si se svým praktickým lékařem."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Jaký je rozdíl mezi tímto testem a osobnostním testem?",
+      "a": "Oba vycházejí z Velké pětky. Náš osobnostní test vám dá pět širokých rysů. Tento test dělí každý rys na dva aspekty, takže získáte deset skóre. Pokud chcete rychlý celkový obraz, začněte osobnostním testem. Tento si udělejte, když chcete pochopit, proč vám určitý rys vyšel tak, jak vyšel."
+    },
+    {
+      "q": "Jakých je deset aspektů Velké pětky?",
+      "a": "Intelekt a estetika (otevřenost), pracovitost a pořádkumilovnost (svědomitost), nadšení a asertivita (extraverze), soucit a zdvořilost (přívětivost) a výbušnost a stažení se (neuroticismus). Rozdělení pochází ze studie DeYounga, Quiltyové a Petersona z roku 2007, která zjistila, že každý rys tvoří dvě příbuzné, ale samostatné části."
+    },
+    {
+      "q": "Jde o oficiální Big Five Aspect Scales?",
+      "a": "Ne. Test používá stejných deset aspektů, ale tvrzení jsme napsali sami a test není validovaný jako psychologický nástroj. Berte ho jako dobře podložený začátek sebepoznání, ne jako odborné posouzení."
+    },
+    {
+      "q": "Co je v tomto testu Big Five zdarma?",
+      "a": "Vyplnění testu je zdarma a nepotřebujete účet. Po dokončení uvidíte deset aspektů, které test měří. Vaše skóre v každém aspektu, význam kombinací a praktické tipy najdete v placeném rozboru. O něm se rozhodujete až poté, co uvidíte svůj první výsledek."
+    }
+  ]
 }
