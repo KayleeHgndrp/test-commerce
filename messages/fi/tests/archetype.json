@@ -1,9 +1,9 @@
 {
   "name": "Arkkityyppitesti",
   "tagline": "Selvitä, mikä 12 klassisesta arkkityypistä ohjaa sinua.",
-  "intro": "Tarinat kaikkialla maailmassa rakentuvat muutaman toistuvan hahmon varaan: sankarin, viisaan, kapinallisen, huolehtijan ja muiden. Tämä testi näyttää, mitkä näistä 12 arkkityypistä muovaavat tapaasi ajatella, tuntea ja toimia. Arvioi 100 lyhyttä väittämää sen mukaan, kuinka hyvin ne kuvaavat sinua. Testi vie noin kymmenen minuuttia ja paljastaa johtavan arkkityyppisi sekä koko profiilisi.",
-  "seoTitle": "Arkkityyppitesti: löydä persoonallisuutesi arkkityyppi",
-  "seoDescription": "Mikä 12 arkkityypistä olet? Sankari, Viisas, Tutkimusmatkailija, Luoja vai Kapinallinen? Tee ilmainen 10 minuutin testi ja saat oman arkkityyppiprofiilisi.",
+  "intro": "Tarinat kaikkialla maailmassa rakentuvat muutaman toistuvan hahmon varaan: sankarin, viisaan, kapinallisen, huolehtijan ja muiden. Tämä testi näyttää, mitkä näistä 12 arkkityypistä muovaavat tapaasi ajatella, tuntea ja toimia. Arvioi 100 lyhyttä väittämää sen mukaan, kuinka hyvin ne kuvaavat sinua. Lopuksi näet ilmaiseksi ja ilman tiliä pääarkkityyppisi ja lyhyen kuvauksen.",
+  "seoTitle": "Arkkityyppitesti: mikä 12 arkkityypistä olet?",
+  "seoDescription": "Sankari, Viisas, Tutkimusmatkailija vai Huolehtija? Löydä ilmaiseksi pääarkkityyppisi ja näe, miten arkkityyppisi toimivat yhdessä tai törmäävät.",
   "items": [
     "Uskon, että useimmat ihmiset ovat pohjimmiltaan hyviä.",
     "Minun täytyy ymmärtää, miten asiat todella toimivat.",
@@ -192,5 +192,34 @@
       "high": "Luoja on sinussa johtava voima. Olet täynnä ideoita ja tunnet itsesi elävimmäksi luodessasi jotain omaperäistä. Mielikuvituksesi auttaa sinua näkemään mahdollisuuksia, jotka muilta jäävät huomaamatta. Riskinä ovat perfektionismi, keskeneräiset projektit tai turhautuminen, kun luomiselle ei ole tilaa. Valitse muutama projekti vietäväksi loppuun sen sijaan, että aloittaisit monta, ja aseta realistiset määräajat. Suojele aikaa luovalle työlle, sillä sinulle se ei ole ylellisyyttä vaan tarve."
     }
   },
-  "summary": "Jokaisessa meissä on useita arkkityyppejä, mutta yleensä yksi tai kaksi kulkee edellä. Alla näet, kuinka vahvasti kukin 12 arkkityypistä näkyy vastauksissasi, ja vahvin niistä on korostettu pääarkkityyppinäsi. Käytä profiilia pohdinnan peilinä, älä pysyvänä leimana."
+  "summary": "Jokaisessa meissä on useita arkkityyppejä, mutta yleensä yksi tai kaksi kulkee edellä. Alla näet, kuinka vahvasti kukin 12 arkkityypistä näkyy vastauksissasi, ja vahvin niistä on korostettu pääarkkityyppinäsi. Käytä profiilia pohdinnan peilinä, älä pysyvänä leimana.",
+  "guide": {
+    "title": "Näin luet arkkityyppitestin tuloksen",
+    "paragraphs": [
+      "Ajatus arkkityypeistä juontaa Carl Jungiin, joka kuvasi hahmoja, jotka palaavat yhä uudelleen myytteihin, satuihin ja uniin. Tämän testin kaksitoista arkkityyppiä ovat peräisin myöhemmästä ja käytännöllisemmästä versiosta: mallista, jonka Margaret Mark ja Carol S. Pearson esittivät vuonna 2001 kirjassaan The Hero and the Outlaw. Alun perin sen tarkoitus oli selittää, miksi jotkin brändit tuntuvat tarinan henkilöiltä. Tuloksesi näyttää, kuinka vahvasti kukin kahdestatoista näkyy vastauksissasi, ja vahvin on pääarkkityyppisi. Ajattele sitä tarinankerronnan linssinä, älä psykologisena mittauksena. Siinä se myös toimii parhaiten.",
+      "Mark ja Pearson jakavat kaksitoista arkkityyppiä neljään ryhmään niiden taustalla olevan kaipuun mukaan. Vakaus ja hallinta: Huolehtija, Hallitsija ja Luoja. Yhteenkuuluvuus: Tavallinen ihminen, Rakastaja ja Narri. Itsenäisyys: Viaton, Viisas ja Tutkimusmatkailija. Osaaminen ja riskit: Sankari, Kapinallinen ja Taikuri (kirjassa Kapinallinen on nimeltään Outlaw eli lainsuojaton). Katso, mihin ryhmiin kaksi tai kolme vahvinta arkkityyppiäsi kuuluvat. Jos ne ovat samassa ryhmässä, sama kaipuu kulkee punaisena lankana valintojesi läpi.",
+      "Ryhmien väliset yhdistelmät näyttävät, missä hiertää. Ihminen, jonka kärjessä ovat Tutkimusmatkailija ja Huolehtija, haluaisi pakata laukun ja lähteä, mutta tuntee samalla olevansa vastuussa kaikista kotona. Hän varaa matkan ja peruu sen, koska ystävä tarvitsee apua muutossa. Hallitsija Narrin rinnalla haluaa asioiden olevan kunnolla järjestyksessä ja inhoaa sitä, että on aina se vakava. Kun nimeät tällaisen vedon kahteen suuntaan, ymmärrät usein paremmin, miksi teet samaa valintaa yhä uudelleen, kuin pelkkä pääarkkityyppi kertoisi.",
+      "Jokaisella arkkityypillä on varjopuolensa, kun se ottaa vallan. Huolehtija, joka ei koskaan pyydä apua, Sankari, joka ei osaa levätä, Viisas, joka jatkaa lukemista päättämisen sijaan, Kapinallinen, joka taistelee sääntöjä vastaan, jotka oikeasti suojelevat ihmisiä. Heikoimmat arkkityyppisi eivät ole heikkouksia. Ne näyttävät, mitä rooleja otat harvoin. Jos Narri on matalalla, et luultavasti ole se, joka keventää tunnelmaa hankalassa palaverissa, ja se on ihan hyvä, kunhan joku muu lähelläsi on.",
+      "Käytä tulosta yhdessä todellisessa tilanteessa. Valitse jokin asia, jossa olet jumissa, ja kysy, miten pääarkkityyppisi hoitaisi sen ja miten heikoin arkkityyppisi tekisi. Jälkimmäinen vastaus on usein se, jota et ole vielä kokeillut. Kirjoittajat ja omaa brändiään rakentavat ihmiset käyttävät samaa harjoitusta löytääkseen äänen, joka tuntuu omalta.",
+      "Ole rehellinen sen suhteen, mikä testi on. Toisin kuin Big Five, kahtatoista arkkityyppiä ei ole tutkittu persoonallisuuden mallina, ja tuloksesi heijastaa tämänpäiväisiä vastauksiasi. Käytä sitä peilinä ja sanojen lähteenä, älä pysyvänä leimana. Jos haluat mittauksen, jonka takana on tutkimusta, tee myös persoonallisuustestimme."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Mitkä ovat 12 arkkityyppiä?",
+      "a": "Viaton, Viisas, Tutkimusmatkailija, Kapinallinen, Taikuri, Sankari, Rakastaja, Narri, Tavallinen ihminen, Huolehtija, Hallitsija ja Luoja. Kahdentoista arkkityypin jako on peräisin Margaret Markilta ja Carol S. Pearsonilta, jotka jatkoivat Carl Jungin ajatusta arkkityypeistä. He ryhmittelevät ne neljän kaipuun mukaan: vakaus, yhteenkuuluvuus, itsenäisyys ja osaaminen."
+    },
+    {
+      "q": "Ovatko arkkityypit tieteellisiä?",
+      "a": "Vain osittain. Jungin ajatus arkkityypeistä on vaikuttanut paljon psykologiaan ja kulttuuriin, mutta kahdentoista arkkityypin malli on peräisin tarinankerronnasta ja markkinoinnista, eikä sitä ole tutkittu samalla tavalla kuin Big Fiveä. Siksi se on hyvä väline pohtia, mikä sinua ajaa, ja löytää sille sanat, mutta ei persoonallisuutesi mittaus."
+    },
+    {
+      "q": "Voiko minulla olla useampi kuin yksi arkkityyppi?",
+      "a": "Voi. Jokaisessa on useita arkkityyppejä, ja yleensä kaksi tai kolme erottuu muista. Pääarkkityyppisi on yksinkertaisesti vastaustesi vahvin. Se, miten se yhdistyy seuraavaan yhteen tai kahteen, kertoo usein enemmän kuin pääarkkityyppi yksinään."
+    },
+    {
+      "q": "Mitä arkkityyppitestissä saa ilmaiseksi?",
+      "a": "Testin tekeminen on ilmaista, eikä tiliä tarvita. Kun olet valmis, näet pääarkkityyppisi ja lyhyen kuvauksen. Pistemääräsi kaikissa kahdessatoista arkkityypissä, jokaisen selitys ja käytännön vinkit ovat maksullisessa raportissa, ja siitä päätät vasta nähtyäsi tuloksesi."
+    }
+  ]
 }

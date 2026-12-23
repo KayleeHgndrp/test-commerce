@@ -1,9 +1,9 @@
 {
   "name": "Arketyptest",
   "tagline": "Upptäck vilken av de 12 klassiska arketyperna som driver dig.",
-  "intro": "Berättelser över hela världen bygger på en handfull återkommande gestalter: hjälten, den visa, rebellen, omvårdaren med flera. Det här testet visar vilka av dessa 12 arketyper som formar hur du tänker, känner och handlar. Ange hur väl 100 korta påståenden beskriver dig. Det tar ungefär tio minuter och visar din ledande arketyp samt hela din profil.",
-  "seoTitle": "Arketyptest: Hitta din personlighetsarketyp",
-  "seoDescription": "Vilken av de 12 arketyperna är du? Hjälten, den visa, upptäckaren, skaparen eller rebellen? Gör det gratis 10-minuterstestet och få en personlig profil.",
+  "intro": "Berättelser över hela världen bygger på en handfull återkommande gestalter: hjälten, den visa, rebellen, omvårdaren med flera. Det här testet visar vilka av dessa 12 arketyper som formar hur du tänker, känner och handlar. Ange hur väl 100 korta påståenden beskriver dig. När du är klar ser du gratis och utan konto din främsta arketyp med en kort beskrivning.",
+  "seoTitle": "Arketyptest: vilken av de 12 arketyperna är du?",
+  "seoDescription": "Hjälten, den visa, upptäckaren eller omvårdaren? Hitta gratis din främsta arketyp och se hur dina arketyper samspelar eller drar åt olika håll.",
   "items": [
     "Jag tror att de flesta människor är goda innerst inne.",
     "Jag behöver förstå hur saker verkligen fungerar.",
@@ -192,5 +192,34 @@
       "high": "Skaparen är en ledande kraft hos dig. Du är full av idéer och känner dig som mest levande när du skapar något originellt. Din fantasi hjälper dig att se möjligheter som andra missar. Risken är perfektionism, halvfärdiga projekt eller frustration när det inte finns utrymme att skapa. Välj ut några projekt att slutföra i stället för att påbörja många, och sätt realistiska deadlines. Skydda tiden för kreativt arbete, för för dig är det inte en lyx utan ett behov."
     }
   },
-  "summary": "Alla bär på flera arketyper, men oftast leder en eller två. Nedan ser du hur starkt var och en av de 12 arketyperna framträder i dina svar, med den starkaste markerad som din huvudarketyp. Använd profilen som en spegel för eftertanke, inte som en fast etikett."
+  "summary": "Alla bär på flera arketyper, men oftast leder en eller två. Nedan ser du hur starkt var och en av de 12 arketyperna framträder i dina svar, med den starkaste markerad som din huvudarketyp. Använd profilen som en spegel för eftertanke, inte som en fast etikett.",
+  "guide": {
+    "title": "Så läser du ditt resultat i arketyptestet",
+    "paragraphs": [
+      "Tanken om arketyper går tillbaka till Carl Jung, som beskrev gestalter som dyker upp om och om igen i myter, sagor och drömmar. De tolv arketyperna i det här testet kommer från en senare och mer praktisk version: modellen som Margaret Mark och Carol S. Pearson beskrev 2001 i boken The Hero and the Outlaw, ursprungligen för att förklara varför vissa varumärken känns som en person. Ditt resultat visar hur starkt var och en av de tolv syns i dina svar, och den starkaste är din främsta arketyp. Se det som en lins från berättandets värld, inte som en psykologisk mätning. Det är också där den fungerar bäst.",
+      "Mark och Pearson delar in de tolv i fyra grupper efter längtan bakom dem. Stabilitet och kontroll: omvårdaren, härskaren och skaparen. Att höra till: medmänniskan, älskaren och gycklaren. Självständighet: den oskyldiga, den visa och upptäckaren. Att bemästra och ta risker: hjälten, rebellen och magikern (i boken heter rebellen the Outlaw). Titta på vilka grupper dina två eller tre översta hamnar i. Ligger de i samma grupp går den längtan som en röd tråd genom dina val.",
+      "Kombinationer mellan grupper visar var det skaver. Någon med upptäckaren och omvårdaren högst upp vill packa väskan och åka, och känner sig samtidigt ansvarig för alla där hemma. Det är personen som bokar en resa och avbokar den för att en vän behöver hjälp med flytten. Härskaren bredvid gycklaren vill ha ordning på saker och avskyr att alltid vara den allvarliga. När du sätter ord på den dragkampen förstår du ofta bättre varför du gör samma val gång på gång än din främsta arketyp ensam kan förklara.",
+      "Varje arketyp har en baksida när den tar över. Omvårdaren som aldrig ber om hjälp, hjälten som inte kan vila, den visa som fortsätter läsa i stället för att bestämma sig, rebellen som kämpar mot regler som faktiskt skyddar människor. Dina lägsta arketyper är inga svagheter. De visar vilka roller du sällan tar. Med en låg gycklare är du nog inte den som lättar upp stämningen på ett svårt möte, och det är helt okej, så länge någon annan i din närhet gör det.",
+      "Använd ditt resultat på en verklig situation. Välj något där du har kört fast och fråga dig hur din främsta arketyp skulle ta sig an det, och sedan hur din lägsta skulle göra. Det andra svaret är ofta det du inte har provat än. Författare och personer som bygger ett eget varumärke använder samma övning för att hitta en röst som känns som deras egen.",
+      "Var ärlig om vad testet är. Till skillnad från Big Five har de tolv arketyperna inte prövats som en modell för personlighet, och ditt resultat speglar de svar du gav i dag. Använd det som en spegel och en källa till ord, inte som en fast etikett. Vill du ha en mätning med forskning bakom, gör också vårt personlighetstest."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Vilka är de 12 arketyperna?",
+      "a": "Den oskyldiga, den visa, upptäckaren, rebellen, magikern, hjälten, älskaren, gycklaren, medmänniskan, omvårdaren, härskaren och skaparen. Indelningen i tolv kommer från Margaret Mark och Carol S. Pearson, som byggde vidare på Carl Jungs idé om arketyper. De grupperar dem efter fyra slags längtan: stabilitet, att höra till, självständighet och att bemästra något."
+    },
+    {
+      "q": "Är arketyper vetenskapliga?",
+      "a": "Bara delvis. Jungs idé om arketyper har haft stort inflytande på psykologi och kultur, men modellen med tolv arketyper kommer från berättande och marknadsföring och har inte prövats på samma sätt som Big Five. Därför är den ett bra verktyg för att reflektera och sätta ord på vad som driver dig, men ingen mätning av din personlighet."
+    },
+    {
+      "q": "Kan man ha mer än en arketyp?",
+      "a": "Ja. Alla bär på flera arketyper, och oftast sticker två eller tre ut. Din främsta arketyp är helt enkelt den starkaste i dina svar. Hur den samspelar med nästa en eller två säger ofta mer än huvudarketypen ensam."
+    },
+    {
+      "q": "Vad är gratis i arketyptestet?",
+      "a": "Det är gratis att göra testet och du behöver inget konto. När du är klar ser du din främsta arketyp med en kort beskrivning. Dina värden på alla tolv arketyper med en förklaring för var och en och konkreta tips finns i den betalda rapporten, och det beslutet tar du först när du har sett ditt resultat."
+    }
+  ]
 }

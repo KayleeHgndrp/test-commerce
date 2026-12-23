@@ -1,9 +1,9 @@
 {
   "name": "Big Five-test (OCEAN)",
   "tagline": "En detaljerad bild av din personlighet utifrån tio aspekter.",
-  "intro": "Femfaktormodellen, Big Five eller OCEAN, är den mest utforskade modellen inom personlighetspsykologin. Den här detaljerade versionen delar upp vart och ett av de fem dragen i två aspekter, så att du får en profil över tio sidor av den du är. Ta ställning till 100 korta påståenden; det tar ungefär tio minuter.",
-  "seoTitle": "Big Five-test (OCEAN): Detaljerad profil, 10 aspekter",
-  "seoDescription": "Gå bortom de fem grunddragen. Det här gratis 10-minuterstestet mäter tio personlighetsaspekter och förklarar vad var och en betyder i din vardag.",
+  "intro": "De flesta Big Five-test stannar vid fem poäng. Det här testet delar upp varje drag i två aspekter enligt modellen med tio aspekter från personlighetsforskningen: intellekt och estetik, flit och ordningssinne, entusiasm och självhävdelse, medkänsla och artighet, volatilitet och tillbakadragenhet. Du tar ställning till 100 korta påståenden om hur väl de stämmer på dig. Testet är gratis och du behöver inget konto.",
+  "seoTitle": "Big Five-test: femfaktormodellen i 10 aspekter",
+  "seoDescription": "Gratis Big Five-test som delar varje OCEAN-drag i två aspekter, till exempel entusiasm och självhävdelse. Se vilken halva som styr dig.",
   "items": [
     "Jag tycker om att lösa kluriga problem.",
     "En vacker solnedgång kan få mig att stanna upp.",
@@ -178,5 +178,34 @@
       "high": "Du är benägen till oro, självtvivel och nedstämdhet. Du kanske lätt blir modfälld, oroar dig för vad andra tycker eller känner dig överväldigad av motgångar. Den känsligheten kan göra dig försiktig och eftertänksam, men den kan också hålla dig tillbaka. Tips: utmana hårt självprat genom att fråga dig vad du skulle säga till en vän. Bygg upp små rutiner som ger stadga, som motion och regelbunden sömn. Om känslorna består, överväg att prata med en kvalificerad yrkesperson."
     }
   },
-  "summary": "Varje Big Five-drag visas som två aspekter, med resultat från 0 till 100 %: öppenhet (intellekt, estetik), samvetsgrannhet (flit, ordningssinne), extraversion (entusiasm, självhävdelse), vänlighet (medkänsla, artighet) och neuroticism (volatilitet, tillbakadragenhet). Inget resultat är bättre än något annat. Resultaten beskriver hur du ser på dig själv och är avsedda för självreflektion, inte diagnos."
+  "summary": "Varje Big Five-drag visas som två aspekter, med resultat från 0 till 100 %: öppenhet (intellekt, estetik), samvetsgrannhet (flit, ordningssinne), extraversion (entusiasm, självhävdelse), vänlighet (medkänsla, artighet) och neuroticism (volatilitet, tillbakadragenhet). Inget resultat är bättre än något annat. Resultaten beskriver hur du ser på dig själv och är avsedda för självreflektion, inte diagnos.",
+  "guide": {
+    "title": "Så läser du dina tio Big Five-aspekter",
+    "paragraphs": [
+      "De flesta test av femfaktormodellen ger dig fem poäng. Det här går ett lager djupare. Det bygger på modellen med tio aspekter som Colin DeYoung, Lena Quilty och Jordan Peterson publicerade 2007. Där består varje drag av två aspekter som kan dra åt olika håll. Öppenhet blir intellekt och estetik, samvetsgrannhet blir flit och ordningssinne, extraversion blir entusiasm och självhävdelse, vänlighet blir medkänsla och artighet, och neuroticism blir volatilitet och tillbakadragenhet. Varje aspekt får ett värde från 0 till 100 procent. Under 35 är lågt, 35 till 65 är mitt emellan och över 65 är högt.",
+      "Dragets två halvor berättar ofta olika saker. Tänk dig två personer med samma medelvärde på samvetsgrannhet. Den ena har ett skrivbord fullt av papper men missar aldrig en deadline: hög flit, lågt ordningssinne. Den andra har färgkodade pärmar och en perfekt att göra lista, och skjuter ändå upp den svåra uppgiften till fredag eftermiddag. Extraversion fungerar likadant. Kompisen som får fart på varje födelsedagsfest men aldrig skulle vilja leda ett möte har hög entusiasm och låg självhävdelse. Den lugna teamledaren som tar befälet utan att göra något väsen av det visar det motsatta mönstret.",
+      "Uppdelningen spelar störst roll för neuroticism, draget som folk oftast oroar sig för. Volatilitet handlar om hur snabbt irritation och humörsvängningar kommer: du brusar upp när en plan ändras, och tio minuter senare har det gått över. Tillbakadragenhet handlar om oro, självtvivel och att dra sig undan: du ser lugn ut utåt och ligger vaken över det på natten. De två kräver olika saker. Vid hög volatilitet hjälper en kort paus innan du svarar mest. Vid hög tillbakadragenhet hjälper det att skriva ner oron och senare jämföra den med vad som faktiskt hände. Vänlighet delar sig på samma sätt. Medkänsla är hur mycket du känner med andra, artighet är hur mycket du håller tillbaka och respekterar regler. En sjuksköterska kan vara rak på sak och samtidigt djupt omtänksam.",
+      "Det är också därför ett medelvärde i ett test med fem drag kan kännas luddigt. Är den ena aspekten hög och den andra låg hamnar genomsnittet i mitten, och just den mest användbara informationen försvinner. Om ett drag aldrig riktigt har stämt på dig förklarar de två aspekterna oftast varför.",
+      "Börja med den aspekt som förvånade dig mest. Leta efter ett tillfälle den här veckan när den syntes, och fråga någon som känner dig väl om hen känner igen det. Där deras bild skiljer sig från din lär du dig oftast mest.",
+      "Var medveten om vad testet kan och inte kan säga. Påståendena är skrivna av oss, så det här är inte de officiella Big Five Aspect Scales. Det är en självskattning: dina värden kommer från dina egna svar och inte från en jämförelse med en stor normgrupp, och en tung vecka kan trycka upp volatilitet och tillbakadragenhet. Testet är ett verktyg för självreflektion, inte en diagnos. Om oro eller humörsvängningar står i vägen för din vardag, prata med vårdcentralen."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Vad är skillnaden mellan det här testet och personlighetstestet?",
+      "a": "Båda bygger på Big Five. Vårt personlighetstest ger dig fem breda drag. Det här testet delar varje drag i två aspekter, så att du får tio värden. Börja med personlighetstestet om du vill ha en snabb helhetsbild, och gör det här om du vill förstå varför ett drag hamnade där det hamnade."
+    },
+    {
+      "q": "Vilka är de tio aspekterna i femfaktormodellen?",
+      "a": "Intellekt och estetik (öppenhet), flit och ordningssinne (samvetsgrannhet), entusiasm och självhävdelse (extraversion), medkänsla och artighet (vänlighet) samt volatilitet och tillbakadragenhet (neuroticism). Indelningen kommer från en studie av DeYoung, Quilty och Peterson från 2007, som fann att varje drag består av två besläktade men separata delar."
+    },
+    {
+      "q": "Är det här de officiella Big Five Aspect Scales?",
+      "a": "Nej. Testet använder samma tio aspekter, men påståendena är skrivna av oss och testet är inte validerat som psykologiskt instrument. Se det som en välgrundad utgångspunkt för självreflektion, inte som en professionell bedömning."
+    },
+    {
+      "q": "Vad är gratis i det här Big Five-testet?",
+      "a": "Det är gratis att göra testet och du behöver inget konto. När du är klar ser du de tio aspekter som testet mäter. Ditt värde på varje aspekt, vad kombinationerna betyder och konkreta tips finns i den betalda rapporten, och det beslutet tar du först när du har sett ditt första resultat."
+    }
+  ]
 }

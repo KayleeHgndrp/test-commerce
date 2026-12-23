@@ -100,7 +100,7 @@ Test Big Five sa hodí viac, ak chceš sám seba pochopiť presnejšie: prečo �
 
 Samozrejme môžeš urobiť oba. Náš [test 16 typov osobnosti](/sk/16-types) meria aj to, ako silno sa na každej zo štyroch škál prikláňaš k jednej strane, nielen ku ktorej. Uvidíš tak, či je písmeno jasné, alebo leží blízko stredu.
 
-Ide ti menej o to, ako sa správaš, a viac o to, za čím si stojíš? Potom sa viac hodí [test charakterových silných stránok](/sk/character-strengths). Pozerá sa na cnosti ako odvaha, spravodlivosť a sebaovládanie, nie na osobnostné črty.
+Ide ti menej o to, ako sa správaš, a viac o to, za čím si stojíš? Potom sa viac hodí [test charakterových silných stránok](/sk/character-strengths). Pozerá sa na cnosti ako odvaha, spravodlivosť a sebaovládanie, nie na osobnostné črty. Hľadáš niečo hravejšie? [Test archetypov](/sk/archetype) ukáže, ktorá z dvanástich postáv z príbehov, napríklad Hrdina, Mudrc alebo Opatrovateľ, sa v tebe prejavuje najsilnejšie. Nie je to vedecký model, ale dá ti slová pre to, čo ťa poháňa.
 
 ## Ako z výsledku vyťažiť viac
 

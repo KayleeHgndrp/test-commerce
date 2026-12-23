@@ -1,9 +1,9 @@
 {
   "name": "Big Five-test (OCEAN)",
   "tagline": "Et detaljeret blik på din personlighed fordelt på ti aspekter.",
-  "intro": "Big Five- eller OCEAN-modellen er den mest udforskede model i personlighedspsykologien. Denne detaljerede version deler hvert af de fem træk op i to aspekter og giver dig en profil på ti facetter af, hvem du er. Tag stilling til 100 korte udsagn; det tager omkring ti minutter.",
-  "seoTitle": "Big Five-test (OCEAN): Detaljeret profil i 10 aspekter",
-  "seoDescription": "Gå videre end de fem grundtræk. Denne gratis OCEAN-test på 10 minutter måler dig på ti personlighedsaspekter og forklarer, hvad de betyder i din hverdag.",
+  "intro": "De fleste Big Five-tests stopper ved fem scorer. Denne test deler hvert træk op i to aspekter efter modellen med ti aspekter fra personlighedsforskningen: intellekt og æstetik, flid og ordenssans, entusiasme og gennemslagskraft, medfølelse og høflighed, følelsesmæssig ustabilitet og tilbagetrækning. Du tager stilling til 100 korte udsagn om, hvor godt de passer på dig. Testen er gratis, og du skal ikke oprette en konto.",
+  "seoTitle": "Big Five-test: femfaktormodellen i 10 aspekter",
+  "seoDescription": "Gratis Big Five-test, der deler hvert OCEAN-træk i to aspekter, fx entusiasme og gennemslagskraft. Se, hvilken halvdel der virkelig driver dig.",
   "items": [
     "Jeg nyder at løse vanskelige gåder.",
     "En smuk solnedgang kan få mig til at standse op.",
@@ -178,5 +178,34 @@
       "high": "Du er tilbøjelig til bekymring, selvtvivl og nedtrykthed. Du bliver måske let modløs, er bekymret for, hvad andre tænker, eller føler dig overvældet af tilbageslag. Den følsomhed kan gøre dig omhyggelig og eftertænksom, men den kan også holde dig tilbage. Tip: Udfordr den hårde indre stemme ved at spørge dig selv, hvad du ville sige til en ven. Opbyg små rutiner, der giver dig fodfæste, som motion og regelmæssig søvn. Hvis følelserne bliver ved, så overvej at tale med en kvalificeret fagperson."
     }
   },
-  "summary": "Hvert Big Five-træk vises som to aspekter med en score fra 0 til 100 %: åbenhed (intellekt, æstetik), samvittighedsfuldhed (flid, ordenssans), ekstroversion (entusiasme, gennemslagskraft), venlighed (medfølelse, høflighed) og neuroticisme (følelsesmæssig ustabilitet, tilbagetrækning). Ingen score er bedre end en anden. Resultaterne beskriver, hvordan du ser dig selv, og er beregnet til selvrefleksion, ikke diagnose."
+  "summary": "Hvert Big Five-træk vises som to aspekter med en score fra 0 til 100 %: åbenhed (intellekt, æstetik), samvittighedsfuldhed (flid, ordenssans), ekstroversion (entusiasme, gennemslagskraft), venlighed (medfølelse, høflighed) og neuroticisme (følelsesmæssig ustabilitet, tilbagetrækning). Ingen score er bedre end en anden. Resultaterne beskriver, hvordan du ser dig selv, og er beregnet til selvrefleksion, ikke diagnose.",
+  "guide": {
+    "title": "Sådan læser du dine ti Big Five-aspekter",
+    "paragraphs": [
+      "De fleste tests af femfaktormodellen giver dig fem scorer. Denne går et lag dybere. Den bygger på modellen med ti aspekter, som Colin DeYoung, Lena Quilty og Jordan Peterson offentliggjorde i 2007. Her består hvert træk af to aspekter, der kan trække i hver sin retning. Åbenhed bliver til intellekt og æstetik, samvittighedsfuldhed til flid og ordenssans, ekstroversion til entusiasme og gennemslagskraft, omgængelighed til medfølelse og høflighed, og neuroticisme til følelsesmæssig ustabilitet og tilbagetrækning. Hvert aspekt får en score fra 0 til 100 procent. Under 35 er lavt, 35 til 65 er midt imellem, og over 65 er højt.",
+      "De to halvdele af et træk fortæller tit to forskellige historier. Tænk på to personer med samme mellemscore på samvittighedsfuldhed. Den ene har et skrivebord fyldt med papirer, men overholder altid sine deadlines: høj flid, lav ordenssans. Den anden har farvekodede mapper og en perfekt to do liste og skubber alligevel den svære opgave til fredag eftermiddag. Ekstroversion fungerer på samme måde. Veninden, der får gang i enhver fødselsdagsfest, men aldrig ville lede et møde, scorer højt på entusiasme og lavt på gennemslagskraft. Den stille teamleder, der tager styringen uden at gøre væsen af sig, viser det omvendte mønster.",
+      "Opdelingen betyder mest for neuroticisme, det træk folk oftest bekymrer sig om. Ustabilitet handler om, hvor hurtigt irritation og humørsvingninger dukker op: du farer op, når en plan ændres, og ti minutter senere er det ovre. Tilbagetrækning handler om bekymring, selvtvivl og at trække sig: du ser rolig ud udadtil og ligger søvnløs over det om natten. De to kræver noget forskelligt. Ved høj ustabilitet hjælper en kort pause, før du svarer, mest. Ved høj tilbagetrækning hjælper det at skrive bekymringen ned og senere se på, hvad der faktisk skete. Omgængelighed deler sig på samme måde. Medfølelse er, hvor meget du føler med andre, høflighed er, hvor meget du holder igen og respekterer regler. En sygeplejerske kan være meget direkte og samtidig dybt omsorgsfuld.",
+      "Det er også derfor, en mellemscore i en test med fem træk kan føles uklar. Er det ene aspekt højt og det andet lavt, lander gennemsnittet i midten, og netop den mest brugbare information forsvinder. Har et træk aldrig rigtig passet på dig, forklarer de to aspekter som regel hvorfor.",
+      "Begynd med det aspekt, der overraskede dig mest. Find et øjeblik i denne uge, hvor det viste sig, og spørg en, der kender dig godt, om vedkommende genkender det. Der, hvor deres billede afviger fra dit, lærer du som regel mest.",
+      "Vær klar over, hvad testen kan og ikke kan. Udsagnene er skrevet af os, så det er ikke de officielle Big Five Aspect Scales. Det er en selvrapportering: dine scorer kommer fra dine egne svar og ikke fra en sammenligning med en stor normgruppe, og en hård uge kan skubbe ustabilitet og tilbagetrækning op. Testen er et redskab til selvrefleksion, ikke en diagnose. Står bekymringer eller humørsvingninger i vejen for din hverdag, så tal med din læge."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Hvad er forskellen på denne test og personlighedstesten?",
+      "a": "Begge bygger på Big Five. Vores personlighedstest giver dig fem brede træk. Denne test deler hvert træk i to aspekter, så du får ti scorer. Start med personlighedstesten, hvis du vil have et hurtigt overblik, og tag denne, hvis du vil forstå, hvorfor et træk landede, hvor det gjorde."
+    },
+    {
+      "q": "Hvad er de ti aspekter i femfaktormodellen?",
+      "a": "Intellekt og æstetik (åbenhed), flid og ordenssans (samvittighedsfuldhed), entusiasme og gennemslagskraft (ekstroversion), medfølelse og høflighed (omgængelighed) samt ustabilitet og tilbagetrækning (neuroticisme). Opdelingen stammer fra en undersøgelse af DeYoung, Quilty og Peterson fra 2007, som fandt, at hvert træk består af to beslægtede, men adskilte dele."
+    },
+    {
+      "q": "Er det de officielle Big Five Aspect Scales?",
+      "a": "Nej. Testen bruger de samme ti aspekter, men udsagnene er skrevet af os, og testen er ikke valideret som et psykologisk instrument. Se den som et velbegrundet udgangspunkt for selvrefleksion, ikke som en professionel vurdering."
+    },
+    {
+      "q": "Hvad er gratis i denne Big Five-test?",
+      "a": "Det er gratis at tage testen, og du skal ikke oprette en konto. Når du er færdig, ser du de ti aspekter, testen måler. Din score på hvert aspekt, hvad kombinationerne betyder og konkrete råd står i den betalte rapport, og den beslutning tager du først, når du har set dit første resultat."
+    }
+  ]
 }

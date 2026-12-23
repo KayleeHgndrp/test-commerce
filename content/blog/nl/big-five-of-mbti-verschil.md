@@ -100,7 +100,7 @@ Een Big Five-test past beter als je jezelf preciezer wilt begrijpen: waarom somm
 
 Je kunt natuurlijk ook allebei doen. Onze [test met 16 persoonlijkheden](/nl/16-types) meet ook hoe sterk je op elk van de vier schalen naar een kant neigt, en niet alleen welke kant. Zo zie je of een letter duidelijk is of dicht bij het midden ligt.
 
-Gaat je vraag minder over hoe je je gedraagt en meer over waar je voor staat? Dan past een [karaktersterktentest](/nl/character-strengths) beter. Die kijkt naar deugden als moed, rechtvaardigheid en zelfbeheersing, niet naar persoonlijkheidskenmerken.
+Gaat je vraag minder over hoe je je gedraagt en meer over waar je voor staat? Dan past een [karaktersterktentest](/nl/character-strengths) beter. Die kijkt naar deugden als moed, rechtvaardigheid en zelfbeheersing, niet naar persoonlijkheidskenmerken. Zoek je iets luchtigers? De [archetypentest](/nl/archetype) laat zien welke van twaalf verhaalfiguren, zoals de Held, de Wijze of de Verzorger, het sterkst in je naar voren komt. Het is geen wetenschappelijk model, maar het geeft je wel woorden voor wat je drijft.
 
 ## Zo haal je meer uit je uitslag
 

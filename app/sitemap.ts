@@ -15,6 +15,8 @@ type Page = [path: string, priority: number, changeFrequency: "weekly" | "monthl
 // lastmod value. A test that gets its own update (Wednesday routine) goes in testUpdated.
 const testsUpdated = "2026-12-03";
 const testUpdated: Record<string, string> = {
+  archetype: "2026-12-23",
+  "big-five": "2026-12-23",
   hsp: "2026-12-09",
   overthinking: "2026-12-09",
   personality: "2026-12-09",

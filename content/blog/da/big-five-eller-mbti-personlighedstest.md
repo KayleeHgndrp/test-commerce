@@ -100,7 +100,7 @@ En Big Five-test passer bedre, hvis du vil forstå dig selv mere præcist: hvorf
 
 Du kan selvfølgelig også tage begge. Vores [test af de 16 personlighedstyper](/da/16-types) måler også, hvor meget du hælder til hver side på de fire skalaer, og ikke kun hvilken side. Så kan du se, om et bogstav er tydeligt eller ligger tæt på midten.
 
-Handler dit spørgsmål mindre om, hvordan du opfører dig, og mere om, hvad du står for? Så passer en [test af karakterstyrker](/da/character-strengths) bedre. Den ser på dyder som mod, retfærdighed og selvkontrol, ikke på personlighedstræk.
+Handler dit spørgsmål mindre om, hvordan du opfører dig, og mere om, hvad du står for? Så passer en [test af karakterstyrker](/da/character-strengths) bedre. Den ser på dyder som mod, retfærdighed og selvkontrol, ikke på personlighedstræk. Leder du efter noget mere legende? [Arketypetesten](/da/archetype) viser, hvilken af tolv figurer fra fortællingens verden, fx Helten, Vismanden eller Omsorgsgiveren, der træder stærkest frem hos dig. Det er ikke en videnskabelig model, men den giver dig ord for, hvad der driver dig.
 
 ## Sådan får du mere ud af dit resultat
 

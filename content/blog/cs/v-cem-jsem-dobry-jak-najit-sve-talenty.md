@@ -122,7 +122,7 @@ Zatímco DISC se dívá na váš styl chování v týmu, test talentů se dívá
 
 Na internetu narazíte také na pojem silné stránky charakteru. Pochází z pozitivní psychologie. Christopher Peterson a Martin Seligman v roce 2004 popsali 24 silných stránek charakteru, například zvídavost, poctivost, laskavost a vytrvalost, rozdělených do šesti ctností.
 
-Rozdíl je hlavně v otázce, kterou si kladete. Talent říká, jak pracujete a co vám dodává energii. Silná stránka charakteru říká, jaký jste člověk a na čem vám záleží. Někdo může mít talent ovlivňovat a jako silnou stránku charakteru poctivost, a právě z té kombinace vznikne obchodník, kterému zákazníci věří. Pokud chcete zmapovat i tuhle stránku, vyzkoušejte [test silných stránek charakteru](/cs/character-strengths).
+Rozdíl je hlavně v otázce, kterou si kladete. Talent říká, jak pracujete a co vám dodává energii. Silná stránka charakteru říká, jaký jste člověk a na čem vám záleží. Někdo může mít talent ovlivňovat a jako silnou stránku charakteru poctivost, a právě z té kombinace vznikne obchodník, kterému zákazníci věří. Pokud chcete zmapovat i tuhle stránku, vyzkoušejte [test silných stránek charakteru](/cs/character-strengths). Chcete se na to, co vás pohání, podívat optikou příběhů? [Test archetypů](/cs/archetype) ukáže, která z dvanácti postav, třeba Tvůrce, Vládce nebo Objevitel, k vám sedí nejvíc.
 
 ## Co vám test talentů řekne a co ne
 

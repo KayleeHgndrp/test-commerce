@@ -100,7 +100,7 @@ Big Five -testi sopii paremmin, jos haluat ymmärtää itseäsi tarkemmin: miksi
 
 Voit tietysti tehdä molemmat. [16 persoonallisuustyypin testimme](/fi/16-types) mittaa myös sitä, kuinka vahvasti kallistut kummallekin puolelle neljällä asteikolla, eikä vain sitä, kummalle puolelle. Näet siis, onko kirjain selvä vai lähellä keskikohtaa.
 
-Kiinnostaako sinua vähemmän se, miten käyttäydyt, ja enemmän se, mitä puolustat? Silloin [luonteenvahvuustesti](/fi/character-strengths) sopii paremmin. Se tarkastelee hyveitä, kuten rohkeutta, oikeudenmukaisuutta ja itsehillintää, eikä persoonallisuuden piirteitä.
+Kiinnostaako sinua vähemmän se, miten käyttäydyt, ja enemmän se, mitä puolustat? Silloin [luonteenvahvuustesti](/fi/character-strengths) sopii paremmin. Se tarkastelee hyveitä, kuten rohkeutta, oikeudenmukaisuutta ja itsehillintää, eikä persoonallisuuden piirteitä. Etsitkö jotain leikkisämpää? [Arkkityyppitesti](/fi/archetype) näyttää, mikä kahdestatoista tarinoiden hahmosta, kuten Sankari, Viisas tai Huolehtija, näkyy sinussa vahvimmin. Se ei ole tieteellinen malli, mutta se antaa sanoja sille, mikä sinua ajaa.
 
 ## Näin saat tuloksesta enemmän irti
 

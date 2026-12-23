@@ -122,7 +122,7 @@ Siinä missä DISC katsoo käyttäytymistyyliäsi tiimissä, vahvuustesti katsoo
 
 Netissä törmää myös sanaan luonteenvahvuudet. Se tulee positiivisesta psykologiasta. Christopher Peterson ja Martin Seligman kuvasivat vuonna 2004 24 luonteenvahvuutta, esimerkiksi uteliaisuuden, rehellisyyden, ystävällisyyden ja sinnikkyyden, jaettuna kuuteen hyveeseen.
 
-Ero on lähinnä siinä, mitä kysyt. Lahjakkuus kertoo, miten työskentelet ja mikä antaa sinulle energiaa. Luonteenvahvuus kertoo, millainen ihminen olet ja mitä pidät tärkeänä. Jollakulla voi olla lahjakkuutta vaikuttamiseen ja luonteenvahvuutena rehellisyys, ja juuri siitä yhdistelmästä syntyy myyjä, johon asiakkaat luottavat. Jos haluat kartoittaa myös tämän puolen, kokeile [luonteenvahvuustestiä](/fi/character-strengths).
+Ero on lähinnä siinä, mitä kysyt. Lahjakkuus kertoo, miten työskentelet ja mikä antaa sinulle energiaa. Luonteenvahvuus kertoo, millainen ihminen olet ja mitä pidät tärkeänä. Jollakulla voi olla lahjakkuutta vaikuttamiseen ja luonteenvahvuutena rehellisyys, ja juuri siitä yhdistelmästä syntyy myyjä, johon asiakkaat luottavat. Jos haluat kartoittaa myös tämän puolen, kokeile [luonteenvahvuustestiä](/fi/character-strengths). Haluatko katsoa sitä, mikä sinua ajaa, tarinoiden kautta? [Arkkityyppitesti](/fi/archetype) näyttää, mikä kahdestatoista hahmosta, kuten Luoja, Hallitsija tai Tutkimusmatkailija, sopii sinuun parhaiten.
 
 ## Mitä vahvuustesti kertoo ja mitä ei
 

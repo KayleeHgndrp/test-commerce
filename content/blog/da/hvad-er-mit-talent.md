@@ -122,7 +122,7 @@ Hvor DISC ser på din adfærdsstil i et team, ser en talenttest på, hvad der gi
 
 Du støder også på ordet karakterstyrker på nettet. Det kommer fra positiv psykologi. Christopher Peterson og Martin Seligman beskrev i 2004 24 karakterstyrker, for eksempel nysgerrighed, ærlighed, venlighed og vedholdenhed, fordelt på seks dyder.
 
-Forskellen ligger mest i det spørgsmål, du stiller. Et talent handler om, hvordan du arbejder, og hvad der giver dig energi. En karakterstyrke handler om, hvilket menneske du er, og hvad du finder vigtigt. En person kan have talent for at påvirke og ærlighed som karakterstyrke, og netop den kombination giver en sælger, kunderne stoler på. Vil du også kortlægge den side, så tag [testen af karakterstyrker](/da/character-strengths).
+Forskellen ligger mest i det spørgsmål, du stiller. Et talent handler om, hvordan du arbejder, og hvad der giver dig energi. En karakterstyrke handler om, hvilket menneske du er, og hvad du finder vigtigt. En person kan have talent for at påvirke og ærlighed som karakterstyrke, og netop den kombination giver en sælger, kunderne stoler på. Vil du også kortlægge den side, så tag [testen af karakterstyrker](/da/character-strengths). Vil du hellere se på, hvad der driver dig, gennem fortællingens briller? [Arketypetesten](/da/archetype) viser, hvilken af tolv figurer, fx Skaberen, Herskeren eller Opdageren, der passer bedst til dig.
 
 ## Hvad en talenttest kan og ikke kan sige
 
