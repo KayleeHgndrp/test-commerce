@@ -8,6 +8,7 @@
 | 2026-11-23 | 18 (7 dagen, data t/m 21 nov); 1.929 in 28 dagen (bijna alles vóór 12 nov) | 0 (7 dagen); 89 in 28 dagen | **Nog geen herstel.** Vertoningen per dag sinds 12 nov: 13, 10, 5, 3, 2, 3, 2, 2, 3, 1 (doel om een taal terug te zetten: 2 weken boven 100 per dag, nog lang niet). Zoekvragen van de afgelopen week zijn losse vertoningen op positie 60 tot 96, vooral Duits (burnout test) en Roemeens (bipolar), dus talen die niet meer in de index horen. Geen taal groeit. 28 dagen per land: CZ 356, FI 326, DE 322, RO 178, SK 170, BG 147. Grootste kansen van vóór de val: cs/bipolar 82 vertoningen op pos 9 met 0 klikken, fi/disc ("disc persoonallisuustesti" pos 9, 0 klikken), fi/adhd (pos 17 tot 22), sv/disc ("disc test gratis" pos 10). | seoTitle/seoDescription herschreven voor cs/bipolar, fi/disc, fi/adhd en sv/disc (CTR 0%, op de echte zoekvraag, kleuren bij DISC). Artikel anxious-attachment-texting in de 7 focustalen bijgewerkt: nieuwe sectie met voorbeeldberichten (wat stuur je in plaats van "??"), alinea met links naar afwijzingsgevoeligheid en de vier hechtingsstijlen, 2 extra FAQ (dubbel appen, verschil met afwijzingsgevoeligheid), nieuwe seoTitle/meta, `updated` gezet. Chronotype en imposter hoger in de wachtrij. Geen audit (volgende 11 dec). |
 | 2026-11-30 | 0,3 per dag (7 dagen met data, 23 t/m 29 nov: 1, 0, 0, 1, 0, 0, 0 = 2 vertoningen); 1.893 in 28 dagen (bijna alles vóór 12 nov) | 0 (7 dagen) | **Nog geen herstel.** Zoekvragen van de afgelopen 7 dagen: geen enkele rij. Herstelcheck (URL-inspectie, 23 pagina's: top 10 tests in en en nl plus de 3 artikelen met de meeste vertoningen ooit, sk en cs hechtingsstijlen en sk overthinking): 4 van de 23 geindexeerd (nl/disc, nl/big-five, nl/bpd, nl/character-strengths), alle vier voor het laatst gecrawld vóór de val (3 t/m 11 nov). Na de www-fix van 16 nov zijn 7 pagina's opnieuw gecrawld (nieuwste: en/character-strengths 24 nov, en/16-types 23 nov, nl/personality, en/personality, nl/16-types en nl/bipolar 21 nov, nl/adhd 18 nov) en die staan alle 7 op "Crawled, currently not indexed". Google crawlt dus wel, maar neemt de pagina's niet op: dat past bij een kwaliteitsoordeel, niet bij een technisch probleem. en/disc, en/big-five en en/adhd staan nog op "Alternate page with proper canonical tag" van een crawl vóór de www-fix. Details per pagina hieronder. | Geen titel/meta-wijzigingen: in de focustalen heeft geen pagina met een positie onder 30 een CTR-probleem dat niet al op 18, 23 of 25 nov is aangepakt; de rest staat op positie 36 tot 90, daar ligt het niet aan de titel. Geen nieuwe zoekvragen voor topics.md (geen data). Geen audit (volgende 11 dec). |
 | 2026-12-07 | 0,4 per dag (7 dagen met data, 30 nov t/m 6 dec: 1, 0, 2, 0, 0, 0, 0 = 3 vertoningen); 28 dagen (7 nov t/m 5 dec) bijna alles vóór 12 nov | 2 (7 dagen, allebei op de homepage zonder www op 2 dec, positie 3,5: vrijwel zeker iemand die de site bij naam zocht) | **Nog geen herstel, ook geen beweging.** Zoekvragen van de afgelopen 7 dagen: geen enkele rij. Herstelcheck (zelfde 23 pagina's): precies dezelfde stand als 30 nov, 4 van de 23 geindexeerd (nl/disc, nl/big-five, nl/bpd, nl/character-strengths) en de laatste crawl van de hele set is nog steeds 24 nov (en/character-strengths). Google heeft sinds 24 nov dus geen enkele van deze pagina's opnieuw bezocht, ook niet de verbeterde (disc 18 nov, personality 25 nov, 16-types 2 dec). /en is wel geindexeerd (crawl 23 nov). Sitemap: 280 URL's, gelezen 6 dec 03:22, 0 fouten. Mogelijke reden dat Google de verbeteringen nog niet ophaalt: testpagina's en over-ons hadden geen lastmod in de sitemap, alleen blogs. | Sitemap: testpagina's en over-ons krijgen nu een eerlijke lastmod (3 dec, de dag dat testduur en over-ons in alle focustalen zijn aangepast; per test te overschrijven in `testUpdated` in `app/sitemap.ts`), zodat Google ziet dat ze veranderd zijn. seoTitle/seoDescription: da/overthinking op "overtænkning test" (30 vertoningen, positie 7,7, 0 klikken) en cs/16-types op "test 16 osobností" (positie 5 tot 7, 0 klikken). topics.md: strengths boven trauma (trauma-test staat op noindex). Geen audit (volgende 11 dec). |
+| 2026-12-14 | 0 per dag (7 dagen met data, 7 t/m 13 dec: 0, 0, 0, 0, 0, 0, 0); 28 dagen: 26 vertoningen, vooral talen die op noindex staan (de/burnout 9, ro/bipolar 3) | 0 (7 dagen); 2 in 28 dagen (homepage zonder www op 2 dec, Estland, zoeken op naam) | **Nog geen herstel.** Zoekvragen van de afgelopen 7 dagen: geen enkele rij. Laatste vertoning op 2 dec. Herstelcheck (zelfde 23 pagina's): precies dezelfde stand als 30 nov en 7 dec, 4 van de 23 geindexeerd (nl/disc, nl/big-five, nl/bpd, nl/character-strengths), laatste crawl van de set nog steeds 24 nov (en/character-strengths). Google heeft deze pagina's dus al 3 weken niet bezocht, ook niet na de lastmod in de sitemap van 7 dec. Sitemap (294 URL's) wel gelezen op 14 dec 08:58, 0 fouten. Buiten de set: /en geindexeerd (crawl 23 nov), /nl Crawled, not indexed (crawl 25 nov). | Geen titel/meta-wijzigingen op GSC-data (geen enkele pagina in de focustalen met vertoningen en positie onder 30). Geen nieuwe zoekvragen voor topics.md. **Audit uitgevoerd** (was gepland 11 dec), zie audit-log.md: blogtitel big-five-vs-mbti (EN) was 79 tekens met sitenaam, nu regel in code; over-ons kreeg een beschrijvende titel en een metabeschrijving binnen 155 tekens; FI-homepage meta van 171 naar 146 tekens; CS/SK blogoverzicht langere beschrijving. |
 
 ## Testpagina's (woensdag)
 
@@ -37,28 +38,28 @@
 
 Vaste set: top 10 tests in en en nl, plus de 3 artikelen met de meeste vertoningen ooit (sk/blog/typy-citovej-vazby-u-dospelych, cs/blog/typy-citove-vazby-u-dospelych, sk/blog/prilis-premyslam-znaky-ako-prestat). Volgende week vergelijken met deze tabel.
 
-| Pagina | 2026-11-30 status | Laatste crawl | 2026-12-07 |
-|---|---|---|---|
-| en/disc | Alternate page with proper canonical tag | 3 nov | gelijk |
-| nl/disc | Geindexeerd | 9 nov | gelijk |
-| en/personality | Crawled, not indexed | 21 nov | gelijk |
-| nl/personality | Crawled, not indexed | 21 nov | gelijk |
-| en/16-types | Crawled, not indexed | 23 nov | gelijk |
-| nl/16-types | Crawled, not indexed | 21 nov | gelijk |
-| en/adhd | Alternate page with proper canonical tag | 11 nov | gelijk |
-| nl/adhd | Crawled, not indexed | 18 nov | gelijk |
-| en/big-five | Alternate page with proper canonical tag | 12 nov | gelijk |
-| nl/big-five | Geindexeerd | 3 nov | gelijk |
-| en/bpd | Crawled, not indexed | 9 nov | gelijk |
-| nl/bpd | Geindexeerd | 11 nov | gelijk |
-| en/bipolar | Crawled, not indexed | 13 nov | gelijk |
-| nl/bipolar | Crawled, not indexed | 21 nov | gelijk |
-| en/character-strengths | Crawled, not indexed | 24 nov | gelijk |
-| nl/character-strengths | Geindexeerd | 11 nov | gelijk |
-| en/autism | Crawled, not indexed | 15 nov | gelijk |
-| nl/autism | Crawled, not indexed | 3 nov | gelijk |
-| en/trauma | Crawled, not indexed | 3 nov | gelijk |
-| nl/trauma | Crawled, not indexed | 11 nov | gelijk |
-| sk/blog hechtingsstijlen | Crawled, not indexed | 4 nov | gelijk |
-| cs/blog hechtingsstijlen | Crawled, not indexed | 11 nov | gelijk |
-| sk/blog overthinking | Crawled, not indexed | 3 nov | gelijk |
+| Pagina | 2026-11-30 status | Laatste crawl | 2026-12-07 | 2026-12-14 |
+|---|---|---|---|---|
+| en/disc | Alternate page with proper canonical tag | 3 nov | gelijk | gelijk |
+| nl/disc | Geindexeerd | 9 nov | gelijk | gelijk |
+| en/personality | Crawled, not indexed | 21 nov | gelijk | gelijk |
+| nl/personality | Crawled, not indexed | 21 nov | gelijk | gelijk |
+| en/16-types | Crawled, not indexed | 23 nov | gelijk | gelijk |
+| nl/16-types | Crawled, not indexed | 21 nov | gelijk | gelijk |
+| en/adhd | Alternate page with proper canonical tag | 11 nov | gelijk | gelijk |
+| nl/adhd | Crawled, not indexed | 18 nov | gelijk | gelijk |
+| en/big-five | Alternate page with proper canonical tag | 12 nov | gelijk | gelijk |
+| nl/big-five | Geindexeerd | 3 nov | gelijk | gelijk |
+| en/bpd | Crawled, not indexed | 9 nov | gelijk | gelijk |
+| nl/bpd | Geindexeerd | 11 nov | gelijk | gelijk |
+| en/bipolar | Crawled, not indexed | 13 nov | gelijk | gelijk |
+| nl/bipolar | Crawled, not indexed | 21 nov | gelijk | gelijk |
+| en/character-strengths | Crawled, not indexed | 24 nov | gelijk | gelijk |
+| nl/character-strengths | Geindexeerd | 11 nov | gelijk | gelijk |
+| en/autism | Crawled, not indexed | 15 nov | gelijk | gelijk |
+| nl/autism | Crawled, not indexed | 3 nov | gelijk | gelijk |
+| en/trauma | Crawled, not indexed | 3 nov | gelijk | gelijk |
+| nl/trauma | Crawled, not indexed | 11 nov | gelijk | gelijk |
+| sk/blog hechtingsstijlen | Crawled, not indexed | 4 nov | gelijk | gelijk |
+| cs/blog hechtingsstijlen | Crawled, not indexed | 11 nov | gelijk | gelijk |
+| sk/blog overthinking | Crawled, not indexed | 3 nov | gelijk | gelijk |
