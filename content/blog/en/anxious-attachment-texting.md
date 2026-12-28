@@ -2,7 +2,7 @@
 title: "Anxious attachment and texting: why a late reply feels so big"
 description: "You send a message, the ticks turn blue, and nothing comes back. Here is why that hits so hard when you have an anxious attachment style, and what actually helps."
 date: 2026-10-30
-updated: 2026-11-23
+updated: 2026-12-28
 author: "Personality Reveal editorial team"
 category: "Relationships"
 tags: [attachment, relationships, anxiety, texting]
@@ -70,6 +70,14 @@ If even a neutral reply can feel like criticism, that is close to what psycholog
 
 In all three moments the facts were small and the feeling was big. That gap is exactly what anxious attachment does.
 
+## Early dating: when there is no rhythm yet
+
+The first weeks with someone new are often the hardest. You have no idea yet how this person texts. Maybe they always answer within minutes, maybe they look at their phone twice a day. Without that knowledge, an anxious mind fills in the blanks with the worst version.
+
+Take a second date that went well on Saturday. On Sunday you send "Had a really nice time yesterday". By Monday afternoon there is still nothing, and you start to wonder whether you came across as too eager. On Monday evening they reply: they were at their parents' all weekend and barely looked at their phone.
+
+What helps here is to judge their interest by more than speed. Do they suggest plans themselves, ask follow-up questions, come back to things you told them? That says more than the minutes between two messages. And after a few dates it is completely normal to simply ask: "Are you more of a quick texter or a calling person?" Most people find that an easy question, and the answer saves you a lot of guessing.
+
 ## When the worrying keeps you up at night
 
 Waiting for a reply often turns into a long evening of replaying conversations. You lie in bed and go over every word you sent, then every word they did not send. This is where anxious attachment and overthinking meet.
@@ -122,7 +130,7 @@ If you notice the same patterns in friendships or at work, it is worth looking a
 
 Recognising yourself in an article is a start, but it is not the full picture. Attachment is measured on two scales: how much you worry about being left, and how comfortable you are with closeness. Where you score on both decides your style.
 
-Our free [attachment style test](/en/attachment) measures both in about ten minutes and shows you where you land. If you are curious how you love in other ways, the [love style test](/en/love-style) is a nice next step.
+Our [attachment style test](/en/attachment) is free to take and takes about ten minutes. Afterwards you see straight away which style fits you best. Your scores on both scales, with an explanation of what they mean for you, are in the full report. If you are curious how you love in other ways, the [love style test](/en/love-style) is a nice next step.
 
 ## What your result does and does not mean
 

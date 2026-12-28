@@ -2,7 +2,7 @@
 title: "Ængstelig tilknytning og beskeder: hvorfor et sent svar fylder så meget"
 description: "Du sender en besked, kan se den er læst, og så sker der ingenting. Hvorfor det rammer så hårdt, når du har en ængstelig tilknytningsstil, og hvad der faktisk hjælper."
 date: 2026-10-30
-updated: 2026-11-23
+updated: 2026-12-28
 author: "Redaktionen hos Personality Reveal"
 category: "Forhold"
 tags: [tilknytning, forhold, angst, beskeder]
@@ -70,6 +70,14 @@ Føles selv et neutralt svar som kritik? Så er du tæt på det, psykologer kald
 
 I alle tre tilfælde var fakta små og følelsen stor. Den afstand er præcis, hvad ængstelig tilknytning skaber.
 
+## Når I lige er begyndt at date: der er ingen rytme endnu
+
+De første uger med en ny person er tit de sværeste. Du ved endnu ikke, hvordan vedkommende skriver. Måske kommer svaret altid inden for et par minutter, måske kigger personen kun på telefonen to gange om dagen. Uden den viden udfylder et ængsteligt hoved hullerne med den værste version.
+
+Tag en anden date, der gik godt om lørdagen. Søndag skriver du "Det var virkelig hyggeligt i går". Mandag eftermiddag er der stadig ingenting, og du begynder at tvivle på, om du virkede for ivrig. Mandag aften kommer svaret: personen var hos sine forældre hele weekenden og kiggede næsten ikke på telefonen.
+
+Det, der hjælper her, er at bedømme interessen på mere end hastighed. Foreslår den anden selv planer, stiller vedkommende opfølgende spørgsmål, vender personen tilbage til ting, du har fortalt? Det siger mere end minutterne mellem to beskeder. Og efter et par dates er det helt normalt bare at spørge: "Er du mest til hurtige beskeder eller til at ringe?" De fleste synes, det er et let spørgsmål, og svaret sparer dig for en masse gætteri.
+
 ## Når bekymringerne holder dig vågen
 
 At vente på et svar bliver tit til en lang aften, hvor du genspiller samtaler. I sengen gennemgår du hvert ord, du sendte, og derefter hvert ord, der ikke kom tilbage. Her mødes ængstelig tilknytning og overtænkning.
@@ -122,7 +130,7 @@ Ser du de samme mønstre i venskaber eller på arbejdet? Så er det værd at kig
 
 At genkende sig selv i en artikel er en start, men ikke hele billedet. Tilknytning måles på to skalaer: hvor meget du bekymrer dig om at blive forladt, og hvor godt du har det med nærhed. Hvor du lander på begge, bestemmer din stil.
 
-Vores gratis [tilknytningsstil-test](/da/attachment) måler begge dele på cirka ti minutter og viser, hvor du står. Er du nysgerrig på, hvordan du elsker, er [kærlighedsstil-testen](/da/love-style) et godt næste skridt.
+Vores [tilknytningsstil-test](/da/attachment) er gratis at tage og varer cirka ti minutter. Bagefter ser du med det samme, hvilken stil der passer bedst til dig. Dine scorer på begge skalaer, med en forklaring på hvad de betyder for dig, står i den fulde rapport. Er du nysgerrig på, hvordan du elsker, er [kærlighedsstil-testen](/da/love-style) et godt næste skridt.
 
 ## Hvad dit resultat siger, og hvad det ikke siger
 

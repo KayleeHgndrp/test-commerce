@@ -2,7 +2,7 @@
 title: "Ängslig anknytning och sms: varför ett sent svar känns så stort"
 description: "Du skickar ett meddelande, ser att det är läst och sedan händer ingenting. Varför det träffar så hårt när du har en ängslig anknytningsstil, och vad som faktiskt hjälper."
 date: 2026-10-30
-updated: 2026-11-23
+updated: 2026-12-28
 author: "Redaktionen på Personality Reveal"
 category: "Relationer"
 tags: [anknytning, relationer, ångest, meddelanden]
@@ -70,6 +70,14 @@ Känns till och med ett neutralt svar som kritik? Då är du nära det som psyko
 
 I alla tre fallen var fakta små och känslan stor. Just det glappet är vad ängslig anknytning skapar.
 
+## När ni precis har börjat dejta: det finns ingen rytm än
+
+De första veckorna med någon ny är ofta de svåraste. Du vet ännu inte hur personen skriver. Kanske kommer svaret alltid inom några minuter, kanske tittar personen bara på mobilen två gånger om dagen. Utan den kunskapen fyller ett ängsligt huvud i luckorna med den värsta versionen.
+
+Ta en andra dejt som gick bra i lördags. På söndagen skriver du "Det var jättetrevligt i går". På måndagseftermiddagen har det fortfarande inte kommit något, och du börjar undra om du verkade för ivrig. På måndagskvällen kommer svaret: personen var hos sina föräldrar hela helgen och tittade knappt på mobilen.
+
+Det som hjälper här är att bedöma intresset på mer än hastighet. Föreslår den andra själv planer, ställer personen följdfrågor och tar upp saker du har berättat? Det säger mer än minuterna mellan två meddelanden. Och efter några dejter är det helt normalt att bara fråga: "Skriver du helst snabba sms eller ringer du hellre?" De flesta tycker att det är en enkel fråga, och svaret besparar dig en massa gissande.
+
 ## När oron håller dig vaken
 
 Att vänta på ett svar blir ofta en lång kväll där du spelar upp samtal igen. I sängen går du igenom varje ord du skickade och sedan varje ord som inte kom. Här möts ängslig anknytning och överanalys.
@@ -122,7 +130,7 @@ Ser du samma mönster i vänskaper eller på jobbet? Då är det värt att titta
 
 Att känna igen sig i en artikel är en början, men inte hela bilden. Anknytning mäts på två skalor: hur mycket du oroar dig för att bli lämnad och hur bekväm du är med närhet. Var du hamnar på båda avgör din stil.
 
-Vårt kostnadsfria [test av anknytningsstil](/sv/attachment) mäter båda på ungefär tio minuter och visar var du står. Är du nyfiken på hur du älskar kan [kärleksstilstestet](/sv/love-style) vara ett bra nästa steg.
+Vårt [test av anknytningsstil](/sv/attachment) är gratis att göra och tar ungefär tio minuter. Efteråt ser du direkt vilken stil som passar dig bäst. Dina poäng på båda skalorna, med en förklaring av vad de betyder för dig, finns i hela rapporten. Är du nyfiken på hur du älskar kan [kärleksstilstestet](/sv/love-style) vara ett bra nästa steg.
 
 ## Vad ditt resultat säger och inte säger
 

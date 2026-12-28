@@ -2,7 +2,7 @@
 title: "Úzkostná citová vazba a zprávy: proč pozdní odpověď tolik bolí"
 description: "Pošleš zprávu, vidíš, že ji druhý přečetl, a nic. Proč to tak zasáhne, když máš úzkostný styl citové vazby, a co opravdu pomáhá."
 date: 2026-10-30
-updated: 2026-11-23
+updated: 2026-12-28
 author: "Redakce Personality Reveal"
 category: "Vztahy"
 tags: [citová vazba, vztahy, úzkost, zprávy]
@@ -70,6 +70,14 @@ Připadá ti jako kritika i úplně neutrální odpověď? Pak jsi blízko tomu,
 
 Ve všech třech případech byla fakta malá a pocit velký. Právě tuhle mezeru vytváří úzkostná citová vazba.
 
+## Když spolu teprve začínáte: rytmus ještě není
+
+První týdny s někým novým bývají nejtěžší. Ještě nevíš, jak ten druhý píše. Možná odpovídá vždycky do pár minut, možná se na telefon podívá dvakrát denně. Bez téhle znalosti si úzkostná hlava doplní mezery tou nejhorší verzí.
+
+Vezmi si druhé rande, které v sobotu dopadlo dobře. V neděli napíšeš "Včera to bylo moc fajn". V pondělí odpoledne pořád nic a začne ti vrtat hlavou, jestli to z tvé strany nebylo moc nadšené. V pondělí večer přijde odpověď: celý víkend byl u rodičů a na telefon se skoro nepodíval.
+
+Co tady pomáhá: posuzovat zájem podle víc věcí než jen podle rychlosti. Navrhuje ten druhý sám plány, ptá se dál, vrací se k tomu, o čem jste spolu mluvili? To řekne víc než minuty mezi dvěma zprávami. A po pár schůzkách je úplně normální se prostě zeptat: "Jsi spíš na rychlé psaní, nebo radši zavoláš?" Většině lidí to přijde jako snadná otázka a odpověď ti ušetří spoustu hádání.
+
 ## Když tě starosti nenechají spát
 
 Čekání na odpověď se často promění v dlouhý večer, kdy si v hlavě přehráváš rozhovory. V posteli procházíš každé slovo, které jsi poslal nebo poslala, a pak každé, které nepřišlo. Tady se úzkostná vazba potkává s přílišným přemýšlením.
@@ -122,7 +130,7 @@ Vidíš stejné vzorce i v přátelstvích nebo v práci? Pak stojí za to podí
 
 Poznat se v článku je začátek, ale ne celý obrázek. Citová vazba se měří na dvou škálách: jak moc se bojíš, že tě někdo opustí, a jak dobře se cítíš v blízkosti. Kde jsi na obou, určuje tvůj styl.
 
-Náš bezplatný [test citové vazby](/cs/attachment) změří obojí asi za deset minut a ukáže ti, kde stojíš. Pokud tě zajímá, jak miluješ, dalším krokem může být [test stylu lásky](/cs/love-style).
+Náš [test citové vazby](/cs/attachment) je zdarma a trvá asi deset minut. Hned potom uvidíš, který styl ti sedí nejvíc. Tvoje skóre na obou škálách i s vysvětlením, co pro tebe znamenají, najdeš v celé zprávě. Pokud tě zajímá, jak miluješ, dalším krokem může být [test stylu lásky](/cs/love-style).
 
 ## Co tvůj výsledek říká a co ne
 
