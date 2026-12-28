@@ -2,7 +2,7 @@
 title: "Angstige hechting en appen: waarom een laat antwoord zo veel doet"
 description: "Je stuurt een bericht, de vinkjes worden blauw en er komt niets terug. Waarom dat zo hard binnenkomt bij een angstige hechtingsstijl, en wat echt helpt."
 date: 2026-10-30
-updated: 2026-11-23
+updated: 2026-12-28
 author: "Redactie Personality Reveal"
 category: "Relaties"
 tags: [hechting, relaties, angst, appen]
@@ -70,6 +70,14 @@ Voelt zelfs een neutraal antwoord al als kritiek? Dan zit je dicht bij wat psych
 
 In alle drie de gevallen waren de feiten klein en het gevoel groot. Precies dat verschil is wat angstige hechting doet.
 
+## Net aan het daten: als er nog geen ritme is
+
+De eerste weken met iemand nieuw zijn vaak het lastigst. Je weet nog niet hoe die ander appt. Misschien komt er altijd binnen een paar minuten antwoord, misschien kijkt die persoon maar twee keer per dag op de telefoon. Zonder die kennis vult een angstig hoofd de gaten in met de slechtste versie.
+
+Neem een tweede date die zaterdag goed ging. Zondag stuur je "Vond het echt leuk gisteren". Maandagmiddag is er nog steeds niets en je begint te twijfelen of je te enthousiast overkwam. Maandagavond komt het antwoord: het hele weekend bij de ouders geweest en nauwelijks op de telefoon gekeken.
+
+Wat hier helpt: beoordeel interesse op meer dan snelheid. Stelt die ander zelf plannen voor, vraagt die door, komt die terug op dingen die jij vertelde? Dat zegt meer dan de minuten tussen twee berichten. En na een paar dates is het heel normaal om gewoon te vragen: "Ben jij meer van snel appen of van bellen?" De meeste mensen vinden dat een makkelijke vraag, en het antwoord scheelt je een hoop raden.
+
 ## Als het piekeren je wakker houdt
 
 Wachten op een antwoord wordt vaak een lange avond van gesprekken terugspoelen. Je ligt in bed en loopt elk woord na dat je stuurde, en daarna elk woord dat niet terugkwam. Daar komen angstige hechting en piekeren samen.
@@ -122,7 +130,7 @@ Merk je dezelfde patronen ook in vriendschappen of op je werk? Dan is het de moe
 
 Jezelf herkennen in een artikel is een begin, maar niet het hele plaatje. Hechting wordt gemeten op twee schalen: hoeveel je je zorgen maakt om verlaten te worden, en hoe prettig je nabijheid vindt. Waar je op allebei uitkomt, bepaalt je stijl.
 
-Onze gratis [hechtingsstijl test](/nl/attachment) meet beide in ongeveer tien minuten en laat zien waar jij staat. Ben je benieuwd hoe je verder liefhebt, dan is de [liefdesstijl test](/nl/love-style) een mooie volgende stap.
+Onze [hechtingsstijl test](/nl/attachment) is gratis in te vullen en duurt ongeveer tien minuten. Daarna zie je meteen welke stijl het best bij je past. Je scores op beide schalen, met uitleg over wat ze voor jou betekenen, staan in het volledige rapport. Ben je benieuwd hoe je verder liefhebt, dan is de [liefdesstijl test](/nl/love-style) een mooie volgende stap.
 
 ## Wat je uitslag wel en niet zegt
 

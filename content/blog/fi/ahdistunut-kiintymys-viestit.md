@@ -2,7 +2,7 @@
 title: "Ahdistunut kiintymys ja viestit: miksi myöhäinen vastaus tuntuu niin isolta"
 description: "Lähetät viestin, näet että se on luettu, eikä mitään kuulu. Miksi se osuu niin kovaa, kun kiintymystyylisi on ahdistunut, ja mikä oikeasti auttaa."
 date: 2026-10-30
-updated: 2026-11-23
+updated: 2026-12-28
 author: "Personality Revealin toimitus"
 category: "Ihmissuhteet"
 tags: [kiintymys, ihmissuhteet, ahdistus, viestit]
@@ -70,6 +70,14 @@ Tuntuuko neutraalikin vastaus kritiikiltä? Silloin olet lähellä sitä, mitä 
 
 Kaikissa kolmessa tilanteessa tosiasiat olivat pieniä ja tunne suuri. Juuri tämän eron ahdistunut kiintymystyyli saa aikaan.
 
+## Kun olette vasta tutustumassa: rytmiä ei vielä ole
+
+Ensimmäiset viikot uuden ihmisen kanssa ovat usein vaikeimpia. Et vielä tiedä, miten hän viestittelee. Ehkä hän vastaa aina muutamassa minuutissa, ehkä hän vilkaisee puhelinta kaksi kertaa päivässä. Ilman tätä tietoa ahdistunut mieli täyttää aukot pahimmalla mahdollisella versiolla.
+
+Ajatellaan toisia treffejä, jotka menivät lauantaina hyvin. Sunnuntaina kirjoitat "Eilen oli tosi kivaa". Maanantai-iltapäivänä ei ole vieläkään tullut mitään, ja alat miettiä, vaikutitko liian innokkaalta. Maanantai-iltana vastaus tulee: hän oli koko viikonlopun vanhempiensa luona eikä juuri katsonut puhelintaan.
+
+Tässä auttaa, kun arvioit kiinnostusta muunkin kuin nopeuden perusteella. Ehdottaako toinen itse suunnitelmia, kyseleekö hän lisää, palaako hän asioihin, joista olet kertonut? Ne kertovat enemmän kuin minuutit kahden viestin välillä. Ja muutamien treffien jälkeen on täysin normaalia kysyä suoraan: "Oletko enemmän nopea viestittelijä vai soittaja?" Useimpien mielestä se on helppo kysymys, ja vastaus säästää sinut monelta arvailulta.
+
 ## Kun huoli pitää sinut hereillä
 
 Vastauksen odottaminen muuttuu usein pitkäksi illaksi, jolloin kelaat keskusteluja uudelleen. Sängyssä käyt läpi jokaisen lähettämäsi sanan ja sitten jokaisen sanan, joka jäi tulematta. Tässä ahdistunut kiintymys ja ylianalysointi kohtaavat.
@@ -122,7 +130,7 @@ Huomaatko samat kuviot ystävyyssuhteissa tai töissä? Silloin asiaa kannattaa 
 
 Itsensä tunnistaminen artikkelista on hyvä alku, mutta ei koko kuva. Kiintymystä mitataan kahdella asteikolla: kuinka paljon pelkäät tulevasi hylätyksi ja kuinka mukavalta läheisyys tuntuu. Sijaintisi kummallakin asteikolla ratkaisee tyylisi.
 
-Maksuton [kiintymystyylitestimme](/fi/attachment) mittaa molemmat noin kymmenessä minuutissa ja näyttää, missä olet. Jos haluat tietää, miten rakastat, [rakkaustyylitesti](/fi/love-style) on hyvä seuraava askel.
+[Kiintymystyylitestimme](/fi/attachment) on maksuton ja vie noin kymmenen minuuttia. Heti sen jälkeen näet, mikä tyyli sopii sinulle parhaiten. Pisteesi molemmilla asteikoilla sekä selitys siitä, mitä ne tarkoittavat sinulle, löytyvät koko raportista. Jos haluat tietää, miten rakastat, [rakkaustyylitesti](/fi/love-style) on hyvä seuraava askel.
 
 ## Mitä tuloksesi kertoo ja mitä ei
 
