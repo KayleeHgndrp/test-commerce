@@ -23,6 +23,8 @@ const testUpdated: Record<string, string> = {
   strengths: "2026-12-16",
   "character-strengths": "2026-12-16",
   codependency: "2026-12-23",
+  chronotype: "2026-12-30",
+  eq: "2026-12-30",
 };
 
 const pages: Page[] = [

@@ -1,9 +1,9 @@
 {
   "name": "Test emoční inteligence",
   "tagline": "Změřte, jak dobře rozpoznáváte, chápete a zvládáte emoce.",
-  "intro": "Emoční inteligence je schopnost všímat si emocí, chápat, odkud pocházejí, dobře je zvládat a využívat je k budování dobrých vztahů. Tento test se zaměřuje na čtyři oblasti: vnímání, porozumění a regulaci emocí a práci s emocemi ve vztazích s druhými. Odpovídejte upřímně podle toho, jací obvykle jste, ne podle toho, jací byste chtěli být. Zabere vám to asi deset minut.",
-  "seoTitle": "Test emoční inteligence: online EQ test zdarma",
-  "seoDescription": "Jak vysokou máte emoční inteligenci? Udělejte si desetiminutový EQ test zdarma o vnímání, chápání a zvládání emocí a získejte praktické tipy.",
+  "intro": "Emoční inteligence je schopnost všímat si emocí, chápat, odkud se berou, zvládat je a dobře s nimi zacházet ve vztazích s druhými. Tento EQ test se dívá právě na tyto čtyři stránky: vnímání emocí, porozumění emocím, regulaci emocí a vztahové dovednosti. Odpovídejte upřímně podle toho, jací obvykle jste, ne podle toho, jací byste chtěli být. Po testu uvidíte zdarma a bez registrace všechny čtyři stránky. Vaše skóre v každé z nich s praktickými tipy najdete v placené zprávě.",
+  "seoTitle": "EQ test zdarma: test emoční inteligence online",
+  "seoDescription": "Jak dobře vnímáte, chápete a zvládáte emoce? Udělejte si EQ test zdarma a podívejte se na čtyři stránky své emoční inteligence, bez registrace.",
   "items": [
     "Chápu, že za vztekem se často skrývá zranění nebo strach.",
     "Konflikty řeším tak, aby to vyhovovalo oběma stranám.",
@@ -136,5 +136,33 @@
       "high": "Obratně využíváte emoce k budování a udržování vztahů. Lidé se s vámi cítí dobře, dokážete zmírnit napětí a víte, jak laskavě poskytnout podporu i zpětnou vazbu. Díky tomu jste ceněným přítelem, partnerem i kolegou. Pokračujte tak a hlídejte své vlastní hranice: lidé, kteří umějí pečovat o druhé, bývají o péči často žádáni. Dbejte na to, aby vám vaše vztahy dávaly podporu i na oplátku."
     }
   },
-  "summary": "Emoční inteligence se skládá z několika dovedností, které spolupracují. Níže vidíte, jaké skóre máte v každé ze čtyř oblastí; vyšší skóre znamená silnější emoční dovednosti. Vaše výsledky vycházejí ze sebehodnocení, popisují sklony, nikoli neměnné schopnosti, a každou dovednost lze cvičením rozvíjet."
+  "summary": "Emoční inteligence se skládá z několika dovedností, které spolupracují. Níže vidíte, jaké skóre máte v každé ze čtyř oblastí; vyšší skóre znamená silnější emoční dovednosti. Vaše výsledky vycházejí ze sebehodnocení, popisují sklony, nikoli neměnné schopnosti, a každou dovednost lze cvičením rozvíjet.",
+  "guide": {
+    "title": "Jak číst výsledek EQ testu",
+    "paragraphs": [
+      "Myšlenka emoční inteligence pochází od psychologů Petera Saloveyho a Johna Mayera, kteří ji v roce 1990 popsali jako schopnost všímat si emocí, rozumět jim a dobře je využívat. Slavným pojmem ji v roce 1995 udělal Daniel Goleman knihou Emoční inteligence. Tento test se dívá na čtyři stránky: vnímání emocí, porozumění emocím, regulaci emocí a vztahové dovednosti. První tři se týkají toho, co se děje uvnitř vás, čtvrtá toho, co se děje mezi vámi a ostatními.",
+      "Stránky na sebe navazují, takže pořadí pomáhá při čtení výsledku. Pocit, kterého jste si nevšimli, nemůžete uklidnit, a na náladu druhého těžko reagujete dobře, když ji čtete špatně. Pokud je vnímání vaší nejnižší stránkou, začněte tam, protože ostatní se často posunou s ním. Jednoduchý první krok je pojmenovat pocit přesněji než dobrý nebo ve stresu. Podráždění, zklamání a únava se mohou podobat, ale potřebují něco jiného.",
+      "Kombinace ukazují, kde se zasekáváte. Vysoké vnímání a nízká regulace mohou vypadat takto: napětí na poradě ucítíte okamžitě a v deset večer si ho pořád nesete s sebou. Vysoké vztahové dovednosti a nízké porozumění má kamarádka, které všichni volají, když se něco pokazí, umí skvěle utěšit ostatní, ale netuší, proč sama v neděli vyjela na partnera. Vysoká regulace s nízkým vnímáním může zvenku působit klidně, zatímco pocity se spíš odsouvají stranou, než aby se zpracovaly.",
+      "Nízké skóre neznamená, že jste chladní nebo že nic necítíte. Mnoho lidí s nízkým skóre se soustředí na úkoly a fakta, v krizi zůstává v klidu a je tím, o koho se ostatní opírají, když všichni panikaří. Znamená ale, že k vám emoce někdy dorazí pozdě, přes bolest hlavy, strohou odpověď nebo špatnou noc. Jsou to dovednosti, které se dají trénovat. Veďte si dva týdny deník nálad, kam zapíšete, co jste cítili, co se stalo těsně předtím a co jste udělali potom, a obvykle se objeví vzorce, které jste dřív neviděli. Pokud se už týdny cítíte otupělí nebo prázdní, je to něco jiného než nízké skóre a stojí za to probrat to s lékařem.",
+      "Buďte upřímní v tom, co takový test měří. Výzkumníci rozlišují testy schopností, jako je MSCEIT od Mayera, Saloveyho a Davida Carusa, kde řešíte emoční úlohy s lepšími a horšími odpověďmi, a dotazníky, ve kterých hodnotíte sami sebe, jako je TEIQue od K. V. Petridese. Tento test patří do druhé skupiny: ukazuje, jak sami vidíte své emoční dovednosti, ne jak byste zvládli úlohu. Lidé, kteří vás dobře znají, to někdy vidí jinak. Zeptejte se jednoho z nich, kterou stránku by u vás dal na první místo, a porovnejte to se svým výsledkem."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Dává tento test EQ skóre jako IQ test?",
+      "a": "Ne. Neexistuje jedno číslo EQ, které by se všude měřilo stejně jako IQ. Test vám ukáže čtyři stránky, protože člověk může skvěle vnímat emoce, a přesto se těžko uklidňuje. Takový profil řekne víc o tom, co trénovat, než jedno číslo."
+    },
+    {
+      "q": "Dá se emoční inteligence zlepšit?",
+      "a": "Ano, do určité míry. Všímat si emocí, pojmenovat je a regulovat je jsou dovednosti a dovednosti se cvikem zlepšují. Začněte svou nejnižší stránkou a vyberte si jeden malý zvyk, třeba třikrát denně pojmenovat, co cítíte, nebo počkat deset vteřin, než odpovíte na zprávu, která vás rozčílila."
+    },
+    {
+      "q": "Jsem citově chladný, když mám nízké skóre?",
+      "a": "Ne nutně. Nízké skóre znamená, že k vám emoce dorazí pozdě nebo že je těžko vyjadřujete slovy, ne že nic necítíte. Mnoho lidí s nízkým skóre na druhých hodně záleží a ukazují to spíš tím, co dělají, než tím, co říkají. Pokud se už týdny cítíte otupělí nebo prázdní, je to něco jiného a stojí za to probrat to s lékařem."
+    },
+    {
+      "q": "Co je v EQ testu zdarma?",
+      "a": "Test je zdarma a nepotřebujete účet. Po jeho vyplnění uvidíte čtyři stránky, které test měří: vnímání emocí, porozumění emocím, regulaci emocí a vztahové dovednosti. Vaše skóre v každé z nich s vysvětlením a praktickými tipy najdete v placené zprávě."
+    }
+  ]
 }

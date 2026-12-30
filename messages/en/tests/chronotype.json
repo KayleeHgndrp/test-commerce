@@ -1,9 +1,9 @@
 {
   "name": "Chronotype Test",
   "tagline": "Morning person or night owl? Find your natural daily rhythm.",
-  "intro": "This test looks at your chronotype: when in the day you feel most alert, when your body wants to sleep and wake, and how easily you adapt when your schedule changes. Answer based on what feels natural to you, especially on days when you can choose your own hours. It takes about ten minutes and gives you concrete advice on the best times for focus, exercise and sleep.",
+  "intro": "Are you a morning person, a night owl or somewhere in between? This chronotype test looks at four sides of your daily rhythm: how alert you are in the morning, how alert you are in the evening, when your body wants to sleep and how easily you adapt when your schedule changes. Answer for days when you can choose your own hours. Afterwards you see the four sides for free and without an account. Your score on each side, with advice on the best times for focus, exercise and sleep, is in the paid report.",
   "seoTitle": "Chronotype Test: Are you a morning person or night owl?",
-  "seoDescription": "Early bird or night owl? Take this free 10-minute chronotype test and get personal advice on the best hours for focus work, exercise and sleep.",
+  "seoDescription": "Early bird, night owl or in between? Find your chronotype and see how your sleep times, morning and evening energy and flexibility fit together.",
   "items": [
     "I feel sharp and alert soon after waking up.",
     "I come alive in the evening.",
@@ -136,5 +136,34 @@
       "high": "Your body seems to adapt easily to shifted schedules, travel and irregular hours. This is a real advantage for shift work, travel or busy social lives. Still, flexibility does not mean you need less sleep overall. Keep track of your total hours and make sure recovery nights happen after short ones. Use your adaptability wisely: you can move workouts or focus blocks to suit the day. If irregular hours start affecting your mood or health, a doctor or qualified professional can help you review your routine."
     }
   },
-  "summary": "Your chronotype is your body's natural timing preference. Below you see four scores from 0 to 100 %: how alert you feel in the morning, how alert you feel in the evening, how early your natural sleep window is and how easily you adapt to shifted schedules. Read them together to find your ideal daily rhythm. This report is based on your own answers and is not a medical sleep assessment."
+  "summary": "Your chronotype is your body's natural timing preference. Below you see four scores from 0 to 100 %: how alert you feel in the morning, how alert you feel in the evening, how early your natural sleep window is and how easily you adapt to shifted schedules. Read them together to find your ideal daily rhythm. This report is based on your own answers and is not a medical sleep assessment.",
+  "guide": {
+    "title": "How to read your chronotype results",
+    "paragraphs": [
+      "Your chronotype is the timing your body clock prefers: when you naturally get sleepy, when you wake up without an alarm and when your head is clearest. Researchers have measured it with questionnaires since the 1970s, starting with the morningness and eveningness questionnaire that Jim Horne and Olov Östberg published in 1976. This test looks at four sides: morning alertness, evening alertness, sleep timing and flexibility. Together they say more than the label early bird or night owl, because most people are not at either extreme but somewhere in between.",
+      "Read morning and evening alertness together. High on one and low on the other is the classic picture: the colleague who answers emails at half past six and is in bed by nine, or the friend who comes alive after dinner and is unreachable before ten in the morning. Middle scores on both often mean you can work at most hours but have a short dip in the afternoon. High on both usually means you can get a lot done, as long as you get enough sleep somewhere in the day.",
+      "Sleep timing shows when your body actually wants to sleep, and it is the side that clashes most often with your diary. Till Roenneberg and his colleagues called that clash social jetlag: the gap between your sleep on workdays and on free days. If you sleep from eleven to seven during the week but from one to ten at the weekend, you shift by more than two hours every weekend and back again on Monday. There is a reason Monday morning feels like the end of a long trip.",
+      "Flexibility says how easily you adapt when your schedule changes: an early flight, a late party, a week of night shifts, the clocks going forward. With high flexibility you can bend your rhythm without paying much for it. With low flexibility one short night can cost you several days, and then a fixed bedtime and wake up time is not fussiness but maintenance. A clear evening type with low flexibility has the hardest time with early shifts, and that is worth knowing before you accept a job that starts at six.",
+      "Your chronotype is largely biological and it changes with age. Children are usually early, teenagers drift later, and in Roenneberg's large surveys the latest point comes around the age of twenty, after which people slowly become earlier again. Within that range you can shift a little. Daylight soon after waking pulls your clock earlier, bright light and screens late in the evening push it later, and waking at the same time on free days helps most of all. Try one change for two weeks before you judge it.",
+      "Be honest about what this test is. It asks how you experience your days; it does not measure your body clock the way a sleep lab does. Answer for days when you can choose your own hours, otherwise you mostly measure your alarm clock. And a chronotype is not a sleep disorder. If you lie awake for hours most nights, snore heavily and wake up tired, or cannot fall asleep before three or four even when you want to, talk to your doctor."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Am I a morning person or a night owl?",
+      "a": "Compare your morning alertness with your evening alertness. If mornings are clearly your strongest time and you get sleepy early, you are a morning type. If it is the other way round, you are an evening type. If you score in the middle on both, you belong to the large group in between that can function at most hours, often with a peak in the late morning."
+    },
+    {
+      "q": "Can you change your chronotype?",
+      "a": "Only partly. Your chronotype is largely set by your body and it changes with age, with the latest point around twenty. Within those limits you can shift it a little with daylight in the morning, less bright light late in the evening and a fixed wake up time, also at the weekend. Expect a small shift, not a night owl turning into a morning person."
+    },
+    {
+      "q": "What is social jetlag?",
+      "a": "Social jetlag is the gap between when you sleep on workdays and when you sleep on free days. The term comes from Till Roenneberg and his colleagues. If you sleep two or three hours later at the weekend, your body goes through a small time zone change every Monday. Regular sleep times on free days are the simplest way to reduce it."
+    },
+    {
+      "q": "What is free in the chronotype test?",
+      "a": "Taking the test is free and you do not need an account. Afterwards you see the four sides the test measures: morning alertness, evening alertness, sleep timing and flexibility. Your score on each side, with an explanation and advice on the best times for focus, exercise and sleep, is in the paid report."
+    }
+  ]
 }

@@ -156,7 +156,7 @@ There is also something people pleasers often overlook: your yes becomes worth m
 
 The fear of being rejected after a no can also be connected to how you attach to people. If you recognise yourself in a strong fear of being left, read our article on [the four attachment styles](/en/blog/attachment-styles-explained). Anxious attachment and people pleasing often go together, and understanding one helps with the other.
 
-Some people pleasers are not so much afraid of the conflict itself as of the moment afterwards: the short reply, the silence, the feeling that the other person is now a little cooler towards you. If a neutral "okay" after your no already feels like criticism, read our article on [rejection sensitivity](/en/blog/rejection-sensitivity-criticism). It explains why some people feel disapproval much more strongly than others and what helps.
+Some people pleasers are not so much afraid of the conflict itself as of the moment afterwards: the short reply, the silence, the feeling that the other person is now a little cooler towards you. If a neutral "okay" after your no already feels like criticism, read our article on [rejection sensitivity](/en/blog/rejection-sensitivity-criticism). It explains why some people feel disapproval much more strongly than others and what helps. People pleasers are often quick to sense how someone else feels and slower to notice what they feel themselves. The [EQ test](/en/eq) looks at both, so you can see where your attention usually goes.
 
 ## What the people pleaser test does and does not tell you
 

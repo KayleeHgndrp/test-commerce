@@ -1,9 +1,9 @@
 {
   "name": "Emotionele Intelligentie Test",
   "tagline": "Meet hoe goed je emoties herkent, begrijpt en hanteert.",
-  "intro": "Emotionele intelligentie is het vermogen om emoties op te merken, te begrijpen waar ze vandaan komen, ze goed te hanteren en ze te gebruiken om goede relaties op te bouwen. Deze test kijkt naar vier gebieden: emoties waarnemen, begrijpen en reguleren, en omgaan met emoties in contact met anderen. Antwoord eerlijk op basis van hoe je meestal bent, niet hoe je zou willen zijn. Het kost ongeveer tien minuten.",
-  "seoTitle": "EQ-test: Gratis online test emotionele intelligentie",
-  "seoDescription": "Hoe emotioneel intelligent ben jij? Doe deze gratis EQ-test van 10 minuten over emoties waarnemen, begrijpen en hanteren en krijg praktische tips.",
+  "intro": "Emotionele intelligentie is het vermogen om emoties op te merken, te begrijpen waar ze vandaan komen, ze in de hand te houden en er goed mee om te gaan in contact met anderen. Deze EQ-test kijkt naar die vier kanten: emoties waarnemen, emoties begrijpen, emoties reguleren en relationele vaardigheden. Antwoord eerlijk op basis van hoe je meestal bent, niet hoe je zou willen zijn. Na afloop zie je gratis en zonder account de vier kanten. Je score per kant, met praktische tips, staat in het betaalde rapport.",
+  "seoTitle": "EQ-test: gratis test emotionele intelligentie",
+  "seoDescription": "Hoe goed merk je emoties op, begrijp je ze en houd je ze in de hand? Doe gratis de EQ-test en zie de vier kanten van je emotionele intelligentie.",
   "items": [
     "Ik begrijp dat boosheid vaak pijn of angst verbergt.",
     "Ik los conflicten op een manier op die voor beide kanten werkt.",
@@ -136,5 +136,33 @@
       "high": "Je bent bedreven in het gebruiken van emoties om relaties op te bouwen en te onderhouden. Mensen voelen zich op hun gemak bij je, je kunt spanning wegnemen en je weet hoe je op een vriendelijke manier steun en feedback geeft. Dat maakt je een gewaardeerde vriend, partner en collega. Ga zo door, en let op je eigen grenzen: mensen die goed voor anderen zorgen, worden daar vaak veel om gevraagd. Zorg dat je relaties jou ook steun teruggeven."
     }
   },
-  "summary": "Emotionele intelligentie bestaat uit verschillende vaardigheden die samenwerken. Hieronder zie je hoe je scoort op elk van de vier gebieden; hogere scores betekenen sterkere emotionele vaardigheden. Je uitkomsten zijn gebaseerd op zelfbeoordeling, beschrijven neigingen en geen vaste vermogens, en elke vaardigheid kan met oefening worden ontwikkeld."
+  "summary": "Emotionele intelligentie bestaat uit verschillende vaardigheden die samenwerken. Hieronder zie je hoe je scoort op elk van de vier gebieden; hogere scores betekenen sterkere emotionele vaardigheden. Je uitkomsten zijn gebaseerd op zelfbeoordeling, beschrijven neigingen en geen vaste vermogens, en elke vaardigheid kan met oefening worden ontwikkeld.",
+  "guide": {
+    "title": "Zo lees je de uitslag van je EQ-test",
+    "paragraphs": [
+      "Het idee van emotionele intelligentie komt van de psychologen Peter Salovey en John Mayer. Zij beschreven het in 1990 als het vermogen om emoties op te merken, te begrijpen en er goed gebruik van te maken. Daniel Goleman maakte de term in 1995 beroemd met zijn boek Emotionele intelligentie. Deze test kijkt naar vier kanten: emoties waarnemen, emoties begrijpen, emoties reguleren en relationele vaardigheden. De eerste drie gaan over wat er in jou gebeurt, de vierde over wat er gebeurt tussen jou en anderen.",
+      "De kanten bouwen op elkaar voort, dus de volgorde helpt bij het lezen van je uitslag. Een gevoel dat je niet hebt opgemerkt, kun je ook niet kalmeren, en op iemands stemming reageren gaat lastig als je die verkeerd leest. Is waarnemen je laagste kant, begin dan daar, want de andere kanten bewegen vaak mee. Een simpele eerste stap is een gevoel preciezer benoemen dan goed of druk. Geïrriteerd, teleurgesteld en moe voelen soms hetzelfde, maar vragen om iets anders.",
+      "De combinaties laten zien waar je vastloopt. Hoog op waarnemen en laag op reguleren kan er zo uitzien: je voelt de spanning in een overleg meteen, en om tien uur 's avonds draag je hem nog steeds met je mee. Hoog op relationele vaardigheden en laag op begrijpen is de vriendin die iedereen belt als het misgaat, die anderen geweldig kan troosten, maar geen idee heeft waarom ze zondag zelf uitviel tegen haar partner. Hoog op reguleren met laag waarnemen kan van buiten rustig lijken, terwijl gevoelens vooral worden weggeduwd in plaats van verwerkt.",
+      "Een lage score betekent niet dat je kil bent of geen gevoel hebt. Veel mensen met lage scores zijn gericht op taken en feiten, blijven rustig in een crisis en zijn degene op wie anderen leunen als iedereen in paniek is. Het betekent wel dat emoties je soms laat bereiken, via hoofdpijn, een kortaf antwoord of een slechte nacht. Dit zijn vaardigheden die je kunt oefenen. Houd twee weken een stemmingsdagboek bij met wat je voelde, wat er vlak daarvoor gebeurde en wat je daarna deed, en meestal zie je patronen die je nog niet kende. Voel je je al weken verdoofd of leeg, dan is dat iets anders dan een lage score en goed om met je huisarts te bespreken.",
+      "Wees eerlijk over wat een test als deze meet. Onderzoekers maken onderscheid tussen vaardigheidstests, zoals de MSCEIT van Mayer, Salovey en David Caruso, waarin je emotionele opdrachten oplost met betere en slechtere antwoorden, en vragenlijsten waarin je jezelf beoordeelt, zoals de TEIQue van K. V. Petrides. Deze test hoort bij de tweede groep: hij laat zien hoe jij je eigen emotionele vaardigheden ziet, niet hoe je het op een opdracht zou doen. Mensen die je goed kennen zien het soms anders. Vraag een van hen welke kant ze bij jou bovenaan zouden zetten en vergelijk dat met je uitslag."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Geeft deze test een EQ-score zoals een IQ-test?",
+      "a": "Nee. Er bestaat geen los EQ-getal dat overal op dezelfde manier wordt gemeten, zoals bij IQ. Deze test geeft je vier kanten, omdat iemand heel goed kan zijn in emoties opmerken en het toch moeilijk vinden om te kalmeren. Dat profiel zegt meer over wat je kunt oefenen dan één getal."
+    },
+    {
+      "q": "Kun je je emotionele intelligentie verbeteren?",
+      "a": "Ja, tot op zekere hoogte. Emoties opmerken, benoemen en reguleren zijn vaardigheden, en vaardigheden worden beter met oefening. Begin bij je laagste kant en kies één kleine gewoonte, zoals drie keer per dag benoemen wat je voelt, of tien seconden wachten voordat je reageert op een bericht dat je ergert."
+    },
+    {
+      "q": "Ben ik emotioneel kil als ik laag scoor?",
+      "a": "Niet per se. Een lage score betekent dat emoties je laat bereiken of dat je ze moeilijk onder woorden brengt, niet dat je niets voelt. Veel mensen met lage scores geven heel veel om anderen en laten dat zien in wat ze doen in plaats van wat ze zeggen. Voel je je al weken verdoofd of leeg, dan is dat iets anders en goed om met je huisarts te bespreken."
+    },
+    {
+      "q": "Wat is gratis aan de EQ-test?",
+      "a": "De test doen is gratis en je hebt geen account nodig. Na afloop zie je de vier kanten die de test meet: emoties waarnemen, emoties begrijpen, emoties reguleren en relationele vaardigheden. Je score per kant, met uitleg en praktische tips, staat in het betaalde rapport."
+    }
+  ]
 }

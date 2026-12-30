@@ -1,9 +1,9 @@
 {
   "name": "Kronotyptest",
   "tagline": "A-människa eller B-människa? Hitta din naturliga dygnsrytm.",
-  "intro": "Det här testet tittar på din kronotyp: när på dygnet du känner dig piggast, när kroppen vill sova och vakna, och hur lätt du anpassar dig när ditt schema ändras. Svara utifrån vad som känns naturligt för dig, särskilt dagar då du kan välja dina egna tider. Det tar ungefär tio minuter och ger dig konkreta råd om de bästa tiderna för fokus, träning och sömn.",
-  "seoTitle": "Kronotyptest: Är du A-människa eller B-människa?",
-  "seoDescription": "Morgonpigg eller nattuggla? Gör det här gratis 10-minuterstestet om kronotyp och få personliga råd om bästa tiderna för fokusarbete, träning och sömn.",
+  "intro": "Är du A-människa, B-människa eller någonstans mittemellan? Det här testet om dygnsrytm tittar på fyra sidor av din rytm: hur pigg du är på morgonen, hur pigg du är på kvällen, när kroppen vill sova och hur lätt du anpassar dig när ditt schema ändras. Svara utifrån dagar då du själv väljer dina tider. Efteråt ser du gratis och utan konto de fyra sidorna. Din poäng på varje sida, med råd om de bästa tiderna för fokus, träning och sömn, finns i den betalda rapporten.",
+  "seoTitle": "A- eller B-människa test: Vilken dygnsrytm har du?",
+  "seoDescription": "Är du A-människa, B-människa eller mittemellan? Gör det gratis testet om dygnsrytm och se hur sömntider, pigghet och flexibilitet hänger ihop.",
   "items": [
     "Jag känner mig skärpt och pigg strax efter att jag vaknat.",
     "Jag vaknar till liv på kvällen.",
@@ -136,5 +136,34 @@
       "high": "Din kropp verkar lätt anpassa sig till ändrade scheman, resor och oregelbundna tider. Det är en verklig fördel vid skiftarbete, resor eller ett intensivt socialt liv. Ändå betyder flexibilitet inte att du behöver mindre sömn totalt. Håll koll på ditt totala antal timmar och se till att återhämtningsnätter följer på korta nätter. Använd din anpassningsförmåga klokt: du kan flytta träning eller fokuspass så att de passar dagen. Om oregelbundna tider börjar påverka ditt humör eller din hälsa kan en läkare eller annan kvalificerad yrkesperson hjälpa dig att se över dina rutiner."
     }
   },
-  "summary": "Din kronotyp är kroppens naturliga tidspreferens. Nedan ser du fyra resultat från 0 till 100 %: hur pigg du känner dig på morgonen, hur pigg du känner dig på kvällen, hur tidigt ditt naturliga sömnfönster ligger och hur lätt du anpassar dig till ändrade scheman. Läs dem tillsammans för att hitta din ideala dygnsrytm. Rapporten bygger på dina egna svar och är ingen medicinsk sömnbedömning."
+  "summary": "Din kronotyp är kroppens naturliga tidspreferens. Nedan ser du fyra resultat från 0 till 100 %: hur pigg du känner dig på morgonen, hur pigg du känner dig på kvällen, hur tidigt ditt naturliga sömnfönster ligger och hur lätt du anpassar dig till ändrade scheman. Läs dem tillsammans för att hitta din ideala dygnsrytm. Rapporten bygger på dina egna svar och är ingen medicinsk sömnbedömning.",
+  "guide": {
+    "title": "Så läser du resultatet av ditt test om dygnsrytm",
+    "paragraphs": [
+      "Din kronotyp är den rytm som din inre klocka föredrar: när du blir sömnig av dig själv, när du vaknar utan väckarklocka och när huvudet är som klarast. Forskare har mätt det med frågeformulär sedan 1970-talet, först med det formulär om morgontyper och kvällstyper som Jim Horne och Olov Östberg publicerade 1976. Testet tittar på fyra sidor: morgonpigghet, kvällspigghet, sömntider och flexibilitet. Tillsammans säger de mer än bara A-människa eller B-människa, för de flesta ligger inte i något av ytterlägena utan någonstans mittemellan.",
+      "Läs morgonpigghet och kvällspigghet tillsammans. Högt på den ena och lågt på den andra är den klassiska bilden: kollegan som svarar på mejl halv sju och ligger i sängen klockan nio, eller kompisen som vaknar till liv efter middagen och inte går att nå före tio på förmiddagen. Mellanpoäng på båda betyder ofta att du kan jobba de flesta tider, men har en kort svacka på eftermiddagen. Högt på båda betyder oftast att du hinner mycket, så länge du får tillräckligt med sömn någon gång under dygnet.",
+      "Sömntider visar när kroppen faktiskt vill sova, och det är den sida som oftast krockar med din kalender. Till Roenneberg och hans kollegor kallade den krocken social jetlag: skillnaden mellan din sömn på arbetsdagar och på lediga dagar. Sover du från elva till sju på vardagarna men från ett till tio på helgen, flyttar du dig mer än två timmar varje helg och tillbaka igen på måndagen. Inte konstigt att måndagsmorgonen känns som slutet på en lång resa.",
+      "Flexibilitet säger hur lätt du anpassar dig när ditt schema ändras: ett tidigt flyg, en sen fest, en vecka med nattpass, övergången till sommartid. Med hög flexibilitet kan du böja din rytm utan att betala särskilt mycket för det. Med låg flexibilitet kan en enda kort natt kosta dig flera dagar, och då är fasta sovtider och en fast tid att gå upp inte pedanteri utan underhåll. En tydlig B-människa med låg flexibilitet har svårast med tidiga pass, och det är bra att veta innan du tackar ja till ett jobb som börjar klockan sex.",
+      "Din kronotyp är till stor del biologisk och förändras med åldern. Barn är oftast tidiga, tonåringar glider senare, och i Roennebergs stora enkätstudier ligger den senaste punkten kring 20 års ålder, varefter de flesta långsamt blir tidigare igen. Inom de ramarna kan du flytta dig lite. Dagsljus strax efter att du vaknat drar klockan tidigare, starkt ljus och skärmar sent på kvällen skjuter den senare, och att gå upp på samma tid även lediga dagar hjälper allra mest. Prova en förändring i två veckor innan du bedömer den.",
+      "Var ärlig med vad testet är. Det frågar hur du upplever dina dagar och mäter inte din inre klocka på det sätt som ett sömnlabb gör. Svara utifrån dagar då du själv väljer dina tider, annars mäter du mest din väckarklocka. Och en kronotyp är ingen sömnstörning. Ligger du vaken i flera timmar de flesta nätter, snarkar kraftigt och vaknar trött, eller kan du inte somna före tre eller fyra fast du vill, prata då med din läkare eller vårdcentral."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Är jag A-människa eller B-människa?",
+      "a": "Jämför din morgonpigghet med din kvällspigghet. Är morgonen tydligt din starkaste tid och blir du sömnig tidigt, är du en A-människa. Är det tvärtom, är du en B-människa. Hamnar du i mitten på båda hör du till den stora gruppen mittemellan som fungerar de flesta tider, ofta med en topp sent på förmiddagen."
+    },
+    {
+      "q": "Kan man ändra sin dygnsrytm?",
+      "a": "Bara delvis. Din kronotyp styrs till stor del av kroppen och förändras med åldern, med den senaste punkten kring 20. Inom de ramarna kan du flytta den lite med dagsljus på morgonen, mindre starkt ljus sent på kvällen och en fast tid att gå upp, även på helgen. Räkna med en liten förskjutning, inte att en B-människa blir en A-människa."
+    },
+    {
+      "q": "Vad är social jetlag?",
+      "a": "Social jetlag är skillnaden mellan när du sover på arbetsdagar och när du sover på lediga dagar. Begreppet kommer från Till Roenneberg och hans kollegor. Sover du två eller tre timmar senare på helgen, går kroppen igenom ett litet tidszonsbyte varje måndag. Fasta sovtider på lediga dagar är det enklaste sättet att minska det."
+    },
+    {
+      "q": "Vad är gratis i testet om dygnsrytm?",
+      "a": "Det är gratis att göra testet och du behöver inget konto. Efteråt ser du de fyra sidor som testet mäter: morgonpigghet, kvällspigghet, sömntider och flexibilitet. Din poäng på varje sida, med förklaring och råd om de bästa tiderna för fokus, träning och sömn, finns i den betalda rapporten."
+    }
+  ]
 }

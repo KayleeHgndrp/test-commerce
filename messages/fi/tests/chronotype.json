@@ -1,9 +1,9 @@
 {
   "name": "Kronotyyppitesti",
   "tagline": "Aamuihminen vai yökyöpeli? Löydä luontainen vuorokausirytmisi.",
-  "intro": "Tämä testi tarkastelee kronotyyppiäsi: mihin aikaan päivästä tunnet olosi virkeimmäksi, milloin kehosi haluaa nukahtaa ja herätä ja kuinka helposti sopeudut aikataulujesi muuttuessa. Vastaa sen mukaan, mikä tuntuu sinulle luontevalta, etenkin päivinä, jolloin voit itse valita aikataulusi. Testi vie noin kymmenen minuuttia ja antaa konkreettisia neuvoja parhaista ajoista keskittymiseen, liikuntaan ja uneen.",
-  "seoTitle": "Kronotyyppitesti: aamuihminen vai yökyöpeli?",
-  "seoDescription": "Aamuvirkku vai yökyöpeli? Tee ilmainen 10 minuutin kronotyyppitesti ja saat henkilökohtaiset neuvot parhaista ajoista keskittymiseen, liikuntaan ja uneen.",
+  "intro": "Oletko aamuihminen, iltaihminen vai jotain siltä väliltä? Tämä kronotyyppitesti tarkastelee vuorokausirytmisi neljää puolta: kuinka virkeä olet aamulla, kuinka virkeä olet illalla, milloin kehosi haluaa nukkua ja kuinka helposti sopeudut, kun aikataulusi muuttuu. Vastaa niiden päivien mukaan, jolloin saat itse valita aikasi. Testin jälkeen näet ilmaiseksi ja ilman tiliä nämä neljä puolta. Pisteesi jokaisella puolella sekä neuvot parhaista ajoista keskittymiseen, liikuntaan ja uneen ovat maksullisessa raportissa.",
+  "seoTitle": "Kronotyyppitesti: aamuihminen vai iltaihminen?",
+  "seoDescription": "Oletko aamuihminen, iltaihminen vai jotain siltä väliltä? Tee ilmainen kronotyyppitesti ja katso, miten unesi, vireytesi ja joustavuutesi liittyvät yhteen.",
   "items": [
     "Olen terävä ja virkeä pian heräämisen jälkeen.",
     "Herään eloon illalla.",
@@ -136,5 +136,34 @@
       "high": "Kehosi näyttää sopeutuvan helposti siirtyneisiin aikatauluihin, matkustamiseen ja epäsäännöllisiin aikoihin. Tämä on todellinen etu vuorotyössä, matkoilla tai vilkkaassa sosiaalisessa elämässä. Joustavuus ei kuitenkaan tarkoita, että tarvitsisit kaiken kaikkiaan vähemmän unta. Seuraa kokonaisunimäärääsi ja varmista, että lyhyiden öiden jälkeen tulee palauttavia öitä. Käytä sopeutumiskykyäsi viisaasti: voit siirtää treenejä tai keskittymisjaksoja päivän mukaan. Jos epäsäännölliset ajat alkavat vaikuttaa mielialaasi tai terveyteesi, lääkäri tai muu pätevä ammattilainen voi auttaa sinua arvioimaan rutiinejasi."
     }
   },
-  "summary": "Kronotyyppisi on kehosi luontainen ajoitusmieltymys. Alla näet neljä pistemäärää 0–100 %: kuinka virkeäksi tunnet itsesi aamulla, kuinka virkeäksi tunnet itsesi illalla, kuinka aikainen luontainen uni-ikkunasi on ja kuinka helposti sopeudut siirtyneisiin aikatauluihin. Lue ne yhdessä löytääksesi ihanteellisen päivärytmisi. Tämä raportti perustuu omiin vastauksiisi, eikä se ole lääketieteellinen unen arviointi."
+  "summary": "Kronotyyppisi on kehosi luontainen ajoitusmieltymys. Alla näet neljä pistemäärää 0–100 %: kuinka virkeäksi tunnet itsesi aamulla, kuinka virkeäksi tunnet itsesi illalla, kuinka aikainen luontainen uni-ikkunasi on ja kuinka helposti sopeudut siirtyneisiin aikatauluihin. Lue ne yhdessä löytääksesi ihanteellisen päivärytmisi. Tämä raportti perustuu omiin vastauksiisi, eikä se ole lääketieteellinen unen arviointi.",
+  "guide": {
+    "title": "Näin luet kronotyyppitestin tuloksen",
+    "paragraphs": [
+      "Kronotyyppi on rytmi, jota sisäinen kellosi suosii: milloin alat itsestäsi väsyä, milloin heräät ilman herätyskelloa ja milloin pääsi on kirkkaimmillaan. Tutkijat ovat mitanneet sitä kyselyillä 1970-luvulta asti, alkaen aamutyyppiä ja iltatyyppiä mittaavasta kyselystä, jonka Jim Horne ja Olov Östberg julkaisivat vuonna 1976. Tämä testi tarkastelee neljää puolta: aamuvireyttä, iltavireyttä, unen ajoitusta ja joustavuutta. Yhdessä ne kertovat enemmän kuin pelkkä aamuihminen tai iltaihminen, koska useimmat eivät ole kummassakaan ääripäässä vaan jossain välissä.",
+      "Lue aamuvireys ja iltavireys yhdessä. Korkea toisessa ja matala toisessa on tuttu kuva: työkaveri, joka vastaa sähköposteihin puoli seitsemältä ja on sängyssä yhdeksältä, tai ystävä, joka herää henkiin vasta päivällisen jälkeen eikä vastaa puhelimeen ennen kymmentä aamupäivällä. Keskitason pisteet molemmissa tarkoittavat usein, että pystyt tekemään töitä useimpina aikoina, mutta iltapäivällä tulee lyhyt notkahdus. Korkeat pisteet molemmissa tarkoittavat yleensä, että ehdit paljon, kunhan saat jossain vaiheessa vuorokautta tarpeeksi unta.",
+      "Unen ajoitus kertoo, milloin kehosi oikeasti haluaa nukkua, ja se on puoli, joka useimmin törmää kalenteriisi. Till Roenneberg kollegoineen kutsui tätä törmäystä sosiaaliseksi jet lagiksi: eroksi unesi välillä työpäivinä ja vapaapäivinä. Jos nukut arkisin yhdestätoista seitsemään mutta viikonloppuna yhdestä kymmeneen, siirryt joka viikonloppu yli kaksi tuntia ja maanantaina takaisin. Ei ihme, että maanantaiaamu tuntuu pitkän matkan lopulta.",
+      "Joustavuus kertoo, kuinka helposti sopeudut, kun aikataulu muuttuu: aikainen lento, myöhäiset juhlat, viikko yövuoroja, siirtyminen kesäaikaan. Kun joustavuus on korkea, voit taivuttaa rytmiäsi maksamatta siitä paljon. Kun se on matala, yksi lyhyt yö voi maksaa useamman päivän, ja silloin säännöllinen nukkumaanmenoaika ja heräämisaika eivät ole nipottamista vaan huoltoa. Selvä iltaihminen, jonka joustavuus on matala, kärsii eniten aamuvuoroista, ja se on hyvä tietää ennen kuin otat vastaan työn, joka alkaa kuudelta.",
+      "Kronotyyppi on suurelta osin biologinen ja muuttuu iän myötä. Lapset ovat yleensä aamuvirkkuja, nuoret siirtyvät myöhemmäksi, ja Roennebergin laajoissa kyselytutkimuksissa myöhäisin kohta on noin kahdenkymmenen vuoden iässä, minkä jälkeen useimmat muuttuvat hitaasti taas aikaisemmiksi. Näissä rajoissa voit siirtää rytmiäsi vähän. Päivänvalo pian heräämisen jälkeen vetää kelloa aikaisemmaksi, kirkas valo ja näytöt myöhään illalla työntävät sitä myöhemmäksi, ja eniten auttaa herääminen samaan aikaan myös vapaapäivinä. Kokeile yhtä muutosta kaksi viikkoa ennen kuin arvioit sitä.",
+      "Ole rehellinen sen suhteen, mikä tämä testi on. Se kysyy, miten koet päiväsi, eikä mittaa sisäistä kelloasi niin kuin unilaboratorio. Vastaa niiden päivien mukaan, jolloin saat itse valita aikasi, muuten mittaat lähinnä herätyskelloasi. Kronotyyppi ei myöskään ole unihäiriö. Jos valvot useimpina öinä tuntikausia, kuorsaat kovaa ja heräät väsyneenä tai et saa unta ennen kolmea tai neljää, vaikka haluaisit, puhu asiasta lääkärin kanssa."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Olenko aamuihminen vai iltaihminen?",
+      "a": "Vertaa aamuvireyttäsi iltavireyteesi. Jos aamu on selvästi vahvinta aikaasi ja väsyt illalla aikaisin, olet aamuihminen. Jos asia on toisin päin, olet iltaihminen. Jos saat keskitason pisteet molemmista, kuulut suureen joukkoon siltä väliltä, joka pärjää useimpina aikoina, usein huippu myöhäisaamupäivällä."
+    },
+    {
+      "q": "Voiko kronotyyppiä muuttaa?",
+      "a": "Vain osittain. Kronotyyppi on suurelta osin kehon määräämä ja muuttuu iän myötä, ja myöhäisin kohta on noin kahdenkymmenen vuoden iässä. Näissä rajoissa voit siirtää sitä vähän päivänvalolla aamulla, himmeämmällä valolla myöhään illalla ja säännöllisellä heräämisajalla myös viikonloppuisin. Odota pientä siirtymää, älä sitä, että iltaihmisestä tulee aamuihminen."
+    },
+    {
+      "q": "Mitä on sosiaalinen jet lag?",
+      "a": "Sosiaalinen jet lag on ero sen välillä, milloin nukut työpäivinä ja milloin vapaapäivinä. Käsite on peräisin Till Roennebergiltä ja hänen kollegoiltaan. Jos nukut viikonloppuna kaksi tai kolme tuntia myöhemmin, kehosi käy joka maanantai läpi pienen aikavyöhykkeen vaihdoksen. Säännölliset nukkumisajat vapaapäivinä ovat yksinkertaisin tapa pienentää sitä."
+    },
+    {
+      "q": "Mitä kronotyyppitestissä saa ilmaiseksi?",
+      "a": "Testin tekeminen on ilmaista, eikä tarvitse tiliä. Testin jälkeen näet neljä puolta, joita testi mittaa: aamuvireyden, iltavireyden, unen ajoituksen ja joustavuuden. Pisteesi jokaisella puolella sekä selitykset ja neuvot parhaista ajoista keskittymiseen, liikuntaan ja uneen ovat maksullisessa raportissa."
+    }
+  ]
 }

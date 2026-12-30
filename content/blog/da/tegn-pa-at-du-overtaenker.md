@@ -97,7 +97,7 @@ Endelig kan sengen blive forbundet med grublerier. Hvis du ligger vågen og tæn
 
 Ikke alle sene aftener handler om overtænkning. Er du lysvågen klokken elleve, men har et roligt hoved, og falder du let i søvn klokken et på en fri aften, så går dit indre ur måske bare senere end dit vækkeur. Det er din døgnrytme, og tricks mod bekymringer ændrer ikke på den.
 
-De to blandes dog tit sammen. Et B-menneske, der går i seng klokken elleve, fordi vækkeuret ringer tidligt, ligger først vågen en time, og det er præcis i den tomme time, at tankerne begynder at køre. Spørg derfor dig selv, hvad du ligger vågen med: et roligt, men vågent hoved, eller de samme tre bekymringer på gentagelse. Vores artikel om [A-menneske eller B-menneske](/da/blog/a-menneske-eller-b-menneske-dognrytme) forklarer, hvordan du genkender din egen rytme, og hvad du stadig kan justere.
+De to blandes dog tit sammen. Et B-menneske, der går i seng klokken elleve, fordi vækkeuret ringer tidligt, ligger først vågen en time, og det er præcis i den tomme time, at tankerne begynder at køre. Spørg derfor dig selv, hvad du ligger vågen med: et roligt, men vågent hoved, eller de samme tre bekymringer på gentagelse. Vores artikel om [A-menneske eller B-menneske](/da/blog/a-menneske-eller-b-menneske-dognrytme) forklarer, hvordan du genkender din egen rytme, og hvad du stadig kan justere. Er du i tvivl om, hvad det er hos dig? [Døgnrytmetesten](/da/chronotype) ser på hvor frisk du er morgen og aften, dine søvntider, og hvor fleksibel din rytme er.
 
 ## Sådan genkender du dit eget mønster
 

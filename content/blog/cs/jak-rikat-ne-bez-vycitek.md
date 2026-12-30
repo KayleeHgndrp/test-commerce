@@ -156,7 +156,7 @@ A ještě něco people pleaseři často přehlížejí: tvoje ano získá na hod
 
 Strach z odmítnutí po tvém ne může souviset i s tím, jak se k lidem citově vážeš. Pokud u sebe poznáváš silný strach z opuštění, přečti si náš článek o [typech citové vazby u dospělých](/cs/blog/typy-citove-vazby-u-dospelych). Úzkostná citová vazba a vyhovování druhým jdou často ruku v ruce a porozumění jednomu pomáhá s druhým.
 
-Někteří people pleaseři se nebojí ani tak samotného konfliktu jako chvíle po něm: krátké odpovědi, ticha, pocitu, že je k tobě ten druhý najednou chladnější. Pokud ti už neutrální „dobře“ po tvém ne připadá jako výtka, přečti si náš článek o [citlivosti na odmítnutí](/cs/blog/citlivost-na-odmitnuti-kritika). Vysvětluje, proč někdo vnímá nesouhlas mnohem silněji než ostatní a co pomáhá.
+Někteří people pleaseři se nebojí ani tak samotného konfliktu jako chvíle po něm: krátké odpovědi, ticha, pocitu, že je k tobě ten druhý najednou chladnější. Pokud ti už neutrální „dobře“ po tvém ne připadá jako výtka, přečti si náš článek o [citlivosti na odmítnutí](/cs/blog/citlivost-na-odmitnuti-kritika). Vysvětluje, proč někdo vnímá nesouhlas mnohem silněji než ostatní a co pomáhá. People pleaseři často rychle vycítí, jak se cítí ten druhý, a teprve později si všimnou, co cítí sami. [EQ test](/cs/eq) se dívá na obojí, takže uvidíš, kam se tvoje pozornost obvykle stáčí.
 
 ## Co test vyhovování druhým řekne a co ne
 

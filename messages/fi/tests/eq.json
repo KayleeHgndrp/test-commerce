@@ -1,9 +1,9 @@
 {
   "name": "Tunneälytesti",
   "tagline": "Mittaa, kuinka hyvin tunnistat, ymmärrät ja säätelet tunteita.",
-  "intro": "Tunneäly on kykyä huomata tunteita, ymmärtää niiden alkuperä, säädellä niitä hyvin ja käyttää niitä hyvien ihmissuhteiden rakentamiseen. Tämä testi tarkastelee neljää aluetta: tunteiden havaitsemista, ymmärtämistä ja säätelyä sekä tunteiden käsittelyä muiden ihmisten kanssa. Vastaa rehellisesti sen mukaan, millainen yleensä olet, älä sen mukaan, millainen haluaisit olla. Testi vie noin kymmenen minuuttia.",
-  "seoTitle": "Tunneälytesti: ilmainen EQ-testi verkossa (10 min)",
-  "seoDescription": "Kuinka tunneälykäs olet? Tee ilmainen 10 minuutin EQ-testi tunteiden havaitsemisesta, ymmärtämisestä ja säätelystä ja saat käytännön vinkkejä.",
+  "intro": "Tunneäly on kykyä huomata tunteita, ymmärtää mistä ne tulevat, säädellä niitä ja toimia niiden kanssa hyvin muiden ihmisten seurassa. Tämä tunneälytesti tarkastelee näitä neljää puolta: tunteiden havaitsemista, tunteiden ymmärtämistä, tunteiden säätelyä ja vuorovaikutustaitoja. Vastaa rehellisesti sen mukaan, millainen yleensä olet, älä sen mukaan, millainen haluaisit olla. Testin jälkeen näet ilmaiseksi ja ilman tiliä nämä neljä puolta. Pisteesi jokaisella puolella sekä käytännön vinkit ovat maksullisessa raportissa.",
+  "seoTitle": "Tunneälytesti ja tunneälykkyystesti: ilmainen EQ-testi",
+  "seoDescription": "Kuinka hyvin huomaat, ymmärrät ja säätelet tunteita? Tee ilmainen tunneälytesti ja näe tunneälysi neljä puolta. Matala tulos ei tarkoita tunnekylmyyttä.",
   "items": [
     "Ymmärrän, että viha kätkee usein taakseen loukkaantumista tai pelkoa.",
     "Ratkaisen ristiriidat tavalla, joka toimii molemmille osapuolille.",
@@ -136,5 +136,33 @@
       "high": "Olet taitava käyttämään tunteita ihmissuhteiden rakentamiseen ja ylläpitämiseen. Ihmiset tuntevat olonsa mukavaksi seurassasi, pystyt lieventämään jännitteitä ja osaat antaa tukea ja palautetta ystävällisesti. Tämä tekee sinusta arvostetun ystävän, kumppanin ja työtoverin. Jatka samaan malliin ja pidä silmällä omia rajojasi: ihmisiltä, jotka osaavat huolehtia muista, pyydetään sitä usein paljon. Varmista, että ihmissuhteesi antavat myös sinulle tukea takaisin."
     }
   },
-  "summary": "Tunneäly koostuu useista yhdessä toimivista taidoista. Alla näet, miten sijoitut kullakin neljällä alueella; korkeammat pisteet tarkoittavat vahvempia tunnetaitoja. Tuloksesi perustuvat itsearviointiin ja kuvaavat taipumuksia eivätkä pysyviä kykyjä, ja jokaista taitoa voi kehittää harjoittelemalla."
+  "summary": "Tunneäly koostuu useista yhdessä toimivista taidoista. Alla näet, miten sijoitut kullakin neljällä alueella; korkeammat pisteet tarkoittavat vahvempia tunnetaitoja. Tuloksesi perustuvat itsearviointiin ja kuvaavat taipumuksia eivätkä pysyviä kykyjä, ja jokaista taitoa voi kehittää harjoittelemalla.",
+  "guide": {
+    "title": "Näin luet tunneälytestin tuloksen",
+    "paragraphs": [
+      "Ajatus tunneälystä tulee psykologeilta Peter Saloveylta ja John Mayerilta, jotka kuvasivat sen vuonna 1990 kyvyksi huomata tunteita, ymmärtää niitä ja käyttää niitä hyvin. Daniel Goleman teki käsitteestä tunnetun vuonna 1995 kirjallaan Tunneäly. Tämä testi tarkastelee neljää puolta: tunteiden havaitsemista, tunteiden ymmärtämistä, tunteiden säätelyä ja vuorovaikutustaitoja. Kolme ensimmäistä koskevat sitä, mitä sinun sisälläsi tapahtuu, neljäs sitä, mitä tapahtuu sinun ja muiden välillä.",
+      "Puolet rakentuvat toistensa päälle, joten järjestys auttaa tuloksen lukemisessa. Tunnetta, jota et ole huomannut, et voi rauhoittaa, ja toisen mielialaan on vaikea vastata hyvin, jos luet sen väärin. Jos havaitseminen on matalin puolesi, aloita siitä, koska muut seuraavat usein mukana. Helppo ensimmäinen askel on nimetä tunne tarkemmin kuin hyvä tai stressaantunut. Ärtymys, pettymys ja väsymys voivat tuntua samalta, mutta ne tarvitsevat eri asioita.",
+      "Yhdistelmät näyttävät, mihin jäät jumiin. Korkea havaitseminen ja matala säätely voi näyttää tältä: huomaat palaverin jännitteen heti, ja kello kymmenen illalla kannat sitä yhä mukanasi. Korkeat vuorovaikutustaidot ja matala ymmärtäminen on se ystävä, jolle kaikki soittavat, kun jokin menee pieleen, joka osaa lohduttaa muita upeasti mutta ei tiedä, miksi itse tiuskaisi kumppanilleen sunnuntaina. Korkea säätely ja matala havaitseminen voi näyttää ulospäin rauhalliselta, vaikka tunteita lähinnä työnnetään syrjään sen sijaan, että niitä käsiteltäisiin.",
+      "Matala tulos ei tarkoita, että olisit tunnekylmä tai ettet tuntisi mitään. Moni matalat pisteet saanut keskittyy tehtäviin ja faktoihin, pysyy rauhallisena kriisissä ja on se, johon muut nojaavat, kun kaikki panikoivat. Se tarkoittaa kuitenkin, että tunteet tavoittavat sinut joskus myöhässä, päänsärkynä, töksähtävänä vastauksena tai huonona yönä. Nämä ovat taitoja, joita voi harjoitella. Pidä kaksi viikkoa mielialapäiväkirjaa siitä, mitä tunsit, mitä tapahtui juuri ennen ja mitä teit sen jälkeen, niin esiin nousee yleensä malleja, joita et ollut huomannut. Jos olet tuntenut olosi turtuneeksi tai tyhjäksi viikkoja, se on eri asia kuin matala tulos, ja siitä kannattaa puhua lääkärin kanssa.",
+      "Ole rehellinen sen suhteen, mitä tällainen testi mittaa. Tutkijat erottavat kykytestit, kuten Mayerin, Saloveyn ja David Carusan MSCEIT, jossa ratkaistaan tunnetehtäviä paremmin ja huonommin vastauksin, ja kyselyt, joissa arvioit itseäsi, kuten K. V. Petridesin TEIQue. Tämä testi kuuluu jälkimmäiseen ryhmään: se näyttää, miten itse näet omat tunnetaitosi, ei sitä, miten suoriutuisit tehtävästä. Sinut hyvin tuntevat ihmiset näkevät asian joskus toisin. Kysy joltakulta heistä, minkä puolen hän nostaisi sinulla ensimmäiseksi, ja vertaa sitä tulokseesi."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Antaako testi EQ-luvun kuten älykkyystesti?",
+      "a": "Ei. Ei ole yhtä EQ-lukua, jota mitattaisiin kaikkialla samalla tavalla kuin älykkyysosamäärää. Testi näyttää neljä puolta, koska ihminen voi havaita tunteita erinomaisesti ja silti rauhoittua vaikeasti. Tällainen profiili kertoo enemmän siitä, mitä harjoitella, kuin yksi luku."
+    },
+    {
+      "q": "Voiko tunneälyä kehittää?",
+      "a": "Kyllä, tiettyyn rajaan asti. Tunteiden huomaaminen, nimeäminen ja säätely ovat taitoja, ja taidot kehittyvät harjoittelemalla. Aloita matalimmasta puolestasi ja valitse yksi pieni tapa, esimerkiksi nimeä tunteesi kolme kertaa päivässä tai odota kymmenen sekuntia ennen kuin vastaat viestiin, joka ärsyttää sinua."
+    },
+    {
+      "q": "Olenko tunnekylmä, jos saan matalat pisteet?",
+      "a": "Et välttämättä. Matala tulos tarkoittaa, että tunteet tavoittavat sinut myöhään tai niitä on vaikea pukea sanoiksi, ei sitä, ettet tuntisi mitään. Moni matalat pisteet saanut välittää muista paljon ja näyttää sen teoillaan eikä sanoillaan. Jos olet tuntenut olosi turtuneeksi tai tyhjäksi viikkoja, se on eri asia, ja siitä kannattaa puhua lääkärin kanssa."
+    },
+    {
+      "q": "Mitä tunneälytestissä saa ilmaiseksi?",
+      "a": "Testin tekeminen on ilmaista, eikä tarvitse tiliä. Testin jälkeen näet neljä puolta, joita testi mittaa: tunteiden havaitsemisen, tunteiden ymmärtämisen, tunteiden säätelyn ja vuorovaikutustaidot. Pisteesi jokaisella puolella sekä selitykset ja käytännön vinkit ovat maksullisessa raportissa."
+    }
+  ]
 }

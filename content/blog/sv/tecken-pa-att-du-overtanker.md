@@ -97,7 +97,7 @@ Till sist kan sängen bli förknippad med ältande. Om du ligger vaken och grubb
 
 Alla sena kvällar handlar inte om övertänkande. Är du klarvaken klockan elva men lugn i huvudet, och somnar du lätt vid ett en ledig kväll, då går din inre klocka kanske bara senare än din väckarklocka. Det är din dygnsrytm, och knep mot oro ändrar inte på den.
 
-De två blandas ofta ihop. En B-människa som lägger sig klockan elva för att väckarklockan ringer tidigt ligger först vaken en timme, och det är precis i den tomma timmen som tankarna börjar snurra. Fråga dig därför vad du ligger vaken med: ett lugnt men piggt huvud, eller samma tre bekymmer om och om igen. Vår artikel om [A-människa eller B-människa](/sv/blog/a-manniska-eller-b-manniska-dygnsrytm) förklarar hur du känner igen din egen rytm och vad du fortfarande kan justera.
+De två blandas ofta ihop. En B-människa som lägger sig klockan elva för att väckarklockan ringer tidigt ligger först vaken en timme, och det är precis i den tomma timmen som tankarna börjar snurra. Fråga dig därför vad du ligger vaken med: ett lugnt men piggt huvud, eller samma tre bekymmer om och om igen. Vår artikel om [A-människa eller B-människa](/sv/blog/a-manniska-eller-b-manniska-dygnsrytm) förklarar hur du känner igen din egen rytm och vad du fortfarande kan justera. Osäker på vilket det är för dig? [Testet om dygnsrytm](/sv/chronotype) tittar på hur pigg du är på morgonen och kvällen, dina sömntider och hur flexibel din rytm är.
 
 ## Hur du känner igen ditt eget mönster
 

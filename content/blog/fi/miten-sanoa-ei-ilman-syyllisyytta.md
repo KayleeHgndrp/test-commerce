@@ -158,7 +158,7 @@ On myös asia, joka miellyttäjiltä jää usein huomaamatta: kyllä-vastauksesi
 
 Torjutuksi tulemisen pelko kieltäytymisen jälkeen voi liittyä myös siihen, miten kiinnyt ihmisiin. Jos tunnistat itsessäsi voimakkaan hylätyksi tulemisen pelon, lue artikkelimme [kiintymystyyleistä aikuisilla](/fi/blog/kiintymystyylit-aikuisilla). Ahdistunut kiintymys ja miellyttäminen kulkevat usein käsi kädessä, ja kun ymmärrät toista, pääset eteenpäin myös toisen kanssa.
 
-Jotkut miellyttäjät eivät pelkää niinkään itse riitaa kuin hetkeä sen jälkeen: lyhyttä vastausta, hiljaisuutta, tunnetta että toinen on nyt vähän viileämpi sinua kohtaan. Jos jo neutraali "okei" kieltäytymisesi jälkeen tuntuu arvostelulta, lue artikkelimme [torjuntaherkkyydestä](/fi/blog/herkka-kritiikille-torjuntaherkkyys). Siinä kerrotaan, miksi jotkut tuntevat paheksunnan paljon voimakkaammin kuin muut ja mikä auttaa.
+Jotkut miellyttäjät eivät pelkää niinkään itse riitaa kuin hetkeä sen jälkeen: lyhyttä vastausta, hiljaisuutta, tunnetta että toinen on nyt vähän viileämpi sinua kohtaan. Jos jo neutraali "okei" kieltäytymisesi jälkeen tuntuu arvostelulta, lue artikkelimme [torjuntaherkkyydestä](/fi/blog/herkka-kritiikille-torjuntaherkkyys). Siinä kerrotaan, miksi jotkut tuntevat paheksunnan paljon voimakkaammin kuin muut ja mikä auttaa. Miellyttäjät aistivat usein nopeasti, miltä toisesta tuntuu, ja huomaavat vasta myöhemmin, mitä itse tuntevat. [Tunneälytesti](/fi/eq) tarkastelee kumpaakin, joten näet, mihin huomiosi yleensä menee.
 
 ## Mitä miellyttäjätesti kertoo ja mitä ei
 
