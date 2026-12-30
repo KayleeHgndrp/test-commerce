@@ -1,9 +1,9 @@
 {
   "name": "Test av emotionell intelligens",
   "tagline": "Mät hur väl du känner igen, förstår och hanterar känslor.",
-  "intro": "Emotionell intelligens är förmågan att lägga märke till känslor, förstå var de kommer ifrån, hantera dem väl och använda dem för att bygga goda relationer. Det här testet tittar på fyra områden: att uppfatta, förstå och reglera känslor samt att hantera känslor tillsammans med andra. Svara ärligt utifrån hur du brukar vara, inte hur du skulle vilja vara. Det tar ungefär tio minuter.",
-  "seoTitle": "Test av emotionell intelligens: Gratis EQ-test",
-  "seoDescription": "Hur emotionellt intelligent är du? Gör det här gratis 10-minuterstestet om att uppfatta, förstå och hantera känslor och få praktiska tips.",
+  "intro": "Emotionell intelligens är förmågan att lägga märke till känslor, förstå var de kommer ifrån, hantera dem och fungera bra med andra när känslorna är starka. Det här EQ-testet tittar på de fyra sidorna: att uppfatta känslor, att förstå känslor, att reglera känslor och relationsförmåga. Svara ärligt utifrån hur du brukar vara, inte hur du skulle vilja vara. Efteråt ser du gratis och utan konto de fyra sidorna. Din poäng på varje sida, med praktiska tips, finns i den betalda rapporten.",
+  "seoTitle": "EQ-test: Gratis test av emotionell intelligens",
+  "seoDescription": "Hur bra är du på att uppfatta, förstå och hantera känslor? Gör det gratis EQ-testet och se de fyra sidorna av din emotionella intelligens.",
   "items": [
     "Jag förstår att ilska ofta döljer sårade känslor eller rädsla.",
     "Jag löser konflikter på ett sätt som fungerar för båda parter.",
@@ -136,5 +136,33 @@
       "high": "Du är skicklig på att använda känslor för att bygga och upprätthålla relationer. Människor känner sig bekväma med dig, du kan lätta upp spänningar och du vet hur man ger stöd och återkoppling på ett vänligt sätt. Det gör dig till en uppskattad vän, partner och kollega. Fortsätt så, och var uppmärksam på dina egna gränser: människor som är bra på att ta hand om andra blir ofta ombedda att göra det mycket. Se till att dina relationer också ger dig stöd tillbaka."
     }
   },
-  "summary": "Emotionell intelligens består av flera färdigheter som samverkar. Nedan ser du hur du ligger till inom vart och ett av de fyra områdena; högre poäng innebär starkare känslomässiga färdigheter. Dina resultat bygger på självskattning, beskriver tendenser snarare än fasta förmågor, och varje färdighet kan utvecklas med övning."
+  "summary": "Emotionell intelligens består av flera färdigheter som samverkar. Nedan ser du hur du ligger till inom vart och ett av de fyra områdena; högre poäng innebär starkare känslomässiga färdigheter. Dina resultat bygger på självskattning, beskriver tendenser snarare än fasta förmågor, och varje färdighet kan utvecklas med övning.",
+  "guide": {
+    "title": "Så läser du resultatet av ditt EQ-test",
+    "paragraphs": [
+      "Idén om emotionell intelligens kommer från psykologerna Peter Salovey och John Mayer, som 1990 beskrev den som förmågan att lägga märke till känslor, förstå dem och använda dem väl. Daniel Goleman gjorde begreppet känt 1995 med sin bok Emotional Intelligence, på svenska Känslans intelligens. Testet tittar på fyra sidor: att uppfatta känslor, att förstå känslor, att reglera känslor och relationsförmåga. De tre första handlar om vad som händer inom dig, den fjärde om vad som händer mellan dig och andra.",
+      "Sidorna bygger på varandra, så ordningen hjälper när du läser ditt resultat. Du kan inte lugna en känsla du inte har märkt, och det är svårt att möta någons humör på ett bra sätt om du läser det fel. Är att uppfatta känslor din lägsta sida, börja där, för de andra följer ofta med. Ett enkelt första steg är att sätta ett mer exakt ord på en känsla än bra eller stressad. Irriterad, besviken och trött kan kännas likadant, men behöver olika saker.",
+      "Kombinationerna visar var du fastnar. Högt på att uppfatta och lågt på att reglera kan se ut så här: du känner spänningen på ett möte direkt, och klockan tio på kvällen bär du fortfarande runt på den. Högt på relationsförmåga och lågt på att förstå är kompisen som alla ringer när något går fel, som är fantastisk på att trösta andra men inte har en aning om varför hon själv fräste åt sin partner i söndags. Högt på att reglera med lågt på att uppfatta kan se lugnt ut utifrån, medan känslorna mest trycks undan i stället för att hanteras.",
+      "En låg poäng betyder inte att du är kall eller saknar känslor. Många med låga poäng är inriktade på uppgifter och fakta, behåller lugnet i en kris och är de som andra lutar sig mot när alla får panik. Den betyder däremot att känslor ibland når dig sent, genom huvudvärk, ett kort svar eller en dålig natt. Det här är förmågor som går att öva. För en humördagbok i två veckor med vad du kände, vad som hände precis innan och vad du gjorde sedan, så brukar mönster dyka upp som du inte hade sett. Har du känt dig tom eller avstängd i flera veckor är det något annat än en låg poäng och värt att ta upp med din läkare eller vårdcentral.",
+      "Var ärlig med vad ett sådant test mäter. Forskare skiljer mellan förmågetest som MSCEIT av Mayer, Salovey och David Caruso, där du löser känslomässiga uppgifter med bättre och sämre svar, och formulär där du skattar dig själv, som TEIQue av K. V. Petrides. Det här testet hör till den andra gruppen: det visar hur du själv ser på dina känslomässiga förmågor, inte hur du skulle klara en uppgift. Människor som känner dig väl ser det ibland annorlunda. Fråga någon av dem vilken sida de skulle sätta högst hos dig och jämför med ditt resultat."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Ger testet en EQ-poäng som ett IQ-test?",
+      "a": "Nej. Det finns inget enskilt EQ-tal som mäts på samma sätt överallt, som med IQ. Testet ger dig fyra sidor, eftersom man kan vara mycket bra på att uppfatta känslor och ändå ha svårt att lugna sig. Den profilen säger mer om vad du kan öva på än ett enda tal skulle göra."
+    },
+    {
+      "q": "Kan man förbättra sin emotionella intelligens?",
+      "a": "Ja, till viss del. Att uppfatta, sätta ord på och reglera känslor är förmågor, och förmågor blir bättre med övning. Börja med din lägsta sida och välj en liten vana, till exempel att sätta ord på vad du känner tre gånger om dagen, eller att vänta tio sekunder innan du svarar på ett meddelande som irriterar dig."
+    },
+    {
+      "q": "Är jag känslokall om jag får låga poäng?",
+      "a": "Inte nödvändigtvis. En låg poäng betyder att känslor når dig sent eller att de är svåra att sätta ord på, inte att du inte känner något. Många med låga poäng bryr sig mycket om andra och visar det genom vad de gör snarare än vad de säger. Har du känt dig tom eller avstängd i flera veckor är det något annat och värt att ta upp med din läkare eller vårdcentral."
+    },
+    {
+      "q": "Vad är gratis i EQ-testet?",
+      "a": "Det är gratis att göra testet och du behöver inget konto. Efteråt ser du de fyra sidor som testet mäter: att uppfatta känslor, att förstå känslor, att reglera känslor och relationsförmåga. Din poäng på varje sida, med förklaring och praktiska tips, finns i den betalda rapporten."
+    }
+  ]
 }

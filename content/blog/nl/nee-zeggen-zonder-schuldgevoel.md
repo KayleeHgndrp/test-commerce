@@ -156,7 +156,7 @@ Er is ook iets wat pleasers vaak over het hoofd zien: je ja wordt meer waard. Al
 
 De angst om na een nee afgewezen te worden kan ook samenhangen met hoe je je aan mensen hecht. Herken je jezelf in een sterke angst om verlaten te worden, lees dan ons artikel over [de vier hechtingsstijlen](/nl/blog/hechtingsstijlen-uitgelegd). Angstige hechting en pleasen gaan vaak samen, en wie het ene begrijpt, komt verder met het andere.
 
-Sommige pleasers zijn niet zozeer bang voor het conflict zelf, maar voor het moment erna: het korte appje terug, de stilte, het gevoel dat de ander nu wat koeler doet. Voelt een neutraal "oké" na je nee al als kritiek, lees dan ons artikel over [afwijzingsgevoeligheid](/nl/blog/afwijzingsgevoeligheid-kritiek). Daarin lees je waarom sommige mensen afkeuring veel sterker voelen dan anderen en wat helpt.
+Sommige pleasers zijn niet zozeer bang voor het conflict zelf, maar voor het moment erna: het korte appje terug, de stilte, het gevoel dat de ander nu wat koeler doet. Voelt een neutraal "oké" na je nee al als kritiek, lees dan ons artikel over [afwijzingsgevoeligheid](/nl/blog/afwijzingsgevoeligheid-kritiek). Daarin lees je waarom sommige mensen afkeuring veel sterker voelen dan anderen en wat helpt. Pleasers voelen vaak snel aan hoe een ander zich voelt, en merken later wat ze zelf voelen. De [EQ-test](/nl/eq) kijkt naar allebei, zodat je ziet waar je aandacht meestal heen gaat.
 
 ## Wat de pleaser test wel en niet zegt
 

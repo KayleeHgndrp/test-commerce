@@ -132,7 +132,7 @@ Herkkää hälytysjärjestelmää ei voi vain sammuttaa. Mutta voit oppia vastaa
 
 **8. Kerro läheisillesi.** Kumppani tai hyvä ystävä, joka tietää, että lyhyt "ok" voi saada sinut levottomaksi, lisää helpommin sanan tai kaksi. Se ei ole heikkoutta vaan hyvää viestintää.
 
-Moni torjunnalle herkkä myös ylianalysoi. Jos makaat valveilla ja käyt keskustelua läpi yhä uudelleen, löydät konkreettisia vinkkejä sellaisiin iltoihin artikkelistamme [merkeistä, että ylianalysoit](/fi/blog/merkit-etta-ylianalysoit). [Ylianalysointitesti](/fi/overthinking) näyttää, onko vahvin kehäsi keskustelujen jälkipuinti vai menneiden vatvominen.
+Moni torjunnalle herkkä myös ylianalysoi. Jos makaat valveilla ja käyt keskustelua läpi yhä uudelleen, löydät konkreettisia vinkkejä sellaisiin iltoihin artikkelistamme [merkeistä, että ylianalysoit](/fi/blog/merkit-etta-ylianalysoit). [Ylianalysointitesti](/fi/overthinking) näyttää, onko vahvin kehäsi keskustelujen jälkipuinti vai menneiden vatvominen. Joillekin vaikeinta on rauhoittua, kun tunne on kerran iskenyt, toiset huomaavat vasta myöhemmin, että jokin satutti. [Tunneälytesti](/fi/eq) tarkastelee kumpaakin sekä tunteiden ymmärtämistä ja niiden kanssa toimimista muiden seurassa.
 
 ## Näin annat palautetta torjunnalle herkälle
 

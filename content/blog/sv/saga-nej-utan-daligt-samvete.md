@@ -156,7 +156,7 @@ Det finns också något som många missar: ditt ja blir mer värt. När andra ve
 
 Rädslan för att bli avvisad efter ett nej kan också hänga ihop med hur du knyter an till människor. Känner du igen en stark rädsla för att bli lämnad, läs vår artikel om [anknytningsstilar hos vuxna](/sv/blog/anknytningsstilar-vuxna). Ängslig anknytning och att vilja vara till lags går ofta hand i hand, och förstår du det ena kommer du längre med det andra.
 
-En del som vill vara till lags är inte så rädda för själva konflikten som för stunden efteråt: det korta svaret, tystnaden, känslan av att den andra nu är lite svalare mot dig. Känns ett neutralt "okej" efter ditt nej redan som kritik, läs då vår artikel om [avvisningskänslighet](/sv/blog/kanslig-for-kritik-avvisningskanslighet). Den förklarar varför vissa känner ogillande mycket starkare än andra och vad som hjälper.
+En del som vill vara till lags är inte så rädda för själva konflikten som för stunden efteråt: det korta svaret, tystnaden, känslan av att den andra nu är lite svalare mot dig. Känns ett neutralt "okej" efter ditt nej redan som kritik, läs då vår artikel om [avvisningskänslighet](/sv/blog/kanslig-for-kritik-avvisningskanslighet). Den förklarar varför vissa känner ogillande mycket starkare än andra och vad som hjälper. Den som vill vara till lags känner ofta snabbt av hur andra mår och märker senare vad hen själv känner. [EQ-testet](/sv/eq) tittar på båda, så att du ser vart din uppmärksamhet brukar ta vägen.
 
 ## Vad testet för att vara till lags visar, och vad det inte visar
 

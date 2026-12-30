@@ -1,9 +1,9 @@
 {
   "name": "Kronotypetest",
   "tagline": "A-menneske eller B-menneske? Find din naturlige døgnrytme.",
-  "intro": "Denne test ser på din kronotype: hvornår på dagen du føler dig mest frisk, hvornår din krop vil sove og vågne, og hvor let du tilpasser dig, når dit skema ændrer sig. Svar ud fra, hvad der føles naturligt for dig, især på dage, hvor du selv kan vælge dine tider. Det tager omkring ti minutter og giver dig konkrete råd om de bedste tidspunkter til fokus, motion og søvn.",
-  "seoTitle": "Kronotypetest: Er du A-menneske eller B-menneske?",
-  "seoDescription": "Morgenfrisk eller natteravn? Tag den gratis kronotypetest på 10 minutter, og få personlige råd om de bedste tider til fokusarbejde, motion og søvn.",
+  "intro": "Er du A-menneske, B-menneske eller et sted midt imellem? Denne døgnrytmetest ser på fire sider af din rytme: hvor frisk du er om morgenen, hvor frisk du er om aftenen, hvornår din krop vil sove, og hvor let du tilpasser dig, når dit skema ændrer sig. Svar ud fra dage, hvor du selv kan vælge dine tider. Bagefter ser du gratis og uden konto de fire sider. Din score på hver side med råd om de bedste tidspunkter til fokus, motion og søvn står i den betalte rapport.",
+  "seoTitle": "Døgnrytme test: Er du A-menneske eller B-menneske?",
+  "seoDescription": "Er du A-menneske, B-menneske eller midt imellem? Tag den gratis døgnrytmetest og se, hvordan din søvn, din energi og din fleksibilitet hænger sammen.",
   "items": [
     "Jeg føler mig skarp og frisk kort efter, at jeg er vågnet.",
     "Jeg bliver rigtig vågen om aftenen.",
@@ -136,5 +136,34 @@
       "high": "Din krop ser ud til let at tilpasse sig ændrede skemaer, rejser og uregelmæssige tider. Det er en reel fordel ved skifteholdsarbejde, rejser eller et travlt socialt liv. Alligevel betyder fleksibilitet ikke, at du har brug for mindre søvn i alt. Hold øje med dit samlede antal timer, og sørg for nætter med restitution efter de korte. Brug din tilpasningsevne klogt: Du kan flytte træning eller fokusblokke, så de passer til dagen. Hvis uregelmæssige tider begynder at påvirke dit humør eller helbred, kan en læge eller en anden kvalificeret fagperson hjælpe dig med at se på din rutine."
     }
   },
-  "summary": "Din kronotype er din krops naturlige præference for timing. Nedenfor ser du fire scorer fra 0 til 100 %: hvor frisk du føler dig om morgenen, hvor frisk du føler dig om aftenen, hvor tidligt dit naturlige søvnvindue ligger, og hvor let du tilpasser dig ændrede skemaer. Læs dem samlet for at finde din ideelle døgnrytme. Rapporten bygger på dine egne svar og er ikke en medicinsk søvnvurdering."
+  "summary": "Din kronotype er din krops naturlige præference for timing. Nedenfor ser du fire scorer fra 0 til 100 %: hvor frisk du føler dig om morgenen, hvor frisk du føler dig om aftenen, hvor tidligt dit naturlige søvnvindue ligger, og hvor let du tilpasser dig ændrede skemaer. Læs dem samlet for at finde din ideelle døgnrytme. Rapporten bygger på dine egne svar og er ikke en medicinsk søvnvurdering.",
+  "guide": {
+    "title": "Sådan læser du resultatet af din døgnrytmetest",
+    "paragraphs": [
+      "Din kronotype er den rytme, dit indre ur foretrækker: hvornår du af dig selv bliver søvnig, hvornår du vågner uden vækkeur, og hvornår hovedet er klarest. Forskere har målt det med spørgeskemaer siden 1970'erne, først med det spørgeskema om morgentyper og aftentyper, som Jim Horne og Olov Östberg udgav i 1976. Testen ser på fire sider: morgenfriskhed, aftenfriskhed, søvntidspunkt og fleksibilitet. Tilsammen siger de mere end bare A-menneske eller B-menneske, for de fleste ligger ikke i et af yderpunkterne, men et sted midt imellem.",
+      "Læs morgenfriskhed og aftenfriskhed sammen. Højt på den ene og lavt på den anden er det klassiske billede: kollegaen, der svarer på mails klokken halv syv og ligger i seng klokken ni, eller vennen, der først vågner op efter aftensmaden og ikke er til at få fat i før klokken ti om formiddagen. Middel på begge betyder tit, at du kan arbejde på de fleste tidspunkter, men har et kort dyk om eftermiddagen. Højt på begge betyder som regel, at du kan nå meget, så længe du får nok søvn et sted i døgnet.",
+      "Søvntidspunkt viser, hvornår din krop faktisk vil sove, og det er den side, der oftest støder sammen med din kalender. Till Roenneberg og hans kolleger kaldte det sammenstød social jetlag: forskellen mellem din søvn på arbejdsdage og på fridage. Sover du fra elleve til syv i hverdagene, men fra et til ti i weekenden, flytter du dig mere end to timer hver weekend og tilbage igen om mandagen. Så er det ikke så underligt, at mandag morgen føles som slutningen på en lang rejse.",
+      "Fleksibilitet siger, hvor let du tilpasser dig, når dit skema ændrer sig: et tidligt fly, en sen fest, en uge med nattevagter, skiftet til sommertid. Med høj fleksibilitet kan du bøje din rytme uden at betale ret meget for det. Med lav fleksibilitet kan én kort nat koste dig flere dage, og så er faste sengetider og et fast tidspunkt at stå op ikke pedanteri, men vedligeholdelse. Et tydeligt B-menneske med lav fleksibilitet har sværest ved tidlige vagter, og det er godt at vide, før du siger ja til et job, der starter klokken seks.",
+      "Din kronotype er for en stor del biologisk og ændrer sig med alderen. Børn er som regel tidlige, teenagere glider senere, og i Roennebergs store spørgeskemaundersøgelser ligger det seneste punkt omkring 20-årsalderen, hvorefter de fleste langsomt bliver tidligere igen. Inden for de rammer kan du rykke dig lidt. Dagslys kort efter at du er vågnet trækker dit ur tidligere, skarpt lys og skærme sent om aftenen skubber det senere, og at stå op på samme tid på fridage hjælper mest af alt. Prøv én ændring i to uger, før du vurderer den.",
+      "Vær ærlig om, hvad testen er. Den spørger, hvordan du oplever dine dage, og måler ikke dit indre ur, som et søvnlaboratorium gør. Svar ud fra dage, hvor du selv kan vælge dine tider, ellers måler du mest dit vækkeur. Og en kronotype er ikke en søvnforstyrrelse. Ligger du vågen i timevis de fleste nætter, snorker du kraftigt og vågner træt, eller kan du ikke falde i søvn før klokken tre eller fire, selv når du gerne vil, så tal med din læge."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Er jeg A-menneske eller B-menneske?",
+      "a": "Sammenlign din morgenfriskhed med din aftenfriskhed. Er morgenen klart din stærkeste tid, og bliver du tidligt søvnig, er du et A-menneske. Er det omvendt, er du et B-menneske. Ligger du i midten på begge, hører du til den store gruppe imellem, som fungerer på de fleste tidspunkter, tit med en top sidst på formiddagen."
+    },
+    {
+      "q": "Kan man ændre sin døgnrytme?",
+      "a": "Kun delvist. Din kronotype er for en stor del bestemt af kroppen og ændrer sig med alderen, med det seneste punkt omkring de 20. Inden for de rammer kan du rykke den lidt med dagslys om morgenen, mindre skarpt lys sent om aftenen og et fast tidspunkt at stå op, også i weekenden. Forvent en lille forskydning, ikke at et B-menneske bliver et A-menneske."
+    },
+    {
+      "q": "Hvad er social jetlag?",
+      "a": "Social jetlag er forskellen mellem, hvornår du sover på arbejdsdage, og hvornår du sover på fridage. Begrebet kommer fra Till Roenneberg og hans kolleger. Sover du to eller tre timer senere i weekenden, gennemgår din krop et lille tidszoneskift hver mandag. Faste søvntider på fridage er den enkleste måde at mindske det på."
+    },
+    {
+      "q": "Hvad er gratis i døgnrytmetesten?",
+      "a": "Det er gratis at tage testen, og du behøver ingen konto. Bagefter ser du de fire sider, testen måler: morgenfriskhed, aftenfriskhed, søvntidspunkt og fleksibilitet. Din score på hver side med forklaring og råd om de bedste tidspunkter til fokus, motion og søvn står i den betalte rapport."
+    }
+  ]
 }

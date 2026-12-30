@@ -97,7 +97,7 @@ En tot slot kan je bed gekoppeld raken aan piekeren. Lig je nacht na nacht wakke
 
 Niet elke late avond is piekeren. Ben je om elf uur klaarwakker maar is je hoofd rustig, en val je op een vrije avond om één uur moeiteloos in slaap, dan loopt je biologische klok misschien gewoon later dan je wekker. Dat is je chronotype, en trucs tegen piekeren veranderen daar niets aan.
 
-De twee lopen wel vaak door elkaar. Een avondmens die om elf uur naar bed gaat omdat de wekker vroeg staat, ligt eerst een uur wakker, en precies in dat lege uur begint het malen. Vraag jezelf dus af waarmee je wakker ligt: met een rustig maar alert hoofd, of met dezelfde drie zorgen op herhaling. In ons artikel [ben je een ochtendmens of een avondmens?](/nl/blog/ochtendmens-of-avondmens-chronotype) lees je hoe je je eigen ritme herkent en wat je er nog aan kunt bijsturen.
+De twee lopen wel vaak door elkaar. Een avondmens die om elf uur naar bed gaat omdat de wekker vroeg staat, ligt eerst een uur wakker, en precies in dat lege uur begint het malen. Vraag jezelf dus af waarmee je wakker ligt: met een rustig maar alert hoofd, of met dezelfde drie zorgen op herhaling. In ons artikel [ben je een ochtendmens of een avondmens?](/nl/blog/ochtendmens-of-avondmens-chronotype) lees je hoe je je eigen ritme herkent en wat je er nog aan kunt bijsturen. Weet je niet goed welke van de twee het bij jou is? De [chronotypetest](/nl/chronotype) kijkt naar je alertheid in de ochtend en de avond, je slaaptijden en hoe flexibel je ritme is.
 
 ## Hoe herken je jouw piekerpatroon?
 

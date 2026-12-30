@@ -1,9 +1,9 @@
 {
   "name": "Test af følelsesmæssig intelligens",
   "tagline": "Mål, hvor godt du genkender, forstår og håndterer følelser.",
-  "intro": "Følelsesmæssig intelligens er evnen til at lægge mærke til følelser, forstå hvor de kommer fra, håndtere dem godt og bruge dem til at opbygge gode relationer. Denne test ser på fire områder: at opfatte, forstå og regulere følelser samt at håndtere følelser sammen med andre. Svar ærligt ud fra, hvordan du som regel er, ikke hvordan du gerne ville være. Det tager omkring ti minutter.",
+  "intro": "Følelsesmæssig intelligens er evnen til at lægge mærke til følelser, forstå hvor de kommer fra, styre dem og håndtere dem godt sammen med andre. Denne EQ-test ser på de fire sider: at opfatte følelser, at forstå følelser, at regulere følelser og relationelle færdigheder. Svar ærligt ud fra, hvordan du som regel er, ikke hvordan du gerne ville være. Bagefter ser du gratis og uden konto de fire sider. Din score på hver side med praktiske råd står i den betalte rapport.",
   "seoTitle": "EQ-test: Gratis test af følelsesmæssig intelligens",
-  "seoDescription": "Hvor følelsesmæssigt intelligent er du? Tag den gratis EQ-test på 10 minutter om at opfatte, forstå og håndtere følelser, og få praktiske tips.",
+  "seoDescription": "Hvor godt opfatter, forstår og håndterer du følelser? Tag den gratis EQ-test og se de fire sider af din følelsesmæssige intelligens, uden konto.",
   "items": [
     "Jeg forstår, at vrede ofte skjuler sårethed eller frygt.",
     "Jeg løser konflikter på en måde, der fungerer for begge parter.",
@@ -136,5 +136,33 @@
       "high": "Du er dygtig til at bruge følelser til at opbygge og vedligeholde relationer. Folk føler sig godt tilpas sammen med dig, du kan lette spændinger, og du ved, hvordan man giver støtte og feedback på en venlig måde. Det gør dig til en værdsat ven, partner og kollega. Bliv ved med det, og hold øje med dine egne grænser: Mennesker, der er gode til at drage omsorg for andre, bliver ofte bedt om det meget. Sørg for, at dine relationer også giver dig støtte tilbage."
     }
   },
-  "summary": "Følelsesmæssig intelligens består af flere færdigheder, der arbejder sammen. Nedenfor kan du se, hvordan du scorer på hvert af de fire områder; højere scorer betyder stærkere følelsesmæssige færdigheder. Dine resultater bygger på selvvurdering, beskriver tendenser frem for faste evner, og enhver færdighed kan udvikles med øvelse."
+  "summary": "Følelsesmæssig intelligens består af flere færdigheder, der arbejder sammen. Nedenfor kan du se, hvordan du scorer på hvert af de fire områder; højere scorer betyder stærkere følelsesmæssige færdigheder. Dine resultater bygger på selvvurdering, beskriver tendenser frem for faste evner, og enhver færdighed kan udvikles med øvelse.",
+  "guide": {
+    "title": "Sådan læser du resultatet af din EQ-test",
+    "paragraphs": [
+      "Idéen om følelsesmæssig intelligens kommer fra psykologerne Peter Salovey og John Mayer, som i 1990 beskrev den som evnen til at lægge mærke til følelser, forstå dem og bruge dem godt. Daniel Goleman gjorde begrebet berømt i 1995 med sin bog Emotional Intelligence, på dansk Følelsernes intelligens. Testen ser på fire sider: at opfatte følelser, at forstå følelser, at regulere følelser og relationelle færdigheder. De første tre handler om, hvad der sker inden i dig, den fjerde om, hvad der sker mellem dig og andre.",
+      "Siderne bygger oven på hinanden, så rækkefølgen hjælper, når du læser dit resultat. Du kan ikke berolige en følelse, du ikke har opdaget, og det er svært at reagere godt på andres humør, hvis du læser det forkert. Er det at opfatte følelser din laveste side, så start der, for de andre flytter sig tit med. Et enkelt første skridt er at sætte mere præcise ord på en følelse end fint eller travlt. Irriteret, skuffet og træt kan føles ens, men de har brug for noget forskelligt.",
+      "Kombinationerne viser, hvor du går i stå. Højt på at opfatte og lavt på at regulere kan se sådan ud: du mærker spændingen på et møde med det samme, og klokken ti om aftenen bærer du stadig rundt på den. Højt på relationelle færdigheder og lavt på at forstå er veninden, alle ringer til, når noget går galt, som er fantastisk til at trøste andre, men ikke aner, hvorfor hun selv fór op over for sin kæreste søndag. Højt på at regulere med lavt på at opfatte kan virke roligt udefra, mens følelserne mest bliver skubbet væk i stedet for at blive håndteret.",
+      "En lav score betyder ikke, at du er kold eller ikke har følelser. Mange med lave scores er optaget af opgaver og fakta, bevarer roen i en krise og er dem, andre læner sig op ad, når alle går i panik. Den betyder til gengæld, at følelser nogle gange når dig sent, gennem hovedpine, et kort svar eller en dårlig nat. Det er færdigheder, du kan øve. Før en humørdagbog i to uger med, hvad du følte, hvad der skete lige før, og hvad du gjorde bagefter, så dukker der som regel mønstre op, du ikke havde set. Har du følt dig tom eller følelsesløs i flere uger, er det noget andet end en lav score og værd at tale med din læge om.",
+      "Vær ærlig om, hvad sådan en test måler. Forskere skelner mellem evnetests som MSCEIT af Mayer, Salovey og David Caruso, hvor du løser følelsesmæssige opgaver med bedre og dårligere svar, og spørgeskemaer, hvor du vurderer dig selv, som TEIQue af K. V. Petrides. Denne test hører til den anden gruppe: den viser, hvordan du selv ser dine følelsesmæssige færdigheder, ikke hvordan du ville klare en opgave. Folk, der kender dig godt, ser det nogle gange anderledes. Spørg en af dem, hvilken side de ville sætte øverst hos dig, og sammenlign med dit resultat."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Giver testen en EQ-score ligesom en IQ-test?",
+      "a": "Nej. Der findes ikke ét EQ-tal, som måles på samme måde overalt, sådan som med IQ. Testen giver dig fire sider, fordi man kan være rigtig god til at opfatte følelser og alligevel have svært ved at falde til ro. Den profil siger mere om, hvad du kan øve, end ét tal ville gøre."
+    },
+    {
+      "q": "Kan man forbedre sin følelsesmæssige intelligens?",
+      "a": "Ja, til en vis grad. At opfatte, sætte ord på og regulere følelser er færdigheder, og færdigheder bliver bedre med øvelse. Start med din laveste side, og vælg én lille vane, fx at sætte ord på, hvad du føler, tre gange om dagen, eller at vente ti sekunder, før du svarer på en besked, der irriterer dig."
+    },
+    {
+      "q": "Er jeg følelseskold, hvis jeg scorer lavt?",
+      "a": "Ikke nødvendigvis. En lav score betyder, at følelser når dig sent, eller at du har svært ved at sætte ord på dem, ikke at du ikke føler noget. Mange med lave scores holder meget af andre og viser det gennem det, de gør, frem for det, de siger. Har du følt dig tom eller følelsesløs i flere uger, er det noget andet og værd at tale med din læge om."
+    },
+    {
+      "q": "Hvad er gratis i EQ-testen?",
+      "a": "Det er gratis at tage testen, og du behøver ingen konto. Bagefter ser du de fire sider, testen måler: at opfatte følelser, at forstå følelser, at regulere følelser og relationelle færdigheder. Din score på hver side med forklaring og praktiske råd står i den betalte rapport."
+    }
+  ]
 }

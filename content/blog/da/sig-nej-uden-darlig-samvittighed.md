@@ -156,7 +156,7 @@ Der er også noget, pleasere tit overser: dit ja bliver mere værd. Når andre v
 
 Frygten for at blive afvist efter et nej kan også hænge sammen med, hvordan du knytter dig til andre. Kan du genkende en stærk frygt for at blive forladt, så læs vores artikel om [tilknytningsstile hos voksne](/da/blog/tilknytningsstile-voksne). Ængstelig tilknytning og at være pleaser går ofte hånd i hånd, og forstår du det ene, kommer du længere med det andet.
 
-Nogle pleasere er ikke så meget bange for selve konflikten som for øjeblikket bagefter: den korte besked tilbage, stilheden, følelsen af at den anden nu er lidt køligere over for dig. Føles et neutralt "okay" efter dit nej allerede som kritik, så læs vores artikel om [afvisningsfølsomhed](/da/blog/afvisningsfoelsomhed-kritik). Den forklarer, hvorfor nogle mennesker mærker misbilligelse meget stærkere end andre, og hvad der hjælper.
+Nogle pleasere er ikke så meget bange for selve konflikten som for øjeblikket bagefter: den korte besked tilbage, stilheden, følelsen af at den anden nu er lidt køligere over for dig. Føles et neutralt "okay" efter dit nej allerede som kritik, så læs vores artikel om [afvisningsfølsomhed](/da/blog/afvisningsfoelsomhed-kritik). Den forklarer, hvorfor nogle mennesker mærker misbilligelse meget stærkere end andre, og hvad der hjælper. Pleasere mærker tit hurtigt, hvordan andre har det, og opdager senere, hvad de selv føler. [EQ-testen](/da/eq) ser på begge dele, så du kan se, hvor din opmærksomhed som regel går hen.
 
 ## Hvad pleaser-testen siger, og hvad den ikke siger
 

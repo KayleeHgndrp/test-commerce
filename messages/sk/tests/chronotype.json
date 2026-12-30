@@ -1,9 +1,9 @@
 {
   "name": "Test chronotypu",
   "tagline": "Ranné vtáča alebo nočná sova? Nájdite svoj prirodzený denný rytmus.",
-  "intro": "Tento test skúma váš chronotyp: kedy počas dňa ste najbdelejší, kedy chce vaše telo spať a vstávať a ako ľahko sa prispôsobíte, keď sa váš režim zmení. Odpovedajte podľa toho, čo je pre vás prirodzené, najmä v dňoch, keď si môžete čas zvoliť sami. Zaberie vám to asi desať minút a dostanete konkrétne rady, kedy je najlepší čas na sústredenú prácu, pohyb a spánok.",
+  "intro": "Ste škovránok, sova alebo niečo medzi? Tento test chronotypu sa pozerá na štyri stránky vášho denného rytmu: aký bdelý ste ráno, aký bdelý ste večer, kedy chce vaše telo spať a ako ľahko sa prispôsobíte, keď sa zmení váš režim. Odpovedajte podľa dní, keď si čas volíte sami. Po teste uvidíte zadarmo a bez registrácie všetky štyri stránky. Vaše skóre v každej z nich s radami, kedy je najlepší čas na sústredenie, pohyb a spánok, nájdete v platenej správe.",
   "seoTitle": "Test chronotypu: ste ranné vtáča alebo nočná sova?",
-  "seoDescription": "Ranné vtáča alebo nočná sova? Urobte si bezplatný 10-minútový test chronotypu a získajte rady, kedy najlepšie pracovať, cvičiť a spať.",
+  "seoDescription": "Ste ranné vtáča, nočná sova alebo niečo medzi? Urobte si bezplatný test chronotypu a zistite, ako spolu súvisí váš spánok, energia a flexibilita.",
   "items": [
     "Krátko po prebudení mám jasnú hlavu a som v strehu.",
     "Večer ožívam.",
@@ -136,5 +136,34 @@
       "high": "Vaše telo sa zrejme ľahko prispôsobuje posunutému režimu, cestovaniu a nepravidelným hodinám. Je to skutočná výhoda pri práci na zmeny, cestovaní alebo bohatom spoločenskom živote. Flexibilita však neznamená, že celkovo potrebujete menej spánku. Sledujte svoj celkový počet hodín a po krátkych nociach si doprajte noci na zotavenie. Svoju prispôsobivosť využívajte múdro: cvičenie alebo bloky sústredenej práce môžete presúvať podľa dňa. Ak nepravidelné hodiny začnú ovplyvňovať vašu náladu alebo zdravie, lekár alebo kvalifikovaný odborník vám môže pomôcť prehodnotiť váš režim."
     }
   },
-  "summary": "Váš chronotyp je prirodzené časové nastavenie vášho tela. Nižšie vidíte štyri skóre od 0 do 100 %: nakoľko ste bdelí ráno, nakoľko ste bdelí večer, ako skoro sa začína vaše prirodzené okno spánku a ako ľahko sa prispôsobíte posunutému režimu. Čítajte ich spolu, aby ste našli svoj ideálny denný rytmus. Táto správa vychádza z vašich vlastných odpovedí a nie je lekárskym posúdením spánku."
+  "summary": "Váš chronotyp je prirodzené časové nastavenie vášho tela. Nižšie vidíte štyri skóre od 0 do 100 %: nakoľko ste bdelí ráno, nakoľko ste bdelí večer, ako skoro sa začína vaše prirodzené okno spánku a ako ľahko sa prispôsobíte posunutému režimu. Čítajte ich spolu, aby ste našli svoj ideálny denný rytmus. Táto správa vychádza z vašich vlastných odpovedí a nie je lekárskym posúdením spánku.",
+  "guide": {
+    "title": "Ako čítať výsledok testu chronotypu",
+    "paragraphs": [
+      "Chronotyp je rytmus, ktorému dávajú prednosť vaše vnútorné hodiny: kedy sa sami od seba cítite ospalí, kedy sa zobudíte bez budíka a kedy máte najjasnejšiu hlavu. Výskumníci ho merajú dotazníkmi od sedemdesiatych rokov, počnúc dotazníkom ranného a večerného typu, ktorý v roku 1976 zverejnili Jim Horne a Olov Östberg. Tento test sa pozerá na štyri stránky: rannú bdelosť, večernú bdelosť, načasovanie spánku a flexibilitu. Spolu povedia viac ako nálepka škovránok alebo sova, pretože väčšina ľudí nie je na žiadnom z okrajov, ale niekde medzi nimi.",
+      "Rannú a večernú bdelosť čítajte spolu. Vysoko v jednej a nízko v druhej je známy obraz: kolega, ktorý odpovedá na e-maily o pol siedmej ráno a o deviatej večer už leží v posteli, alebo kamarátka, ktorá ožíva až po večeri a pred desiatou dopoludnia nie je k zastihnutiu. Stredné skóre v oboch často znamená, že zvládnete pracovať vo väčšine hodín, len poobede príde krátky útlm. Vysoké skóre v oboch zvyčajne znamená, že toho stihnete veľa, ak sa počas dňa niekde dostatočne vyspíte.",
+      "Načasovanie spánku ukazuje, kedy chce vaše telo naozaj spať, a práve táto stránka sa najčastejšie zráža s vaším kalendárom. Till Roenneberg a jeho kolegovia ten stret nazvali sociálny jet lag: rozdiel medzi spánkom v pracovné dni a vo voľné dni. Keď cez týždeň spíte od jedenástej do siedmej, ale cez víkend od jednej do desiatej, každý víkend sa posuniete o viac ako dve hodiny a v pondelok zase späť. Niet divu, že pondelňajšie ráno pripomína koniec dlhej cesty.",
+      "Flexibilita hovorí, ako ľahko sa prispôsobíte, keď sa režim zmení: skorý let, neskorá oslava, týždeň nočných zmien, prechod na letný čas. S vysokou flexibilitou svoj rytmus ohnete bez toho, aby ste za to veľa platili. S nízkou flexibilitou vás jedna krátka noc stojí niekoľko dní, a potom pevný čas spánku a vstávania nie je puntičkárstvo, ale údržba. Výrazná sova s nízkou flexibilitou to má najťažšie s rannými zmenami, a to je dobré vedieť skôr, ako prijmete prácu, ktorá začína o šiestej.",
+      "Chronotyp je z veľkej časti biologický a mení sa s vekom. Deti bývajú ranné, dospievajúci sa posúvajú neskôr a vo veľkých dotazníkových štúdiách Roenneberga a jeho tímu leží najneskorší bod okolo dvadsiatky, potom sa ľudia pomaly zase posúvajú skôr. V týchto medziach sa môžete trochu posunúť. Denné svetlo krátko po zobudení posúva hodiny skôr, ostré svetlo a obrazovky neskoro večer ich posúvajú neskôr a najviac pomáha vstávať v rovnaký čas aj vo voľné dni. Jednu zmenu skúšajte dva týždne, kým ju začnete hodnotiť.",
+      "Buďte úprimní v tom, čo tento test je. Pýta sa, ako svoje dni prežívate, a nemeria vaše vnútorné hodiny tak, ako to robí spánkové laboratórium. Odpovedajte podľa dní, keď si čas volíte sami, inak meriate hlavne svoj budík. A chronotyp nie je porucha spánku. Ak väčšinu nocí ležíte hodiny hore, silno chrápete a budíte sa unavení, alebo nedokážete zaspať pred treťou či štvrtou ráno, hoci chcete, poraďte sa so svojím lekárom."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Som škovránok alebo sova?",
+      "a": "Porovnajte svoju rannú a večernú bdelosť. Ak je ráno jasne vaším najsilnejším časom a večer ste skoro ospalí, ste škovránok. Ak je to naopak, ste sova. Keď vyjdete v strede v oboch, patríte do veľkej skupiny medzi nimi, ktorá funguje vo väčšine hodín, často s vrcholom v neskorom dopoludní."
+    },
+    {
+      "q": "Dá sa chronotyp zmeniť?",
+      "a": "Len čiastočne. Chronotyp je z veľkej časti daný telom a mení sa s vekom, najneskorší bod je okolo dvadsiatky. V týchto medziach ho môžete trochu posunúť denným svetlom ráno, menej ostrým svetlom neskoro večer a pevným časom vstávania, aj cez víkend. Počítajte s malým posunom, nie s tým, že sa zo sovy stane škovránok."
+    },
+    {
+      "q": "Čo je sociálny jet lag?",
+      "a": "Sociálny jet lag je rozdiel medzi tým, kedy spíte v pracovné dni a kedy vo voľné dni. Pojem pochádza od Tilla Roenneberga a jeho kolegov. Keď cez víkend spíte o dve alebo tri hodiny neskôr, telo každý pondelok zažije malú zmenu časového pásma. Pravidelný čas spánku aj vo voľné dni je najjednoduchší spôsob, ako ho zmenšiť."
+    },
+    {
+      "q": "Čo je v teste chronotypu zadarmo?",
+      "a": "Test je zadarmo a nepotrebujete účet. Po jeho vyplnení uvidíte štyri stránky, ktoré test meria: rannú bdelosť, večernú bdelosť, načasovanie spánku a flexibilitu. Vaše skóre v každej z nich s vysvetlením a radami, kedy je najlepší čas na sústredenie, pohyb a spánok, nájdete v platenej správe."
+    }
+  ]
 }

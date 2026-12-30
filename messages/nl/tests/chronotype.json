@@ -1,9 +1,9 @@
 {
   "name": "Chronotypetest",
   "tagline": "Ochtendmens of avondmens? Ontdek je natuurlijke dagritme.",
-  "intro": "Deze test kijkt naar je chronotype: wanneer je je overdag het meest alert voelt, wanneer je lichaam wil slapen en wakker worden, en hoe makkelijk je je aanpast als je schema verandert. Antwoord op basis van wat natuurlijk voor je voelt, vooral op dagen waarop je je eigen tijden kunt kiezen. Het kost ongeveer tien minuten en geeft je concreet advies over de beste momenten voor focus, sport en slaap.",
-  "seoTitle": "Chronotypetest: Ben jij een ochtend- of avondmens?",
-  "seoDescription": "Vroege vogel of nachtuil? Doe deze gratis chronotypetest van 10 minuten en krijg persoonlijk advies over de beste uren voor focuswerk, sport en slaap.",
+  "intro": "Ben je een ochtendmens, een avondmens of iets ertussenin? Deze chronotypetest kijkt naar vier kanten van je dagritme: hoe alert je bent in de ochtend, hoe alert je bent in de avond, wanneer je lichaam wil slapen en hoe makkelijk je je aanpast als je schema verandert. Antwoord voor dagen waarop je zelf je tijden kiest. Na afloop zie je gratis en zonder account de vier kanten. Je score per kant, met advies over de beste momenten voor focus, sport en slaap, staat in het betaalde rapport.",
+  "seoTitle": "Ochtendmens of avondmens test: wat is jouw chronotype?",
+  "seoDescription": "Ben je een ochtendmens, een avondmens of iets ertussenin? Ontdek gratis je chronotype en zie hoe je slaaptijden, energie en flexibiliteit samenhangen.",
   "items": [
     "Ik voel me kort na het wakker worden scherp en alert.",
     "Ik kom 's avonds pas echt tot leven.",
@@ -136,5 +136,34 @@
       "high": "Je lichaam lijkt zich makkelijk aan te passen aan verschoven schema's, reizen en onregelmatige uren. Dat is een echt voordeel bij ploegendiensten, reizen of een druk sociaal leven. Toch betekent flexibiliteit niet dat je in totaal minder slaap nodig hebt. Houd je totale aantal uren in de gaten en zorg voor herstelnachten na korte nachten. Gebruik je aanpassingsvermogen slim: je kunt trainingen of focusblokken verschuiven naar wat bij de dag past. Gaan onregelmatige uren je stemming of gezondheid beïnvloeden, dan kan een arts of gekwalificeerde professional je helpen je routine onder de loep te nemen."
     }
   },
-  "summary": "Je chronotype is de natuurlijke timingvoorkeur van je lichaam. Hieronder zie je vier scores van 0 tot 100 %: hoe alert je je 's ochtends voelt, hoe alert je je 's avonds voelt, hoe vroeg je natuurlijke slaapvenster ligt en hoe makkelijk je je aanpast aan verschoven schema's. Lees ze samen om je ideale dagritme te vinden. Dit rapport is gebaseerd op je eigen antwoorden en is geen medisch slaaponderzoek."
+  "summary": "Je chronotype is de natuurlijke timingvoorkeur van je lichaam. Hieronder zie je vier scores van 0 tot 100 %: hoe alert je je 's ochtends voelt, hoe alert je je 's avonds voelt, hoe vroeg je natuurlijke slaapvenster ligt en hoe makkelijk je je aanpast aan verschoven schema's. Lees ze samen om je ideale dagritme te vinden. Dit rapport is gebaseerd op je eigen antwoorden en is geen medisch slaaponderzoek.",
+  "guide": {
+    "title": "Zo lees je de uitslag van je chronotypetest",
+    "paragraphs": [
+      "Je chronotype is het ritme waar je biologische klok de voorkeur aan geeft: wanneer je vanzelf slaperig wordt, wanneer je wakker wordt zonder wekker en wanneer je hoofd het helderst is. Onderzoekers meten dat al sinds de jaren zeventig met vragenlijsten, te beginnen met de vragenlijst over ochtendmensen en avondmensen die Jim Horne en Olov Östberg in 1976 publiceerden. Deze test kijkt naar vier kanten: alertheid in de ochtend, alertheid in de avond, slaaptijden en flexibiliteit. Samen zeggen ze meer dan het etiket ochtendmens of avondmens, want de meeste mensen zitten niet aan een van de uitersten maar ergens ertussenin.",
+      "Lees de alertheid in de ochtend en in de avond samen. Hoog op de een en laag op de ander is het bekende beeld: de collega die om half zeven al mails beantwoordt en om negen uur in bed ligt, of de vriend die pas na het eten opleeft en voor tienen niet bereikbaar is. Middenscores op allebei betekenen vaak dat je op de meeste uren goed kunt werken, met een korte dip in de middag. Hoog op allebei betekent meestal dat je veel kunt doen, zolang je ergens op de dag genoeg slaap krijgt.",
+      "Slaaptijden laten zien wanneer je lichaam echt wil slapen, en dat is de kant die het vaakst botst met je agenda. Till Roenneberg en zijn collega's noemden die botsing sociale jetlag: het verschil tussen je slaap op werkdagen en op vrije dagen. Slaap je doordeweeks van elf tot zeven, maar in het weekend van één tot tien, dan verschuif je elk weekend ruim twee uur en op maandag weer terug. Het is dus niet gek dat maandagochtend voelt als het einde van een lange reis.",
+      "Flexibiliteit zegt hoe makkelijk je je aanpast als je schema verandert: een vroege vlucht, een laat feest, een week nachtdiensten, de overstap naar zomertijd. Met een hoge flexibiliteit buig je je ritme zonder er veel voor te betalen. Met een lage flexibiliteit kost één korte nacht je een paar dagen, en dan zijn vaste bedtijden en een vaste wektijd geen zeurderigheid maar onderhoud. Een duidelijk avondmens met weinig flexibiliteit heeft het het zwaarst met vroege diensten, en dat is handig om te weten voordat je ja zegt tegen een baan die om zes uur begint.",
+      "Je chronotype is voor een groot deel biologisch en verandert met je leeftijd. Kinderen zijn meestal vroeg, pubers schuiven later op, en in de grote vragenlijstonderzoeken van Roenneberg ligt het laatste punt rond je twintigste, waarna mensen langzaam weer vroeger worden. Binnen die grenzen kun je een beetje schuiven. Daglicht kort na het opstaan trekt je klok vroeger, fel licht en schermen laat op de avond duwen hem later, en op vrije dagen op dezelfde tijd opstaan helpt het meest. Probeer één verandering twee weken lang voordat je oordeelt.",
+      "Wees eerlijk over wat deze test is. Hij vraagt hoe jij je dagen ervaart en meet je biologische klok niet zoals een slaaplab dat doet. Antwoord voor dagen waarop je zelf je tijden kiest, anders meet je vooral je wekker. En een chronotype is geen slaapstoornis. Lig je de meeste nachten uren wakker, snurk je zwaar en word je moe wakker, of kun je niet voor drie of vier uur in slaap vallen, ook als je dat wilt, bespreek dat dan met je huisarts."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Ben ik een ochtendmens of een avondmens?",
+      "a": "Vergelijk je alertheid in de ochtend met je alertheid in de avond. Is de ochtend duidelijk je sterkste tijd en word je vroeg slaperig, dan ben je een ochtendmens. Is het andersom, dan ben je een avondmens. Scoor je op allebei in het midden, dan hoor je bij de grote groep ertussenin die op de meeste uren goed werkt, vaak met een piek eind van de ochtend."
+    },
+    {
+      "q": "Kun je je chronotype veranderen?",
+      "a": "Maar ten dele. Je chronotype ligt voor een groot deel vast in je lichaam en verandert met je leeftijd, met het laatste punt rond je twintigste. Binnen die grenzen kun je het een beetje verschuiven met daglicht in de ochtend, minder fel licht laat op de avond en een vaste wektijd, ook in het weekend. Reken op een kleine verschuiving, niet op een avondmens die een ochtendmens wordt."
+    },
+    {
+      "q": "Wat is sociale jetlag?",
+      "a": "Sociale jetlag is het verschil tussen wanneer je slaapt op werkdagen en wanneer je slaapt op vrije dagen. De term komt van Till Roenneberg en zijn collega's. Slaap je in het weekend twee of drie uur later, dan maakt je lichaam elke maandag een kleine tijdzonewissel door. Vaste slaaptijden op vrije dagen zijn de simpelste manier om dat kleiner te maken."
+    },
+    {
+      "q": "Wat is gratis aan de chronotypetest?",
+      "a": "De test doen is gratis en je hebt geen account nodig. Na afloop zie je de vier kanten die de test meet: alertheid in de ochtend, alertheid in de avond, slaaptijden en flexibiliteit. Je score per kant, met uitleg en advies over de beste momenten voor focus, sport en slaap, staat in het betaalde rapport."
+    }
+  ]
 }

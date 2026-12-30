@@ -97,7 +97,7 @@ A nakoniec sa posteľ môže začať spájať s premieľaním. Keď noc čo noc 
 
 Nie každý neskorý večer je nadmerné premýšľanie. Ak si o jedenástej úplne čulý, ale v hlave máš pokoj, a vo voľný večer bez problémov zaspíš o jednej, možno ti vnútorné hodiny jednoducho idú neskôr ako budík. To je tvoj chronotyp a triky proti starostiam ho nezmenia.
 
-Oboje sa však často mieša. Sova, ktorá ide spať o jedenástej, pretože ráno skoro vstáva, najprv hodinu leží hore, a práve v tej prázdnej hodine sa myšlienky rozbehnú. Opýtaj sa preto sám seba, s čím ležíš hore: s pokojnou, ale bdelou hlavou, alebo s tými istými tromi starosťami stále dookola. Náš článok [škovránok, alebo sova](/sk/blog/skovranok-alebo-sova-chronotyp) vysvetľuje, ako spoznať svoj vlastný rytmus a čo sa dá ešte upraviť.
+Oboje sa však často mieša. Sova, ktorá ide spať o jedenástej, pretože ráno skoro vstáva, najprv hodinu leží hore, a práve v tej prázdnej hodine sa myšlienky rozbehnú. Opýtaj sa preto sám seba, s čím ležíš hore: s pokojnou, ale bdelou hlavou, alebo s tými istými tromi starosťami stále dookola. Náš článok [škovránok, alebo sova](/sk/blog/skovranok-alebo-sova-chronotyp) vysvetľuje, ako spoznať svoj vlastný rytmus a čo sa dá ešte upraviť. Nevieš si rady, čo z toho platí u teba? [Test chronotypu](/sk/chronotype) sa pozerá na tvoju rannú a večernú bdelosť, čas spánku a na to, aký pružný je tvoj rytmus.
 
 ## Ako spoznať svoj vlastný vzorec
 

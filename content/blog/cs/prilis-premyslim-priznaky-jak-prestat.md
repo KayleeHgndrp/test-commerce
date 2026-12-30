@@ -97,7 +97,7 @@ A nakonec se postel může začít pojit s přemítáním. Když noc co noc lež
 
 Ne každý pozdní večer je přílišné přemýšlení. Pokud jsi v jedenáct úplně čilý, ale v hlavě máš klid, a ve volný večer bez potíží usneš v jednu, možná ti vnitřní hodiny prostě jdou později než budík. To je tvůj chronotyp a triky proti starostem ho nezmění.
 
-Obojí se ale často míchá. Sova, která jde spát v jedenáct, protože ráno brzy vstává, nejdřív hodinu leží vzhůru, a právě v té prázdné hodině se myšlenky rozjedou. Zeptej se proto sám sebe, s čím vzhůru ležíš: s klidnou, ale bdělou hlavou, nebo se stejnými třemi starostmi pořád dokola. Náš článek [skřivan, nebo sova](/cs/blog/skrivan-nebo-sova-chronotyp) vysvětluje, jak poznat svůj vlastní rytmus a co se dá ještě upravit.
+Obojí se ale často míchá. Sova, která jde spát v jedenáct, protože ráno brzy vstává, nejdřív hodinu leží vzhůru, a právě v té prázdné hodině se myšlenky rozjedou. Zeptej se proto sám sebe, s čím vzhůru ležíš: s klidnou, ale bdělou hlavou, nebo se stejnými třemi starostmi pořád dokola. Náš článek [skřivan, nebo sova](/cs/blog/skrivan-nebo-sova-chronotyp) vysvětluje, jak poznat svůj vlastní rytmus a co se dá ještě upravit. Nevíš si rady, co z toho platí u tebe? [Test chronotypu](/cs/chronotype) se dívá na tvou ranní a večerní bdělost, dobu spánku a na to, jak pružný je tvůj rytmus.
 
 ## Jak poznat svůj vlastní vzorec
 

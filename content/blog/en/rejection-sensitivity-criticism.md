@@ -132,7 +132,7 @@ You cannot simply switch off a sensitive alarm system. You can learn to respond 
 
 **8. Tell the people close to you.** A partner or good friend who knows that a short "ok" can unsettle you will more easily add a word. That is not weakness, it is good communication.
 
-Many people who are sensitive to rejection also tend to overthink. If you lie awake replaying a conversation, our article on [the signs that you are an overthinker](/en/blog/signs-you-are-an-overthinker) has concrete tips for those evenings. The [overthinking test](/en/overthinking) shows whether replaying conversations or dwelling on the past is your strongest loop.
+Many people who are sensitive to rejection also tend to overthink. If you lie awake replaying a conversation, our article on [the signs that you are an overthinker](/en/blog/signs-you-are-an-overthinker) has concrete tips for those evenings. The [overthinking test](/en/overthinking) shows whether replaying conversations or dwelling on the past is your strongest loop. Some people find it hardest to calm down once a feeling has hit, others notice only later that something hurt them. The [emotional intelligence test](/en/eq) looks at both, along with understanding emotions and handling them with other people.
 
 ## How to give feedback to someone who is sensitive to rejection
 

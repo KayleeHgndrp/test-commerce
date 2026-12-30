@@ -105,7 +105,7 @@ Lopuksi sänky voi alkaa liittyä vatvomiseen. Jos valvot ja mietit yö toisensa
 
 Kaikki myöhäiset illat eivät ole ylianalysointia. Jos olet kello yksitoista täysin hereillä mutta mieli on rauhallinen, ja vapaana iltana nukahdat helposti kello yksi, sisäinen kellosi on ehkä yksinkertaisesti myöhemmässä kuin herätyskellosi. Se on kronotyyppisi, eivätkä huolia vastaan tarkoitetut keinot muuta sitä.
 
-Nämä kaksi menevät silti usein sekaisin. Iltaihminen, joka menee nukkumaan yhdeltätoista, koska herätys on aikaisin, makaa ensin tunnin valveilla, ja juuri siinä tyhjässä tunnissa ajatukset lähtevät liikkeelle. Kysy siis itseltäsi, minkä kanssa valvot: rauhallisen mutta virkeän mielen vai samojen kolmen huolen, jotka pyörivät yhä uudelleen. Artikkelimme [aamuihminen vai iltaihminen](/fi/blog/aamuihminen-vai-iltaihminen-kronotyyppi) kertoo, miten tunnistat oman rytmisi ja mitä voit vielä säätää.
+Nämä kaksi menevät silti usein sekaisin. Iltaihminen, joka menee nukkumaan yhdeltätoista, koska herätys on aikaisin, makaa ensin tunnin valveilla, ja juuri siinä tyhjässä tunnissa ajatukset lähtevät liikkeelle. Kysy siis itseltäsi, minkä kanssa valvot: rauhallisen mutta virkeän mielen vai samojen kolmen huolen, jotka pyörivät yhä uudelleen. Artikkelimme [aamuihminen vai iltaihminen](/fi/blog/aamuihminen-vai-iltaihminen-kronotyyppi) kertoo, miten tunnistat oman rytmisi ja mitä voit vielä säätää. Etkö ole varma, kumpi sinulla on kyseessä? [Kronotyyppitesti](/fi/chronotype) tarkastelee vireyttäsi aamulla ja illalla, nukkumisaikojasi ja sitä, kuinka joustava rytmisi on.
 
 ## Miten tunnistat oman mallisi
 

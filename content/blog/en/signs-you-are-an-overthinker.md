@@ -97,7 +97,7 @@ Finally, the bed can become linked to thinking. If you lie awake worrying night 
 
 Not every late night is overthinking. If you are wide awake at eleven but your head is calm, and you fall asleep easily at one on a free evening, your body clock may simply run later than your alarm. That is your chronotype, and tricks against worry will not change it.
 
-The two do get mixed up. A night owl who goes to bed at eleven because of an early start lies awake for an hour first, and that empty hour is exactly where the thinking begins. So ask yourself what you lie awake with: a calm but alert head, or the same three worries on repeat. Our article on [morning people and night owls](/en/blog/morning-person-or-night-owl-chronotype) explains how to recognise your own rhythm and what you can still adjust.
+The two do get mixed up. A night owl who goes to bed at eleven because of an early start lies awake for an hour first, and that empty hour is exactly where the thinking begins. So ask yourself what you lie awake with: a calm but alert head, or the same three worries on repeat. Our article on [morning people and night owls](/en/blog/morning-person-or-night-owl-chronotype) explains how to recognise your own rhythm and what you can still adjust. Not sure which of the two it is for you? The [chronotype test](/en/chronotype) looks at your morning and evening alertness, your sleep times and how flexible your rhythm is.
 
 ## How to recognise your own pattern
 

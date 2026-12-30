@@ -1,9 +1,9 @@
 {
   "name": "Emotional Intelligence Test",
   "tagline": "Measure how well you recognise, understand and manage emotions.",
-  "intro": "Emotional intelligence is the ability to notice emotions, understand where they come from, manage them well and use them to build good relationships. This test looks at four areas: perceiving, understanding and regulating emotions, and handling emotions with other people. Answer honestly based on how you usually are, not how you would like to be. It takes about ten minutes.",
-  "seoTitle": "Emotional Intelligence Test: Free EQ test online",
-  "seoDescription": "How emotionally intelligent are you? Take this free 10-minute EQ test on perceiving, understanding and managing emotions and get practical tips.",
+  "intro": "Emotional intelligence is the ability to notice emotions, understand where they come from, manage them and handle them well with other people. This EQ test looks at those four sides: perceiving emotions, understanding emotions, regulating emotions and relationship skills. Answer honestly based on how you usually are, not how you would like to be. Afterwards you see the four sides for free and without an account. Your score on each side, with practical tips, is in the paid report.",
+  "seoTitle": "EQ Test: Free emotional intelligence test online",
+  "seoDescription": "How well do you notice, understand and manage emotions? Take the free EQ test and see the four sides of your emotional intelligence, no account needed.",
   "items": [
     "I understand that anger often hides hurt or fear.",
     "I resolve conflicts in a way that works for both sides.",
@@ -136,5 +136,33 @@
       "high": "You are skilled at using emotions to build and maintain relationships. People feel comfortable with you, you can ease tension and you know how to give support and feedback in a kind way. This makes you a valued friend, partner and colleague. Keep it up, and watch your own limits: people who are good at caring for others are often asked to do so a lot. Make sure your relationships also give you support in return."
     }
   },
-  "summary": "Emotional intelligence consists of several skills that work together. Below you see how you score on each of the four areas; higher scores mean stronger emotional skills. Your results are based on self-assessment, describe tendencies rather than fixed abilities, and every skill can be developed with practice."
+  "summary": "Emotional intelligence consists of several skills that work together. Below you see how you score on each of the four areas; higher scores mean stronger emotional skills. Your results are based on self-assessment, describe tendencies rather than fixed abilities, and every skill can be developed with practice.",
+  "guide": {
+    "title": "How to read your emotional intelligence results",
+    "paragraphs": [
+      "The idea of emotional intelligence comes from the psychologists Peter Salovey and John Mayer, who described it in 1990 as the ability to notice emotions, understand them and use them well. Daniel Goleman made the term famous in 1995 with his book Emotional Intelligence. This test looks at four sides: perceiving emotions, understanding emotions, regulating emotions and relationship skills. The first three are about what happens inside you, the fourth about what happens between you and other people.",
+      "The sides build on each other, so the order helps when you read your results. You cannot calm a feeling you have not noticed, and you cannot respond well to someone's mood if you misread it. If perceiving is your lowest side, start there, because the others often move along with it. A simple first step is naming a feeling more precisely than fine or stressed. Irritated, disappointed and tired can feel alike, but they need different things.",
+      "The combinations show where you get stuck. High on perceiving and low on regulating can look like this: you notice the tension in a meeting straight away, and you are still carrying it around at ten in the evening. High on relationship skills and low on understanding is the friend everyone calls when things go wrong, who is great at comforting others but has no idea why they snapped at their partner on Sunday. High on regulating with low perceiving can look calm from the outside, while feelings are mostly being pushed aside rather than handled.",
+      "A low score does not mean you are cold or have no feelings. Many people with low scores are focused on tasks and facts, stay calm in a crisis and are the ones others lean on when everyone panics. It does mean that emotions sometimes reach you late, through a headache, a short reply or a bad night. These are skills you can practise. Keep a mood diary for two weeks, writing down what you felt, what happened just before and what you did next, and patterns you had not seen usually appear. If you have felt numb or empty for weeks, that is something different from a low score and worth discussing with your doctor.",
+      "Be honest about what a test like this measures. Researchers distinguish between ability tests, such as the MSCEIT by Mayer, Salovey and David Caruso, where you solve emotional tasks with better and worse answers, and questionnaires where you rate yourself, such as the TEIQue by K. V. Petrides. This test belongs to the second group: it shows how you see your own emotional skills, not how you would do on a task. People who know you well sometimes see it differently. Ask one of them which side they would put first, and compare it with your results."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Does this test give an EQ score like an IQ test?",
+      "a": "No. There is no single EQ number that is measured the same way everywhere, as there is with IQ. This test gives you four sides, because someone can be very good at noticing emotions and still find it hard to calm down. That profile tells you more about what to practise than one number would."
+    },
+    {
+      "q": "Can you improve your emotional intelligence?",
+      "a": "Yes, to a degree. Noticing, naming and regulating emotions are skills, and skills improve with practice. Start with your lowest side and pick one small habit, such as naming what you feel three times a day, or waiting ten seconds before you answer a message that annoys you."
+    },
+    {
+      "q": "Am I emotionally cold if I score low?",
+      "a": "Not necessarily. A low score means emotions reach you late or are hard for you to put into words, not that you feel nothing. Many people with low scores care a great deal and show it through what they do rather than what they say. If you have felt numb or empty for weeks, that is something different and worth discussing with your doctor."
+    },
+    {
+      "q": "What is free in the EQ test?",
+      "a": "Taking the test is free and you do not need an account. Afterwards you see the four sides the test measures: perceiving emotions, understanding emotions, regulating emotions and relationship skills. Your score on each side, with an explanation and practical tips, is in the paid report."
+    }
+  ]
 }
