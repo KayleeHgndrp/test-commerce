@@ -38,8 +38,9 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/blog/[sl
   const image = absoluteUrl(post.ogImage ?? post.image ?? `/${locale}/opengraph-image`);
 
   return {
-    // A custom SEO title is used as-is; otherwise the site name is appended.
-    title: post.seoTitle === post.title ? post.title : { absolute: post.seoTitle },
+    // A custom SEO title is used as-is; otherwise the site name is appended, unless that would
+    // push the title past the 60 characters Google shows (audit 14 Dec 2026).
+    title: post.seoTitle === post.title && post.title.length + site.name.length + 3 <= 60 ? post.title : { absolute: post.seoTitle },
     description: post.metaDescription,
     keywords: post.keywords.length ? post.keywords : undefined,
     authors: [{ name: post.author ?? site.name, url: post.authorUrl }],
