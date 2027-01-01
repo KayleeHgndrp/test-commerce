@@ -19,7 +19,7 @@ const testUpdated: Record<string, string> = {
   "big-five": "2026-12-23",
   hsp: "2026-12-09",
   overthinking: "2026-12-09",
-  personality: "2026-12-09",
+  personality: "2027-01-01",
   strengths: "2026-12-16",
   "character-strengths": "2026-12-16",
   codependency: "2026-12-23",
